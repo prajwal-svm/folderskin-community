@@ -12,6 +12,78 @@
   ],
   "skins": [
     {
+      "file": "09-izuku-midoriya.webp",
+      "name": "Izuku Midoriya",
+      "tags": [
+        "deku",
+        "portrait",
+        "green"
+      ]
+    },
+    {
+      "file": "10-katsuki-bakugo.webp",
+      "name": "Katsuki Bakugo",
+      "tags": [
+        "bakugo",
+        "portrait",
+        "dark"
+      ]
+    },
+    {
+      "file": "12-ochaco-uraraka.webp",
+      "name": "Ochaco Uraraka",
+      "tags": [
+        "uraraka",
+        "portrait",
+        "pink"
+      ]
+    },
+    {
+      "file": "11-shoto-todoroki.webp",
+      "name": "Shoto Todoroki",
+      "tags": [
+        "todoroki",
+        "portrait",
+        "navy"
+      ]
+    },
+    {
+      "file": "15-himiko-toga.webp",
+      "name": "Himiko Toga",
+      "tags": [
+        "villain",
+        "portrait",
+        "cream"
+      ]
+    },
+    {
+      "file": "16-minoru-mineta.webp",
+      "name": "Minoru Mineta",
+      "tags": [
+        "mineta",
+        "portrait",
+        "purple"
+      ]
+    },
+    {
+      "file": "14-tsuyu-asui.webp",
+      "name": "Tsuyu Asui",
+      "tags": [
+        "froppy",
+        "portrait",
+        "teal"
+      ]
+    },
+    {
+      "file": "13-dabi.webp",
+      "name": "Dabi",
+      "tags": [
+        "villain",
+        "portrait",
+        "dark"
+      ]
+    },
+    {
       "file": "01-bakugo-suit.webp",
       "name": "Bakugo Suit",
       "tags": [
@@ -81,78 +153,6 @@
         "gym",
         "navy",
         "red"
-      ]
-    },
-    {
-      "file": "09-izuku-midoriya.webp",
-      "name": "Izuku Midoriya",
-      "tags": [
-        "deku",
-        "portrait",
-        "green"
-      ]
-    },
-    {
-      "file": "10-katsuki-bakugo.webp",
-      "name": "Katsuki Bakugo",
-      "tags": [
-        "bakugo",
-        "portrait",
-        "dark"
-      ]
-    },
-    {
-      "file": "11-shoto-todoroki.webp",
-      "name": "Shoto Todoroki",
-      "tags": [
-        "todoroki",
-        "portrait",
-        "navy"
-      ]
-    },
-    {
-      "file": "12-ochaco-uraraka.webp",
-      "name": "Ochaco Uraraka",
-      "tags": [
-        "uraraka",
-        "portrait",
-        "pink"
-      ]
-    },
-    {
-      "file": "13-dabi.webp",
-      "name": "Dabi",
-      "tags": [
-        "villain",
-        "portrait",
-        "dark"
-      ]
-    },
-    {
-      "file": "14-tsuyu-asui.webp",
-      "name": "Tsuyu Asui",
-      "tags": [
-        "froppy",
-        "portrait",
-        "teal"
-      ]
-    },
-    {
-      "file": "15-himiko-toga.webp",
-      "name": "Himiko Toga",
-      "tags": [
-        "villain",
-        "portrait",
-        "cream"
-      ]
-    },
-    {
-      "file": "16-minoru-mineta.webp",
-      "name": "Minoru Mineta",
-      "tags": [
-        "mineta",
-        "portrait",
-        "purple"
       ]
     },
     {

@@ -12,6 +12,78 @@
   ],
   "skins": [
     {
+      "file": "09-yuji-itadori.webp",
+      "name": "Yuji Itadori",
+      "tags": [
+        "yuji",
+        "portrait",
+        "coral"
+      ]
+    },
+    {
+      "file": "10-megumi-fushiguro.webp",
+      "name": "Megumi Fushiguro",
+      "tags": [
+        "megumi",
+        "portrait",
+        "blue"
+      ]
+    },
+    {
+      "file": "16-gojo-blindfold.webp",
+      "name": "Gojo Blindfold",
+      "tags": [
+        "gojo",
+        "portrait",
+        "teal"
+      ]
+    },
+    {
+      "file": "15-kento-nanami.webp",
+      "name": "Kento Nanami",
+      "tags": [
+        "nanami",
+        "portrait",
+        "orange"
+      ]
+    },
+    {
+      "file": "12-satoru-gojo.webp",
+      "name": "Satoru Gojo",
+      "tags": [
+        "gojo",
+        "portrait",
+        "lilac"
+      ]
+    },
+    {
+      "file": "13-ryomen-sukuna.webp",
+      "name": "Ryomen Sukuna",
+      "tags": [
+        "sukuna",
+        "portrait",
+        "berry"
+      ]
+    },
+    {
+      "file": "14-panda.webp",
+      "name": "Panda",
+      "tags": [
+        "panda",
+        "portrait",
+        "lilac"
+      ]
+    },
+    {
+      "file": "11-nobara-kugisaki.webp",
+      "name": "Nobara Kugisaki",
+      "tags": [
+        "nobara",
+        "portrait",
+        "crimson"
+      ]
+    },
+    {
       "file": "01-cursed-orange.webp",
       "name": "Cursed Orange",
       "tags": [
@@ -81,78 +153,6 @@
         "sukuna",
         "teal",
         "minimal"
-      ]
-    },
-    {
-      "file": "09-yuji-itadori.webp",
-      "name": "Yuji Itadori",
-      "tags": [
-        "yuji",
-        "portrait",
-        "coral"
-      ]
-    },
-    {
-      "file": "10-megumi-fushiguro.webp",
-      "name": "Megumi Fushiguro",
-      "tags": [
-        "megumi",
-        "portrait",
-        "blue"
-      ]
-    },
-    {
-      "file": "11-nobara-kugisaki.webp",
-      "name": "Nobara Kugisaki",
-      "tags": [
-        "nobara",
-        "portrait",
-        "crimson"
-      ]
-    },
-    {
-      "file": "12-satoru-gojo.webp",
-      "name": "Satoru Gojo",
-      "tags": [
-        "gojo",
-        "portrait",
-        "lilac"
-      ]
-    },
-    {
-      "file": "13-ryomen-sukuna.webp",
-      "name": "Ryomen Sukuna",
-      "tags": [
-        "sukuna",
-        "portrait",
-        "berry"
-      ]
-    },
-    {
-      "file": "14-panda.webp",
-      "name": "Panda",
-      "tags": [
-        "panda",
-        "portrait",
-        "lilac"
-      ]
-    },
-    {
-      "file": "15-kento-nanami.webp",
-      "name": "Kento Nanami",
-      "tags": [
-        "nanami",
-        "portrait",
-        "orange"
-      ]
-    },
-    {
-      "file": "16-gojo-blindfold.webp",
-      "name": "Gojo Blindfold",
-      "tags": [
-        "gojo",
-        "portrait",
-        "teal"
       ]
     },
     {

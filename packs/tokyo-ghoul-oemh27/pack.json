@@ -12,6 +12,78 @@
   ],
   "skins": [
     {
+      "file": "13-awakened-kaneki.webp",
+      "name": "Awakened Kaneki",
+      "tags": [
+        "kaneki",
+        "portrait",
+        "dark"
+      ]
+    },
+    {
+      "file": "14-juuzou-re.webp",
+      "name": "Juuzou Suzuya Black",
+      "tags": [
+        "juuzou",
+        "portrait",
+        "crimson"
+      ]
+    },
+    {
+      "file": "15-shuu-tsukiyama.webp",
+      "name": "Shuu Tsukiyama",
+      "tags": [
+        "tsukiyama",
+        "portrait",
+        "violet"
+      ]
+    },
+    {
+      "file": "16-akira-mado.webp",
+      "name": "Akira Mado",
+      "tags": [
+        "akira",
+        "portrait",
+        "slate"
+      ]
+    },
+    {
+      "file": "10-juuzou-suzuya.webp",
+      "name": "Juuzou Suzuya",
+      "tags": [
+        "juuzou",
+        "portrait",
+        "white"
+      ]
+    },
+    {
+      "file": "11-touka-kirishima.webp",
+      "name": "Touka Kirishima",
+      "tags": [
+        "touka",
+        "portrait",
+        "indigo"
+      ]
+    },
+    {
+      "file": "12-ken-kaneki.webp",
+      "name": "Ken Kaneki",
+      "tags": [
+        "kaneki",
+        "portrait",
+        "eyepatch"
+      ]
+    },
+    {
+      "file": "09-uta.webp",
+      "name": "Uta",
+      "tags": [
+        "mask maker",
+        "portrait",
+        "dark"
+      ]
+    },
+    {
       "file": "01-mask-white.webp",
       "name": "Mask White",
       "tags": [
@@ -81,78 +153,6 @@
         "mask",
         "crimson",
         "black"
-      ]
-    },
-    {
-      "file": "09-uta.webp",
-      "name": "Uta",
-      "tags": [
-        "mask maker",
-        "portrait",
-        "dark"
-      ]
-    },
-    {
-      "file": "10-juuzou-suzuya.webp",
-      "name": "Juuzou Suzuya",
-      "tags": [
-        "juuzou",
-        "portrait",
-        "white"
-      ]
-    },
-    {
-      "file": "11-touka-kirishima.webp",
-      "name": "Touka Kirishima",
-      "tags": [
-        "touka",
-        "portrait",
-        "indigo"
-      ]
-    },
-    {
-      "file": "12-ken-kaneki.webp",
-      "name": "Ken Kaneki",
-      "tags": [
-        "kaneki",
-        "portrait",
-        "eyepatch"
-      ]
-    },
-    {
-      "file": "13-awakened-kaneki.webp",
-      "name": "Awakened Kaneki",
-      "tags": [
-        "kaneki",
-        "portrait",
-        "dark"
-      ]
-    },
-    {
-      "file": "14-juuzou-re.webp",
-      "name": "Juuzou Suzuya Black",
-      "tags": [
-        "juuzou",
-        "portrait",
-        "crimson"
-      ]
-    },
-    {
-      "file": "15-shuu-tsukiyama.webp",
-      "name": "Shuu Tsukiyama",
-      "tags": [
-        "tsukiyama",
-        "portrait",
-        "violet"
-      ]
-    },
-    {
-      "file": "16-akira-mado.webp",
-      "name": "Akira Mado",
-      "tags": [
-        "akira",
-        "portrait",
-        "slate"
       ]
     },
     {
