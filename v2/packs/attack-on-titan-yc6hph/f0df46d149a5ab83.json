@@ -1,0 +1,342 @@
+{
+  "version": 2,
+  "id": "attack-on-titan-yc6hph",
+  "hash": "f0df46d149a5ab83",
+  "name": "Attack on Titan",
+  "author": "prajwal-svm",
+  "license": "CC0-1.0",
+  "tags": [
+    "anime",
+    "attack-on-titan",
+    "titans",
+    "scouts",
+    "manga"
+  ],
+  "skins": [
+    {
+      "file": "01-levi-ackerman.webp",
+      "name": "Levi Ackerman",
+      "tags": [
+        "levi",
+        "scouts",
+        "portrait"
+      ],
+      "sha256": "7fe47b7348a6b3b964e9a1d172471abd6777e700a8e6d6cb2cd96c8651eabea4",
+      "bytes": 186610,
+      "w": 1024,
+      "h": 1024
+    },
+    {
+      "file": "02-eren-yeager.webp",
+      "name": "Eren Yeager",
+      "tags": [
+        "eren",
+        "titans",
+        "portrait"
+      ],
+      "sha256": "0dc6de4cbc23fb4707d203c0d7ce15cc9eec47cca68c6e343e7bf6d35259fb44",
+      "bytes": 229398,
+      "w": 1024,
+      "h": 1024
+    },
+    {
+      "file": "03-mikasa-ackerman.webp",
+      "name": "Mikasa Ackerman",
+      "tags": [
+        "mikasa",
+        "scouts",
+        "portrait"
+      ],
+      "sha256": "ec4f90e7b4621a40f9e082777aca66efea223765d2255facbc3f98aaffa8d4ca",
+      "bytes": 191186,
+      "w": 1024,
+      "h": 1024
+    },
+    {
+      "file": "04-armin-arlert.webp",
+      "name": "Armin Arlert",
+      "tags": [
+        "armin",
+        "scouts",
+        "portrait"
+      ],
+      "sha256": "8b01c477c76441e85495a36558ed984694f208b510bca284a9408bd7f35f1029",
+      "bytes": 236094,
+      "w": 1024,
+      "h": 1024
+    },
+    {
+      "file": "05-erwin-smith.webp",
+      "name": "Erwin Smith",
+      "tags": [
+        "erwin",
+        "commander",
+        "portrait"
+      ],
+      "sha256": "8881fd0bb6b63b10f63cda5a55983d0d495410b53efcd93d3677033904042033",
+      "bytes": 175632,
+      "w": 1024,
+      "h": 1024
+    },
+    {
+      "file": "06-hange-zoe.webp",
+      "name": "Hange Zoe",
+      "tags": [
+        "hange",
+        "scouts",
+        "portrait"
+      ],
+      "sha256": "9fa98a56d53edcdf00ade19b26a7bc2d55ae5b292ff2ef92acce5d3d08374e34",
+      "bytes": 190690,
+      "w": 1024,
+      "h": 1024
+    },
+    {
+      "file": "07-sasha-braus.webp",
+      "name": "Sasha Braus",
+      "tags": [
+        "sasha",
+        "scouts",
+        "portrait"
+      ],
+      "sha256": "d5465825e8ab049018b16dd8c7ce7f0a1ab68d24a031fa596b7e34cb83142f0a",
+      "bytes": 210520,
+      "w": 1024,
+      "h": 1024
+    },
+    {
+      "file": "08-jean-kirstein.webp",
+      "name": "Jean Kirstein",
+      "tags": [
+        "jean",
+        "scouts",
+        "portrait"
+      ],
+      "sha256": "ca05235fa865ea2cec13a259d3e25f278d4b57f9a41e96fde275b099ee8d4346",
+      "bytes": 180936,
+      "w": 1024,
+      "h": 1024
+    },
+    {
+      "file": "09-wings-of-freedom.webp",
+      "name": "Wings of Freedom",
+      "tags": [
+        "scouts",
+        "crest",
+        "wings"
+      ],
+      "sha256": "b40f04c22964f703eb17149748be1a2051bbeebdae55be07e4f658cb83065374",
+      "bytes": 79004,
+      "w": 1024,
+      "h": 1024
+    },
+    {
+      "file": "10-garrison-roses.webp",
+      "name": "Garrison Roses",
+      "tags": [
+        "garrison",
+        "crest",
+        "roses"
+      ],
+      "sha256": "f59a92f0643ad6d07eeb4554c207e589018a1c71c7a777760b04849baff311be",
+      "bytes": 42748,
+      "w": 1024,
+      "h": 1024
+    },
+    {
+      "file": "11-military-police-unicorn.webp",
+      "name": "Military Police Unicorn",
+      "tags": [
+        "police",
+        "crest",
+        "unicorn"
+      ],
+      "sha256": "2ccd061bef1e1488e1d6471d10c31ef9425907eb2428401412502a6fc979f133",
+      "bytes": 49608,
+      "w": 1024,
+      "h": 1024
+    },
+    {
+      "file": "12-cadet-corps-blades.webp",
+      "name": "Cadet Corps Blades",
+      "tags": [
+        "cadets",
+        "crest",
+        "blades"
+      ],
+      "sha256": "f9348ee341e82abac10dc5af20b5da19b1dab7739aecf786f00af9681cdc2017",
+      "bytes": 58060,
+      "w": 1024,
+      "h": 1024
+    },
+    {
+      "file": "13-wall-maria-crest.webp",
+      "name": "Wall Maria Crest",
+      "tags": [
+        "maria",
+        "wall",
+        "crest"
+      ],
+      "sha256": "f7aafa8c0752ffa5dc364df33573c7106c64ab12bd35d106739e464b7f0c7be8",
+      "bytes": 42738,
+      "w": 1024,
+      "h": 1024
+    },
+    {
+      "file": "14-wall-rose-crest.webp",
+      "name": "Wall Rose Crest",
+      "tags": [
+        "rose",
+        "wall",
+        "crest"
+      ],
+      "sha256": "aecc9d7be06068ca7ad0db724336c827f8986fb2182cda93d3c9f9c71589448d",
+      "bytes": 45376,
+      "w": 1024,
+      "h": 1024
+    },
+    {
+      "file": "15-wall-sina-crest.webp",
+      "name": "Wall Sina Crest",
+      "tags": [
+        "sina",
+        "wall",
+        "crest"
+      ],
+      "sha256": "0524dd04b925e58081a896e0e378b33b5d1da7812e8210e74dff331519d0f1cb",
+      "bytes": 44314,
+      "w": 1024,
+      "h": 1024
+    },
+    {
+      "file": "16-scout-starburst-crest.webp",
+      "name": "Scout Starburst Crest",
+      "tags": [
+        "scouts",
+        "starburst",
+        "crest"
+      ],
+      "sha256": "a134532aaa83c46bfc42981890e38e04b478643ce702cc85598373aa3b497425",
+      "bytes": 40960,
+      "w": 1024,
+      "h": 1024
+    },
+    {
+      "file": "17-eldian-scallop-crest.webp",
+      "name": "Eldian Scallop Crest",
+      "tags": [
+        "eldian",
+        "crest",
+        "emblem"
+      ],
+      "sha256": "4a6cd41ba966f41cc5c5b1929854bae374b68325ee9b0770da76e093f96814d3",
+      "bytes": 38952,
+      "w": 1024,
+      "h": 1024
+    },
+    {
+      "file": "18-colossal-titan.webp",
+      "name": "Colossal Titan",
+      "tags": [
+        "colossal",
+        "titan",
+        "peek"
+      ],
+      "sha256": "d0a31e79e87c5d1341785c589b83de9c729d3439ad58825ca97d5cc9a6f2c021",
+      "bytes": 195260,
+      "w": 1024,
+      "h": 1024
+    },
+    {
+      "file": "19-armored-titan.webp",
+      "name": "Armored Titan",
+      "tags": [
+        "armored",
+        "titan",
+        "peek"
+      ],
+      "sha256": "9565b5cd0ea8e98e6ce4c2f669272ef9db99b3604a34083df4df8935e99999dc",
+      "bytes": 227736,
+      "w": 1024,
+      "h": 1024
+    },
+    {
+      "file": "20-female-titan.webp",
+      "name": "Female Titan",
+      "tags": [
+        "female",
+        "titan",
+        "peek"
+      ],
+      "sha256": "6de8a52ccd0d448bc006d171b9237310c79049b061d0e1cc1f14049c1e8487b3",
+      "bytes": 209624,
+      "w": 1024,
+      "h": 1024
+    },
+    {
+      "file": "21-attack-titan.webp",
+      "name": "Attack Titan",
+      "tags": [
+        "attack",
+        "titan",
+        "peek"
+      ],
+      "sha256": "288979384699b285464f922b64bbc3f67ff12734f1de7c72fefbb5f67dba24d4",
+      "bytes": 233186,
+      "w": 1024,
+      "h": 1024
+    },
+    {
+      "file": "22-beast-titan.webp",
+      "name": "Beast Titan",
+      "tags": [
+        "beast",
+        "titan",
+        "peek"
+      ],
+      "sha256": "6827464867be3baa8a3a415ca46c3324f1c2c3145704f0069e1334013c9a4117",
+      "bytes": 214822,
+      "w": 1024,
+      "h": 1024
+    },
+    {
+      "file": "23-jaw-titan.webp",
+      "name": "Jaw Titan",
+      "tags": [
+        "jaw",
+        "titan",
+        "peek"
+      ],
+      "sha256": "1920330c9737f1467c75eb178647d778f0112900cb57fff677eef6166dc03a88",
+      "bytes": 225324,
+      "w": 1024,
+      "h": 1024
+    },
+    {
+      "file": "24-smiling-titan.webp",
+      "name": "Smiling Titan",
+      "tags": [
+        "smiling",
+        "titan",
+        "peek"
+      ],
+      "sha256": "f8ecbff0512f715a922d2b559e9d99f9d95f540d8dd25cf5cdf3afa5d210cbb1",
+      "bytes": 202974,
+      "w": 1024,
+      "h": 1024
+    },
+    {
+      "file": "25-cart-titan.webp",
+      "name": "Cart Titan",
+      "tags": [
+        "cart",
+        "titan",
+        "peek"
+      ],
+      "sha256": "1ad8b315a85d1428442f0fada9f21bd441b0bf08a7185128046df5a9c71e65ad",
+      "bytes": 215116,
+      "w": 1024,
+      "h": 1024
+    }
+  ]
+}

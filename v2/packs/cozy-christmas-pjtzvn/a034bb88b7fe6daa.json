@@ -1,0 +1,329 @@
+{
+  "version": 2,
+  "id": "cozy-christmas-pjtzvn",
+  "hash": "a034bb88b7fe6daa",
+  "name": "Cozy Christmas",
+  "author": "prajwal-svm",
+  "license": "CC0-1.0",
+  "tags": [
+    "christmas",
+    "holiday",
+    "winter",
+    "cozy",
+    "festive"
+  ],
+  "skins": [
+    {
+      "file": "01-snow-globe-tree.webp",
+      "name": "Snow Globe Tree",
+      "tags": [
+        "christmas",
+        "snowglobe",
+        "tree"
+      ],
+      "sha256": "6ad4c4f8060faa983530e1aecf755ce368e70e019df841219ce97e434b13889e",
+      "bytes": 64278,
+      "w": 1024,
+      "h": 1024
+    },
+    {
+      "file": "02-happy-reindeer.webp",
+      "name": "Happy Reindeer",
+      "tags": [
+        "christmas",
+        "reindeer",
+        "rudolph"
+      ],
+      "sha256": "04094d3739eb8540cb9faf5e3bfbddbec41eb75a0d247c7b58eb2b7b4d5f2461",
+      "bytes": 55868,
+      "w": 1024,
+      "h": 1024
+    },
+    {
+      "file": "03-christmas-wreath.webp",
+      "name": "Christmas Wreath",
+      "tags": [
+        "christmas",
+        "wreath",
+        "holly"
+      ],
+      "sha256": "e78bf7212d894abd44aa827877e7dc9b2f7a126f912d257a563856637c5257ac",
+      "bytes": 72578,
+      "w": 1024,
+      "h": 1024
+    },
+    {
+      "file": "04-holiday-truck.webp",
+      "name": "Holiday Truck",
+      "tags": [
+        "christmas",
+        "truck",
+        "tree"
+      ],
+      "sha256": "2d80984f66b42c30b6e94ee97febe06eccf6b610e3733e271e05b379cfa8a2c4",
+      "bytes": 39876,
+      "w": 1024,
+      "h": 1024
+    },
+    {
+      "file": "05-santa-hat.webp",
+      "name": "Santa Hat",
+      "tags": [
+        "christmas",
+        "santa",
+        "winter"
+      ],
+      "sha256": "d9d92882afb7a7fe80f2a184c2694ebe51d4bd5d4bc0ec610fdafc9824073bb5",
+      "bytes": 41488,
+      "w": 1024,
+      "h": 1024
+    },
+    {
+      "file": "06-holly-berries.webp",
+      "name": "Holly Berries",
+      "tags": [
+        "christmas",
+        "holly",
+        "berries"
+      ],
+      "sha256": "bf1d7ca25912abf8c4e1bdc82f28edf9bb6f29235b67f7ef5455fb4f1c429666",
+      "bytes": 45398,
+      "w": 1024,
+      "h": 1024
+    },
+    {
+      "file": "07-wrapped-gift.webp",
+      "name": "Wrapped Gift",
+      "tags": [
+        "christmas",
+        "gift",
+        "present"
+      ],
+      "sha256": "bc001004093b236db1f8ee780c48d025daa166f5e0ebec61fd6861762d26615a",
+      "bytes": 33342,
+      "w": 1024,
+      "h": 1024
+    },
+    {
+      "file": "08-candy-canes-bow.webp",
+      "name": "Candy Canes & Bow",
+      "tags": [
+        "christmas",
+        "candy",
+        "ribbon"
+      ],
+      "sha256": "8e7a92f80587efb1a27ea38309326f29922810c6816c371d27236a8cd834e33d",
+      "bytes": 55320,
+      "w": 1024,
+      "h": 1024
+    },
+    {
+      "file": "09-holly-red-snowflake.webp",
+      "name": "Holly Red Snowflake",
+      "tags": [
+        "christmas",
+        "snowflake",
+        "red"
+      ],
+      "sha256": "274c4c08e6da67b7301b6d33c3c06891241f06ac6d9e7fbf53143fcddd47d019",
+      "bytes": 28572,
+      "w": 1024,
+      "h": 1024
+    },
+    {
+      "file": "10-peach-blush-snowflake.webp",
+      "name": "Peach Blush Snowflake",
+      "tags": [
+        "christmas",
+        "snowflake",
+        "peach"
+      ],
+      "sha256": "e337f3a348f6b980a6d8e59049cef68bd3beb9208cfb97e0e996a5655bde4d99",
+      "bytes": 25546,
+      "w": 1024,
+      "h": 1024
+    },
+    {
+      "file": "11-mint-pine-snowflake.webp",
+      "name": "Mint Pine Snowflake",
+      "tags": [
+        "christmas",
+        "snowflake",
+        "mint"
+      ],
+      "sha256": "ed0f3ae1e6d4a80ac58dbf9ca2107d403b325d96a9ae4c847caecb50ca94364e",
+      "bytes": 41422,
+      "w": 1024,
+      "h": 1024
+    },
+    {
+      "file": "12-forest-moss-snowflake.webp",
+      "name": "Forest Moss Snowflake",
+      "tags": [
+        "christmas",
+        "snowflake",
+        "green"
+      ],
+      "sha256": "c79a9b2f623feea81c5dd629c71c1de740575b61613672b4ead1e8f5860f7c92",
+      "bytes": 29252,
+      "w": 1024,
+      "h": 1024
+    },
+    {
+      "file": "13-cranberry-snowflake.webp",
+      "name": "Cranberry Snowflake",
+      "tags": [
+        "christmas",
+        "snowflake",
+        "crimson"
+      ],
+      "sha256": "5b5e28021aad317a5caf1080d693e11aabc57b5dce39c4f59a2bda7b723381a7",
+      "bytes": 29314,
+      "w": 1024,
+      "h": 1024
+    },
+    {
+      "file": "14-olive-spruce-snowflake.webp",
+      "name": "Olive Spruce Snowflake",
+      "tags": [
+        "christmas",
+        "snowflake",
+        "olive"
+      ],
+      "sha256": "ac07429eedd7fd66225ab0863593e528fb0400a610e2202af3df6dd6775a2116",
+      "bytes": 29416,
+      "w": 1024,
+      "h": 1024
+    },
+    {
+      "file": "15-deep-pine-snowflake.webp",
+      "name": "Deep Pine Snowflake",
+      "tags": [
+        "christmas",
+        "snowflake",
+        "pine"
+      ],
+      "sha256": "e6fdf87e09db6075007627a1702131be4ba3935379cc021a79f9501edf23a92f",
+      "bytes": 30932,
+      "w": 1024,
+      "h": 1024
+    },
+    {
+      "file": "16-gingerbread-snowflake.webp",
+      "name": "Gingerbread Snowflake",
+      "tags": [
+        "christmas",
+        "snowflake",
+        "gingerbread"
+      ],
+      "sha256": "8d4174b9943d4d698f2f5acf574ca43a4671c4ebeeb25176d34459009c87aec5",
+      "bytes": 30318,
+      "w": 1024,
+      "h": 1024
+    },
+    {
+      "file": "17-cream-fairy-lights.webp",
+      "name": "Cream Fairy Lights",
+      "tags": [
+        "christmas",
+        "lights",
+        "cream"
+      ],
+      "sha256": "f0d4ae4dbf35e47dec20916f4cff5d871bb5ef0c7fa67b475b768db6c756ba5b",
+      "bytes": 76478,
+      "w": 1024,
+      "h": 1024
+    },
+    {
+      "file": "18-pine-fairy-lights.webp",
+      "name": "Pine Fairy Lights",
+      "tags": [
+        "christmas",
+        "lights",
+        "pine"
+      ],
+      "sha256": "cd96b73e5bfbc246ca5fe70d8554f8160de36a344e54be2d5a6c33bba8ff2bc1",
+      "bytes": 70762,
+      "w": 1024,
+      "h": 1024
+    },
+    {
+      "file": "19-olive-fairy-lights.webp",
+      "name": "Olive Fairy Lights",
+      "tags": [
+        "christmas",
+        "lights",
+        "olive"
+      ],
+      "sha256": "57705cc9ab46a235774965f0afbef7868f274ee3c536f3e8e7568677cf759c02",
+      "bytes": 72260,
+      "w": 1024,
+      "h": 1024
+    },
+    {
+      "file": "20-cranberry-fairy-lights.webp",
+      "name": "Cranberry Fairy Lights",
+      "tags": [
+        "christmas",
+        "lights",
+        "red"
+      ],
+      "sha256": "b2c5fd77f676a8d535dc69966c0900dc3f382777d8c4c8cf36c8f12706afe9bc",
+      "bytes": 69712,
+      "w": 1024,
+      "h": 1024
+    },
+    {
+      "file": "21-moss-fairy-lights.webp",
+      "name": "Moss Fairy Lights",
+      "tags": [
+        "christmas",
+        "lights",
+        "moss"
+      ],
+      "sha256": "9d09648d7412a8fd9d8e9810c15124c757994c86e1d1b57f3fc0808c8f4b29c3",
+      "bytes": 70692,
+      "w": 1024,
+      "h": 1024
+    },
+    {
+      "file": "22-mint-fairy-lights.webp",
+      "name": "Mint Fairy Lights",
+      "tags": [
+        "christmas",
+        "lights",
+        "mint"
+      ],
+      "sha256": "3c5cb5fb17b669bda85d291851aefda519cd337d60a158b6f581b867a7696c29",
+      "bytes": 73168,
+      "w": 1024,
+      "h": 1024
+    },
+    {
+      "file": "23-peach-fairy-lights.webp",
+      "name": "Peach Fairy Lights",
+      "tags": [
+        "christmas",
+        "lights",
+        "peach"
+      ],
+      "sha256": "d449f18bc379e9361fd45d27906b3f97b7b67b2866c0e4c16faf22c178f62393",
+      "bytes": 72902,
+      "w": 1024,
+      "h": 1024
+    },
+    {
+      "file": "24-holly-red-fairy-lights.webp",
+      "name": "Holly Red Fairy Lights",
+      "tags": [
+        "christmas",
+        "lights",
+        "holly"
+      ],
+      "sha256": "089289ffe621500aa7e236fbb66f46b83bf306e5a85ef19d436a556b72819691",
+      "bytes": 70796,
+      "w": 1024,
+      "h": 1024
+    }
+  ]
+}

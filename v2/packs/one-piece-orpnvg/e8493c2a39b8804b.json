@@ -1,0 +1,329 @@
+{
+  "version": 2,
+  "id": "one-piece-orpnvg",
+  "hash": "e8493c2a39b8804b",
+  "name": "One Piece",
+  "author": "prajwal-svm",
+  "license": "CC0-1.0",
+  "tags": [
+    "anime",
+    "one-piece",
+    "pirates",
+    "straw-hat",
+    "manga"
+  ],
+  "skins": [
+    {
+      "file": "01-monkey-d-luffy.webp",
+      "name": "Monkey D. Luffy",
+      "tags": [
+        "luffy",
+        "straw-hat",
+        "portrait"
+      ],
+      "sha256": "c1b01ffd46f93c7ee65f7d7468df9def958951d0c7e3486201e88baa846da51b",
+      "bytes": 283122,
+      "w": 1024,
+      "h": 1024
+    },
+    {
+      "file": "02-roronoa-zoro.webp",
+      "name": "Roronoa Zoro",
+      "tags": [
+        "zoro",
+        "swordsman",
+        "portrait"
+      ],
+      "sha256": "6eafb39c0686963930c9c67798d92887a60f1f49ea419abe636f36fbb1e9c4c9",
+      "bytes": 278800,
+      "w": 1024,
+      "h": 1024
+    },
+    {
+      "file": "03-nami.webp",
+      "name": "Nami",
+      "tags": [
+        "nami",
+        "navigator",
+        "portrait"
+      ],
+      "sha256": "3e511af85dbd9f98a2a18740c659bf3a542fe7d41a1c92a27e74fa87168c067c",
+      "bytes": 272210,
+      "w": 1024,
+      "h": 1024
+    },
+    {
+      "file": "04-tony-tony-chopper.webp",
+      "name": "Tony Tony Chopper",
+      "tags": [
+        "chopper",
+        "reindeer",
+        "portrait"
+      ],
+      "sha256": "ed99b2652da42f38424626c9fedee304533d933e438253bceb591820af85105a",
+      "bytes": 353256,
+      "w": 1024,
+      "h": 1024
+    },
+    {
+      "file": "05-nico-robin.webp",
+      "name": "Nico Robin",
+      "tags": [
+        "robin",
+        "archaeologist",
+        "portrait"
+      ],
+      "sha256": "037f0bce8d239eac9563d5f3e26657bab046ab498f46dff90ec72f4eda45d514",
+      "bytes": 206110,
+      "w": 1024,
+      "h": 1024
+    },
+    {
+      "file": "06-sanji.webp",
+      "name": "Sanji",
+      "tags": [
+        "sanji",
+        "cook",
+        "portrait"
+      ],
+      "sha256": "d834133b62f6d51f74708377dfc2793e5a1302b659edfaa4fb8edbe447366280",
+      "bytes": 205018,
+      "w": 1024,
+      "h": 1024
+    },
+    {
+      "file": "07-pirate-sake-barrel.webp",
+      "name": "Pirate Sake Barrel",
+      "tags": [
+        "pirates",
+        "barrel",
+        "sake"
+      ],
+      "sha256": "215cb81869aa36b6e0e0aae32ffb1eb356c0bd9777992b9612fe0d2f5bec09e5",
+      "bytes": 61898,
+      "w": 1024,
+      "h": 1024
+    },
+    {
+      "file": "08-pirate-meat-bone.webp",
+      "name": "Pirate Meat on the Bone",
+      "tags": [
+        "pirates",
+        "meat",
+        "feast"
+      ],
+      "sha256": "9a8108510fc178a1eefd819f8df9637b37786d6150cdb6a353525ead608fec61",
+      "bytes": 45812,
+      "w": 1024,
+      "h": 1024
+    },
+    {
+      "file": "09-ivory-sea-map.webp",
+      "name": "Ivory Sea Map",
+      "tags": [
+        "map",
+        "scroll",
+        "ivory"
+      ],
+      "sha256": "5d4230c9ad300dd6408ff77e308091aba6520b25159b211b74b7bcdf5f82cb9f",
+      "bytes": 65126,
+      "w": 1024,
+      "h": 1024
+    },
+    {
+      "file": "10-crimson-sea-map.webp",
+      "name": "Crimson Sea Map",
+      "tags": [
+        "map",
+        "scroll",
+        "crimson"
+      ],
+      "sha256": "5589e9509ac3a3e2d7287d5acf7d2ca8d1bbd7873c053ac9e88a1db5b132779c",
+      "bytes": 68050,
+      "w": 1024,
+      "h": 1024
+    },
+    {
+      "file": "11-chestnut-sea-map.webp",
+      "name": "Chestnut Sea Map",
+      "tags": [
+        "map",
+        "scroll",
+        "brown"
+      ],
+      "sha256": "0cdbdd102c3e46b0374cc7135378720a6b3e838872061db7ee915436931619fd",
+      "bytes": 65844,
+      "w": 1024,
+      "h": 1024
+    },
+    {
+      "file": "12-cobalt-sea-map.webp",
+      "name": "Cobalt Sea Map",
+      "tags": [
+        "map",
+        "scroll",
+        "cobalt"
+      ],
+      "sha256": "d0ef4528787b7bdd6188dcaf6de14cc91c91d1e34966c23f118f9b9a2c9fb5c9",
+      "bytes": 72094,
+      "w": 1024,
+      "h": 1024
+    },
+    {
+      "file": "13-gold-sea-map.webp",
+      "name": "Gold Sea Map",
+      "tags": [
+        "map",
+        "scroll",
+        "gold"
+      ],
+      "sha256": "98f1077e739977935927c4f471a237488229a1e079d83604282db95d407b60bc",
+      "bytes": 66164,
+      "w": 1024,
+      "h": 1024
+    },
+    {
+      "file": "14-tangerine-sea-map.webp",
+      "name": "Tangerine Sea Map",
+      "tags": [
+        "map",
+        "scroll",
+        "orange"
+      ],
+      "sha256": "538ced14c0298ad2c77cef6b82663484bfa288d119bb11bddb1e38d91501130e",
+      "bytes": 65390,
+      "w": 1024,
+      "h": 1024
+    },
+    {
+      "file": "15-sky-sea-map.webp",
+      "name": "Sky Sea Map",
+      "tags": [
+        "map",
+        "scroll",
+        "blue"
+      ],
+      "sha256": "f249e20778be894ea871663a4dcd852011311d3fc57d8731e2b7117db716c0f4",
+      "bytes": 69896,
+      "w": 1024,
+      "h": 1024
+    },
+    {
+      "file": "16-navy-sea-map.webp",
+      "name": "Navy Sea Map",
+      "tags": [
+        "map",
+        "scroll",
+        "navy"
+      ],
+      "sha256": "741a34711fddd41c13d0084451e0a3cbe371d110bdca19205de099d49061aaff",
+      "bytes": 73376,
+      "w": 1024,
+      "h": 1024
+    },
+    {
+      "file": "17-luffy-jolly-roger.webp",
+      "name": "Luffy Jolly Roger",
+      "tags": [
+        "luffy",
+        "flag",
+        "jolly-roger"
+      ],
+      "sha256": "9540cdafca7dc94ed3e200903fa260268890e3772c6debc0c91093e94bf4eda6",
+      "bytes": 39538,
+      "w": 1024,
+      "h": 1024
+    },
+    {
+      "file": "18-nami-jolly-roger.webp",
+      "name": "Nami Jolly Roger",
+      "tags": [
+        "nami",
+        "flag",
+        "jolly-roger"
+      ],
+      "sha256": "410d3d1f769444fbbdf1d1ebd3a37f6e14c1d2f9af9e6decec93f9885704e9cc",
+      "bytes": 47654,
+      "w": 1024,
+      "h": 1024
+    },
+    {
+      "file": "19-robin-jolly-roger.webp",
+      "name": "Robin Jolly Roger",
+      "tags": [
+        "robin",
+        "flag",
+        "jolly-roger"
+      ],
+      "sha256": "1022f72a4951be69cd8e03e52a83181855c92d7ce102905d4d0208f4142f4cdf",
+      "bytes": 35080,
+      "w": 1024,
+      "h": 1024
+    },
+    {
+      "file": "20-zoro-jolly-roger.webp",
+      "name": "Zoro Jolly Roger",
+      "tags": [
+        "zoro",
+        "flag",
+        "jolly-roger"
+      ],
+      "sha256": "d11e79806ae22501b5e4e70d48cd3a2b8441e4772cce2e0ff5bcb9c891ccf055",
+      "bytes": 33834,
+      "w": 1024,
+      "h": 1024
+    },
+    {
+      "file": "21-chopper-jolly-roger.webp",
+      "name": "Chopper Jolly Roger",
+      "tags": [
+        "chopper",
+        "flag",
+        "jolly-roger"
+      ],
+      "sha256": "4dfe3609417a2a8f351fe5703a0fdb552f764c996ae233f0cab2b30407d9a849",
+      "bytes": 43814,
+      "w": 1024,
+      "h": 1024
+    },
+    {
+      "file": "22-sanji-jolly-roger.webp",
+      "name": "Sanji Jolly Roger",
+      "tags": [
+        "sanji",
+        "flag",
+        "jolly-roger"
+      ],
+      "sha256": "b5b48737070ca0347bd30a729e940d470779982223603b8d96d8b3efae8aa826",
+      "bytes": 37910,
+      "w": 1024,
+      "h": 1024
+    },
+    {
+      "file": "23-franky-jolly-roger.webp",
+      "name": "Franky Jolly Roger",
+      "tags": [
+        "franky",
+        "flag",
+        "jolly-roger"
+      ],
+      "sha256": "45458c0a2663b758d5707554198daba9d1c78ed9016e7454acc6d6ac7f5e6c49",
+      "bytes": 41368,
+      "w": 1024,
+      "h": 1024
+    },
+    {
+      "file": "24-usopp-jolly-roger.webp",
+      "name": "Usopp Jolly Roger",
+      "tags": [
+        "usopp",
+        "flag",
+        "jolly-roger"
+      ],
+      "sha256": "ad2711996fc84229d1bbd363204224f16ba028c04e6aece88455c05b3376da44",
+      "bytes": 29936,
+      "w": 1024,
+      "h": 1024
+    }
+  ]
+}
