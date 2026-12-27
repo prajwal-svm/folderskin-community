@@ -1,0 +1,231 @@
+{
+  "version": 1,
+  "name": "Futuristic",
+  "author": "prajwal-svm",
+  "license": "CC0-1.0",
+  "tags": [
+    "futuristic",
+    "cyber",
+    "neon",
+    "hud",
+    "dark"
+  ],
+  "skins": [
+    {
+      "file": "01-documents.webp",
+      "name": "Documents",
+      "tags": [
+        "documents",
+        "cyan",
+        "hud"
+      ]
+    },
+    {
+      "file": "02-downloads.webp",
+      "name": "Downloads",
+      "tags": [
+        "downloads",
+        "blue",
+        "hud"
+      ]
+    },
+    {
+      "file": "03-projects.webp",
+      "name": "Projects",
+      "tags": [
+        "projects",
+        "cube",
+        "violet"
+      ]
+    },
+    {
+      "file": "04-photos.webp",
+      "name": "Photos",
+      "tags": [
+        "photos",
+        "aperture",
+        "pink"
+      ]
+    },
+    {
+      "file": "05-music.webp",
+      "name": "Music",
+      "tags": [
+        "music",
+        "waveform",
+        "purple"
+      ]
+    },
+    {
+      "file": "06-videos.webp",
+      "name": "Videos",
+      "tags": [
+        "videos",
+        "cinema",
+        "coral"
+      ]
+    },
+    {
+      "file": "07-code.webp",
+      "name": "Code",
+      "tags": [
+        "code",
+        "developer",
+        "green"
+      ]
+    },
+    {
+      "file": "08-design.webp",
+      "name": "Design",
+      "tags": [
+        "design",
+        "bezier",
+        "orange"
+      ]
+    },
+    {
+      "file": "09-work.webp",
+      "name": "Work",
+      "tags": [
+        "work",
+        "kanban",
+        "sky"
+      ]
+    },
+    {
+      "file": "10-finance.webp",
+      "name": "Finance",
+      "tags": [
+        "finance",
+        "chart",
+        "mint"
+      ]
+    },
+    {
+      "file": "11-games.webp",
+      "name": "Games",
+      "tags": [
+        "games",
+        "controller",
+        "purple"
+      ]
+    },
+    {
+      "file": "12-ai.webp",
+      "name": "AI",
+      "tags": [
+        "ai",
+        "neural",
+        "cyan"
+      ]
+    },
+    {
+      "file": "13-cloud.webp",
+      "name": "Cloud",
+      "tags": [
+        "cloud",
+        "sync",
+        "blue"
+      ]
+    },
+    {
+      "file": "14-security.webp",
+      "name": "Security",
+      "tags": [
+        "security",
+        "shield",
+        "aqua"
+      ]
+    },
+    {
+      "file": "15-analytics.webp",
+      "name": "Analytics",
+      "tags": [
+        "analytics",
+        "donut",
+        "gold"
+      ]
+    },
+    {
+      "file": "16-network.webp",
+      "name": "Network",
+      "tags": [
+        "network",
+        "globe",
+        "teal"
+      ]
+    },
+    {
+      "file": "17-archive.webp",
+      "name": "Archive",
+      "tags": [
+        "archive",
+        "database",
+        "indigo"
+      ]
+    },
+    {
+      "file": "18-notes.webp",
+      "name": "Notes",
+      "tags": [
+        "notes",
+        "pad",
+        "yellow"
+      ]
+    },
+    {
+      "file": "19-messages.webp",
+      "name": "Messages",
+      "tags": [
+        "messages",
+        "chat",
+        "periwinkle"
+      ]
+    },
+    {
+      "file": "20-space.webp",
+      "name": "Space",
+      "tags": [
+        "space",
+        "planet",
+        "lavender"
+      ]
+    },
+    {
+      "file": "21-lab.webp",
+      "name": "Lab",
+      "tags": [
+        "lab",
+        "flask",
+        "lime"
+      ]
+    },
+    {
+      "file": "22-settings.webp",
+      "name": "Settings",
+      "tags": [
+        "settings",
+        "gear",
+        "silver"
+      ]
+    },
+    {
+      "file": "23-travel.webp",
+      "name": "Travel",
+      "tags": [
+        "travel",
+        "flight",
+        "orange"
+      ]
+    },
+    {
+      "file": "24-bio.webp",
+      "name": "Bio",
+      "tags": [
+        "bio",
+        "dna",
+        "crimson"
+      ]
+    }
+  ]
+}
