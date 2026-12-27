@@ -1,0 +1,231 @@
+{
+  "version": 1,
+  "name": "Y2K Chrome",
+  "author": "prajwal-svm",
+  "license": "CC0-1.0",
+  "tags": [
+    "y2k",
+    "chrome",
+    "metallic",
+    "cyber",
+    "pastel"
+  ],
+  "skins": [
+    {
+      "file": "01-chrome-flower.webp",
+      "name": "Chrome Flower",
+      "tags": [
+        "y2k",
+        "chrome",
+        "flower"
+      ]
+    },
+    {
+      "file": "02-ice-blue-chrome.webp",
+      "name": "Ice Blue Chrome",
+      "tags": [
+        "y2k",
+        "ice",
+        "blue"
+      ]
+    },
+    {
+      "file": "03-chrome-planet.webp",
+      "name": "Chrome Planet",
+      "tags": [
+        "y2k",
+        "chrome",
+        "planet"
+      ]
+    },
+    {
+      "file": "04-bubblegum-chrome.webp",
+      "name": "Bubblegum Chrome",
+      "tags": [
+        "y2k",
+        "bubblegum",
+        "chrome"
+      ]
+    },
+    {
+      "file": "05-chrome-star.webp",
+      "name": "Chrome Star",
+      "tags": [
+        "y2k",
+        "chrome",
+        "star"
+      ]
+    },
+    {
+      "file": "06-chrome-metaballs.webp",
+      "name": "Chrome Metaballs",
+      "tags": [
+        "y2k",
+        "chrome",
+        "metaballs"
+      ]
+    },
+    {
+      "file": "07-chrome-swirl.webp",
+      "name": "Chrome Swirl",
+      "tags": [
+        "y2k",
+        "chrome",
+        "swirl"
+      ]
+    },
+    {
+      "file": "08-chrome-orbit.webp",
+      "name": "Chrome Orbit",
+      "tags": [
+        "y2k",
+        "chrome",
+        "orbit"
+      ]
+    },
+    {
+      "file": "09-chrome-triblob.webp",
+      "name": "Chrome Triblob",
+      "tags": [
+        "y2k",
+        "chrome",
+        "triblob"
+      ]
+    },
+    {
+      "file": "10-chrome-wings.webp",
+      "name": "Chrome Wings",
+      "tags": [
+        "y2k",
+        "chrome",
+        "wings"
+      ]
+    },
+    {
+      "file": "11-rose-chrome.webp",
+      "name": "Rose Chrome",
+      "tags": [
+        "y2k",
+        "rose",
+        "chrome"
+      ]
+    },
+    {
+      "file": "12-blush-pearl-chrome.webp",
+      "name": "Blush Pearl Chrome",
+      "tags": [
+        "y2k",
+        "blush",
+        "pearl"
+      ]
+    },
+    {
+      "file": "13-orchid-chrome.webp",
+      "name": "Orchid Chrome",
+      "tags": [
+        "y2k",
+        "orchid",
+        "chrome"
+      ]
+    },
+    {
+      "file": "14-lavender-chrome.webp",
+      "name": "Lavender Chrome",
+      "tags": [
+        "y2k",
+        "lavender",
+        "chrome"
+      ]
+    },
+    {
+      "file": "15-periwinkle-chrome.webp",
+      "name": "Periwinkle Chrome",
+      "tags": [
+        "y2k",
+        "periwinkle",
+        "chrome"
+      ]
+    },
+    {
+      "file": "16-mauve-chrome.webp",
+      "name": "Mauve Chrome",
+      "tags": [
+        "y2k",
+        "mauve",
+        "chrome"
+      ]
+    },
+    {
+      "file": "17-rose-doc-chrome.webp",
+      "name": "Rose Doc Chrome",
+      "tags": [
+        "y2k",
+        "rose",
+        "doc"
+      ]
+    },
+    {
+      "file": "18-pink-doc-chrome.webp",
+      "name": "Pink Doc Chrome",
+      "tags": [
+        "y2k",
+        "pink",
+        "doc"
+      ]
+    },
+    {
+      "file": "19-ice-doc-chrome.webp",
+      "name": "Ice Doc Chrome",
+      "tags": [
+        "y2k",
+        "ice",
+        "doc"
+      ]
+    },
+    {
+      "file": "20-blush-doc-chrome.webp",
+      "name": "Blush Doc Chrome",
+      "tags": [
+        "y2k",
+        "blush",
+        "doc"
+      ]
+    },
+    {
+      "file": "21-orchid-doc-chrome.webp",
+      "name": "Orchid Doc Chrome",
+      "tags": [
+        "y2k",
+        "orchid",
+        "doc"
+      ]
+    },
+    {
+      "file": "22-lavender-doc-chrome.webp",
+      "name": "Lavender Doc Chrome",
+      "tags": [
+        "y2k",
+        "lavender",
+        "doc"
+      ]
+    },
+    {
+      "file": "23-periwinkle-doc-chrome.webp",
+      "name": "Periwinkle Doc Chrome",
+      "tags": [
+        "y2k",
+        "periwinkle",
+        "doc"
+      ]
+    },
+    {
+      "file": "24-mauve-doc-chrome.webp",
+      "name": "Mauve Doc Chrome",
+      "tags": [
+        "y2k",
+        "mauve",
+        "doc"
+      ]
+    }
+  ]
+}

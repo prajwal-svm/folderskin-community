@@ -1,0 +1,231 @@
+{
+  "version": 1,
+  "name": "Spirited Away",
+  "author": "prajwal-svm",
+  "license": "CC0-1.0",
+  "tags": [
+    "anime",
+    "ghibli",
+    "spirited-away",
+    "cute",
+    "fantasy"
+  ],
+  "skins": [
+    {
+      "file": "01-no-face.webp",
+      "name": "No-Face",
+      "tags": [
+        "ghibli",
+        "noface",
+        "spirit"
+      ]
+    },
+    {
+      "file": "02-soot-sprite.webp",
+      "name": "Soot Sprite",
+      "tags": [
+        "ghibli",
+        "soot",
+        "sprite"
+      ]
+    },
+    {
+      "file": "03-chihiro.webp",
+      "name": "Chihiro",
+      "tags": [
+        "ghibli",
+        "chihiro",
+        "folder"
+      ]
+    },
+    {
+      "file": "04-haku.webp",
+      "name": "Haku",
+      "tags": [
+        "ghibli",
+        "haku",
+        "folder"
+      ]
+    },
+    {
+      "file": "05-radish-spirit.webp",
+      "name": "Radish Spirit",
+      "tags": [
+        "ghibli",
+        "radish",
+        "spirit"
+      ]
+    },
+    {
+      "file": "06-otori-sama.webp",
+      "name": "Otori-sama",
+      "tags": [
+        "ghibli",
+        "duck",
+        "spirit"
+      ]
+    },
+    {
+      "file": "07-yu-bird.webp",
+      "name": "Yu-Bird",
+      "tags": [
+        "ghibli",
+        "bird",
+        "spirit"
+      ]
+    },
+    {
+      "file": "08-boh-mouse.webp",
+      "name": "Boh Mouse",
+      "tags": [
+        "ghibli",
+        "mouse",
+        "cute"
+      ]
+    },
+    {
+      "file": "09-white-konpeito.webp",
+      "name": "White Konpeito",
+      "tags": [
+        "ghibli",
+        "white",
+        "konpeito"
+      ]
+    },
+    {
+      "file": "10-gold-soot-left.webp",
+      "name": "Gold Soot Left",
+      "tags": [
+        "ghibli",
+        "gold",
+        "soot"
+      ]
+    },
+    {
+      "file": "11-vermilion-soot-top.webp",
+      "name": "Vermilion Soot Top",
+      "tags": [
+        "ghibli",
+        "vermilion",
+        "soot"
+      ]
+    },
+    {
+      "file": "12-gold-konpeito.webp",
+      "name": "Gold Konpeito",
+      "tags": [
+        "ghibli",
+        "gold",
+        "konpeito"
+      ]
+    },
+    {
+      "file": "13-white-soot-left.webp",
+      "name": "White Soot Left",
+      "tags": [
+        "ghibli",
+        "white",
+        "soot"
+      ]
+    },
+    {
+      "file": "14-gold-soot-top.webp",
+      "name": "Gold Soot Top",
+      "tags": [
+        "ghibli",
+        "gold",
+        "soot"
+      ]
+    },
+    {
+      "file": "15-vermilion-konpeito.webp",
+      "name": "Vermilion Konpeito",
+      "tags": [
+        "ghibli",
+        "vermilion",
+        "konpeito"
+      ]
+    },
+    {
+      "file": "16-white-soot-top.webp",
+      "name": "White Soot Top",
+      "tags": [
+        "ghibli",
+        "white",
+        "soot"
+      ]
+    },
+    {
+      "file": "17-white-shikigami.webp",
+      "name": "White Shikigami",
+      "tags": [
+        "ghibli",
+        "white",
+        "shikigami"
+      ]
+    },
+    {
+      "file": "18-mint-shikigami.webp",
+      "name": "Mint Shikigami",
+      "tags": [
+        "ghibli",
+        "mint",
+        "shikigami"
+      ]
+    },
+    {
+      "file": "19-olive-shikigami.webp",
+      "name": "Olive Shikigami",
+      "tags": [
+        "ghibli",
+        "olive",
+        "shikigami"
+      ]
+    },
+    {
+      "file": "20-pink-shikigami.webp",
+      "name": "Pink Shikigami",
+      "tags": [
+        "ghibli",
+        "pink",
+        "shikigami"
+      ]
+    },
+    {
+      "file": "21-lilac-shikigami.webp",
+      "name": "Lilac Shikigami",
+      "tags": [
+        "ghibli",
+        "lilac",
+        "shikigami"
+      ]
+    },
+    {
+      "file": "22-marigold-shikigami.webp",
+      "name": "Marigold Shikigami",
+      "tags": [
+        "ghibli",
+        "marigold",
+        "shikigami"
+      ]
+    },
+    {
+      "file": "23-lime-shikigami.webp",
+      "name": "Lime Shikigami",
+      "tags": [
+        "ghibli",
+        "lime",
+        "shikigami"
+      ]
+    },
+    {
+      "file": "24-vermilion-shikigami.webp",
+      "name": "Vermilion Shikigami",
+      "tags": [
+        "ghibli",
+        "vermilion",
+        "shikigami"
+      ]
+    }
+  ]
+}

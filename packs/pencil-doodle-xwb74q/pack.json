@@ -1,0 +1,231 @@
+{
+  "version": 1,
+  "name": "Pencil Doodle",
+  "author": "prajwal-svm",
+  "license": "CC0-1.0",
+  "tags": [
+    "doodle",
+    "sketch",
+    "hand-drawn",
+    "cute",
+    "minimal"
+  ],
+  "skins": [
+    {
+      "file": "01-skateboard-dino.webp",
+      "name": "Skateboard Dino",
+      "tags": [
+        "doodle",
+        "skateboard",
+        "dino"
+      ]
+    },
+    {
+      "file": "02-balloon-dog.webp",
+      "name": "Balloon Dog",
+      "tags": [
+        "doodle",
+        "balloon",
+        "dog"
+      ]
+    },
+    {
+      "file": "03-lava-lamp.webp",
+      "name": "Lava Lamp",
+      "tags": [
+        "doodle",
+        "lava",
+        "lamp"
+      ]
+    },
+    {
+      "file": "04-goldfish-bag.webp",
+      "name": "Goldfish Bag",
+      "tags": [
+        "doodle",
+        "goldfish",
+        "bag"
+      ]
+    },
+    {
+      "file": "05-star-in-boots.webp",
+      "name": "Star In Boots",
+      "tags": [
+        "doodle",
+        "star",
+        "boots"
+      ]
+    },
+    {
+      "file": "06-dancing-cat.webp",
+      "name": "Dancing Cat",
+      "tags": [
+        "doodle",
+        "dancing",
+        "cat"
+      ]
+    },
+    {
+      "file": "07-music-bandaid.webp",
+      "name": "Music Band-Aid",
+      "tags": [
+        "doodle",
+        "music",
+        "bandaid"
+      ]
+    },
+    {
+      "file": "08-ballerina-cow.webp",
+      "name": "Ballerina Cow",
+      "tags": [
+        "doodle",
+        "ballerina",
+        "cow"
+      ]
+    },
+    {
+      "file": "09-blank-sketch.webp",
+      "name": "Blank Sketch",
+      "tags": [
+        "doodle",
+        "blank",
+        "sketch"
+      ]
+    },
+    {
+      "file": "10-googly-eyes.webp",
+      "name": "Googly Eyes",
+      "tags": [
+        "doodle",
+        "googly",
+        "eyes"
+      ]
+    },
+    {
+      "file": "11-chaotic-scribble.webp",
+      "name": "Chaotic Scribble",
+      "tags": [
+        "doodle",
+        "chaotic",
+        "scribble"
+      ]
+    },
+    {
+      "file": "12-broken-heart.webp",
+      "name": "Broken Heart",
+      "tags": [
+        "doodle",
+        "broken",
+        "heart"
+      ]
+    },
+    {
+      "file": "13-cool-s.webp",
+      "name": "Cool S",
+      "tags": [
+        "doodle",
+        "retro",
+        "sketch"
+      ]
+    },
+    {
+      "file": "14-side-eyes.webp",
+      "name": "Side Eyes",
+      "tags": [
+        "doodle",
+        "side",
+        "eyes"
+      ]
+    },
+    {
+      "file": "15-padlock-sketch.webp",
+      "name": "Padlock Sketch",
+      "tags": [
+        "doodle",
+        "padlock",
+        "sketch"
+      ]
+    },
+    {
+      "file": "16-daisy-doodles.webp",
+      "name": "Daisy Doodles",
+      "tags": [
+        "doodle",
+        "daisy",
+        "doodles"
+      ]
+    },
+    {
+      "file": "17-ruled-notebook.webp",
+      "name": "Ruled Notebook",
+      "tags": [
+        "doodle",
+        "ruled",
+        "notebook"
+      ]
+    },
+    {
+      "file": "18-curled-scroll.webp",
+      "name": "Curled Scroll",
+      "tags": [
+        "doodle",
+        "curled",
+        "scroll"
+      ]
+    },
+    {
+      "file": "19-crumpled-paper.webp",
+      "name": "Crumpled Paper",
+      "tags": [
+        "doodle",
+        "crumpled",
+        "paper"
+      ]
+    },
+    {
+      "file": "20-wavy-parchment.webp",
+      "name": "Wavy Parchment",
+      "tags": [
+        "doodle",
+        "wavy",
+        "parchment"
+      ]
+    },
+    {
+      "file": "21-folded-corner-note.webp",
+      "name": "Folded Corner Note",
+      "tags": [
+        "doodle",
+        "folded",
+        "corner"
+      ]
+    },
+    {
+      "file": "22-ribbon-scroll.webp",
+      "name": "Ribbon Scroll",
+      "tags": [
+        "doodle",
+        "ribbon",
+        "scroll"
+      ]
+    },
+    {
+      "file": "23-rolled-bottom-note.webp",
+      "name": "Rolled Bottom Note",
+      "tags": [
+        "doodle",
+        "rolled",
+        "bottom"
+      ]
+    },
+    {
+      "file": "24-peeled-sticky-note.webp",
+      "name": "Peeled Sticky Note",
+      "tags": [
+        "doodle",
+        "peeled",
+        "sticky"
+      ]
+    }
+  ]
+}

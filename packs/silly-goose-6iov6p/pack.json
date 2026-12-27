@@ -1,0 +1,159 @@
+{
+  "version": 1,
+  "name": "Silly Goose",
+  "author": "prajwal-svm",
+  "license": "CC0-1.0",
+  "tags": [
+    "goose",
+    "funny",
+    "meme",
+    "cute",
+    "pastel"
+  ],
+  "skins": [
+    {
+      "file": "01-goose-knife.webp",
+      "name": "Goose Knife",
+      "tags": [
+        "goose",
+        "knife",
+        "folder"
+      ]
+    },
+    {
+      "file": "02-goose-curious.webp",
+      "name": "Goose Curious",
+      "tags": [
+        "goose",
+        "curious",
+        "folder"
+      ]
+    },
+    {
+      "file": "03-goose-honk.webp",
+      "name": "Goose Honk",
+      "tags": [
+        "goose",
+        "honk",
+        "folder"
+      ]
+    },
+    {
+      "file": "04-goose-side-eye.webp",
+      "name": "Goose Side Eye",
+      "tags": [
+        "goose",
+        "side",
+        "eye"
+      ]
+    },
+    {
+      "file": "05-goose-knife-left.webp",
+      "name": "Goose Knife Left",
+      "tags": [
+        "goose",
+        "knife",
+        "left"
+      ]
+    },
+    {
+      "file": "06-goose-wave.webp",
+      "name": "Goose Wave",
+      "tags": [
+        "goose",
+        "wave",
+        "folder"
+      ]
+    },
+    {
+      "file": "07-goose-stare.webp",
+      "name": "Goose Stare",
+      "tags": [
+        "goose",
+        "stare",
+        "folder"
+      ]
+    },
+    {
+      "file": "08-goose-cheeky.webp",
+      "name": "Goose Cheeky",
+      "tags": [
+        "goose",
+        "cheeky",
+        "folder"
+      ]
+    },
+    {
+      "file": "09-goose-crown.webp",
+      "name": "Goose Crown",
+      "tags": [
+        "goose",
+        "crown",
+        "folder"
+      ]
+    },
+    {
+      "file": "10-goose-sunglasses.webp",
+      "name": "Goose Sunglasses",
+      "tags": [
+        "goose",
+        "sunglasses",
+        "folder"
+      ]
+    },
+    {
+      "file": "11-goose-golden-bell.webp",
+      "name": "Goose Golden Bell",
+      "tags": [
+        "goose",
+        "golden",
+        "bell"
+      ]
+    },
+    {
+      "file": "12-goose-bow-tie.webp",
+      "name": "Goose Bow Tie",
+      "tags": [
+        "goose",
+        "bow",
+        "tie"
+      ]
+    },
+    {
+      "file": "13-goose-sleepy.webp",
+      "name": "Goose Sleepy",
+      "tags": [
+        "goose",
+        "sleepy",
+        "folder"
+      ]
+    },
+    {
+      "file": "14-goose-bread.webp",
+      "name": "Goose Bread",
+      "tags": [
+        "goose",
+        "bread",
+        "folder"
+      ]
+    },
+    {
+      "file": "15-goose-blush.webp",
+      "name": "Goose Blush",
+      "tags": [
+        "goose",
+        "blush",
+        "folder"
+      ]
+    },
+    {
+      "file": "16-goose-startled.webp",
+      "name": "Goose Startled",
+      "tags": [
+        "goose",
+        "startled",
+        "folder"
+      ]
+    }
+  ]
+}

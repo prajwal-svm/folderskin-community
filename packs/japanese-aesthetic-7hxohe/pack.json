@@ -1,0 +1,231 @@
+{
+  "version": 1,
+  "name": "Japanese Aesthetic",
+  "author": "prajwal-svm",
+  "license": "CC0-1.0",
+  "tags": [
+    "japanese",
+    "wagara",
+    "sakura",
+    "aesthetic",
+    "traditional"
+  ],
+  "skins": [
+    {
+      "file": "01-maneki-neko.webp",
+      "name": "Maneki-Neko",
+      "tags": [
+        "japanese",
+        "cat",
+        "lucky"
+      ]
+    },
+    {
+      "file": "02-bonsai-tree.webp",
+      "name": "Bonsai Tree",
+      "tags": [
+        "japanese",
+        "bonsai",
+        "tree"
+      ]
+    },
+    {
+      "file": "03-twin-koi-fish.webp",
+      "name": "Twin Koi Fish",
+      "tags": [
+        "japanese",
+        "twin",
+        "koi"
+      ]
+    },
+    {
+      "file": "04-ramen-bowl.webp",
+      "name": "Ramen Bowl",
+      "tags": [
+        "japanese",
+        "ramen",
+        "bowl"
+      ]
+    },
+    {
+      "file": "05-geta-sandals.webp",
+      "name": "Geta Sandals",
+      "tags": [
+        "japanese",
+        "geta",
+        "sandals"
+      ]
+    },
+    {
+      "file": "06-red-squid.webp",
+      "name": "Red Squid",
+      "tags": [
+        "japanese",
+        "red",
+        "squid"
+      ]
+    },
+    {
+      "file": "07-twin-onigiri.webp",
+      "name": "Twin Onigiri",
+      "tags": [
+        "japanese",
+        "twin",
+        "onigiri"
+      ]
+    },
+    {
+      "file": "08-hannya-mask.webp",
+      "name": "Hannya Mask",
+      "tags": [
+        "japanese",
+        "oni",
+        "mask"
+      ]
+    },
+    {
+      "file": "09-sakura-shippo.webp",
+      "name": "Sakura Shippo",
+      "tags": [
+        "japanese",
+        "wagara",
+        "pink"
+      ]
+    },
+    {
+      "file": "10-ivory-seigaiha.webp",
+      "name": "Ivory Seigaiha",
+      "tags": [
+        "japanese",
+        "wagara",
+        "waves"
+      ]
+    },
+    {
+      "file": "11-matcha-shippo.webp",
+      "name": "Matcha Shippo",
+      "tags": [
+        "japanese",
+        "wagara",
+        "green"
+      ]
+    },
+    {
+      "file": "12-vermilion-seigaiha.webp",
+      "name": "Vermilion Seigaiha",
+      "tags": [
+        "japanese",
+        "wagara",
+        "red"
+      ]
+    },
+    {
+      "file": "13-plum-kikko.webp",
+      "name": "Plum Kikko",
+      "tags": [
+        "japanese",
+        "wagara",
+        "plum"
+      ]
+    },
+    {
+      "file": "14-gold-seigaiha.webp",
+      "name": "Gold Seigaiha",
+      "tags": [
+        "japanese",
+        "wagara",
+        "gold"
+      ]
+    },
+    {
+      "file": "15-coral-shippo.webp",
+      "name": "Coral Shippo",
+      "tags": [
+        "japanese",
+        "wagara",
+        "coral"
+      ]
+    },
+    {
+      "file": "16-sage-seigaiha.webp",
+      "name": "Sage Seigaiha",
+      "tags": [
+        "japanese",
+        "wagara",
+        "sage"
+      ]
+    },
+    {
+      "file": "17-blush-sakura.webp",
+      "name": "Blush Sakura",
+      "tags": [
+        "japanese",
+        "blush",
+        "sakura"
+      ]
+    },
+    {
+      "file": "18-lemon-sakura.webp",
+      "name": "Lemon Sakura",
+      "tags": [
+        "japanese",
+        "lemon",
+        "sakura"
+      ]
+    },
+    {
+      "file": "19-vermilion-sakura.webp",
+      "name": "Vermilion Sakura",
+      "tags": [
+        "japanese",
+        "vermilion",
+        "sakura"
+      ]
+    },
+    {
+      "file": "20-sage-sakura.webp",
+      "name": "Sage Sakura",
+      "tags": [
+        "japanese",
+        "sage",
+        "sakura"
+      ]
+    },
+    {
+      "file": "21-ivory-sakura.webp",
+      "name": "Ivory Sakura",
+      "tags": [
+        "japanese",
+        "ivory",
+        "sakura"
+      ]
+    },
+    {
+      "file": "22-rose-sakura.webp",
+      "name": "Rose Sakura",
+      "tags": [
+        "japanese",
+        "rose",
+        "sakura"
+      ]
+    },
+    {
+      "file": "23-marigold-sakura.webp",
+      "name": "Marigold Sakura",
+      "tags": [
+        "japanese",
+        "marigold",
+        "sakura"
+      ]
+    },
+    {
+      "file": "24-pine-sakura.webp",
+      "name": "Pine Sakura",
+      "tags": [
+        "japanese",
+        "pine",
+        "sakura"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,159 @@
+{
+  "version": 1,
+  "name": "Groovy Peace",
+  "author": "prajwal-svm",
+  "license": "CC0-1.0",
+  "tags": [
+    "groovy",
+    "peace",
+    "retro",
+    "hippie",
+    "floral"
+  ],
+  "skins": [
+    {
+      "file": "01-tie-dye-peace.webp",
+      "name": "Tie Dye Peace",
+      "tags": [
+        "groovy",
+        "tie",
+        "dye"
+      ]
+    },
+    {
+      "file": "02-groovy-camper-van.webp",
+      "name": "Groovy Camper Van",
+      "tags": [
+        "groovy",
+        "camper",
+        "van"
+      ]
+    },
+    {
+      "file": "03-psychedelic-daisy.webp",
+      "name": "Psychedelic Daisy",
+      "tags": [
+        "groovy",
+        "psychedelic",
+        "daisy"
+      ]
+    },
+    {
+      "file": "04-peace-heart-bloom.webp",
+      "name": "Peace Heart Bloom",
+      "tags": [
+        "groovy",
+        "peace",
+        "heart"
+      ]
+    },
+    {
+      "file": "05-rainbow-peace-mandala.webp",
+      "name": "Rainbow Peace Mandala",
+      "tags": [
+        "groovy",
+        "rainbow",
+        "peace"
+      ]
+    },
+    {
+      "file": "06-sunburst-peace.webp",
+      "name": "Sunburst Peace",
+      "tags": [
+        "groovy",
+        "sunburst",
+        "peace"
+      ]
+    },
+    {
+      "file": "07-flower-power-blossom.webp",
+      "name": "Flower Power Blossom",
+      "tags": [
+        "groovy",
+        "flower",
+        "power"
+      ]
+    },
+    {
+      "file": "08-retro-van-sunset.webp",
+      "name": "Retro Van Sunset",
+      "tags": [
+        "groovy",
+        "retro",
+        "van"
+      ]
+    },
+    {
+      "file": "09-groovy-yin-peace.webp",
+      "name": "Groovy Yin Peace",
+      "tags": [
+        "groovy",
+        "yin",
+        "peace"
+      ]
+    },
+    {
+      "file": "10-boho-rainbow-arch.webp",
+      "name": "Boho Rainbow Arch",
+      "tags": [
+        "groovy",
+        "boho",
+        "rainbow"
+      ]
+    },
+    {
+      "file": "11-meadow-daisies.webp",
+      "name": "Meadow Daisies",
+      "tags": [
+        "groovy",
+        "meadow",
+        "daisies"
+      ]
+    },
+    {
+      "file": "12-cobalt-peace-sign.webp",
+      "name": "Cobalt Peace Sign",
+      "tags": [
+        "groovy",
+        "cobalt",
+        "peace"
+      ]
+    },
+    {
+      "file": "13-vintage-bus-coast.webp",
+      "name": "Vintage Bus Coast",
+      "tags": [
+        "groovy",
+        "vintage",
+        "bus"
+      ]
+    },
+    {
+      "file": "14-pastel-peace-flowers.webp",
+      "name": "Pastel Peace Flowers",
+      "tags": [
+        "groovy",
+        "pastel",
+        "peace"
+      ]
+    },
+    {
+      "file": "15-coral-daisy-burst.webp",
+      "name": "Coral Daisy Burst",
+      "tags": [
+        "groovy",
+        "coral",
+        "daisy"
+      ]
+    },
+    {
+      "file": "16-love-peace-floral.webp",
+      "name": "Love Peace Floral",
+      "tags": [
+        "groovy",
+        "love",
+        "peace"
+      ]
+    }
+  ]
+}
