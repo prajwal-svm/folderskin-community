@@ -1,0 +1,225 @@
+{
+  "version": 2,
+  "id": "groovy-peace-tms2pj",
+  "hash": "2dcc9d23bf195b53",
+  "name": "Groovy Peace",
+  "author": "prajwal-svm",
+  "license": "CC0-1.0",
+  "tags": [
+    "groovy",
+    "peace",
+    "retro",
+    "hippie",
+    "floral"
+  ],
+  "skins": [
+    {
+      "file": "01-tie-dye-peace.webp",
+      "name": "Tie Dye Peace",
+      "tags": [
+        "groovy",
+        "tie",
+        "dye"
+      ],
+      "sha256": "1fb5aea1e6550a933a5187d94f750f5dc3b0da4308fcd30fa8b2ee4c00c4fc84",
+      "bytes": 68762,
+      "w": 1024,
+      "h": 1024
+    },
+    {
+      "file": "02-groovy-camper-van.webp",
+      "name": "Groovy Camper Van",
+      "tags": [
+        "groovy",
+        "camper",
+        "van"
+      ],
+      "sha256": "bc190f14b392372746cfc76ac048646693ac6f274d3fab1f7d31c1ac2aa1ce99",
+      "bytes": 36798,
+      "w": 1024,
+      "h": 1024
+    },
+    {
+      "file": "03-psychedelic-daisy.webp",
+      "name": "Psychedelic Daisy",
+      "tags": [
+        "groovy",
+        "psychedelic",
+        "daisy"
+      ],
+      "sha256": "060d042e07c332597a20f5baef4c6103b87cb7ae3d4017287a84023ac020097f",
+      "bytes": 60948,
+      "w": 1024,
+      "h": 1024
+    },
+    {
+      "file": "04-peace-heart-bloom.webp",
+      "name": "Peace Heart Bloom",
+      "tags": [
+        "groovy",
+        "peace",
+        "heart"
+      ],
+      "sha256": "6099db89b5404235ee670f145591a9aae47375e0d57f006d5d1988a5c2e4dd8f",
+      "bytes": 60106,
+      "w": 1024,
+      "h": 1024
+    },
+    {
+      "file": "05-rainbow-peace-mandala.webp",
+      "name": "Rainbow Peace Mandala",
+      "tags": [
+        "groovy",
+        "rainbow",
+        "peace"
+      ],
+      "sha256": "07e7d5c8119733e238718a65ce4957cd272441c1775ba7c4cceab5e7bf77303f",
+      "bytes": 80776,
+      "w": 1024,
+      "h": 1024
+    },
+    {
+      "file": "06-sunburst-peace.webp",
+      "name": "Sunburst Peace",
+      "tags": [
+        "groovy",
+        "sunburst",
+        "peace"
+      ],
+      "sha256": "14646ef5cf44aa19bbb72647b3b14434ff240cd06eb0a6adad167e19827b159b",
+      "bytes": 81476,
+      "w": 1024,
+      "h": 1024
+    },
+    {
+      "file": "07-flower-power-blossom.webp",
+      "name": "Flower Power Blossom",
+      "tags": [
+        "groovy",
+        "flower",
+        "power"
+      ],
+      "sha256": "14a60cec18a931563b5e979cd3ecba1da0f8b055c7620fec915c83f42e5e86b7",
+      "bytes": 51620,
+      "w": 1024,
+      "h": 1024
+    },
+    {
+      "file": "08-retro-van-sunset.webp",
+      "name": "Retro Van Sunset",
+      "tags": [
+        "groovy",
+        "retro",
+        "van"
+      ],
+      "sha256": "f68e5ed831247d7076ad044120d583b82708a64ee2f35e79ab1b22fdba946776",
+      "bytes": 41584,
+      "w": 1024,
+      "h": 1024
+    },
+    {
+      "file": "09-groovy-yin-peace.webp",
+      "name": "Groovy Yin Peace",
+      "tags": [
+        "groovy",
+        "yin",
+        "peace"
+      ],
+      "sha256": "dd223132d094dab71f77244305e7d67c8e19488676dd3ad821455e994871a567",
+      "bytes": 58892,
+      "w": 1024,
+      "h": 1024
+    },
+    {
+      "file": "10-boho-rainbow-arch.webp",
+      "name": "Boho Rainbow Arch",
+      "tags": [
+        "groovy",
+        "boho",
+        "rainbow"
+      ],
+      "sha256": "c5bb078a7a5466d72cec7c05ca4035afb70d55eaef713f2da74d32b8bf675907",
+      "bytes": 55466,
+      "w": 1024,
+      "h": 1024
+    },
+    {
+      "file": "11-meadow-daisies.webp",
+      "name": "Meadow Daisies",
+      "tags": [
+        "groovy",
+        "meadow",
+        "daisies"
+      ],
+      "sha256": "b4c145ef631476247ae9278cf961802a4c5623ea2cc00f96add7a7e48c17c451",
+      "bytes": 81292,
+      "w": 1024,
+      "h": 1024
+    },
+    {
+      "file": "12-cobalt-peace-sign.webp",
+      "name": "Cobalt Peace Sign",
+      "tags": [
+        "groovy",
+        "cobalt",
+        "peace"
+      ],
+      "sha256": "31d0c03fa775eed35247af577fa4339e17b5cc25ef5681a2e88f1c55dac95ad4",
+      "bytes": 48302,
+      "w": 1024,
+      "h": 1024
+    },
+    {
+      "file": "13-vintage-bus-coast.webp",
+      "name": "Vintage Bus Coast",
+      "tags": [
+        "groovy",
+        "vintage",
+        "bus"
+      ],
+      "sha256": "9c553574c466ff08f183a05d1af20482ec10a9b5d3215f2c2ca9e83370281b02",
+      "bytes": 37102,
+      "w": 1024,
+      "h": 1024
+    },
+    {
+      "file": "14-pastel-peace-flowers.webp",
+      "name": "Pastel Peace Flowers",
+      "tags": [
+        "groovy",
+        "pastel",
+        "peace"
+      ],
+      "sha256": "105850fb93e907a0e1a1611865aa11af317aa4ac99aae5abc51d7f8019b84f99",
+      "bytes": 84390,
+      "w": 1024,
+      "h": 1024
+    },
+    {
+      "file": "15-coral-daisy-burst.webp",
+      "name": "Coral Daisy Burst",
+      "tags": [
+        "groovy",
+        "coral",
+        "daisy"
+      ],
+      "sha256": "3df82b818b2abb32fa3d8eac361f96ae2313e3f43fd56c079cf01e176b90d167",
+      "bytes": 59966,
+      "w": 1024,
+      "h": 1024
+    },
+    {
+      "file": "16-love-peace-floral.webp",
+      "name": "Love Peace Floral",
+      "tags": [
+        "groovy",
+        "love",
+        "peace"
+      ],
+      "sha256": "b98f7b7435750d697e0211413ab0f5468aad80c802f26e1ef38f69ab51706e6c",
+      "bytes": 66732,
+      "w": 1024,
+      "h": 1024
+    }
+  ]
+}

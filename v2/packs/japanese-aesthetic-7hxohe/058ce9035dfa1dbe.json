@@ -1,0 +1,329 @@
+{
+  "version": 2,
+  "id": "japanese-aesthetic-7hxohe",
+  "hash": "058ce9035dfa1dbe",
+  "name": "Japanese Aesthetic",
+  "author": "prajwal-svm",
+  "license": "CC0-1.0",
+  "tags": [
+    "japanese",
+    "wagara",
+    "sakura",
+    "aesthetic",
+    "traditional"
+  ],
+  "skins": [
+    {
+      "file": "01-maneki-neko.webp",
+      "name": "Maneki-Neko",
+      "tags": [
+        "japanese",
+        "cat",
+        "lucky"
+      ],
+      "sha256": "d13a62352701b5039325ad6ee8df7bebff60450c74a15acecfa4eb5bab7565e5",
+      "bytes": 49638,
+      "w": 1024,
+      "h": 1024
+    },
+    {
+      "file": "02-bonsai-tree.webp",
+      "name": "Bonsai Tree",
+      "tags": [
+        "japanese",
+        "bonsai",
+        "tree"
+      ],
+      "sha256": "f29997c838e2064a7140a9ac3da34359454aee778bd9989b46b057e170133d38",
+      "bytes": 38334,
+      "w": 1024,
+      "h": 1024
+    },
+    {
+      "file": "03-twin-koi-fish.webp",
+      "name": "Twin Koi Fish",
+      "tags": [
+        "japanese",
+        "twin",
+        "koi"
+      ],
+      "sha256": "cc700d20a10ae407332e77e6282d3aced8e5fe5bb7130ba2496cd755c78269cd",
+      "bytes": 54796,
+      "w": 1024,
+      "h": 1024
+    },
+    {
+      "file": "04-ramen-bowl.webp",
+      "name": "Ramen Bowl",
+      "tags": [
+        "japanese",
+        "ramen",
+        "bowl"
+      ],
+      "sha256": "c0fa769aea7d958dc8a8c17933aca502d5019d3b1f6d25b6f52295624c7f0e37",
+      "bytes": 50418,
+      "w": 1024,
+      "h": 1024
+    },
+    {
+      "file": "05-geta-sandals.webp",
+      "name": "Geta Sandals",
+      "tags": [
+        "japanese",
+        "geta",
+        "sandals"
+      ],
+      "sha256": "4b894e5eba7a537e87999fd3935f3ff1e56cc120c5ccdf08b91b17fa17fda9b8",
+      "bytes": 51500,
+      "w": 1024,
+      "h": 1024
+    },
+    {
+      "file": "06-red-squid.webp",
+      "name": "Red Squid",
+      "tags": [
+        "japanese",
+        "red",
+        "squid"
+      ],
+      "sha256": "520ab5b2a4781af70ae407d3ab0e5459d2bf42696b725eb2b670785f92e4ba1f",
+      "bytes": 45012,
+      "w": 1024,
+      "h": 1024
+    },
+    {
+      "file": "07-twin-onigiri.webp",
+      "name": "Twin Onigiri",
+      "tags": [
+        "japanese",
+        "twin",
+        "onigiri"
+      ],
+      "sha256": "127c63dbf15a90211476cc4e37d2d6495d6f73e2451d7e2def7bd9017a933158",
+      "bytes": 25190,
+      "w": 1024,
+      "h": 1024
+    },
+    {
+      "file": "08-hannya-mask.webp",
+      "name": "Hannya Mask",
+      "tags": [
+        "japanese",
+        "oni",
+        "mask"
+      ],
+      "sha256": "445e03e4408554ee811f007095d10a3168959022b7ff9b25e53a2d6ca13d76ab",
+      "bytes": 37242,
+      "w": 1024,
+      "h": 1024
+    },
+    {
+      "file": "09-sakura-shippo.webp",
+      "name": "Sakura Shippo",
+      "tags": [
+        "japanese",
+        "wagara",
+        "pink"
+      ],
+      "sha256": "f980a4fa58e957903dd435da14d78deb9f543c0b5ab67c2d675ad9bf8128017d",
+      "bytes": 57678,
+      "w": 1024,
+      "h": 1024
+    },
+    {
+      "file": "10-ivory-seigaiha.webp",
+      "name": "Ivory Seigaiha",
+      "tags": [
+        "japanese",
+        "wagara",
+        "waves"
+      ],
+      "sha256": "b2a561ad448aa779caa7786ec5b5b480d7c4042448dd5a297f28043a5f676858",
+      "bytes": 64560,
+      "w": 1024,
+      "h": 1024
+    },
+    {
+      "file": "11-matcha-shippo.webp",
+      "name": "Matcha Shippo",
+      "tags": [
+        "japanese",
+        "wagara",
+        "green"
+      ],
+      "sha256": "7c9a0440d8197e12dffdae74cc303507577c7ca57bcc718e5cd478d3a5ecaf97",
+      "bytes": 54394,
+      "w": 1024,
+      "h": 1024
+    },
+    {
+      "file": "12-vermilion-seigaiha.webp",
+      "name": "Vermilion Seigaiha",
+      "tags": [
+        "japanese",
+        "wagara",
+        "red"
+      ],
+      "sha256": "e52f3b6b640b546b9cad9cc3cc78852c9c4d8fe92cb9024e176584d5e72d2037",
+      "bytes": 68202,
+      "w": 1024,
+      "h": 1024
+    },
+    {
+      "file": "13-plum-kikko.webp",
+      "name": "Plum Kikko",
+      "tags": [
+        "japanese",
+        "wagara",
+        "plum"
+      ],
+      "sha256": "e1fc5cc0f5f3b85cfaa237808f39e0bcb0c884f03959c1344ac1d69269c3163d",
+      "bytes": 55092,
+      "w": 1024,
+      "h": 1024
+    },
+    {
+      "file": "14-gold-seigaiha.webp",
+      "name": "Gold Seigaiha",
+      "tags": [
+        "japanese",
+        "wagara",
+        "gold"
+      ],
+      "sha256": "bf7bac442ce4eb2754c5df0a30c31f6d7479459d288b733a504df799ccdf40a0",
+      "bytes": 60072,
+      "w": 1024,
+      "h": 1024
+    },
+    {
+      "file": "15-coral-shippo.webp",
+      "name": "Coral Shippo",
+      "tags": [
+        "japanese",
+        "wagara",
+        "coral"
+      ],
+      "sha256": "e35b70945e71db323df2a81f76bd730a230b52f8c9705cd66aa21d5c6474ae16",
+      "bytes": 65890,
+      "w": 1024,
+      "h": 1024
+    },
+    {
+      "file": "16-sage-seigaiha.webp",
+      "name": "Sage Seigaiha",
+      "tags": [
+        "japanese",
+        "wagara",
+        "sage"
+      ],
+      "sha256": "4d534159203cf6edce32662accbafbaf7b28e70a5af1c5673558af9678e8f1a1",
+      "bytes": 56370,
+      "w": 1024,
+      "h": 1024
+    },
+    {
+      "file": "17-blush-sakura.webp",
+      "name": "Blush Sakura",
+      "tags": [
+        "japanese",
+        "blush",
+        "sakura"
+      ],
+      "sha256": "d2901dac68ca997dfb5a38d581d61caa31e325255f6535918c44fa2b777e1c8a",
+      "bytes": 48950,
+      "w": 1024,
+      "h": 1024
+    },
+    {
+      "file": "18-lemon-sakura.webp",
+      "name": "Lemon Sakura",
+      "tags": [
+        "japanese",
+        "lemon",
+        "sakura"
+      ],
+      "sha256": "85b305fe91f8ec2d5f95af331395696abedd00f7ffe63de3c3c0be377aaf4263",
+      "bytes": 50888,
+      "w": 1024,
+      "h": 1024
+    },
+    {
+      "file": "19-vermilion-sakura.webp",
+      "name": "Vermilion Sakura",
+      "tags": [
+        "japanese",
+        "vermilion",
+        "sakura"
+      ],
+      "sha256": "7ef984a4f47c93c313da72cfca095a9773dabd5308982c8cddada9e21a2ada3b",
+      "bytes": 49612,
+      "w": 1024,
+      "h": 1024
+    },
+    {
+      "file": "20-sage-sakura.webp",
+      "name": "Sage Sakura",
+      "tags": [
+        "japanese",
+        "sage",
+        "sakura"
+      ],
+      "sha256": "3472f82281137dabe07ff3edc4da92253329082b098a7a2e086aa9d0332e3843",
+      "bytes": 48736,
+      "w": 1024,
+      "h": 1024
+    },
+    {
+      "file": "21-ivory-sakura.webp",
+      "name": "Ivory Sakura",
+      "tags": [
+        "japanese",
+        "ivory",
+        "sakura"
+      ],
+      "sha256": "5504d251199cbb19f0bc5139ea60cd5a08f1ce5786e8227cbca0573a3945169e",
+      "bytes": 49210,
+      "w": 1024,
+      "h": 1024
+    },
+    {
+      "file": "22-rose-sakura.webp",
+      "name": "Rose Sakura",
+      "tags": [
+        "japanese",
+        "rose",
+        "sakura"
+      ],
+      "sha256": "1327ada0e39439f6127f1e283fe6ac3169afb0f320a872353db93b252a3f88ae",
+      "bytes": 47200,
+      "w": 1024,
+      "h": 1024
+    },
+    {
+      "file": "23-marigold-sakura.webp",
+      "name": "Marigold Sakura",
+      "tags": [
+        "japanese",
+        "marigold",
+        "sakura"
+      ],
+      "sha256": "134ad8a5d4388a7a8d23a8afd1a71b13c9498d065ca1deee74a8724bfb9ab636",
+      "bytes": 50550,
+      "w": 1024,
+      "h": 1024
+    },
+    {
+      "file": "24-pine-sakura.webp",
+      "name": "Pine Sakura",
+      "tags": [
+        "japanese",
+        "pine",
+        "sakura"
+      ],
+      "sha256": "4236dc36201bfaf9c6c0c449b7ff4d3e91db7cec677ee034a503fd005f7c4770",
+      "bytes": 46804,
+      "w": 1024,
+      "h": 1024
+    }
+  ]
+}

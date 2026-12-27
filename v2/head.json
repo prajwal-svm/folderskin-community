@@ -1,12 +1,12 @@
 {
   "version": 2,
-  "generation": "94f41fd864569110",
-  "packs": 46,
-  "skins": 858,
+  "generation": "d92e97cb93be414c",
+  "packs": 52,
+  "skins": 986,
   "catalog": {
-    "url": "catalog/94f41fd864569110.sqlite.gz",
-    "sha256": "ab30297c46a4ef426e6f4407dc77fded172f8311075c80eebd2e5db68aa6e79e",
-    "bytes": 250413
+    "url": "catalog/d92e97cb93be414c.sqlite.gz",
+    "sha256": "48de5ad9c79e3136a3bc5657ffb5e5e441baab57a817d1cfe91cf6d31ba5ebf7",
+    "bytes": 258650
   },
   "featured": [
     "illustrated-premium-q5ra4y",
@@ -25,7 +25,13 @@
     "cutesy-pink-gqp6ts",
     "coquette-pink-unejqc",
     "coquette-colorful-rcl5mq",
-    "purple-coquette-2l5fwj"
+    "purple-coquette-2l5fwj",
+    "japanese-aesthetic-7hxohe",
+    "y2k-chrome-oqpxgw",
+    "pencil-doodle-xwb74q",
+    "spirited-away-frnar7",
+    "silly-goose-6iov6p",
+    "groovy-peace-tms2pj"
   ],
   "official": [
     "attack-on-titan-yc6hph",
@@ -38,19 +44,25 @@
     "demon-slayer-7gpflq",
     "futuristic-mpv2x6",
     "greek-art-djsofb",
+    "groovy-peace-tms2pj",
     "illustrated-premium-q5ra4y",
+    "japanese-aesthetic-7hxohe",
     "jujutsu-kaisen-plxcd7",
     "motivation-posters-4jccig",
     "my-hero-academia-frli3y",
     "one-piece-orpnvg",
+    "pencil-doodle-xwb74q",
     "pixel-art-mrdlgl",
     "pop-art-weekdays-da7mt7",
     "purple-coquette-2l5fwj",
     "scientists-pop-art-nb3dfx",
+    "silly-goose-6iov6p",
     "soft-rainbow-7towm2",
+    "spirited-away-frnar7",
     "tokyo-ghoul-oemh27",
     "us-national-parks-c6setq",
-    "watercolour-world-rt2klu"
+    "watercolour-world-rt2klu",
+    "y2k-chrome-oqpxgw"
   ],
   "mirrors": [
     "https://packs.folderskin.app"

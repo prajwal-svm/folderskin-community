@@ -1,0 +1,329 @@
+{
+  "version": 2,
+  "id": "pencil-doodle-xwb74q",
+  "hash": "d969afa07fbf46a5",
+  "name": "Pencil Doodle",
+  "author": "prajwal-svm",
+  "license": "CC0-1.0",
+  "tags": [
+    "doodle",
+    "sketch",
+    "hand-drawn",
+    "cute",
+    "minimal"
+  ],
+  "skins": [
+    {
+      "file": "01-skateboard-dino.webp",
+      "name": "Skateboard Dino",
+      "tags": [
+        "doodle",
+        "skateboard",
+        "dino"
+      ],
+      "sha256": "dcc35b249a453139c6ffdc483b21a16327c5b7bd1fcc3ef243e51419ce06d4cf",
+      "bytes": 30776,
+      "w": 1024,
+      "h": 1024
+    },
+    {
+      "file": "02-balloon-dog.webp",
+      "name": "Balloon Dog",
+      "tags": [
+        "doodle",
+        "balloon",
+        "dog"
+      ],
+      "sha256": "abf743eeb31d3e24163ab9de4da51c23ea70c51e8b9a19ce86b0aa10d8ba5a0d",
+      "bytes": 41542,
+      "w": 1024,
+      "h": 1024
+    },
+    {
+      "file": "03-lava-lamp.webp",
+      "name": "Lava Lamp",
+      "tags": [
+        "doodle",
+        "lava",
+        "lamp"
+      ],
+      "sha256": "1d35f55f3caf025cc7c2d647b9deeb4d6d628c3e2fa6bd1bbce0adeffc9f5242",
+      "bytes": 18882,
+      "w": 1024,
+      "h": 1024
+    },
+    {
+      "file": "04-goldfish-bag.webp",
+      "name": "Goldfish Bag",
+      "tags": [
+        "doodle",
+        "goldfish",
+        "bag"
+      ],
+      "sha256": "f95928b3fe5e4dbd5b89a79c8839c7c011a60ef7378f40d5fb02defa07354d63",
+      "bytes": 29490,
+      "w": 1024,
+      "h": 1024
+    },
+    {
+      "file": "05-star-in-boots.webp",
+      "name": "Star In Boots",
+      "tags": [
+        "doodle",
+        "star",
+        "boots"
+      ],
+      "sha256": "88acbad541bb926ecac2bfb48e4551479c840232fd737822846253b2786848d7",
+      "bytes": 29264,
+      "w": 1024,
+      "h": 1024
+    },
+    {
+      "file": "06-dancing-cat.webp",
+      "name": "Dancing Cat",
+      "tags": [
+        "doodle",
+        "dancing",
+        "cat"
+      ],
+      "sha256": "77a90c4247079b0cc20f2acef452685ed4b5307e9624d2fd8c50f151c04af2a6",
+      "bytes": 27726,
+      "w": 1024,
+      "h": 1024
+    },
+    {
+      "file": "07-music-bandaid.webp",
+      "name": "Music Band-Aid",
+      "tags": [
+        "doodle",
+        "music",
+        "bandaid"
+      ],
+      "sha256": "3f5ecba0abd1b025e4153bffe59f542863525f2fe7f98e2ceb8ec0c6a16e327e",
+      "bytes": 34780,
+      "w": 1024,
+      "h": 1024
+    },
+    {
+      "file": "08-ballerina-cow.webp",
+      "name": "Ballerina Cow",
+      "tags": [
+        "doodle",
+        "ballerina",
+        "cow"
+      ],
+      "sha256": "ebd0945ae1910b91f9bdd37d20d9a97b980a6728f33d546ac2043075b3c4caa5",
+      "bytes": 32228,
+      "w": 1024,
+      "h": 1024
+    },
+    {
+      "file": "09-blank-sketch.webp",
+      "name": "Blank Sketch",
+      "tags": [
+        "doodle",
+        "blank",
+        "sketch"
+      ],
+      "sha256": "997da78866b9a4bcb6819988d5cb1ded1c6451cbe41d5371871132027e7b3779",
+      "bytes": 8690,
+      "w": 1024,
+      "h": 1024
+    },
+    {
+      "file": "10-googly-eyes.webp",
+      "name": "Googly Eyes",
+      "tags": [
+        "doodle",
+        "googly",
+        "eyes"
+      ],
+      "sha256": "884000d14d9572b93739344c2c8d555e5988309201e79edf62b30405b5bdc531",
+      "bytes": 21644,
+      "w": 1024,
+      "h": 1024
+    },
+    {
+      "file": "11-chaotic-scribble.webp",
+      "name": "Chaotic Scribble",
+      "tags": [
+        "doodle",
+        "chaotic",
+        "scribble"
+      ],
+      "sha256": "489ae424323437cfd9565b4ccbf86ef4151d4474b737e8b8a80aac01257a1e7d",
+      "bytes": 50944,
+      "w": 1024,
+      "h": 1024
+    },
+    {
+      "file": "12-broken-heart.webp",
+      "name": "Broken Heart",
+      "tags": [
+        "doodle",
+        "broken",
+        "heart"
+      ],
+      "sha256": "efe813535180ca6ecf3897081b30ceb918776b94023ad6f9a4b822c46d0ce5a0",
+      "bytes": 32864,
+      "w": 1024,
+      "h": 1024
+    },
+    {
+      "file": "13-cool-s.webp",
+      "name": "Cool S",
+      "tags": [
+        "doodle",
+        "retro",
+        "sketch"
+      ],
+      "sha256": "a2685018ab344f14ff46248fe17b8384d9dafd1a7b629efbaea8c8dba197d8fa",
+      "bytes": 16180,
+      "w": 1024,
+      "h": 1024
+    },
+    {
+      "file": "14-side-eyes.webp",
+      "name": "Side Eyes",
+      "tags": [
+        "doodle",
+        "side",
+        "eyes"
+      ],
+      "sha256": "77f9560507f8522156e61969c449248fd421f5fba5ac67f4c64ab7bc17862c4f",
+      "bytes": 21328,
+      "w": 1024,
+      "h": 1024
+    },
+    {
+      "file": "15-padlock-sketch.webp",
+      "name": "Padlock Sketch",
+      "tags": [
+        "doodle",
+        "padlock",
+        "sketch"
+      ],
+      "sha256": "58b99e45f7d18bd8b8eab6fb927d6660f12dee07574a55da73b61907403706fe",
+      "bytes": 17008,
+      "w": 1024,
+      "h": 1024
+    },
+    {
+      "file": "16-daisy-doodles.webp",
+      "name": "Daisy Doodles",
+      "tags": [
+        "doodle",
+        "daisy",
+        "doodles"
+      ],
+      "sha256": "dabb27faac3a5a7ae92e657b73075ce029ba6a2ce49d3546f1d3da3274824fd2",
+      "bytes": 38388,
+      "w": 1024,
+      "h": 1024
+    },
+    {
+      "file": "17-ruled-notebook.webp",
+      "name": "Ruled Notebook",
+      "tags": [
+        "doodle",
+        "ruled",
+        "notebook"
+      ],
+      "sha256": "17f6c4ca5862a46063ea3caadda401d12012933ce2e0d203fa0aa96377ef4d94",
+      "bytes": 10676,
+      "w": 1024,
+      "h": 1024
+    },
+    {
+      "file": "18-curled-scroll.webp",
+      "name": "Curled Scroll",
+      "tags": [
+        "doodle",
+        "curled",
+        "scroll"
+      ],
+      "sha256": "413cb2a650b7ed5b4514a21685b59260a0b87255fb1c198dbdd4253470666102",
+      "bytes": 28980,
+      "w": 1024,
+      "h": 1024
+    },
+    {
+      "file": "19-crumpled-paper.webp",
+      "name": "Crumpled Paper",
+      "tags": [
+        "doodle",
+        "crumpled",
+        "paper"
+      ],
+      "sha256": "3f44a09aade31765dad7f2d450697671670bc8ef2ff490c7db8ec548ea502573",
+      "bytes": 28300,
+      "w": 1024,
+      "h": 1024
+    },
+    {
+      "file": "20-wavy-parchment.webp",
+      "name": "Wavy Parchment",
+      "tags": [
+        "doodle",
+        "wavy",
+        "parchment"
+      ],
+      "sha256": "8d7f6223a1d4b95773c7aec2fe8904b83395cc65ef1b42ef40dd34ab82c8cc91",
+      "bytes": 24812,
+      "w": 1024,
+      "h": 1024
+    },
+    {
+      "file": "21-folded-corner-note.webp",
+      "name": "Folded Corner Note",
+      "tags": [
+        "doodle",
+        "folded",
+        "corner"
+      ],
+      "sha256": "b0db3a574360d32a9604809ad07c77a345de069559e906147f814627e677c294",
+      "bytes": 10278,
+      "w": 1024,
+      "h": 1024
+    },
+    {
+      "file": "22-ribbon-scroll.webp",
+      "name": "Ribbon Scroll",
+      "tags": [
+        "doodle",
+        "ribbon",
+        "scroll"
+      ],
+      "sha256": "00d7989f478ad92ea6cccde62dca620b50420da810e09396878bf86651671723",
+      "bytes": 23108,
+      "w": 1024,
+      "h": 1024
+    },
+    {
+      "file": "23-rolled-bottom-note.webp",
+      "name": "Rolled Bottom Note",
+      "tags": [
+        "doodle",
+        "rolled",
+        "bottom"
+      ],
+      "sha256": "f611b4a0a6aee57ea04af77b9baa45aee61b85f59f6ae2c35ae852f0383f565d",
+      "bytes": 13428,
+      "w": 1024,
+      "h": 1024
+    },
+    {
+      "file": "24-peeled-sticky-note.webp",
+      "name": "Peeled Sticky Note",
+      "tags": [
+        "doodle",
+        "peeled",
+        "sticky"
+      ],
+      "sha256": "d9b3ce846c6f4839fa1113bec03dc81ac85f03d8509d416f9721c8cd44ed1acb",
+      "bytes": 14948,
+      "w": 1024,
+      "h": 1024
+    }
+  ]
+}

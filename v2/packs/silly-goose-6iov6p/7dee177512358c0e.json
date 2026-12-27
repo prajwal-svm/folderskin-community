@@ -1,0 +1,225 @@
+{
+  "version": 2,
+  "id": "silly-goose-6iov6p",
+  "hash": "7dee177512358c0e",
+  "name": "Silly Goose",
+  "author": "prajwal-svm",
+  "license": "CC0-1.0",
+  "tags": [
+    "goose",
+    "funny",
+    "meme",
+    "cute",
+    "pastel"
+  ],
+  "skins": [
+    {
+      "file": "01-goose-knife.webp",
+      "name": "Goose Knife",
+      "tags": [
+        "goose",
+        "knife",
+        "folder"
+      ],
+      "sha256": "1031dd8f0d043d9729340e0f6240f075d1085db1a3805398d7639ec3cef4218e",
+      "bytes": 49990,
+      "w": 1024,
+      "h": 1024
+    },
+    {
+      "file": "02-goose-curious.webp",
+      "name": "Goose Curious",
+      "tags": [
+        "goose",
+        "curious",
+        "folder"
+      ],
+      "sha256": "3e9f61c9652af2c6862212fa0355ddbfa30b2016b6b338b369dec5a53271e73c",
+      "bytes": 45412,
+      "w": 1024,
+      "h": 1024
+    },
+    {
+      "file": "03-goose-honk.webp",
+      "name": "Goose Honk",
+      "tags": [
+        "goose",
+        "honk",
+        "folder"
+      ],
+      "sha256": "1068b262ca18b353ac8e27e2e002642a31180d81304ff48d358a718b5351c8fc",
+      "bytes": 49932,
+      "w": 1024,
+      "h": 1024
+    },
+    {
+      "file": "04-goose-side-eye.webp",
+      "name": "Goose Side Eye",
+      "tags": [
+        "goose",
+        "side",
+        "eye"
+      ],
+      "sha256": "77baaadcca94d4344428b38174604ec21b07af807d7f02bd0599a985a7d84556",
+      "bytes": 43200,
+      "w": 1024,
+      "h": 1024
+    },
+    {
+      "file": "05-goose-knife-left.webp",
+      "name": "Goose Knife Left",
+      "tags": [
+        "goose",
+        "knife",
+        "left"
+      ],
+      "sha256": "ac8ad794ed0b18b200aa8fe3823d7c6a199b00fabdda8306fa1c880b3f7cd981",
+      "bytes": 47346,
+      "w": 1024,
+      "h": 1024
+    },
+    {
+      "file": "06-goose-wave.webp",
+      "name": "Goose Wave",
+      "tags": [
+        "goose",
+        "wave",
+        "folder"
+      ],
+      "sha256": "3ae27b9f8d50f39b3fa663ff55805e341ce835f47dccbd4370c1b41cc8be168d",
+      "bytes": 40646,
+      "w": 1024,
+      "h": 1024
+    },
+    {
+      "file": "07-goose-stare.webp",
+      "name": "Goose Stare",
+      "tags": [
+        "goose",
+        "stare",
+        "folder"
+      ],
+      "sha256": "6930a261318e6fe6eea71d43972211e92e4fa3a66e5f74c33ffccaf47877ef0d",
+      "bytes": 43236,
+      "w": 1024,
+      "h": 1024
+    },
+    {
+      "file": "08-goose-cheeky.webp",
+      "name": "Goose Cheeky",
+      "tags": [
+        "goose",
+        "cheeky",
+        "folder"
+      ],
+      "sha256": "300c0ea23d06361fe36d72d3d6eaa83cda4ceace26219397ce26d5f663a8eff3",
+      "bytes": 44266,
+      "w": 1024,
+      "h": 1024
+    },
+    {
+      "file": "09-goose-crown.webp",
+      "name": "Goose Crown",
+      "tags": [
+        "goose",
+        "crown",
+        "folder"
+      ],
+      "sha256": "a9203adedb480f7b82a220a4c4eb3b2f644905998aa2f1a28268a199e9c0923d",
+      "bytes": 48724,
+      "w": 1024,
+      "h": 1024
+    },
+    {
+      "file": "10-goose-sunglasses.webp",
+      "name": "Goose Sunglasses",
+      "tags": [
+        "goose",
+        "sunglasses",
+        "folder"
+      ],
+      "sha256": "f318fa843d37906500bf0789558aca6dffbd55d54a504b7651ce2237cd1d87e6",
+      "bytes": 42912,
+      "w": 1024,
+      "h": 1024
+    },
+    {
+      "file": "11-goose-golden-bell.webp",
+      "name": "Goose Golden Bell",
+      "tags": [
+        "goose",
+        "golden",
+        "bell"
+      ],
+      "sha256": "8255a42aed5df2d1a355ba5586e240bb4abb91db5e0ef537aef81d6af5800956",
+      "bytes": 48240,
+      "w": 1024,
+      "h": 1024
+    },
+    {
+      "file": "12-goose-bow-tie.webp",
+      "name": "Goose Bow Tie",
+      "tags": [
+        "goose",
+        "bow",
+        "tie"
+      ],
+      "sha256": "150ac3a63016569d5dfa698bfb7f90535593c69472b0986b5b5d674e05d05c8c",
+      "bytes": 47566,
+      "w": 1024,
+      "h": 1024
+    },
+    {
+      "file": "13-goose-sleepy.webp",
+      "name": "Goose Sleepy",
+      "tags": [
+        "goose",
+        "sleepy",
+        "folder"
+      ],
+      "sha256": "010b1ec3879ffed437a5507eda4fb77fe00b9884ce54cf36c2cd71a688e7a02d",
+      "bytes": 45000,
+      "w": 1024,
+      "h": 1024
+    },
+    {
+      "file": "14-goose-bread.webp",
+      "name": "Goose Bread",
+      "tags": [
+        "goose",
+        "bread",
+        "folder"
+      ],
+      "sha256": "875d43ab777f12e9ff6fdbac692c8c666365abe64868d166c8e84e23fe356ad1",
+      "bytes": 47796,
+      "w": 1024,
+      "h": 1024
+    },
+    {
+      "file": "15-goose-blush.webp",
+      "name": "Goose Blush",
+      "tags": [
+        "goose",
+        "blush",
+        "folder"
+      ],
+      "sha256": "921253e7e0e242b873f56650118a3fcf723d755c7a28de619f275a21431d1b5e",
+      "bytes": 49308,
+      "w": 1024,
+      "h": 1024
+    },
+    {
+      "file": "16-goose-startled.webp",
+      "name": "Goose Startled",
+      "tags": [
+        "goose",
+        "startled",
+        "folder"
+      ],
+      "sha256": "ecc12745a0996a891ede3fd44d2387817bc9d0071c5ee4e1218f55d79b20737a",
+      "bytes": 46686,
+      "w": 1024,
+      "h": 1024
+    }
+  ]
+}
