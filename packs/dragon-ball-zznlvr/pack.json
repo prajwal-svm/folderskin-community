@@ -1,0 +1,229 @@
+{
+  "version": 1,
+  "name": "Dragon Ball",
+  "author": "prajwal-svm",
+  "license": "CC0-1.0",
+  "tags": [
+    "anime",
+    "illustrated",
+    "folder"
+  ],
+  "skins": [
+    {
+      "file": "01-son-goku.webp",
+      "name": "Son Goku",
+      "tags": [
+        "anime",
+        "portrait",
+        "saiyan"
+      ]
+    },
+    {
+      "file": "02-vegeta.webp",
+      "name": "Vegeta",
+      "tags": [
+        "anime",
+        "portrait",
+        "saiyan"
+      ]
+    },
+    {
+      "file": "03-frieza.webp",
+      "name": "Frieza",
+      "tags": [
+        "anime",
+        "portrait",
+        "villain"
+      ]
+    },
+    {
+      "file": "04-piccolo.webp",
+      "name": "Piccolo",
+      "tags": [
+        "anime",
+        "portrait",
+        "namekian"
+      ]
+    },
+    {
+      "file": "05-super-saiyan-gohan.webp",
+      "name": "Super Saiyan Gohan",
+      "tags": [
+        "anime",
+        "portrait",
+        "saiyan"
+      ]
+    },
+    {
+      "file": "06-perfect-cell.webp",
+      "name": "Perfect Cell",
+      "tags": [
+        "anime",
+        "portrait",
+        "villain"
+      ]
+    },
+    {
+      "file": "07-bulma.webp",
+      "name": "Bulma",
+      "tags": [
+        "anime",
+        "portrait",
+        "capsule"
+      ]
+    },
+    {
+      "file": "08-krillin.webp",
+      "name": "Krillin",
+      "tags": [
+        "anime",
+        "portrait",
+        "fighter"
+      ]
+    },
+    {
+      "file": "09-piccolo-gi.webp",
+      "name": "Piccolo Gi",
+      "tags": [
+        "anime",
+        "outfit",
+        "purple"
+      ]
+    },
+    {
+      "file": "10-saiyan-sash.webp",
+      "name": "Saiyan Sash",
+      "tags": [
+        "anime",
+        "outfit",
+        "gold"
+      ]
+    },
+    {
+      "file": "11-vegeta-armor.webp",
+      "name": "Vegeta Armor",
+      "tags": [
+        "anime",
+        "armor",
+        "blue"
+      ]
+    },
+    {
+      "file": "12-cell-armor.webp",
+      "name": "Cell Armor",
+      "tags": [
+        "anime",
+        "armor",
+        "green"
+      ]
+    },
+    {
+      "file": "13-bulma-jacket.webp",
+      "name": "Bulma Jacket",
+      "tags": [
+        "anime",
+        "outfit",
+        "pink"
+      ]
+    },
+    {
+      "file": "14-goku-belt-gi.webp",
+      "name": "Goku Belt Gi",
+      "tags": [
+        "anime",
+        "outfit",
+        "orange"
+      ]
+    },
+    {
+      "file": "15-frieza-armor.webp",
+      "name": "Frieza Armor",
+      "tags": [
+        "anime",
+        "armor",
+        "white"
+      ]
+    },
+    {
+      "file": "16-turtle-hermit-gi.webp",
+      "name": "Turtle Hermit Gi",
+      "tags": [
+        "anime",
+        "outfit",
+        "orange"
+      ]
+    },
+    {
+      "file": "17-goku-kanji-go.webp",
+      "name": "Go Kanji Crest",
+      "tags": [
+        "anime",
+        "kanji",
+        "emblem"
+      ]
+    },
+    {
+      "file": "18-one-star-ball.webp",
+      "name": "One-Star Dragon Ball",
+      "tags": [
+        "anime",
+        "dragonball",
+        "orange"
+      ]
+    },
+    {
+      "file": "19-two-star-ball.webp",
+      "name": "Two-Star Dragon Ball",
+      "tags": [
+        "anime",
+        "dragonball",
+        "orange"
+      ]
+    },
+    {
+      "file": "20-three-star-ball.webp",
+      "name": "Three-Star Dragon Ball",
+      "tags": [
+        "anime",
+        "dragonball",
+        "orange"
+      ]
+    },
+    {
+      "file": "21-four-star-ball.webp",
+      "name": "Four-Star Dragon Ball",
+      "tags": [
+        "anime",
+        "dragonball",
+        "orange"
+      ]
+    },
+    {
+      "file": "22-five-star-ball.webp",
+      "name": "Five-Star Dragon Ball",
+      "tags": [
+        "anime",
+        "dragonball",
+        "orange"
+      ]
+    },
+    {
+      "file": "23-six-star-ball.webp",
+      "name": "Six-Star Dragon Ball",
+      "tags": [
+        "anime",
+        "dragonball",
+        "orange"
+      ]
+    },
+    {
+      "file": "24-seven-star-ball.webp",
+      "name": "Seven-Star Dragon Ball",
+      "tags": [
+        "anime",
+        "dragonball",
+        "orange"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,229 @@
+{
+  "version": 1,
+  "name": "Spy x Family",
+  "author": "prajwal-svm",
+  "license": "CC0-1.0",
+  "tags": [
+    "anime",
+    "illustrated",
+    "folder"
+  ],
+  "skins": [
+    {
+      "file": "01-anya-forger.webp",
+      "name": "Anya Forger",
+      "tags": [
+        "anime",
+        "portrait",
+        "anya"
+      ]
+    },
+    {
+      "file": "02-loid-forger.webp",
+      "name": "Loid Forger",
+      "tags": [
+        "anime",
+        "portrait",
+        "spy"
+      ]
+    },
+    {
+      "file": "03-yor-forger.webp",
+      "name": "Yor Forger",
+      "tags": [
+        "anime",
+        "portrait",
+        "assassin"
+      ]
+    },
+    {
+      "file": "04-bond-forger.webp",
+      "name": "Bond Forger",
+      "tags": [
+        "anime",
+        "portrait",
+        "dog"
+      ]
+    },
+    {
+      "file": "05-damian-desmond.webp",
+      "name": "Damian Desmond",
+      "tags": [
+        "anime",
+        "portrait",
+        "eden"
+      ]
+    },
+    {
+      "file": "06-becky-blackbell.webp",
+      "name": "Becky Blackbell",
+      "tags": [
+        "anime",
+        "portrait",
+        "eden"
+      ]
+    },
+    {
+      "file": "07-ewen-egeburg.webp",
+      "name": "Ewen Egeburg",
+      "tags": [
+        "anime",
+        "portrait",
+        "eden"
+      ]
+    },
+    {
+      "file": "08-emile-elman.webp",
+      "name": "Emile Elman",
+      "tags": [
+        "anime",
+        "portrait",
+        "eden"
+      ]
+    },
+    {
+      "file": "09-silenced-fish-pistol.webp",
+      "name": "Silenced Fish Pistol",
+      "tags": [
+        "anime",
+        "spy",
+        "prop"
+      ]
+    },
+    {
+      "file": "10-stella-star.webp",
+      "name": "Stella Star",
+      "tags": [
+        "anime",
+        "star",
+        "gold"
+      ]
+    },
+    {
+      "file": "11-eden-academy-beret.webp",
+      "name": "Eden Academy Beret",
+      "tags": [
+        "anime",
+        "eden",
+        "hat"
+      ]
+    },
+    {
+      "file": "12-agent-penguin.webp",
+      "name": "Agent Penguin",
+      "tags": [
+        "anime",
+        "plush",
+        "cute"
+      ]
+    },
+    {
+      "file": "13-eden-college-crest.webp",
+      "name": "Eden College Crest",
+      "tags": [
+        "anime",
+        "crest",
+        "emblem"
+      ]
+    },
+    {
+      "file": "14-director-chimera.webp",
+      "name": "Director Chimera",
+      "tags": [
+        "anime",
+        "plush",
+        "anya"
+      ]
+    },
+    {
+      "file": "15-peanut-mascot.webp",
+      "name": "Peanut Mascot",
+      "tags": [
+        "anime",
+        "snack",
+        "cute"
+      ]
+    },
+    {
+      "file": "16-eden-wax-seal.webp",
+      "name": "Eden Wax Seal",
+      "tags": [
+        "anime",
+        "seal",
+        "red"
+      ]
+    },
+    {
+      "file": "17-smug-coral-red.webp",
+      "name": "Smug Coral Red",
+      "tags": [
+        "anime",
+        "meme",
+        "red"
+      ]
+    },
+    {
+      "file": "18-smug-bubblegum-pink.webp",
+      "name": "Smug Bubblegum Pink",
+      "tags": [
+        "anime",
+        "meme",
+        "pink"
+      ]
+    },
+    {
+      "file": "19-smug-sage-green.webp",
+      "name": "Smug Sage Green",
+      "tags": [
+        "anime",
+        "meme",
+        "green"
+      ]
+    },
+    {
+      "file": "20-smug-butter-yellow.webp",
+      "name": "Smug Butter Yellow",
+      "tags": [
+        "anime",
+        "meme",
+        "yellow"
+      ]
+    },
+    {
+      "file": "21-smug-wisteria-purple.webp",
+      "name": "Smug Wisteria Purple",
+      "tags": [
+        "anime",
+        "meme",
+        "purple"
+      ]
+    },
+    {
+      "file": "22-smug-sky-blue.webp",
+      "name": "Smug Sky Blue",
+      "tags": [
+        "anime",
+        "meme",
+        "blue"
+      ]
+    },
+    {
+      "file": "23-smug-olive-moss.webp",
+      "name": "Smug Olive Moss",
+      "tags": [
+        "anime",
+        "meme",
+        "olive"
+      ]
+    },
+    {
+      "file": "24-smug-tangerine.webp",
+      "name": "Smug Tangerine",
+      "tags": [
+        "anime",
+        "meme",
+        "orange"
+      ]
+    }
+  ]
+}

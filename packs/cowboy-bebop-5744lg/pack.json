@@ -1,0 +1,229 @@
+{
+  "version": 1,
+  "name": "Cowboy Bebop",
+  "author": "prajwal-svm",
+  "license": "CC0-1.0",
+  "tags": [
+    "anime",
+    "illustrated",
+    "folder"
+  ],
+  "skins": [
+    {
+      "file": "01-spike-spiegel.webp",
+      "name": "Spike Spiegel",
+      "tags": [
+        "anime",
+        "portrait",
+        "scifi"
+      ]
+    },
+    {
+      "file": "02-faye-valentine.webp",
+      "name": "Faye Valentine",
+      "tags": [
+        "anime",
+        "portrait",
+        "scifi"
+      ]
+    },
+    {
+      "file": "03-jet-black.webp",
+      "name": "Jet Black",
+      "tags": [
+        "anime",
+        "portrait",
+        "scifi"
+      ]
+    },
+    {
+      "file": "04-radical-edward.webp",
+      "name": "Radical Edward",
+      "tags": [
+        "anime",
+        "portrait",
+        "hacker"
+      ]
+    },
+    {
+      "file": "05-ein-corgi.webp",
+      "name": "Ein Corgi",
+      "tags": [
+        "anime",
+        "portrait",
+        "dog"
+      ]
+    },
+    {
+      "file": "06-vicious.webp",
+      "name": "Vicious",
+      "tags": [
+        "anime",
+        "portrait",
+        "noir"
+      ]
+    },
+    {
+      "file": "07-julia.webp",
+      "name": "Julia",
+      "tags": [
+        "anime",
+        "portrait",
+        "noir"
+      ]
+    },
+    {
+      "file": "08-cowboy-andy.webp",
+      "name": "Cowboy Andy",
+      "tags": [
+        "anime",
+        "portrait",
+        "western"
+      ]
+    },
+    {
+      "file": "09-ed-wink-smiley.webp",
+      "name": "Ed Wink Smiley",
+      "tags": [
+        "anime",
+        "hacker",
+        "yellow"
+      ]
+    },
+    {
+      "file": "10-ed-wink-and-ghost.webp",
+      "name": "Ed Wink and Ghost",
+      "tags": [
+        "anime",
+        "hacker",
+        "yellow"
+      ]
+    },
+    {
+      "file": "11-ed-wide-grin.webp",
+      "name": "Ed Wide Grin",
+      "tags": [
+        "anime",
+        "hacker",
+        "yellow"
+      ]
+    },
+    {
+      "file": "12-ed-ghost-and-grin.webp",
+      "name": "Ed Ghost and Grin",
+      "tags": [
+        "anime",
+        "hacker",
+        "yellow"
+      ]
+    },
+    {
+      "file": "13-ed-ghost-left.webp",
+      "name": "Ed Ghost Left",
+      "tags": [
+        "anime",
+        "hacker",
+        "yellow"
+      ]
+    },
+    {
+      "file": "14-ed-wink-ghost-alt.webp",
+      "name": "Ed Wink Ghost Duo",
+      "tags": [
+        "anime",
+        "hacker",
+        "yellow"
+      ]
+    },
+    {
+      "file": "15-ed-ghost-right.webp",
+      "name": "Ed Ghost Right",
+      "tags": [
+        "anime",
+        "hacker",
+        "yellow"
+      ]
+    },
+    {
+      "file": "16-ed-ghost-grin-alt.webp",
+      "name": "Ed Ghost Grin Duo",
+      "tags": [
+        "anime",
+        "hacker",
+        "yellow"
+      ]
+    },
+    {
+      "file": "17-jericho-pistol.webp",
+      "name": "Jericho Pistol",
+      "tags": [
+        "anime",
+        "noir",
+        "prop"
+      ]
+    },
+    {
+      "file": "18-cup-ramen.webp",
+      "name": "Cup Ramen",
+      "tags": [
+        "anime",
+        "food",
+        "red"
+      ]
+    },
+    {
+      "file": "19-royal-flush-cards.webp",
+      "name": "Royal Flush Cards",
+      "tags": [
+        "anime",
+        "cards",
+        "green"
+      ]
+    },
+    {
+      "file": "20-combat-knife.webp",
+      "name": "Combat Knife",
+      "tags": [
+        "anime",
+        "noir",
+        "prop"
+      ]
+    },
+    {
+      "file": "21-red-soda-can.webp",
+      "name": "Red Soda Can",
+      "tags": [
+        "anime",
+        "retro",
+        "blue"
+      ]
+    },
+    {
+      "file": "22-lucky-dice.webp",
+      "name": "Lucky Dice",
+      "tags": [
+        "anime",
+        "casino",
+        "red"
+      ]
+    },
+    {
+      "file": "23-teal-lighter.webp",
+      "name": "Teal Lighter",
+      "tags": [
+        "anime",
+        "noir",
+        "prop"
+      ]
+    },
+    {
+      "file": "24-cigarette-pack.webp",
+      "name": "Cigarette Pack",
+      "tags": [
+        "anime",
+        "noir",
+        "retro"
+      ]
+    }
+  ]
+}

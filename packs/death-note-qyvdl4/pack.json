@@ -1,0 +1,229 @@
+{
+  "version": 1,
+  "name": "Death Note",
+  "author": "prajwal-svm",
+  "license": "CC0-1.0",
+  "tags": [
+    "anime",
+    "illustrated",
+    "folder"
+  ],
+  "skins": [
+    {
+      "file": "01-light-yagami.webp",
+      "name": "Light Yagami",
+      "tags": [
+        "anime",
+        "portrait",
+        "noir"
+      ]
+    },
+    {
+      "file": "02-l-lawliet.webp",
+      "name": "L Lawliet",
+      "tags": [
+        "anime",
+        "portrait",
+        "detective"
+      ]
+    },
+    {
+      "file": "03-ryuk.webp",
+      "name": "Ryuk",
+      "tags": [
+        "anime",
+        "portrait",
+        "shinigami"
+      ]
+    },
+    {
+      "file": "04-misa-amane.webp",
+      "name": "Misa Amane",
+      "tags": [
+        "anime",
+        "portrait",
+        "gothic"
+      ]
+    },
+    {
+      "file": "05-near.webp",
+      "name": "Near",
+      "tags": [
+        "anime",
+        "portrait",
+        "detective"
+      ]
+    },
+    {
+      "file": "06-mello.webp",
+      "name": "Mello",
+      "tags": [
+        "anime",
+        "portrait",
+        "noir"
+      ]
+    },
+    {
+      "file": "07-rem.webp",
+      "name": "Rem",
+      "tags": [
+        "anime",
+        "portrait",
+        "shinigami"
+      ]
+    },
+    {
+      "file": "08-soichiro-yagami.webp",
+      "name": "Soichiro Yagami",
+      "tags": [
+        "anime",
+        "portrait",
+        "detective"
+      ]
+    },
+    {
+      "file": "09-gothic-l-crest.webp",
+      "name": "Gothic L Crest",
+      "tags": [
+        "anime",
+        "gothic",
+        "dark"
+      ]
+    },
+    {
+      "file": "10-espresso-cup.webp",
+      "name": "Espresso Cup",
+      "tags": [
+        "anime",
+        "coffee",
+        "dark"
+      ]
+    },
+    {
+      "file": "11-death-note-book.webp",
+      "name": "Death Note Book",
+      "tags": [
+        "anime",
+        "notebook",
+        "dark"
+      ]
+    },
+    {
+      "file": "12-shinigami-apple.webp",
+      "name": "Shinigami Apple",
+      "tags": [
+        "anime",
+        "apple",
+        "red"
+      ]
+    },
+    {
+      "file": "13-monochrome-skull.webp",
+      "name": "Monochrome Skull",
+      "tags": [
+        "anime",
+        "skull",
+        "dark"
+      ]
+    },
+    {
+      "file": "14-detective-handcuffs.webp",
+      "name": "Detective Handcuffs",
+      "tags": [
+        "anime",
+        "detective",
+        "dark"
+      ]
+    },
+    {
+      "file": "15-gothic-k-crest.webp",
+      "name": "Gothic K Crest",
+      "tags": [
+        "anime",
+        "gothic",
+        "dark"
+      ]
+    },
+    {
+      "file": "16-strawberry-shortcake.webp",
+      "name": "Strawberry Shortcake",
+      "tags": [
+        "anime",
+        "dessert",
+        "dark"
+      ]
+    },
+    {
+      "file": "17-death-note-rule-page.webp",
+      "name": "Death Note Rule Page",
+      "tags": [
+        "anime",
+        "notebook",
+        "paper"
+      ]
+    },
+    {
+      "file": "18-shinigami-list-page.webp",
+      "name": "Shinigami List Page",
+      "tags": [
+        "anime",
+        "notebook",
+        "paper"
+      ]
+    },
+    {
+      "file": "19-lind-l-tailor-page.webp",
+      "name": "Lind L. Tailor Page",
+      "tags": [
+        "anime",
+        "notebook",
+        "paper"
+      ]
+    },
+    {
+      "file": "20-investigation-page.webp",
+      "name": "Task Force Case Page",
+      "tags": [
+        "anime",
+        "notebook",
+        "paper"
+      ]
+    },
+    {
+      "file": "21-kira-notes-page.webp",
+      "name": "L Lawliet Note Page",
+      "tags": [
+        "anime",
+        "notebook",
+        "paper"
+      ]
+    },
+    {
+      "file": "22-ryuk-kanji-page.webp",
+      "name": "Rule I Note Page",
+      "tags": [
+        "anime",
+        "notebook",
+        "paper"
+      ]
+    },
+    {
+      "file": "23-pentagram-seal-page.webp",
+      "name": "Pentagram Seal Page",
+      "tags": [
+        "anime",
+        "notebook",
+        "occult"
+      ]
+    },
+    {
+      "file": "24-yagami-entry-page.webp",
+      "name": "Light Yagami Entry Page",
+      "tags": [
+        "anime",
+        "notebook",
+        "paper"
+      ]
+    }
+  ]
+}
