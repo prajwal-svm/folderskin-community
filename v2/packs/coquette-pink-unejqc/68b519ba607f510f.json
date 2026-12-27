@@ -1,0 +1,277 @@
+{
+  "version": 2,
+  "id": "coquette-pink-unejqc",
+  "hash": "68b519ba607f510f",
+  "name": "Coquette Pink",
+  "author": "prajwal-svm",
+  "license": "CC0-1.0",
+  "tags": [
+    "coquette",
+    "pink",
+    "bows",
+    "ribbons",
+    "pastel"
+  ],
+  "skins": [
+    {
+      "file": "01-peach-gingham-dot-bow.webp",
+      "name": "Peach Gingham Bow",
+      "tags": [
+        "gingham",
+        "polka-dot-bow",
+        "blush"
+      ],
+      "sha256": "83ed6319b88fab9c1224536c8bc9af23cd062b94b787ec36a853fda8d8f873a8",
+      "bytes": 69348,
+      "w": 1024,
+      "h": 1024
+    },
+    {
+      "file": "02-diagonal-plaid-ballet-bow.webp",
+      "name": "Ballet Plaid Bow",
+      "tags": [
+        "plaid",
+        "ballet-bow",
+        "pink"
+      ],
+      "sha256": "617dccb9eef79aeae6029da5363421fbe41b69afc38632c36b1b515867cff1bc",
+      "bytes": 138788,
+      "w": 1024,
+      "h": 1024
+    },
+    {
+      "file": "03-blush-tartan-long-bow.webp",
+      "name": "Tartan Long Ribbon",
+      "tags": [
+        "tartan",
+        "ribbon",
+        "pastel"
+      ],
+      "sha256": "077881ddbe3765ebe3bb7e378f8e3047c55c271a626b5145e71da889d74757f1",
+      "bytes": 120266,
+      "w": 1024,
+      "h": 1024
+    },
+    {
+      "file": "04-berry-argyle-velvet-bow.webp",
+      "name": "Velvet Argyle Bow",
+      "tags": [
+        "argyle",
+        "velvet-bow",
+        "berry"
+      ],
+      "sha256": "d1dcf1e53939472f2dccfdf4a2c00789083ff6181eb86f6dfc3e59ec16e4ad2b",
+      "bytes": 216254,
+      "w": 1024,
+      "h": 1024
+    },
+    {
+      "file": "05-mini-hearts-lace-bow.webp",
+      "name": "Mini Hearts Lace Bow",
+      "tags": [
+        "hearts",
+        "lace-bow",
+        "dainty"
+      ],
+      "sha256": "569efb750c7a9f13da78e65fd57699cb99c857d2f610a557cf436d4438e46ad4",
+      "bytes": 133872,
+      "w": 1024,
+      "h": 1024
+    },
+    {
+      "file": "06-heart-argyle-ribbon.webp",
+      "name": "Heart Argyle Ribbon",
+      "tags": [
+        "argyle",
+        "hearts",
+        "satin"
+      ],
+      "sha256": "ac1d4c178789eefae902631bb0dc97009a1680e7dde26ff41268c324e1027257",
+      "bytes": 210646,
+      "w": 1024,
+      "h": 1024
+    },
+    {
+      "file": "07-floral-toile-pearl-bow.webp",
+      "name": "Pearl Floral Bow",
+      "tags": [
+        "pearls",
+        "floral",
+        "vintage"
+      ],
+      "sha256": "eb8f0daf727ba356522581a0f780dcc605ebdcf4556986838726cec039ce2f9b",
+      "bytes": 205360,
+      "w": 1024,
+      "h": 1024
+    },
+    {
+      "file": "08-bow-stripe-dot-ribbon.webp",
+      "name": "Striped Dotted Bow",
+      "tags": [
+        "stripes",
+        "bows",
+        "coquette"
+      ],
+      "sha256": "8d9fd367c0d17c1fe8b1b2a449bc88ec4b7164c05e4116893b91bad10bc696c7",
+      "bytes": 143804,
+      "w": 1024,
+      "h": 1024
+    },
+    {
+      "file": "09-pink-gingham-tied-bow.webp",
+      "name": "Petite Gingham Bow",
+      "tags": [
+        "gingham",
+        "pink",
+        "bow"
+      ],
+      "sha256": "c44817a290952e9a9b05156ee5557a6b86e0e42a33e3cd36cfa49a96dec8cd1b",
+      "bytes": 150776,
+      "w": 1024,
+      "h": 1024
+    },
+    {
+      "file": "10-heart-checker-double-bow.webp",
+      "name": "Heart Checker Double Bow",
+      "tags": [
+        "hearts",
+        "checkerboard",
+        "ribbon"
+      ],
+      "sha256": "cdc1bb7faf65225728cf50688caef33c9dd00bb41574cc937f5f193d6d677203",
+      "bytes": 182640,
+      "w": 1024,
+      "h": 1024
+    },
+    {
+      "file": "11-blush-bows-side-bow.webp",
+      "name": "Blush Silk Bow",
+      "tags": [
+        "pastel",
+        "minimal",
+        "silk"
+      ],
+      "sha256": "d571eb5024fa1f2b36f22a61e67f150e7c147455cecdd47980ade99ce0b94021",
+      "bytes": 109602,
+      "w": 1024,
+      "h": 1024
+    },
+    {
+      "file": "12-classic-gingham-side-bow.webp",
+      "name": "Gingham Side Bow",
+      "tags": [
+        "gingham",
+        "picnic",
+        "bow"
+      ],
+      "sha256": "ddbe276e16f17fe58e3194ec32dbab4b9bd39f181b1bedffbe12a3a9f0b63cb2",
+      "bytes": 84370,
+      "w": 1024,
+      "h": 1024
+    },
+    {
+      "file": "13-polka-dots-flat-bow.webp",
+      "name": "Polka Dot Wide Bow",
+      "tags": [
+        "polka-dots",
+        "white",
+        "minimal"
+      ],
+      "sha256": "e0384a5390c261dd166ca107261a2c6b41afee11302e2eb5d66c73d426144f23",
+      "bytes": 129448,
+      "w": 1024,
+      "h": 1024
+    },
+    {
+      "file": "14-pastel-stars-puffy-bow.webp",
+      "name": "Starry Puffy Bow",
+      "tags": [
+        "stars",
+        "lilac-pink",
+        "cute"
+      ],
+      "sha256": "f8bd4cb804cbadb0fb71dd3fc190cc3a67fca552dbdbb756f8037ed825b3007d",
+      "bytes": 84000,
+      "w": 1024,
+      "h": 1024
+    },
+    {
+      "file": "15-candy-stripe-sheer-bow.webp",
+      "name": "Candy Stripe Organza Bow",
+      "tags": [
+        "stripes",
+        "organza",
+        "ribbon"
+      ],
+      "sha256": "ced30af748fb19c6fb51462cbbaa06556846dfcfdceeaecdc193a4dfc3ec59b6",
+      "bytes": 109256,
+      "w": 1024,
+      "h": 1024
+    },
+    {
+      "file": "16-botanical-vine-double-bow.webp",
+      "name": "Botanical Vine Bow",
+      "tags": [
+        "floral",
+        "vintage",
+        "stripes"
+      ],
+      "sha256": "26678e87841f142ba35815672cb7fdb096135fb462c33d922f88b10b5284ec3b",
+      "bytes": 189216,
+      "w": 1024,
+      "h": 1024
+    },
+    {
+      "file": "17-pink-lace-ribbon-bow.webp",
+      "name": "Vintage Lace Ribbon",
+      "tags": [
+        "lace",
+        "floral",
+        "coquette"
+      ],
+      "sha256": "d0330807cfd707ece85fbb79e8d7ae7f8c2259f82ad0c75f9bf6cd35b0d5abf8",
+      "bytes": 370854,
+      "w": 1024,
+      "h": 1024
+    },
+    {
+      "file": "18-pastel-chevron-mini-bow.webp",
+      "name": "Chevron Mini Bow",
+      "tags": [
+        "chevron",
+        "zigzag",
+        "pastel"
+      ],
+      "sha256": "f938a4250809d0c2b6a8157c8df38e7f50b7fbb88cb412d233df906a4b705852",
+      "bytes": 126042,
+      "w": 1024,
+      "h": 1024
+    },
+    {
+      "file": "19-dainty-floral-ballet-bow.webp",
+      "name": "Dainty Floral Ballet Bow",
+      "tags": [
+        "floral",
+        "daisies",
+        "ballet"
+      ],
+      "sha256": "de0d2a31bc21767cda5208751971c6c6b41e7282dbfebc9f7d80da8aeeff0a6b",
+      "bytes": 167816,
+      "w": 1024,
+      "h": 1024
+    },
+    {
+      "file": "20-vintage-roses-silk-bow.webp",
+      "name": "Vintage Roses Silk Bow",
+      "tags": [
+        "roses",
+        "floral",
+        "romantic"
+      ],
+      "sha256": "d43037d3a7437fe6913539b743dccfd284ead62f727ffb3fe34b0edf7e8a5655",
+      "bytes": 181420,
+      "w": 1024,
+      "h": 1024
+    }
+  ]
+}
