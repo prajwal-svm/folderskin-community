@@ -1,0 +1,329 @@
+{
+  "version": 2,
+  "id": "futuristic-mpv2x6",
+  "hash": "993dcfcc43cb48dd",
+  "name": "Futuristic",
+  "author": "prajwal-svm",
+  "license": "CC0-1.0",
+  "tags": [
+    "futuristic",
+    "cyber",
+    "neon",
+    "hud",
+    "dark"
+  ],
+  "skins": [
+    {
+      "file": "01-documents.webp",
+      "name": "Documents",
+      "tags": [
+        "documents",
+        "cyan",
+        "hud"
+      ],
+      "sha256": "8e2a862f8802f1fdde1aaadf971bd843c6182f81760a00019ccc40e430974062",
+      "bytes": 122128,
+      "w": 1024,
+      "h": 1024
+    },
+    {
+      "file": "02-downloads.webp",
+      "name": "Downloads",
+      "tags": [
+        "downloads",
+        "blue",
+        "hud"
+      ],
+      "sha256": "886e64c11488108c85c44c59733e77d0a0ce350d4f43a853510799239581901b",
+      "bytes": 146628,
+      "w": 1024,
+      "h": 1024
+    },
+    {
+      "file": "03-projects.webp",
+      "name": "Projects",
+      "tags": [
+        "projects",
+        "cube",
+        "violet"
+      ],
+      "sha256": "c23a7f7c30945908cc79d4654ffc0285e18a112ddac5961b31f2a9a05ccc33e5",
+      "bytes": 147272,
+      "w": 1024,
+      "h": 1024
+    },
+    {
+      "file": "04-photos.webp",
+      "name": "Photos",
+      "tags": [
+        "photos",
+        "aperture",
+        "pink"
+      ],
+      "sha256": "093fcc47790e5d8287c34443e3370337534f1feee7cb6b5233492a84ceea1237",
+      "bytes": 153600,
+      "w": 1024,
+      "h": 1024
+    },
+    {
+      "file": "05-music.webp",
+      "name": "Music",
+      "tags": [
+        "music",
+        "waveform",
+        "purple"
+      ],
+      "sha256": "1ef43a9de104d0acb67d5f5891f7029794395f998764dd54df070c4b078183b5",
+      "bytes": 137742,
+      "w": 1024,
+      "h": 1024
+    },
+    {
+      "file": "06-videos.webp",
+      "name": "Videos",
+      "tags": [
+        "videos",
+        "cinema",
+        "coral"
+      ],
+      "sha256": "a6881d48089f1bea7f06dc4cbd2e56f6345341920f23020a0942fb11d52e7a90",
+      "bytes": 133546,
+      "w": 1024,
+      "h": 1024
+    },
+    {
+      "file": "07-code.webp",
+      "name": "Code",
+      "tags": [
+        "code",
+        "developer",
+        "green"
+      ],
+      "sha256": "60a0069b32e1f90a4eefeb839ea85b2e8aa195544343d63132da8c92d27e548c",
+      "bytes": 134152,
+      "w": 1024,
+      "h": 1024
+    },
+    {
+      "file": "08-design.webp",
+      "name": "Design",
+      "tags": [
+        "design",
+        "bezier",
+        "orange"
+      ],
+      "sha256": "7e8d57fe2dde065d02c9ddadbceceffbc97214690c27e8cdbd27ba83561b23da",
+      "bytes": 135828,
+      "w": 1024,
+      "h": 1024
+    },
+    {
+      "file": "09-work.webp",
+      "name": "Work",
+      "tags": [
+        "work",
+        "kanban",
+        "sky"
+      ],
+      "sha256": "8ebd8c068a63e339b7369a901fbd510bf40aaff4e9ee728c9b32f654d1f02b45",
+      "bytes": 139964,
+      "w": 1024,
+      "h": 1024
+    },
+    {
+      "file": "10-finance.webp",
+      "name": "Finance",
+      "tags": [
+        "finance",
+        "chart",
+        "mint"
+      ],
+      "sha256": "9dd72d17a7ce4ccff8431df114557cb19bd72f6ee7051bb0a2ed6fadaf8d368c",
+      "bytes": 126864,
+      "w": 1024,
+      "h": 1024
+    },
+    {
+      "file": "11-games.webp",
+      "name": "Games",
+      "tags": [
+        "games",
+        "controller",
+        "purple"
+      ],
+      "sha256": "bc0e0262d367164edce17a5d87bd32ebf87a31e349fa1ddfb084f8ae5417e1c0",
+      "bytes": 142652,
+      "w": 1024,
+      "h": 1024
+    },
+    {
+      "file": "12-ai.webp",
+      "name": "AI",
+      "tags": [
+        "ai",
+        "neural",
+        "cyan"
+      ],
+      "sha256": "acf6415fc1f0e68b785dcc4cf903e1ad4bb224a74b40306b059089c571e084c3",
+      "bytes": 164136,
+      "w": 1024,
+      "h": 1024
+    },
+    {
+      "file": "13-cloud.webp",
+      "name": "Cloud",
+      "tags": [
+        "cloud",
+        "sync",
+        "blue"
+      ],
+      "sha256": "e2b3482534319822cd258a394fbcd1e4011b147cff26dce580a0aec756f333ea",
+      "bytes": 144628,
+      "w": 1024,
+      "h": 1024
+    },
+    {
+      "file": "14-security.webp",
+      "name": "Security",
+      "tags": [
+        "security",
+        "shield",
+        "aqua"
+      ],
+      "sha256": "962ef3559fecde009afe08fcb5de210c5038060cb8b14378d0786648689f0668",
+      "bytes": 146980,
+      "w": 1024,
+      "h": 1024
+    },
+    {
+      "file": "15-analytics.webp",
+      "name": "Analytics",
+      "tags": [
+        "analytics",
+        "donut",
+        "gold"
+      ],
+      "sha256": "e139c89316f4a20bc5f5b262e777e79196e7fe2bc8efec11ebb514e5f03998a6",
+      "bytes": 138712,
+      "w": 1024,
+      "h": 1024
+    },
+    {
+      "file": "16-network.webp",
+      "name": "Network",
+      "tags": [
+        "network",
+        "globe",
+        "teal"
+      ],
+      "sha256": "b6a591dfd8fe60749feb1778b90a0131bdea303cc160f3b401393d01aaae85a0",
+      "bytes": 154572,
+      "w": 1024,
+      "h": 1024
+    },
+    {
+      "file": "17-archive.webp",
+      "name": "Archive",
+      "tags": [
+        "archive",
+        "database",
+        "indigo"
+      ],
+      "sha256": "af0f8cfdc06b5b1b026e8db528d2a636ec9b6c8e2770b2ee44300e0cb9f29381",
+      "bytes": 145180,
+      "w": 1024,
+      "h": 1024
+    },
+    {
+      "file": "18-notes.webp",
+      "name": "Notes",
+      "tags": [
+        "notes",
+        "pad",
+        "yellow"
+      ],
+      "sha256": "91a31e0996fad1d31b16433a7e596c905680e75d0e62d09e9be174c647ff25a7",
+      "bytes": 137718,
+      "w": 1024,
+      "h": 1024
+    },
+    {
+      "file": "19-messages.webp",
+      "name": "Messages",
+      "tags": [
+        "messages",
+        "chat",
+        "periwinkle"
+      ],
+      "sha256": "d1c5f0e706d05dc1d999f5f3da2ffd66ca6a433404fd40137e4e4d908598d82f",
+      "bytes": 131408,
+      "w": 1024,
+      "h": 1024
+    },
+    {
+      "file": "20-space.webp",
+      "name": "Space",
+      "tags": [
+        "space",
+        "planet",
+        "lavender"
+      ],
+      "sha256": "efa8efffa39070ce3aeade2381167f0c92c669cabf5096edd4b89344383ca32e",
+      "bytes": 147402,
+      "w": 1024,
+      "h": 1024
+    },
+    {
+      "file": "21-lab.webp",
+      "name": "Lab",
+      "tags": [
+        "lab",
+        "flask",
+        "lime"
+      ],
+      "sha256": "4bd87fcfa38ee53f9692bd0d86e8b31630caaac42d9ea520f53ac4b6af53e299",
+      "bytes": 130910,
+      "w": 1024,
+      "h": 1024
+    },
+    {
+      "file": "22-settings.webp",
+      "name": "Settings",
+      "tags": [
+        "settings",
+        "gear",
+        "silver"
+      ],
+      "sha256": "d6cbd19f60bd185174fb7a2c576f581515f29e0d3e560c4112b1d7df5572aee4",
+      "bytes": 139400,
+      "w": 1024,
+      "h": 1024
+    },
+    {
+      "file": "23-travel.webp",
+      "name": "Travel",
+      "tags": [
+        "travel",
+        "flight",
+        "orange"
+      ],
+      "sha256": "7c4263d144fbf20af12f8b493a39c6f35119c923d9b2e395307791b441e3309a",
+      "bytes": 137080,
+      "w": 1024,
+      "h": 1024
+    },
+    {
+      "file": "24-bio.webp",
+      "name": "Bio",
+      "tags": [
+        "bio",
+        "dna",
+        "crimson"
+      ],
+      "sha256": "678edda98a29b1bc2f987896c7a8e3cbaf6a314fb1318e9250dd0f4db06effe7",
+      "bytes": 135668,
+      "w": 1024,
+      "h": 1024
+    }
+  ]
+}
