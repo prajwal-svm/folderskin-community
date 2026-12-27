@@ -1,0 +1,290 @@
+{
+  "version": 2,
+  "id": "purple-coquette-2l5fwj",
+  "hash": "36b167ef73d2bac3",
+  "name": "Purple Coquette",
+  "author": "prajwal-svm",
+  "license": "CC0-1.0",
+  "tags": [
+    "coquette",
+    "purple",
+    "lavender",
+    "bows",
+    "pastel"
+  ],
+  "skins": [
+    {
+      "file": "01-lilac-gingham-pearl-bow.webp",
+      "name": "Lilac Gingham Pearl Bow",
+      "tags": [
+        "pearls",
+        "gingham",
+        "lilac"
+      ],
+      "sha256": "b20d641998fe35ad9c7d1176a3132a7654aaa9fcfc0c2e1c71880cc7a5a5b7ea",
+      "bytes": 132454,
+      "w": 1024,
+      "h": 1024
+    },
+    {
+      "file": "02-violet-tartan-lace-bow.webp",
+      "name": "Violet Tartan Lace Bow",
+      "tags": [
+        "tartan",
+        "lace-bow",
+        "violet"
+      ],
+      "sha256": "5889648dcc9b33a8cc7252cee00f5e54b249f8c1b92f9b76bae4f5209ad800e0",
+      "bytes": 164180,
+      "w": 1024,
+      "h": 1024
+    },
+    {
+      "file": "03-periwinkle-hearts-ribbon.webp",
+      "name": "Periwinkle Hearts Ribbon",
+      "tags": [
+        "hearts",
+        "periwinkle",
+        "ribbon"
+      ],
+      "sha256": "01714b6975c87495a7f601d481d817beea0fc980b489db476b8ce429cdc8b9fd",
+      "bytes": 112904,
+      "w": 1024,
+      "h": 1024
+    },
+    {
+      "file": "04-lilac-dots-ruffle-bow.webp",
+      "name": "Lilac Dots Ruffle Bow",
+      "tags": [
+        "polka-dots",
+        "ruffle-bow",
+        "lilac"
+      ],
+      "sha256": "279776e0e83f809fe261d484cd9a22d529a2efce6057f81f82cd7b8bcf5bf597",
+      "bytes": 115524,
+      "w": 1024,
+      "h": 1024
+    },
+    {
+      "file": "05-diagonal-lavender-bow.webp",
+      "name": "Diagonal Lavender Bow",
+      "tags": [
+        "gingham",
+        "diagonal",
+        "lavender"
+      ],
+      "sha256": "90f586fc63d9c03ab703b8660949385e4e88305b8a0d36760516fa260b306a75",
+      "bytes": 132604,
+      "w": 1024,
+      "h": 1024
+    },
+    {
+      "file": "06-lavender-chevron-bow.webp",
+      "name": "Lavender Chevron Bow",
+      "tags": [
+        "chevron",
+        "zigzag",
+        "lavender"
+      ],
+      "sha256": "ecd5f40cec5c8089e7d2c7e972b4b8face64b36da4915aa42a7560d1169f1580",
+      "bytes": 219240,
+      "w": 1024,
+      "h": 1024
+    },
+    {
+      "file": "07-lilac-argyle-satin-bow.webp",
+      "name": "Lilac Argyle Satin Bow",
+      "tags": [
+        "argyle",
+        "lilac",
+        "satin-bow"
+      ],
+      "sha256": "9d583cbbc6f3c57c137dcf4492e6ef09ac1a752ad0a73d226dbd4b90338847c6",
+      "bytes": 188672,
+      "w": 1024,
+      "h": 1024
+    },
+    {
+      "file": "08-mauve-polka-dot-bow.webp",
+      "name": "Mauve Polka Dot Bow",
+      "tags": [
+        "polka-dots",
+        "mauve",
+        "vintage"
+      ],
+      "sha256": "40ed8ce05bbdc889647db350eb251b219b9715f8e7b3e9261113d4494b6235d1",
+      "bytes": 136564,
+      "w": 1024,
+      "h": 1024
+    },
+    {
+      "file": "09-mosaic-squares-bow.webp",
+      "name": "Mosaic Squares Bow",
+      "tags": [
+        "mosaic",
+        "pixel",
+        "orchid"
+      ],
+      "sha256": "719516fc86900ffae36ddf6b085c70ddc2670604b77de8c7491aaf9735a7db71",
+      "bytes": 179560,
+      "w": 1024,
+      "h": 1024
+    },
+    {
+      "file": "10-violet-checker-ribbon.webp",
+      "name": "Violet Checker Ribbon",
+      "tags": [
+        "checkerboard",
+        "violet",
+        "ribbon"
+      ],
+      "sha256": "104aa8a5fa887d6c3bc827bb3c1d029341d8daff85c402d9247702556b14669a",
+      "bytes": 116882,
+      "w": 1024,
+      "h": 1024
+    },
+    {
+      "file": "11-lavender-sprigs-bow.webp",
+      "name": "Lavender Sprigs Bow",
+      "tags": [
+        "lavender",
+        "botanical",
+        "floral"
+      ],
+      "sha256": "6427b87a7ad7ea053798b8d13687abf1e14dcedae81a94ee838c120df87649ff",
+      "bytes": 160634,
+      "w": 1024,
+      "h": 1024
+    },
+    {
+      "file": "12-purple-sequin-puffy-bow.webp",
+      "name": "Purple Sequin Puffy Bow",
+      "tags": [
+        "sequins",
+        "glitter",
+        "puffy-bow"
+      ],
+      "sha256": "22fd9b4fa98275642169d707e534fcdc4de07e2e1e6808f44deb0b080aff1d1f",
+      "bytes": 532284,
+      "w": 1024,
+      "h": 1024
+    },
+    {
+      "file": "13-ditsy-meadow-mini-bow.webp",
+      "name": "Ditsy Meadow Mini Bow",
+      "tags": [
+        "ditsy",
+        "floral",
+        "meadow"
+      ],
+      "sha256": "f51fdf582287c4e8399f94e80617e2f313a13a8949273719d18af73c5c06e158",
+      "bytes": 170548,
+      "w": 1024,
+      "h": 1024
+    },
+    {
+      "file": "14-pastel-plaid-heart-bow.webp",
+      "name": "Pastel Plaid Heart Bow",
+      "tags": [
+        "plaid",
+        "hearts",
+        "pastel"
+      ],
+      "sha256": "c4a17b0a662667f5ed7871a56517ba2efeb8e5adf050dffd9e2b875167d37e0e",
+      "bytes": 119068,
+      "w": 1024,
+      "h": 1024
+    },
+    {
+      "file": "15-lilac-hearts-pearl-bow.webp",
+      "name": "Lilac Hearts Pearl Bow",
+      "tags": [
+        "pearls",
+        "hearts",
+        "lilac"
+      ],
+      "sha256": "614bd697d2cf3a4c6913686fb5d03ea2dad3ba733d5c993f118c7641e1c32c47",
+      "bytes": 157036,
+      "w": 1024,
+      "h": 1024
+    },
+    {
+      "file": "16-watercolor-daisy-bow.webp",
+      "name": "Watercolor Daisy Bow",
+      "tags": [
+        "watercolor",
+        "daisy-bow",
+        "plaid"
+      ],
+      "sha256": "4e5eacb8bb98ac3c6531d737f996c697f671c64fb7b5e12df97c60c14eb5de72",
+      "bytes": 86368,
+      "w": 1024,
+      "h": 1024
+    },
+    {
+      "file": "17-lavender-field-bow.webp",
+      "name": "Lavender Field Bow",
+      "tags": [
+        "lavender",
+        "meadow",
+        "gingham-bow"
+      ],
+      "sha256": "ac4666977fd216326851f9847e608f55c77a5e2b8af16596bda05d9a7a96faf3",
+      "bytes": 259472,
+      "w": 1024,
+      "h": 1024
+    },
+    {
+      "file": "18-botanical-sketch-bow.webp",
+      "name": "Botanical Sketch Bow",
+      "tags": [
+        "botanical",
+        "sketch",
+        "floral"
+      ],
+      "sha256": "1ea297095cf8e4ce95cb2790a93b4a717a11fbfb32104078fa1f9aad6837778e",
+      "bytes": 184870,
+      "w": 1024,
+      "h": 1024
+    },
+    {
+      "file": "19-dusty-violet-checker-bow.webp",
+      "name": "Dusty Violet Checker Bow",
+      "tags": [
+        "checkerboard",
+        "mauve",
+        "polka-dot-bow"
+      ],
+      "sha256": "1f36d89fc15ead38c16764cd035005f6e9f43b7693a27a7f5260a0a152c1c609",
+      "bytes": 103118,
+      "w": 1024,
+      "h": 1024
+    },
+    {
+      "file": "20-purple-tulip-ribbon-bow.webp",
+      "name": "Purple Tulip Ribbon Bow",
+      "tags": [
+        "tulips",
+        "crocus",
+        "purple"
+      ],
+      "sha256": "3f5da288988a536fa2d59de5b2c20e32969639f0a9eec4fa8462cd21d9889216",
+      "bytes": 270494,
+      "w": 1024,
+      "h": 1024
+    },
+    {
+      "file": "21-orchid-gingham-silk-bow.webp",
+      "name": "Orchid Gingham Silk Bow",
+      "tags": [
+        "gingham",
+        "orchid",
+        "silk-bow"
+      ],
+      "sha256": "6fcb380261efa3e244e809b4960df7b80729e8ff3b2f5a7c9165191dee36e4f3",
+      "bytes": 109262,
+      "w": 1024,
+      "h": 1024
+    }
+  ]
+}
