@@ -1,0 +1,231 @@
+{
+  "version": 1,
+  "name": "Pixel Art",
+  "author": "prajwal-svm",
+  "license": "CC0-1.0",
+  "tags": [
+    "pixel art",
+    "retro",
+    "8-bit",
+    "gaming",
+    "colourful"
+  ],
+  "skins": [
+    {
+      "file": "01-games.webp",
+      "name": "Games",
+      "tags": [
+        "games",
+        "joystick",
+        "yellow"
+      ]
+    },
+    {
+      "file": "02-music.webp",
+      "name": "Music",
+      "tags": [
+        "music",
+        "note",
+        "teal"
+      ]
+    },
+    {
+      "file": "03-photos.webp",
+      "name": "Photos",
+      "tags": [
+        "photos",
+        "camera",
+        "orange"
+      ]
+    },
+    {
+      "file": "04-videos.webp",
+      "name": "Videos",
+      "tags": [
+        "videos",
+        "tv",
+        "green"
+      ]
+    },
+    {
+      "file": "05-documents.webp",
+      "name": "Documents",
+      "tags": [
+        "documents",
+        "paper",
+        "blue"
+      ]
+    },
+    {
+      "file": "06-downloads.webp",
+      "name": "Downloads",
+      "tags": [
+        "downloads",
+        "arrow",
+        "purple"
+      ]
+    },
+    {
+      "file": "07-code.webp",
+      "name": "Code",
+      "tags": [
+        "code",
+        "terminal",
+        "slate"
+      ]
+    },
+    {
+      "file": "08-saves.webp",
+      "name": "Saves",
+      "tags": [
+        "saves",
+        "floppy",
+        "crimson"
+      ]
+    },
+    {
+      "file": "09-coins.webp",
+      "name": "Coins",
+      "tags": [
+        "coins",
+        "gold",
+        "purple"
+      ]
+    },
+    {
+      "file": "10-favorites.webp",
+      "name": "Favorites",
+      "tags": [
+        "favorites",
+        "heart",
+        "blue"
+      ]
+    },
+    {
+      "file": "11-trophies.webp",
+      "name": "Trophies",
+      "tags": [
+        "trophies",
+        "cup",
+        "crimson"
+      ]
+    },
+    {
+      "file": "12-levels.webp",
+      "name": "Levels",
+      "tags": [
+        "levels",
+        "flag",
+        "orange"
+      ]
+    },
+    {
+      "file": "13-inventory.webp",
+      "name": "Inventory",
+      "tags": [
+        "inventory",
+        "chest",
+        "teal"
+      ]
+    },
+    {
+      "file": "14-quests.webp",
+      "name": "Quests",
+      "tags": [
+        "quests",
+        "map",
+        "green"
+      ]
+    },
+    {
+      "file": "15-energy.webp",
+      "name": "Energy",
+      "tags": [
+        "energy",
+        "lightning",
+        "purple"
+      ]
+    },
+    {
+      "file": "16-potions.webp",
+      "name": "Potions",
+      "tags": [
+        "potions",
+        "flask",
+        "blue"
+      ]
+    },
+    {
+      "file": "17-settings.webp",
+      "name": "Settings",
+      "tags": [
+        "settings",
+        "gear",
+        "crimson"
+      ]
+    },
+    {
+      "file": "18-messages.webp",
+      "name": "Messages",
+      "tags": [
+        "messages",
+        "chat",
+        "pink"
+      ]
+    },
+    {
+      "file": "19-space.webp",
+      "name": "Space",
+      "tags": [
+        "space",
+        "rocket",
+        "blue"
+      ]
+    },
+    {
+      "file": "20-pets.webp",
+      "name": "Pets",
+      "tags": [
+        "pets",
+        "cat",
+        "green"
+      ]
+    },
+    {
+      "file": "21-food.webp",
+      "name": "Food",
+      "tags": [
+        "food",
+        "pizza",
+        "crimson"
+      ]
+    },
+    {
+      "file": "22-notes.webp",
+      "name": "Notes",
+      "tags": [
+        "notes",
+        "pencil",
+        "orange"
+      ]
+    },
+    {
+      "file": "23-security.webp",
+      "name": "Security",
+      "tags": [
+        "security",
+        "lock",
+        "teal"
+      ]
+    },
+    {
+      "file": "24-gems.webp",
+      "name": "Gems",
+      "tags": [
+        "gems",
+        "diamond",
+        "pink"
+      ]
+    }
+  ]
+}
