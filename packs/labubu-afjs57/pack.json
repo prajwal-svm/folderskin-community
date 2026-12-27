@@ -1,0 +1,112 @@
+{
+  "version": 1,
+  "name": "Labubu",
+  "author": "prajwal-svm",
+  "license": "CC0-1.0",
+  "tags": [
+    "cute",
+    "monster",
+    "illustrated"
+  ],
+  "skins": [
+    {
+      "file": "01-rainbow-star.webp",
+      "name": "Rainbow Star",
+      "tags": [
+        "cute",
+        "rainbow",
+        "monster"
+      ]
+    },
+    {
+      "file": "02-beats-green.webp",
+      "name": "Music Beats Green",
+      "tags": [
+        "cute",
+        "music",
+        "green"
+      ]
+    },
+    {
+      "file": "03-pastel-love.webp",
+      "name": "Love Struck Pink",
+      "tags": [
+        "cute",
+        "pink",
+        "heart"
+      ]
+    },
+    {
+      "file": "04-orange-vr.webp",
+      "name": "VR Headset Orange",
+      "tags": [
+        "cute",
+        "gaming",
+        "orange"
+      ]
+    },
+    {
+      "file": "05-purple-mischief.webp",
+      "name": "Purple Mischief",
+      "tags": [
+        "cute",
+        "purple",
+        "monster"
+      ]
+    },
+    {
+      "file": "06-flame-crimson.webp",
+      "name": "Flame Eyes Red",
+      "tags": [
+        "cute",
+        "fire",
+        "red"
+      ]
+    },
+    {
+      "file": "07-sleepy-blue.webp",
+      "name": "Sleepy Nightcap",
+      "tags": [
+        "cute",
+        "blue",
+        "cozy"
+      ]
+    },
+    {
+      "file": "08-cinema-3d.webp",
+      "name": "Cinema 3D Yellow",
+      "tags": [
+        "cute",
+        "movies",
+        "yellow"
+      ]
+    },
+    {
+      "file": "09-snow-white.webp",
+      "name": "Snow White",
+      "tags": [
+        "cute",
+        "white",
+        "monster"
+      ]
+    },
+    {
+      "file": "10-midnight-bandit.webp",
+      "name": "Midnight Bandit",
+      "tags": [
+        "cute",
+        "black",
+        "dark"
+      ]
+    },
+    {
+      "file": "11-bookworm-beige.webp",
+      "name": "Bookworm Beige",
+      "tags": [
+        "cute",
+        "books",
+        "reading"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,103 @@
+{
+  "version": 1,
+  "name": "Crystal Acrylic",
+  "author": "prajwal-svm",
+  "license": "CC0-1.0",
+  "tags": [
+    "glass",
+    "minimal",
+    "3d"
+  ],
+  "skins": [
+    {
+      "file": "01-code-lab.webp",
+      "name": "Code Lab",
+      "tags": [
+        "glass",
+        "coding",
+        "blue"
+      ]
+    },
+    {
+      "file": "02-creative-drafts.webp",
+      "name": "Creative Drafts",
+      "tags": [
+        "glass",
+        "design",
+        "purple"
+      ]
+    },
+    {
+      "file": "03-travel-plans.webp",
+      "name": "Travel Plans",
+      "tags": [
+        "glass",
+        "travel",
+        "mint"
+      ]
+    },
+    {
+      "file": "04-active-work.webp",
+      "name": "Active Work",
+      "tags": [
+        "glass",
+        "work",
+        "blue"
+      ]
+    },
+    {
+      "file": "05-design-assets.webp",
+      "name": "Design Assets",
+      "tags": [
+        "glass",
+        "design",
+        "iridescent"
+      ]
+    },
+    {
+      "file": "06-finance.webp",
+      "name": "Finance",
+      "tags": [
+        "glass",
+        "finance",
+        "gold"
+      ]
+    },
+    {
+      "file": "07-photo-vault.webp",
+      "name": "Photo Vault",
+      "tags": [
+        "glass",
+        "photos",
+        "purple"
+      ]
+    },
+    {
+      "file": "08-research-notes.webp",
+      "name": "Research Notes",
+      "tags": [
+        "glass",
+        "notes",
+        "minimal"
+      ]
+    },
+    {
+      "file": "09-client-files.webp",
+      "name": "Client Files",
+      "tags": [
+        "glass",
+        "work",
+        "minimal"
+      ]
+    },
+    {
+      "file": "10-voyage-journal.webp",
+      "name": "Voyage Journal",
+      "tags": [
+        "glass",
+        "travel",
+        "mint"
+      ]
+    }
+  ]
+}
