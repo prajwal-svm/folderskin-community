@@ -1,0 +1,327 @@
+{
+  "version": 2,
+  "id": "spy-x-family-se4cvq",
+  "hash": "cbed4752da4cf87d",
+  "name": "Spy x Family",
+  "author": "prajwal-svm",
+  "license": "CC0-1.0",
+  "tags": [
+    "anime",
+    "illustrated",
+    "folder"
+  ],
+  "skins": [
+    {
+      "file": "01-anya-forger.webp",
+      "name": "Anya Forger",
+      "tags": [
+        "anime",
+        "portrait",
+        "anya"
+      ],
+      "sha256": "672ecb470cf0a8b7b45c665d8ae0612029102df648da13271d85ab3046f93b9a",
+      "bytes": 266762,
+      "w": 1024,
+      "h": 1024
+    },
+    {
+      "file": "02-loid-forger.webp",
+      "name": "Loid Forger",
+      "tags": [
+        "anime",
+        "portrait",
+        "spy"
+      ],
+      "sha256": "45d28b17eace39403a2120028cb832b970dfddfc1660185bc715307d393cc9d9",
+      "bytes": 198082,
+      "w": 1024,
+      "h": 1024
+    },
+    {
+      "file": "03-yor-forger.webp",
+      "name": "Yor Forger",
+      "tags": [
+        "anime",
+        "portrait",
+        "assassin"
+      ],
+      "sha256": "1b8f20291e40ef0da7f00b8849fb9b118c37cbda1fc53f134fb6dcd55df21a98",
+      "bytes": 198302,
+      "w": 1024,
+      "h": 1024
+    },
+    {
+      "file": "04-bond-forger.webp",
+      "name": "Bond Forger",
+      "tags": [
+        "anime",
+        "portrait",
+        "dog"
+      ],
+      "sha256": "9a7048a3c854342c3cbf4223014cc7920a73e9913175bc5fae1937dd1a9dc21d",
+      "bytes": 236698,
+      "w": 1024,
+      "h": 1024
+    },
+    {
+      "file": "05-damian-desmond.webp",
+      "name": "Damian Desmond",
+      "tags": [
+        "anime",
+        "portrait",
+        "eden"
+      ],
+      "sha256": "af59a50d4d8385f31dfbc61a315bbfb3f2285648d6e907ad1f887d0863f06fab",
+      "bytes": 240846,
+      "w": 1024,
+      "h": 1024
+    },
+    {
+      "file": "06-becky-blackbell.webp",
+      "name": "Becky Blackbell",
+      "tags": [
+        "anime",
+        "portrait",
+        "eden"
+      ],
+      "sha256": "41e2c9668fa97233d220d28d1534b2f25d6b8f4de23017d665f3eeb56de78537",
+      "bytes": 296216,
+      "w": 1024,
+      "h": 1024
+    },
+    {
+      "file": "07-ewen-egeburg.webp",
+      "name": "Ewen Egeburg",
+      "tags": [
+        "anime",
+        "portrait",
+        "eden"
+      ],
+      "sha256": "c5212e919c38b78ec637736bdd8c03905a024c63a088808591a2f8eb574ee14b",
+      "bytes": 250420,
+      "w": 1024,
+      "h": 1024
+    },
+    {
+      "file": "08-emile-elman.webp",
+      "name": "Emile Elman",
+      "tags": [
+        "anime",
+        "portrait",
+        "eden"
+      ],
+      "sha256": "a42c016f40eb7a12d40e3a4392ba2bff3cd1448fff95d34100e86aab9c638bb5",
+      "bytes": 161878,
+      "w": 1024,
+      "h": 1024
+    },
+    {
+      "file": "09-silenced-fish-pistol.webp",
+      "name": "Silenced Fish Pistol",
+      "tags": [
+        "anime",
+        "spy",
+        "prop"
+      ],
+      "sha256": "80cb4ea8910c779064ffdfdcdb6ea9dfab77a33743e39e325e1fdd39156571a1",
+      "bytes": 33004,
+      "w": 1024,
+      "h": 1024
+    },
+    {
+      "file": "10-stella-star.webp",
+      "name": "Stella Star",
+      "tags": [
+        "anime",
+        "star",
+        "gold"
+      ],
+      "sha256": "6988e4a3bdefa30dcbbf52a7ba3e0fd6b4717bc3f523bacc1c95cdef46a9be0e",
+      "bytes": 49524,
+      "w": 1024,
+      "h": 1024
+    },
+    {
+      "file": "11-eden-academy-beret.webp",
+      "name": "Eden Academy Beret",
+      "tags": [
+        "anime",
+        "eden",
+        "hat"
+      ],
+      "sha256": "10e4461a48fc830069362e7e5ad94e858e4bf9da657d3abe052da830717c1349",
+      "bytes": 41742,
+      "w": 1024,
+      "h": 1024
+    },
+    {
+      "file": "12-agent-penguin.webp",
+      "name": "Agent Penguin",
+      "tags": [
+        "anime",
+        "plush",
+        "cute"
+      ],
+      "sha256": "a5a12aeaa5dd1d39eb4876edbc88678d079feb61f068c326fd2bfd115b7a5ac3",
+      "bytes": 45394,
+      "w": 1024,
+      "h": 1024
+    },
+    {
+      "file": "13-eden-college-crest.webp",
+      "name": "Eden College Crest",
+      "tags": [
+        "anime",
+        "crest",
+        "emblem"
+      ],
+      "sha256": "1d83bb168b7f4fa7bbd955e5b6768596514741727f0b63e80344a9ba2bf46f9b",
+      "bytes": 47984,
+      "w": 1024,
+      "h": 1024
+    },
+    {
+      "file": "14-director-chimera.webp",
+      "name": "Director Chimera",
+      "tags": [
+        "anime",
+        "plush",
+        "anya"
+      ],
+      "sha256": "69ea1fa2ecabfa15bff0b8af21116fc21ff89adb2db386d3772181acd670cedc",
+      "bytes": 73808,
+      "w": 1024,
+      "h": 1024
+    },
+    {
+      "file": "15-peanut-mascot.webp",
+      "name": "Peanut Mascot",
+      "tags": [
+        "anime",
+        "snack",
+        "cute"
+      ],
+      "sha256": "a0f4a751bd3db02b8006e6630cc91ca2930d7b901d6a594ed70c1d6c0b9a22cd",
+      "bytes": 39594,
+      "w": 1024,
+      "h": 1024
+    },
+    {
+      "file": "16-eden-wax-seal.webp",
+      "name": "Eden Wax Seal",
+      "tags": [
+        "anime",
+        "seal",
+        "red"
+      ],
+      "sha256": "582eecc48b0d4d1be62836eea6ff74c1997053c6c7c26bd18e86e0342f5ae806",
+      "bytes": 61416,
+      "w": 1024,
+      "h": 1024
+    },
+    {
+      "file": "17-smug-coral-red.webp",
+      "name": "Smug Coral Red",
+      "tags": [
+        "anime",
+        "meme",
+        "red"
+      ],
+      "sha256": "6581af31d65b384f5be989d5b961f2fa62567612324330dbb37b569951051f28",
+      "bytes": 26324,
+      "w": 1024,
+      "h": 1024
+    },
+    {
+      "file": "18-smug-bubblegum-pink.webp",
+      "name": "Smug Bubblegum Pink",
+      "tags": [
+        "anime",
+        "meme",
+        "pink"
+      ],
+      "sha256": "05b568bfd655963c74f29a9056198506cd47943f5f31e94e47e677545e3943fc",
+      "bytes": 28360,
+      "w": 1024,
+      "h": 1024
+    },
+    {
+      "file": "19-smug-sage-green.webp",
+      "name": "Smug Sage Green",
+      "tags": [
+        "anime",
+        "meme",
+        "green"
+      ],
+      "sha256": "4701f35ece79d22d681962c8c35ca7ab96a95649c1e1e8c93ce2177e60a03ed2",
+      "bytes": 26344,
+      "w": 1024,
+      "h": 1024
+    },
+    {
+      "file": "20-smug-butter-yellow.webp",
+      "name": "Smug Butter Yellow",
+      "tags": [
+        "anime",
+        "meme",
+        "yellow"
+      ],
+      "sha256": "1625cd1357914527c959a09e1511691b310837170aa92c6b7858cfc9e7ecafa3",
+      "bytes": 28978,
+      "w": 1024,
+      "h": 1024
+    },
+    {
+      "file": "21-smug-wisteria-purple.webp",
+      "name": "Smug Wisteria Purple",
+      "tags": [
+        "anime",
+        "meme",
+        "purple"
+      ],
+      "sha256": "a8d063dac39888c25c65454949a61e9a36c203319b876ac3398824456c971a59",
+      "bytes": 25638,
+      "w": 1024,
+      "h": 1024
+    },
+    {
+      "file": "22-smug-sky-blue.webp",
+      "name": "Smug Sky Blue",
+      "tags": [
+        "anime",
+        "meme",
+        "blue"
+      ],
+      "sha256": "1f83788382d1d481dea5dcf15982ed301b94d08e395fc9fb0f4fcdc69becd559",
+      "bytes": 26826,
+      "w": 1024,
+      "h": 1024
+    },
+    {
+      "file": "23-smug-olive-moss.webp",
+      "name": "Smug Olive Moss",
+      "tags": [
+        "anime",
+        "meme",
+        "olive"
+      ],
+      "sha256": "8c916772c26d951e13edc3f838fff4f37ce719f0969137442079a135a331361c",
+      "bytes": 24140,
+      "w": 1024,
+      "h": 1024
+    },
+    {
+      "file": "24-smug-tangerine.webp",
+      "name": "Smug Tangerine",
+      "tags": [
+        "anime",
+        "meme",
+        "orange"
+      ],
+      "sha256": "22aa75fb1bd448443ff0516817a335f8cf566268025da1b68ffa3552efcdbba8",
+      "bytes": 26724,
+      "w": 1024,
+      "h": 1024
+    }
+  ]
+}

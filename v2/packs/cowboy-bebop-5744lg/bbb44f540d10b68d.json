@@ -1,0 +1,327 @@
+{
+  "version": 2,
+  "id": "cowboy-bebop-5744lg",
+  "hash": "bbb44f540d10b68d",
+  "name": "Cowboy Bebop",
+  "author": "prajwal-svm",
+  "license": "CC0-1.0",
+  "tags": [
+    "anime",
+    "illustrated",
+    "folder"
+  ],
+  "skins": [
+    {
+      "file": "01-spike-spiegel.webp",
+      "name": "Spike Spiegel",
+      "tags": [
+        "anime",
+        "portrait",
+        "scifi"
+      ],
+      "sha256": "deece160300fed3969cc58b2ce3ad95cea1a8cfc5a755e77328714905be3244a",
+      "bytes": 198376,
+      "w": 1024,
+      "h": 1024
+    },
+    {
+      "file": "02-faye-valentine.webp",
+      "name": "Faye Valentine",
+      "tags": [
+        "anime",
+        "portrait",
+        "scifi"
+      ],
+      "sha256": "cdb0195c80f95d70ad7d1f856bfbf21c2d9cfef9c7f37850c84d8b0809674fd4",
+      "bytes": 229324,
+      "w": 1024,
+      "h": 1024
+    },
+    {
+      "file": "03-jet-black.webp",
+      "name": "Jet Black",
+      "tags": [
+        "anime",
+        "portrait",
+        "scifi"
+      ],
+      "sha256": "7ef94349ee4d0dca71a01dfd47e7aabe1d02af0f291c69c4ec6bcdad82abfb71",
+      "bytes": 254504,
+      "w": 1024,
+      "h": 1024
+    },
+    {
+      "file": "04-radical-edward.webp",
+      "name": "Radical Edward",
+      "tags": [
+        "anime",
+        "portrait",
+        "hacker"
+      ],
+      "sha256": "ff6184f4d45a13a096adda8c159713090691771b0aa3dc6da3166dc177d1e98c",
+      "bytes": 263320,
+      "w": 1024,
+      "h": 1024
+    },
+    {
+      "file": "05-ein-corgi.webp",
+      "name": "Ein Corgi",
+      "tags": [
+        "anime",
+        "portrait",
+        "dog"
+      ],
+      "sha256": "01f59d28af080b7d75e94bd43b7dfee24047f66923d28befe9e7384ef639e9e4",
+      "bytes": 255044,
+      "w": 1024,
+      "h": 1024
+    },
+    {
+      "file": "06-vicious.webp",
+      "name": "Vicious",
+      "tags": [
+        "anime",
+        "portrait",
+        "noir"
+      ],
+      "sha256": "baecadae7b6e86a7db040d189f1dbf0045b2ccd0f33dc175e3f1517625696652",
+      "bytes": 254690,
+      "w": 1024,
+      "h": 1024
+    },
+    {
+      "file": "07-julia.webp",
+      "name": "Julia",
+      "tags": [
+        "anime",
+        "portrait",
+        "noir"
+      ],
+      "sha256": "2e6d8bdcddab14de5448fa027d64871ad1ea093b247f7197e4824098766857c7",
+      "bytes": 233184,
+      "w": 1024,
+      "h": 1024
+    },
+    {
+      "file": "08-cowboy-andy.webp",
+      "name": "Cowboy Andy",
+      "tags": [
+        "anime",
+        "portrait",
+        "western"
+      ],
+      "sha256": "c0872816a7b4f015355895927db2c07b9512602d1acf593e70a85b29af4151f9",
+      "bytes": 250072,
+      "w": 1024,
+      "h": 1024
+    },
+    {
+      "file": "09-ed-wink-smiley.webp",
+      "name": "Ed Wink Smiley",
+      "tags": [
+        "anime",
+        "hacker",
+        "yellow"
+      ],
+      "sha256": "4bb3fe79c8c3c51eb061121e754c05cf7cb3345526cf9a785c532527b0f2ad63",
+      "bytes": 34922,
+      "w": 1024,
+      "h": 1024
+    },
+    {
+      "file": "10-ed-wink-and-ghost.webp",
+      "name": "Ed Wink and Ghost",
+      "tags": [
+        "anime",
+        "hacker",
+        "yellow"
+      ],
+      "sha256": "b030993e5c512175a499109c273b600e6117bf5cbe5c1b684233aa65bd012612",
+      "bytes": 42614,
+      "w": 1024,
+      "h": 1024
+    },
+    {
+      "file": "11-ed-wide-grin.webp",
+      "name": "Ed Wide Grin",
+      "tags": [
+        "anime",
+        "hacker",
+        "yellow"
+      ],
+      "sha256": "316392e313158ebd37bde5edc3ab5f4acbbb1b0aa4187f73fc339c589ca32472",
+      "bytes": 37186,
+      "w": 1024,
+      "h": 1024
+    },
+    {
+      "file": "12-ed-ghost-and-grin.webp",
+      "name": "Ed Ghost and Grin",
+      "tags": [
+        "anime",
+        "hacker",
+        "yellow"
+      ],
+      "sha256": "726d2cf83add657fc88111c87ebc254423ca9a88e0a7c10c0bdeaa531fb1d7dc",
+      "bytes": 44702,
+      "w": 1024,
+      "h": 1024
+    },
+    {
+      "file": "13-ed-ghost-left.webp",
+      "name": "Ed Ghost Left",
+      "tags": [
+        "anime",
+        "hacker",
+        "yellow"
+      ],
+      "sha256": "41dbc2a1486836d032783665723c2fe0baaa980e402f336738d47abd4d5fa4b5",
+      "bytes": 28226,
+      "w": 1024,
+      "h": 1024
+    },
+    {
+      "file": "14-ed-wink-ghost-alt.webp",
+      "name": "Ed Wink Ghost Duo",
+      "tags": [
+        "anime",
+        "hacker",
+        "yellow"
+      ],
+      "sha256": "c90480c24362483739b49377e3f38ea698199c907a0af24c0a728af37f0d5248",
+      "bytes": 42612,
+      "w": 1024,
+      "h": 1024
+    },
+    {
+      "file": "15-ed-ghost-right.webp",
+      "name": "Ed Ghost Right",
+      "tags": [
+        "anime",
+        "hacker",
+        "yellow"
+      ],
+      "sha256": "096f47ecd41b348bbb49190d7353e8286b48bbde602c766fecc0afa0a62b3b83",
+      "bytes": 28174,
+      "w": 1024,
+      "h": 1024
+    },
+    {
+      "file": "16-ed-ghost-grin-alt.webp",
+      "name": "Ed Ghost Grin Duo",
+      "tags": [
+        "anime",
+        "hacker",
+        "yellow"
+      ],
+      "sha256": "a73c88dfa20950da5b56bead652a8228ea32f6f6cf6780485b509dafdb1ffb8d",
+      "bytes": 44552,
+      "w": 1024,
+      "h": 1024
+    },
+    {
+      "file": "17-jericho-pistol.webp",
+      "name": "Jericho Pistol",
+      "tags": [
+        "anime",
+        "noir",
+        "prop"
+      ],
+      "sha256": "02185e64fcbb7fee5ffce69ecac86ce3d26cfb0863876ba27891b3edfa09a151",
+      "bytes": 23844,
+      "w": 1024,
+      "h": 1024
+    },
+    {
+      "file": "18-cup-ramen.webp",
+      "name": "Cup Ramen",
+      "tags": [
+        "anime",
+        "food",
+        "red"
+      ],
+      "sha256": "6452329097f7d0676082e595090c1b914ca33dcc810db9ac3788134ffd8af327",
+      "bytes": 38590,
+      "w": 1024,
+      "h": 1024
+    },
+    {
+      "file": "19-royal-flush-cards.webp",
+      "name": "Royal Flush Cards",
+      "tags": [
+        "anime",
+        "cards",
+        "green"
+      ],
+      "sha256": "03e2c1d839aef5e777d3c2081c29f10b487b148244b963fb3402d36d9719b0fb",
+      "bytes": 36614,
+      "w": 1024,
+      "h": 1024
+    },
+    {
+      "file": "20-combat-knife.webp",
+      "name": "Combat Knife",
+      "tags": [
+        "anime",
+        "noir",
+        "prop"
+      ],
+      "sha256": "a9bf81015aa132082cdf4f98ecbe8499040324ce34c47743411c6e688ceee590",
+      "bytes": 23454,
+      "w": 1024,
+      "h": 1024
+    },
+    {
+      "file": "21-red-soda-can.webp",
+      "name": "Red Soda Can",
+      "tags": [
+        "anime",
+        "retro",
+        "blue"
+      ],
+      "sha256": "c584e0ee4f51f5d9444f484891c4586d981c8d65c9d7a60dcca1935cb291cd29",
+      "bytes": 34590,
+      "w": 1024,
+      "h": 1024
+    },
+    {
+      "file": "22-lucky-dice.webp",
+      "name": "Lucky Dice",
+      "tags": [
+        "anime",
+        "casino",
+        "red"
+      ],
+      "sha256": "69b4123fad6e8475cd34824e56323b05304ae3c08ce29edb93c1cd009d5ee544",
+      "bytes": 27852,
+      "w": 1024,
+      "h": 1024
+    },
+    {
+      "file": "23-teal-lighter.webp",
+      "name": "Teal Lighter",
+      "tags": [
+        "anime",
+        "noir",
+        "prop"
+      ],
+      "sha256": "43fa8d6f6f2a0d0b751b3ad0cb9ac685026a93f50a3e89f1e882775e904b67e3",
+      "bytes": 24122,
+      "w": 1024,
+      "h": 1024
+    },
+    {
+      "file": "24-cigarette-pack.webp",
+      "name": "Cigarette Pack",
+      "tags": [
+        "anime",
+        "noir",
+        "retro"
+      ],
+      "sha256": "7a6b4df2a114885623412b6e31a1b95ce1ef74bc1e41a5ab71b157e4bc54aeac",
+      "bytes": 26998,
+      "w": 1024,
+      "h": 1024
+    }
+  ]
+}
