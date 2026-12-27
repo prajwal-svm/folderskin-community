@@ -1,0 +1,229 @@
+{
+  "version": 1,
+  "name": "Zom 100",
+  "author": "prajwal-svm",
+  "license": "CC0-1.0",
+  "tags": [
+    "anime",
+    "illustrated",
+    "folder"
+  ],
+  "skins": [
+    {
+      "file": "01-akira-tendo.webp",
+      "name": "Akira Tendo",
+      "tags": [
+        "anime",
+        "portrait",
+        "vibrant"
+      ]
+    },
+    {
+      "file": "02-shizuka-mikazuki.webp",
+      "name": "Shizuka Mikazuki",
+      "tags": [
+        "anime",
+        "portrait",
+        "purple"
+      ]
+    },
+    {
+      "file": "03-kencho-ryuzaki.webp",
+      "name": "Kencho Ryuzaki",
+      "tags": [
+        "anime",
+        "portrait",
+        "yellow"
+      ]
+    },
+    {
+      "file": "04-beatrix-amerhauser.webp",
+      "name": "Beatrix Amerhauser",
+      "tags": [
+        "anime",
+        "portrait",
+        "cyan"
+      ]
+    },
+    {
+      "file": "05-akira-goggles.webp",
+      "name": "Akira Shark Goggles",
+      "tags": [
+        "anime",
+        "portrait",
+        "green"
+      ]
+    },
+    {
+      "file": "06-beatrix-happy.webp",
+      "name": "Beatrix Laughing",
+      "tags": [
+        "anime",
+        "portrait",
+        "pink"
+      ]
+    },
+    {
+      "file": "07-shizuka-grin.webp",
+      "name": "Shizuka Teasing Grin",
+      "tags": [
+        "anime",
+        "portrait",
+        "blue"
+      ]
+    },
+    {
+      "file": "08-kencho-chill.webp",
+      "name": "Kencho Chill Smirk",
+      "tags": [
+        "anime",
+        "portrait",
+        "orange"
+      ]
+    },
+    {
+      "file": "09-neon-magenta-zombie.webp",
+      "name": "Neon Magenta Patch",
+      "tags": [
+        "anime",
+        "zombie",
+        "neon"
+      ]
+    },
+    {
+      "file": "10-neon-cobalt-zombie.webp",
+      "name": "Neon Cobalt Patch",
+      "tags": [
+        "anime",
+        "zombie",
+        "neon"
+      ]
+    },
+    {
+      "file": "11-neon-yellow-zombie.webp",
+      "name": "Neon Yellow Patch",
+      "tags": [
+        "anime",
+        "zombie",
+        "neon"
+      ]
+    },
+    {
+      "file": "12-neon-lime-zombie.webp",
+      "name": "Neon Lime Patch",
+      "tags": [
+        "anime",
+        "zombie",
+        "neon"
+      ]
+    },
+    {
+      "file": "13-neon-emerald-zombie.webp",
+      "name": "Neon Emerald Patch",
+      "tags": [
+        "anime",
+        "zombie",
+        "neon"
+      ]
+    },
+    {
+      "file": "14-neon-cyan-zombie.webp",
+      "name": "Neon Cyan Patch",
+      "tags": [
+        "anime",
+        "zombie",
+        "neon"
+      ]
+    },
+    {
+      "file": "15-neon-violet-zombie.webp",
+      "name": "Neon Violet Patch",
+      "tags": [
+        "anime",
+        "zombie",
+        "neon"
+      ]
+    },
+    {
+      "file": "16-neon-orange-zombie.webp",
+      "name": "Neon Orange Patch",
+      "tags": [
+        "anime",
+        "zombie",
+        "neon"
+      ]
+    },
+    {
+      "file": "17-zombie-sprint-manga.webp",
+      "name": "Salaryman Zombie Chase",
+      "tags": [
+        "anime",
+        "manga",
+        "monochrome"
+      ]
+    },
+    {
+      "file": "18-motorcycle-escape-manga.webp",
+      "name": "Motorcycle Escape",
+      "tags": [
+        "anime",
+        "manga",
+        "monochrome"
+      ]
+    },
+    {
+      "file": "19-shizuka-plan-manga.webp",
+      "name": "Shizuka Survival Plan",
+      "tags": [
+        "anime",
+        "manga",
+        "monochrome"
+      ]
+    },
+    {
+      "file": "20-akira-bucket-list-manga.webp",
+      "name": "Akira Bucket List",
+      "tags": [
+        "anime",
+        "manga",
+        "monochrome"
+      ]
+    },
+    {
+      "file": "21-akira-kencho-party-manga.webp",
+      "name": "Akira and Kencho Party",
+      "tags": [
+        "anime",
+        "manga",
+        "monochrome"
+      ]
+    },
+    {
+      "file": "22-beatrix-ramen-manga.webp",
+      "name": "Beatrix Ramen Bowl",
+      "tags": [
+        "anime",
+        "manga",
+        "monochrome"
+      ]
+    },
+    {
+      "file": "23-highway-ride-manga.webp",
+      "name": "Open Highway Ride",
+      "tags": [
+        "anime",
+        "manga",
+        "monochrome"
+      ]
+    },
+    {
+      "file": "24-shizuka-standoff-manga.webp",
+      "name": "Shizuka Standoff",
+      "tags": [
+        "anime",
+        "manga",
+        "monochrome"
+      ]
+    }
+  ]
+}

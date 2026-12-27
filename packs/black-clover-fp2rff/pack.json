@@ -1,0 +1,229 @@
+{
+  "version": 1,
+  "name": "Black Clover",
+  "author": "prajwal-svm",
+  "license": "CC0-1.0",
+  "tags": [
+    "anime",
+    "illustrated",
+    "folder"
+  ],
+  "skins": [
+    {
+      "file": "01-asta.webp",
+      "name": "Asta",
+      "tags": [
+        "anime",
+        "portrait",
+        "magic"
+      ]
+    },
+    {
+      "file": "02-noelle-silva.webp",
+      "name": "Noelle Silva",
+      "tags": [
+        "anime",
+        "portrait",
+        "magic"
+      ]
+    },
+    {
+      "file": "03-yuno.webp",
+      "name": "Yuno Grinberryall",
+      "tags": [
+        "anime",
+        "portrait",
+        "magic"
+      ]
+    },
+    {
+      "file": "04-yami-sukehiro.webp",
+      "name": "Yami Sukehiro",
+      "tags": [
+        "anime",
+        "portrait",
+        "captain"
+      ]
+    },
+    {
+      "file": "05-luck-voltia.webp",
+      "name": "Luck Voltia",
+      "tags": [
+        "anime",
+        "portrait",
+        "lightning"
+      ]
+    },
+    {
+      "file": "06-mimosa-vermillion.webp",
+      "name": "Mimosa Vermillion",
+      "tags": [
+        "anime",
+        "portrait",
+        "healer"
+      ]
+    },
+    {
+      "file": "07-charmy-pappitson.webp",
+      "name": "Charmy Pappitson",
+      "tags": [
+        "anime",
+        "portrait",
+        "chibi"
+      ]
+    },
+    {
+      "file": "08-finral-roulacase.webp",
+      "name": "Finral Roulacase",
+      "tags": [
+        "anime",
+        "portrait",
+        "magic"
+      ]
+    },
+    {
+      "file": "09-golden-dawn-crest.webp",
+      "name": "Golden Dawn Crest",
+      "tags": [
+        "anime",
+        "crest",
+        "gold"
+      ]
+    },
+    {
+      "file": "10-silver-eagle-crest.webp",
+      "name": "Silver Eagle Crest",
+      "tags": [
+        "anime",
+        "crest",
+        "silver"
+      ]
+    },
+    {
+      "file": "11-blue-rose-crest.webp",
+      "name": "Blue Rose Crest",
+      "tags": [
+        "anime",
+        "crest",
+        "blue"
+      ]
+    },
+    {
+      "file": "12-purple-orca-crest.webp",
+      "name": "Purple Orca Crest",
+      "tags": [
+        "anime",
+        "crest",
+        "purple"
+      ]
+    },
+    {
+      "file": "13-black-bulls-crest.webp",
+      "name": "Black Bulls Crest",
+      "tags": [
+        "anime",
+        "crest",
+        "black"
+      ]
+    },
+    {
+      "file": "14-crimson-lion-crest.webp",
+      "name": "Crimson Lion Crest",
+      "tags": [
+        "anime",
+        "crest",
+        "red"
+      ]
+    },
+    {
+      "file": "15-green-mantis-crest.webp",
+      "name": "Green Mantis Crest",
+      "tags": [
+        "anime",
+        "crest",
+        "green"
+      ]
+    },
+    {
+      "file": "16-coral-peacock-crest.webp",
+      "name": "Coral Peacock Crest",
+      "tags": [
+        "anime",
+        "crest",
+        "pink"
+      ]
+    },
+    {
+      "file": "17-asta-grimoire-manga.webp",
+      "name": "Asta and Nero Peek",
+      "tags": [
+        "anime",
+        "manga",
+        "monochrome"
+      ]
+    },
+    {
+      "file": "18-asta-yuno-rivals-manga.webp",
+      "name": "Asta and Yuno Rivals",
+      "tags": [
+        "anime",
+        "manga",
+        "monochrome"
+      ]
+    },
+    {
+      "file": "19-asta-training-manga.webp",
+      "name": "Starry-Eyed Asta",
+      "tags": [
+        "anime",
+        "manga",
+        "monochrome"
+      ]
+    },
+    {
+      "file": "20-black-bulls-banter-manga.webp",
+      "name": "Black Bulls Banter",
+      "tags": [
+        "anime",
+        "manga",
+        "monochrome"
+      ]
+    },
+    {
+      "file": "21-asta-broom-flight-manga.webp",
+      "name": "Asta Broom Flight",
+      "tags": [
+        "anime",
+        "manga",
+        "monochrome"
+      ]
+    },
+    {
+      "file": "22-asta-awesome-shout-manga.webp",
+      "name": "Asta Battle Shout",
+      "tags": [
+        "anime",
+        "manga",
+        "monochrome"
+      ]
+    },
+    {
+      "file": "23-asta-noelle-mission-manga.webp",
+      "name": "Asta and Noelle Duo",
+      "tags": [
+        "anime",
+        "manga",
+        "monochrome"
+      ]
+    },
+    {
+      "file": "24-asta-sword-clash-manga.webp",
+      "name": "Demon-Slayer Sword",
+      "tags": [
+        "anime",
+        "manga",
+        "monochrome"
+      ]
+    }
+  ]
+}

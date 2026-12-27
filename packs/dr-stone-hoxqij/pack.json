@@ -1,0 +1,229 @@
+{
+  "version": 1,
+  "name": "Dr. Stone",
+  "author": "prajwal-svm",
+  "license": "CC0-1.0",
+  "tags": [
+    "anime",
+    "illustrated",
+    "folder"
+  ],
+  "skins": [
+    {
+      "file": "01-senku-ishigami.webp",
+      "name": "Senku Ishigami",
+      "tags": [
+        "anime",
+        "portrait",
+        "science"
+      ]
+    },
+    {
+      "file": "02-kohaku.webp",
+      "name": "Kohaku",
+      "tags": [
+        "anime",
+        "portrait",
+        "warrior"
+      ]
+    },
+    {
+      "file": "03-gen-asagiri.webp",
+      "name": "Gen Asagiri",
+      "tags": [
+        "anime",
+        "portrait",
+        "mentalist"
+      ]
+    },
+    {
+      "file": "04-tsukasa-shishio.webp",
+      "name": "Tsukasa Shishio",
+      "tags": [
+        "anime",
+        "portrait",
+        "warrior"
+      ]
+    },
+    {
+      "file": "05-taiju-oki.webp",
+      "name": "Taiju Oki",
+      "tags": [
+        "anime",
+        "portrait",
+        "strong"
+      ]
+    },
+    {
+      "file": "06-yuzuriha-ogawa.webp",
+      "name": "Yuzuriha Ogawa",
+      "tags": [
+        "anime",
+        "portrait",
+        "craft"
+      ]
+    },
+    {
+      "file": "07-chrome.webp",
+      "name": "Chrome",
+      "tags": [
+        "anime",
+        "portrait",
+        "science"
+      ]
+    },
+    {
+      "file": "08-ruri.webp",
+      "name": "Ruri",
+      "tags": [
+        "anime",
+        "portrait",
+        "village"
+      ]
+    },
+    {
+      "file": "09-red-round-flask.webp",
+      "name": "Red Round Flask",
+      "tags": [
+        "anime",
+        "science",
+        "chemistry"
+      ]
+    },
+    {
+      "file": "10-suika-melon-helmet.webp",
+      "name": "Suika Melon Helmet",
+      "tags": [
+        "anime",
+        "cute",
+        "green"
+      ]
+    },
+    {
+      "file": "11-orange-erlenmeyer-flask.webp",
+      "name": "Orange Erlenmeyer Flask",
+      "tags": [
+        "anime",
+        "science",
+        "chemistry"
+      ]
+    },
+    {
+      "file": "12-senku-cola-bottle.webp",
+      "name": "Senku Cola Bottle",
+      "tags": [
+        "anime",
+        "drink",
+        "science"
+      ]
+    },
+    {
+      "file": "13-green-angled-flask.webp",
+      "name": "Green Angled Flask",
+      "tags": [
+        "anime",
+        "science",
+        "chemistry"
+      ]
+    },
+    {
+      "file": "14-napa-cabbage.webp",
+      "name": "Napa Cabbage",
+      "tags": [
+        "anime",
+        "green",
+        "funny"
+      ]
+    },
+    {
+      "file": "15-pink-graduated-beaker.webp",
+      "name": "Pink Graduated Beaker",
+      "tags": [
+        "anime",
+        "science",
+        "pink"
+      ]
+    },
+    {
+      "file": "16-blue-test-tube.webp",
+      "name": "Blue Test Tube",
+      "tags": [
+        "anime",
+        "science",
+        "blue"
+      ]
+    },
+    {
+      "file": "17-formula-methylamine.webp",
+      "name": "Methylamine Formula",
+      "tags": [
+        "anime",
+        "science",
+        "formula"
+      ]
+    },
+    {
+      "file": "18-formula-triazole.webp",
+      "name": "Triazole Ring Formula",
+      "tags": [
+        "anime",
+        "science",
+        "formula"
+      ]
+    },
+    {
+      "file": "19-formula-poynting.webp",
+      "name": "Poynting Vector Formula",
+      "tags": [
+        "anime",
+        "physics",
+        "formula"
+      ]
+    },
+    {
+      "file": "20-formula-wavefunction.webp",
+      "name": "Wavefunction Formula",
+      "tags": [
+        "anime",
+        "physics",
+        "formula"
+      ]
+    },
+    {
+      "file": "21-formula-transistor-gain.webp",
+      "name": "Transistor Gain Formula",
+      "tags": [
+        "anime",
+        "electronics",
+        "formula"
+      ]
+    },
+    {
+      "file": "22-formula-avogadro.webp",
+      "name": "Avogadro Molar Formula",
+      "tags": [
+        "anime",
+        "chemistry",
+        "formula"
+      ]
+    },
+    {
+      "file": "23-formula-ohms-circuit.webp",
+      "name": "Circuit Current Formula",
+      "tags": [
+        "anime",
+        "physics",
+        "formula"
+      ]
+    },
+    {
+      "file": "24-formula-e-mc2.webp",
+      "name": "E = MC2 Formula",
+      "tags": [
+        "anime",
+        "physics",
+        "formula"
+      ]
+    }
+  ]
+}
