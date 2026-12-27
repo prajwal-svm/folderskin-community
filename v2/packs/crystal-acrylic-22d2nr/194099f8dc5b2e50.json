@@ -1,0 +1,145 @@
+{
+  "version": 2,
+  "id": "crystal-acrylic-22d2nr",
+  "hash": "194099f8dc5b2e50",
+  "name": "Crystal Acrylic",
+  "author": "prajwal-svm",
+  "license": "CC0-1.0",
+  "tags": [
+    "glass",
+    "minimal",
+    "3d"
+  ],
+  "skins": [
+    {
+      "file": "01-code-lab.webp",
+      "name": "Code Lab",
+      "tags": [
+        "glass",
+        "coding",
+        "blue"
+      ],
+      "sha256": "97b792032372018d1416ca9b36e2d8045aa27f7fff2d003cd760c2826f795942",
+      "bytes": 559284,
+      "w": 1024,
+      "h": 1024
+    },
+    {
+      "file": "02-creative-drafts.webp",
+      "name": "Creative Drafts",
+      "tags": [
+        "glass",
+        "design",
+        "purple"
+      ],
+      "sha256": "36921a8867b2edb2bd825351b07108b3155283e6dfe72df92b14025fa9f6ebc3",
+      "bytes": 563986,
+      "w": 1024,
+      "h": 1024
+    },
+    {
+      "file": "03-travel-plans.webp",
+      "name": "Travel Plans",
+      "tags": [
+        "glass",
+        "travel",
+        "mint"
+      ],
+      "sha256": "d74a57a6feee4a5ec3b63a0ec8fd99818feb8c1586148651bad78d155add675f",
+      "bytes": 627284,
+      "w": 1024,
+      "h": 1024
+    },
+    {
+      "file": "04-active-work.webp",
+      "name": "Active Work",
+      "tags": [
+        "glass",
+        "work",
+        "blue"
+      ],
+      "sha256": "6d96607497dbf86f80c4203226680a7db5271a541599c3a8653744a240075876",
+      "bytes": 572588,
+      "w": 1024,
+      "h": 1024
+    },
+    {
+      "file": "05-design-assets.webp",
+      "name": "Design Assets",
+      "tags": [
+        "glass",
+        "design",
+        "iridescent"
+      ],
+      "sha256": "610a1c641b04161f8619769d4832026a05decdf1dfda367d19db4a1724b4cd95",
+      "bytes": 537726,
+      "w": 1024,
+      "h": 1024
+    },
+    {
+      "file": "06-finance.webp",
+      "name": "Finance",
+      "tags": [
+        "glass",
+        "finance",
+        "gold"
+      ],
+      "sha256": "66530a214ba9414bffe588e878511d7f0991df030e3fe5bacdbeb7a70f1030ea",
+      "bytes": 585002,
+      "w": 1024,
+      "h": 1024
+    },
+    {
+      "file": "07-photo-vault.webp",
+      "name": "Photo Vault",
+      "tags": [
+        "glass",
+        "photos",
+        "purple"
+      ],
+      "sha256": "8f88ce67d504723accf66833d05fc6b6becf9decf7aca3e458ec1d03282d2dcd",
+      "bytes": 582484,
+      "w": 1024,
+      "h": 1024
+    },
+    {
+      "file": "08-research-notes.webp",
+      "name": "Research Notes",
+      "tags": [
+        "glass",
+        "notes",
+        "minimal"
+      ],
+      "sha256": "a20021ee39a0a843c36d6136888b5728c104ddf9a21edd9c5758a1a938ead778",
+      "bytes": 554620,
+      "w": 1024,
+      "h": 1024
+    },
+    {
+      "file": "09-client-files.webp",
+      "name": "Client Files",
+      "tags": [
+        "glass",
+        "work",
+        "minimal"
+      ],
+      "sha256": "a596ca1ce094ae98160a4fe0606065b36453078a2d8cfd80b79d4771c3f52e3d",
+      "bytes": 533458,
+      "w": 1024,
+      "h": 1024
+    },
+    {
+      "file": "10-voyage-journal.webp",
+      "name": "Voyage Journal",
+      "tags": [
+        "glass",
+        "travel",
+        "mint"
+      ],
+      "sha256": "a8b2d3bd5917ed8b8b3d7f4faa70cbf4e41e642131f5629dcfea313ac7fe0a9e",
+      "bytes": 665038,
+      "w": 1024,
+      "h": 1024
+    }
+  ]
+}

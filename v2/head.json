@@ -1,12 +1,12 @@
 {
   "version": 2,
-  "generation": "f5e719dc1a6f7170",
-  "packs": 59,
-  "skins": 1154,
+  "generation": "6be07987056a3839",
+  "packs": 61,
+  "skins": 1175,
   "catalog": {
-    "url": "catalog/f5e719dc1a6f7170.sqlite.gz",
-    "sha256": "46a2885b898ab201ab5b482d4a8f4344a6067ef7933ea7720808a5adbcd00397",
-    "bytes": 271805
+    "url": "catalog/6be07987056a3839.sqlite.gz",
+    "sha256": "070908389c075c46e5102e5c55f954dbf4c7709357a36f301ead6363317397b3",
+    "bytes": 275005
   },
   "featured": [
     "illustrated-premium-q5ra4y",
@@ -38,7 +38,9 @@
     "cowboy-bebop-5744lg",
     "dr-stone-hoxqij",
     "black-clover-fp2rff",
-    "zom-100-q6f5l5"
+    "zom-100-q6f5l5",
+    "labubu-afjs57",
+    "crystal-acrylic-22d2nr"
   ],
   "official": [
     "attack-on-titan-yc6hph",
@@ -49,6 +51,7 @@
     "countries-in-paper-lhadao",
     "cowboy-bebop-5744lg",
     "cozy-christmas-pjtzvn",
+    "crystal-acrylic-22d2nr",
     "cutesy-pink-gqp6ts",
     "death-note-qyvdl4",
     "demon-slayer-7gpflq",
@@ -60,6 +63,7 @@
     "illustrated-premium-q5ra4y",
     "japanese-aesthetic-7hxohe",
     "jujutsu-kaisen-plxcd7",
+    "labubu-afjs57",
     "motivation-posters-4jccig",
     "my-hero-academia-frli3y",
     "one-piece-orpnvg",

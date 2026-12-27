@@ -1,0 +1,158 @@
+{
+  "version": 2,
+  "id": "labubu-afjs57",
+  "hash": "f5bb8cfbe7e618d8",
+  "name": "Labubu",
+  "author": "prajwal-svm",
+  "license": "CC0-1.0",
+  "tags": [
+    "cute",
+    "monster",
+    "illustrated"
+  ],
+  "skins": [
+    {
+      "file": "01-rainbow-star.webp",
+      "name": "Rainbow Star",
+      "tags": [
+        "cute",
+        "rainbow",
+        "monster"
+      ],
+      "sha256": "d2fadec026435f2c9bced3ec5e8f36fedac7b13ac1b573dc3191bd13d61080c7",
+      "bytes": 289804,
+      "w": 1024,
+      "h": 1024
+    },
+    {
+      "file": "02-beats-green.webp",
+      "name": "Music Beats Green",
+      "tags": [
+        "cute",
+        "music",
+        "green"
+      ],
+      "sha256": "cc1ca9f33cb4b3d7f2c126104bcc0f1a6231c2bd358887aeabe88795ff3b9905",
+      "bytes": 233688,
+      "w": 1024,
+      "h": 1024
+    },
+    {
+      "file": "03-pastel-love.webp",
+      "name": "Love Struck Pink",
+      "tags": [
+        "cute",
+        "pink",
+        "heart"
+      ],
+      "sha256": "e76321402317947b191247ddafef5faa86dc99fc363a6baf6854358d6df5e9c1",
+      "bytes": 216948,
+      "w": 1024,
+      "h": 1024
+    },
+    {
+      "file": "04-orange-vr.webp",
+      "name": "VR Headset Orange",
+      "tags": [
+        "cute",
+        "gaming",
+        "orange"
+      ],
+      "sha256": "18ff15cfb4375ac9583546537b6eee20f0e4bd83160e5da3901fca153d4db1c2",
+      "bytes": 180904,
+      "w": 1024,
+      "h": 1024
+    },
+    {
+      "file": "05-purple-mischief.webp",
+      "name": "Purple Mischief",
+      "tags": [
+        "cute",
+        "purple",
+        "monster"
+      ],
+      "sha256": "e69e0b4925a142c4063e6abaa8bbb2311203c5f7d2e11b36e47348d53d9cefb3",
+      "bytes": 208480,
+      "w": 1024,
+      "h": 1024
+    },
+    {
+      "file": "06-flame-crimson.webp",
+      "name": "Flame Eyes Red",
+      "tags": [
+        "cute",
+        "fire",
+        "red"
+      ],
+      "sha256": "ed128885ede4c2f7681be10b2ca6cd1353c6f4a3b404cf0867373012e29a78c3",
+      "bytes": 212492,
+      "w": 1024,
+      "h": 1024
+    },
+    {
+      "file": "07-sleepy-blue.webp",
+      "name": "Sleepy Nightcap",
+      "tags": [
+        "cute",
+        "blue",
+        "cozy"
+      ],
+      "sha256": "0114e8ce566ad84897aa22903cd905d5323a00f58f4065b6d75136c7d18a6308",
+      "bytes": 180954,
+      "w": 1024,
+      "h": 1024
+    },
+    {
+      "file": "08-cinema-3d.webp",
+      "name": "Cinema 3D Yellow",
+      "tags": [
+        "cute",
+        "movies",
+        "yellow"
+      ],
+      "sha256": "e4dfaf1d713b64e928f94123f1046297b323d3eac7bae2875c7d54c4e26a50d3",
+      "bytes": 214106,
+      "w": 1024,
+      "h": 1024
+    },
+    {
+      "file": "09-snow-white.webp",
+      "name": "Snow White",
+      "tags": [
+        "cute",
+        "white",
+        "monster"
+      ],
+      "sha256": "b94ccc354bad385fbe7cc9af92736058bf938090ede61761630da5a7e480d378",
+      "bytes": 195248,
+      "w": 1024,
+      "h": 1024
+    },
+    {
+      "file": "10-midnight-bandit.webp",
+      "name": "Midnight Bandit",
+      "tags": [
+        "cute",
+        "black",
+        "dark"
+      ],
+      "sha256": "a68589a8ab3da78d212bb2954f19058a9979140627be078b9cc03053b9b35954",
+      "bytes": 141990,
+      "w": 1024,
+      "h": 1024
+    },
+    {
+      "file": "11-bookworm-beige.webp",
+      "name": "Bookworm Beige",
+      "tags": [
+        "cute",
+        "books",
+        "reading"
+      ],
+      "sha256": "8c2c80066321685ab4a08993c82d2443913c17915ea146854a43912ea8aa306f",
+      "bytes": 199746,
+      "w": 1024,
+      "h": 1024
+    }
+  ]
+}
