@@ -1,0 +1,381 @@
+{
+  "version": 2,
+  "id": "coquette-colorful-rcl5mq",
+  "hash": "b4acc9d48864b74f",
+  "name": "Coquette Colorful",
+  "author": "prajwal-svm",
+  "license": "CC0-1.0",
+  "tags": [
+    "coquette",
+    "colorful",
+    "bows",
+    "ribbons",
+    "pastel"
+  ],
+  "skins": [
+    {
+      "file": "01-blue-toile-gingham-bow.webp",
+      "name": "Blue Toile Gingham Bow",
+      "tags": [
+        "toile",
+        "blue",
+        "gingham-bow"
+      ],
+      "sha256": "41d17287d4e72c9d277a5046ab2217dd559388e5ed204836f076fcf19537a4bc",
+      "bytes": 213494,
+      "w": 1024,
+      "h": 1024
+    },
+    {
+      "file": "02-sage-polka-gingham-bow.webp",
+      "name": "Sage Polka Gingham Bow",
+      "tags": [
+        "polka-dots",
+        "sage",
+        "gingham-bow"
+      ],
+      "sha256": "dca5324266978391aea463d0da3d60c99fd49eeac9acdf5042aabf80a7350321",
+      "bytes": 146140,
+      "w": 1024,
+      "h": 1024
+    },
+    {
+      "file": "03-lemon-stripes-satin-bow.webp",
+      "name": "Lemon Stripes Satin Bow",
+      "tags": [
+        "lemons",
+        "yellow",
+        "stripes"
+      ],
+      "sha256": "36f16f4ccf1541ece3128b4b7026cc5829c35124c2713688b7dd2355c534e01e",
+      "bytes": 277882,
+      "w": 1024,
+      "h": 1024
+    },
+    {
+      "file": "04-terracotta-checker-bow.webp",
+      "name": "Terracotta Checker Bow",
+      "tags": [
+        "checkerboard",
+        "terracotta",
+        "wavy"
+      ],
+      "sha256": "554220c2812b04fabae4da27534f389da4954b8cbde80f5d76061fcde6371878",
+      "bytes": 134518,
+      "w": 1024,
+      "h": 1024
+    },
+    {
+      "file": "05-crimson-heart-stripe-bow.webp",
+      "name": "Crimson Heart Stripe Bow",
+      "tags": [
+        "hearts",
+        "red",
+        "stripes"
+      ],
+      "sha256": "d0df100cc80cf496a33a28a42bd6078ee1039361b62b4765c6100c9e45e883cb",
+      "bytes": 142852,
+      "w": 1024,
+      "h": 1024
+    },
+    {
+      "file": "06-blush-plaid-gingham-bow.webp",
+      "name": "Blush Plaid Gingham Bow",
+      "tags": [
+        "plaid",
+        "pink",
+        "gingham-bow"
+      ],
+      "sha256": "fff72dc08178a5ab6faa7062e2d01e4ec270f220eac62fbe73829d9c1880db9e",
+      "bytes": 126014,
+      "w": 1024,
+      "h": 1024
+    },
+    {
+      "file": "07-violet-tile-silk-bow.webp",
+      "name": "Violet Tile Silk Bow",
+      "tags": [
+        "mosaic",
+        "purple",
+        "silk-bow"
+      ],
+      "sha256": "6cd5989e7c7d64e34a101389711da2dd6f33dedf58fde8350d35920f215fc5f1",
+      "bytes": 270186,
+      "w": 1024,
+      "h": 1024
+    },
+    {
+      "file": "08-periwinkle-gingham-bow.webp",
+      "name": "Periwinkle Gingham Bow",
+      "tags": [
+        "gingham",
+        "periwinkle",
+        "ribbon"
+      ],
+      "sha256": "fa0e511937283789190bbf226b70980ce0159985c224281919ac1e39e0d3cfb2",
+      "bytes": 90888,
+      "w": 1024,
+      "h": 1024
+    },
+    {
+      "file": "09-sage-botanical-satin-bow.webp",
+      "name": "Sage Botanical Satin Bow",
+      "tags": [
+        "botanical",
+        "sage",
+        "floral"
+      ],
+      "sha256": "d03425b9a845e149b56f5b5e709b4c37678ebc11eddbcc604c8307ad320032cf",
+      "bytes": 273136,
+      "w": 1024,
+      "h": 1024
+    },
+    {
+      "file": "10-butter-daisy-gingham-bow.webp",
+      "name": "Butter Daisy Gingham Bow",
+      "tags": [
+        "daisy",
+        "yellow",
+        "gingham-bow"
+      ],
+      "sha256": "5603f72b5cd97d12c0b9c19b3945d52aa99c28482f4f992ce673e8bd5bf1fd84",
+      "bytes": 351942,
+      "w": 1024,
+      "h": 1024
+    },
+    {
+      "file": "11-coral-tile-pearl-bow.webp",
+      "name": "Coral Tile Pearl Bow",
+      "tags": [
+        "pearls",
+        "coral",
+        "mosaic"
+      ],
+      "sha256": "c1b9c9a909b97998c5835647762d90b2b69469894758115a4ef081b770f8d3fe",
+      "bytes": 237536,
+      "w": 1024,
+      "h": 1024
+    },
+    {
+      "file": "12-cherry-stripe-bow.webp",
+      "name": "Cherry Stripe Bow",
+      "tags": [
+        "cherries",
+        "red",
+        "striped-bow"
+      ],
+      "sha256": "24cd098f2e9c743f5c03ae103c58278dd44661195854a361f8d2ff5f8f84aea1",
+      "bytes": 222488,
+      "w": 1024,
+      "h": 1024
+    },
+    {
+      "file": "13-rose-argyle-silk-bow.webp",
+      "name": "Rose Argyle Silk Bow",
+      "tags": [
+        "argyle",
+        "pink",
+        "hearts"
+      ],
+      "sha256": "15a4c5cb8432d6c4251625daa57edc3cb5396cf641543a5612413d78d3db524f",
+      "bytes": 144054,
+      "w": 1024,
+      "h": 1024
+    },
+    {
+      "file": "14-lilac-butterfly-bow.webp",
+      "name": "Lilac Butterfly Bow",
+      "tags": [
+        "butterflies",
+        "lilac",
+        "checkerboard"
+      ],
+      "sha256": "a79d2bff88a89dccc0f32e41304af004adc1b863aa9d7a8433418a9d77dee066",
+      "bytes": 252972,
+      "w": 1024,
+      "h": 1024
+    },
+    {
+      "file": "15-navy-argyle-slate-bow.webp",
+      "name": "Navy Argyle Slate Bow",
+      "tags": [
+        "argyle",
+        "navy",
+        "preppy"
+      ],
+      "sha256": "65711f6aa56537496a0cc0a71f2e09b15b5bcc858efd15afc54859b4d550062c",
+      "bytes": 242916,
+      "w": 1024,
+      "h": 1024
+    },
+    {
+      "file": "16-matcha-plaid-gingham-bow.webp",
+      "name": "Matcha Plaid Gingham Bow",
+      "tags": [
+        "plaid",
+        "matcha",
+        "gingham-bow"
+      ],
+      "sha256": "cc7839cd7c8bccb2f736b4f9af9d52dc5f485729babde552bc8362b2a6a9ccee",
+      "bytes": 133088,
+      "w": 1024,
+      "h": 1024
+    },
+    {
+      "file": "17-sunshine-arch-satin-bow.webp",
+      "name": "Sunshine Arch Satin Bow",
+      "tags": [
+        "arches",
+        "yellow",
+        "retro"
+      ],
+      "sha256": "8ec03f28b1f9a7f6d127abfcf2c994a4a76441580b767bc373fc531e5498a56b",
+      "bytes": 292906,
+      "w": 1024,
+      "h": 1024
+    },
+    {
+      "file": "18-tangerine-retro-dots-bow.webp",
+      "name": "Tangerine Retro Dots Bow",
+      "tags": [
+        "retro",
+        "orange",
+        "polka-dots"
+      ],
+      "sha256": "6c58bbc27b7c630f2b677d22675f816f936978edf18dcdd4217eeee0ef906ed8",
+      "bytes": 346030,
+      "w": 1024,
+      "h": 1024
+    },
+    {
+      "file": "19-ruby-harlequin-bow.webp",
+      "name": "Ruby Harlequin Bow",
+      "tags": [
+        "harlequin",
+        "red",
+        "diamonds"
+      ],
+      "sha256": "51ab23dbf9a3cb8304f985d1c270a3262ee6f8a797153f51a149b07409f0657b",
+      "bytes": 136086,
+      "w": 1024,
+      "h": 1024
+    },
+    {
+      "file": "20-bubblegum-plaid-silk-bow.webp",
+      "name": "Bubblegum Plaid Silk Bow",
+      "tags": [
+        "plaid",
+        "pink",
+        "ribbon"
+      ],
+      "sha256": "d414a10af803c65263d90cdd3161ac4eff342432f1b7463ef289551beee711d7",
+      "bytes": 150900,
+      "w": 1024,
+      "h": 1024
+    },
+    {
+      "file": "21-lavender-damask-bow.webp",
+      "name": "Lavender Damask Bow",
+      "tags": [
+        "damask",
+        "lavender",
+        "dainty"
+      ],
+      "sha256": "905187b5529bc09c8a9605eb8d51c9985efbce27f5fffe47902087dfe26c16eb",
+      "bytes": 245054,
+      "w": 1024,
+      "h": 1024
+    },
+    {
+      "file": "22-pastel-plaid-pearl-bow.webp",
+      "name": "Pastel Plaid Pearl Bow",
+      "tags": [
+        "pearls",
+        "plaid",
+        "pastel-blue"
+      ],
+      "sha256": "9fb132fc9c69faaf43e1556e6a5ddfdbda7828f258f4e2b16daf53979c887d28",
+      "bytes": 299858,
+      "w": 1024,
+      "h": 1024
+    },
+    {
+      "file": "23-olive-gingham-check-bow.webp",
+      "name": "Olive Gingham Check Bow",
+      "tags": [
+        "gingham",
+        "olive",
+        "sage"
+      ],
+      "sha256": "9bec17f16b7d2acfd5157ce0f5b4f3719914beb6d00d5a7d36413e6178f4e371",
+      "bytes": 187230,
+      "w": 1024,
+      "h": 1024
+    },
+    {
+      "file": "24-cream-gingham-butter-bow.webp",
+      "name": "Cream Gingham Butter Bow",
+      "tags": [
+        "gingham",
+        "butter-yellow",
+        "pastel"
+      ],
+      "sha256": "b03baaf5e04b6a89eb0539590107066a3d45860b3197d99ccc1f7879b2794ff4",
+      "bytes": 95376,
+      "w": 1024,
+      "h": 1024
+    },
+    {
+      "file": "25-azulejo-tile-amber-bow.webp",
+      "name": "Azulejo Tile Amber Bow",
+      "tags": [
+        "azulejo",
+        "tiles",
+        "amber"
+      ],
+      "sha256": "b14c20738f8c608bbb6f82f793cf4e20ac9f5a4e16317697778a264180854583",
+      "bytes": 346210,
+      "w": 1024,
+      "h": 1024
+    },
+    {
+      "file": "26-scarlet-hearts-gingham-bow.webp",
+      "name": "Scarlet Hearts Gingham Bow",
+      "tags": [
+        "hearts",
+        "red",
+        "gingham-bow"
+      ],
+      "sha256": "a0fd91515de8e337d890ddbae2b5f65faaaf19f7bd4aff1b615af5db8b891d14",
+      "bytes": 176116,
+      "w": 1024,
+      "h": 1024
+    },
+    {
+      "file": "27-pink-bows-gingham-bow.webp",
+      "name": "Pink Bows Gingham Bow",
+      "tags": [
+        "bows",
+        "pink",
+        "gingham-bow"
+      ],
+      "sha256": "dcfe5fbef80ae1f6a8f0f5685debd08b5ed55e4c17ed8dacf561c76f9cbe6cc5",
+      "bytes": 156236,
+      "w": 1024,
+      "h": 1024
+    },
+    {
+      "file": "28-lilac-ribbon-lattice-bow.webp",
+      "name": "Lilac Ribbon Lattice Bow",
+      "tags": [
+        "lattice",
+        "lilac",
+        "ribbon"
+      ],
+      "sha256": "69f261980e27cd11f9a611f4f0c22374cde141030c1953e23acc8756cb6a86f6",
+      "bytes": 238788,
+      "w": 1024,
+      "h": 1024
+    }
+  ]
+}
