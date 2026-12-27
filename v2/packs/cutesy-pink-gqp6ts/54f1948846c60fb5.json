@@ -1,0 +1,173 @@
+{
+  "version": 2,
+  "id": "cutesy-pink-gqp6ts",
+  "hash": "54f1948846c60fb5",
+  "name": "Cutesy Pink",
+  "author": "prajwal-svm",
+  "license": "CC0-1.0",
+  "tags": [
+    "pink",
+    "cute",
+    "coquette",
+    "pastel",
+    "patterns"
+  ],
+  "skins": [
+    {
+      "file": "01-heart-checker.webp",
+      "name": "Heart Checker",
+      "tags": [
+        "hearts",
+        "checkerboard",
+        "blush"
+      ],
+      "sha256": "b90bdd5318d9cf2b63672adfc7ce048847350fcdf1d20dd6298fe5d1ebf12294",
+      "bytes": 47922,
+      "w": 1024,
+      "h": 1024
+    },
+    {
+      "file": "02-daisy-hearts.webp",
+      "name": "Daisy Hearts",
+      "tags": [
+        "daisies",
+        "hearts",
+        "pastel"
+      ],
+      "sha256": "7d38f21df1cdeb7a345be7444cdfd5515dda011295893b00bd8d8d7068062f35",
+      "bytes": 71468,
+      "w": 1024,
+      "h": 1024
+    },
+    {
+      "file": "03-blush-tartan.webp",
+      "name": "Blush Tartan",
+      "tags": [
+        "plaid",
+        "tartan",
+        "pastel"
+      ],
+      "sha256": "f5a211dfa04d481fa71f3ca49abfcbabcd49a4f9cb7e1ef1d8f988d04af3be2f",
+      "bytes": 44172,
+      "w": 1024,
+      "h": 1024
+    },
+    {
+      "file": "04-diagonal-gingham.webp",
+      "name": "Diagonal Gingham",
+      "tags": [
+        "gingham",
+        "diagonal",
+        "rose"
+      ],
+      "sha256": "6bf91a30221c29c8481b301314a63499c2115430606c5d45da6e5b58b2e03773",
+      "bytes": 102060,
+      "w": 1024,
+      "h": 1024
+    },
+    {
+      "file": "05-heart-argyle.webp",
+      "name": "Heart Argyle",
+      "tags": [
+        "argyle",
+        "hearts",
+        "coquette"
+      ],
+      "sha256": "3ae5989bea44b2335c7925b614025d97b14727e9125dd8a04409ffb0c36d770d",
+      "bytes": 45632,
+      "w": 1024,
+      "h": 1024
+    },
+    {
+      "file": "06-pink-rosette-tile.webp",
+      "name": "Pink Rosette Tile",
+      "tags": [
+        "floral",
+        "tile",
+        "lace"
+      ],
+      "sha256": "46b7d9ca0902358e3ee2f37284c5e682aa542ff24bebd55a903d54747c66d55d",
+      "bytes": 55746,
+      "w": 1024,
+      "h": 1024
+    },
+    {
+      "file": "07-grid-hearts.webp",
+      "name": "Grid Hearts",
+      "tags": [
+        "grid",
+        "minimal",
+        "white"
+      ],
+      "sha256": "bf07c9039159fa195ef16613256e399c93f6f2ae3cf36329390b19370b18ee51",
+      "bytes": 17858,
+      "w": 1024,
+      "h": 1024
+    },
+    {
+      "file": "08-tiny-tulips.webp",
+      "name": "Tiny Tulips",
+      "tags": [
+        "tulips",
+        "floral",
+        "spring"
+      ],
+      "sha256": "a98ed159aeda3361ea6e05008c9551fcf500be576121712b70ec768cf27ff960",
+      "bytes": 54016,
+      "w": 1024,
+      "h": 1024
+    },
+    {
+      "file": "09-ribbon-stripes.webp",
+      "name": "Ribbon Stripes",
+      "tags": [
+        "bows",
+        "stripes",
+        "coquette"
+      ],
+      "sha256": "2f68decdb03b53899eb88bccf71843f279633474626265528aed17776a01f1f6",
+      "bytes": 72092,
+      "w": 1024,
+      "h": 1024
+    },
+    {
+      "file": "10-rose-diagonal-plaid.webp",
+      "name": "Rose Diagonal Plaid",
+      "tags": [
+        "plaid",
+        "mauve",
+        "aesthetic"
+      ],
+      "sha256": "7ffff28001c9cf42b02521dde88faea1d1bc5917d261b02b6921c2a8b25f1dc3",
+      "bytes": 154976,
+      "w": 1024,
+      "h": 1024
+    },
+    {
+      "file": "11-sparkle-checker.webp",
+      "name": "Sparkle Checker",
+      "tags": [
+        "checkerboard",
+        "sparkles",
+        "lilac"
+      ],
+      "sha256": "d0093c333aa0d2a05861e2550569050b71853cf218c552c65dddac0394ad0273",
+      "bytes": 34196,
+      "w": 1024,
+      "h": 1024
+    },
+    {
+      "file": "12-classic-gingham.webp",
+      "name": "Classic Gingham",
+      "tags": [
+        "gingham",
+        "pink",
+        "picnic"
+      ],
+      "sha256": "46df6ed2ed01184946ce948291e5fef86fcf7489efe1299f8f913962cc37aebc",
+      "bytes": 20818,
+      "w": 1024,
+      "h": 1024
+    }
+  ]
+}
