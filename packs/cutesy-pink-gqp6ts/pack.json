@@ -1,0 +1,123 @@
+{
+  "version": 1,
+  "name": "Cutesy Pink",
+  "author": "prajwal-svm",
+  "license": "CC0-1.0",
+  "tags": [
+    "pink",
+    "cute",
+    "coquette",
+    "pastel",
+    "patterns"
+  ],
+  "skins": [
+    {
+      "file": "01-heart-checker.webp",
+      "name": "Heart Checker",
+      "tags": [
+        "hearts",
+        "checkerboard",
+        "blush"
+      ]
+    },
+    {
+      "file": "02-daisy-hearts.webp",
+      "name": "Daisy Hearts",
+      "tags": [
+        "daisies",
+        "hearts",
+        "pastel"
+      ]
+    },
+    {
+      "file": "03-blush-tartan.webp",
+      "name": "Blush Tartan",
+      "tags": [
+        "plaid",
+        "tartan",
+        "pastel"
+      ]
+    },
+    {
+      "file": "04-diagonal-gingham.webp",
+      "name": "Diagonal Gingham",
+      "tags": [
+        "gingham",
+        "diagonal",
+        "rose"
+      ]
+    },
+    {
+      "file": "05-heart-argyle.webp",
+      "name": "Heart Argyle",
+      "tags": [
+        "argyle",
+        "hearts",
+        "coquette"
+      ]
+    },
+    {
+      "file": "06-pink-rosette-tile.webp",
+      "name": "Pink Rosette Tile",
+      "tags": [
+        "floral",
+        "tile",
+        "lace"
+      ]
+    },
+    {
+      "file": "07-grid-hearts.webp",
+      "name": "Grid Hearts",
+      "tags": [
+        "grid",
+        "minimal",
+        "white"
+      ]
+    },
+    {
+      "file": "08-tiny-tulips.webp",
+      "name": "Tiny Tulips",
+      "tags": [
+        "tulips",
+        "floral",
+        "spring"
+      ]
+    },
+    {
+      "file": "09-ribbon-stripes.webp",
+      "name": "Ribbon Stripes",
+      "tags": [
+        "bows",
+        "stripes",
+        "coquette"
+      ]
+    },
+    {
+      "file": "10-rose-diagonal-plaid.webp",
+      "name": "Rose Diagonal Plaid",
+      "tags": [
+        "plaid",
+        "mauve",
+        "aesthetic"
+      ]
+    },
+    {
+      "file": "11-sparkle-checker.webp",
+      "name": "Sparkle Checker",
+      "tags": [
+        "checkerboard",
+        "sparkles",
+        "lilac"
+      ]
+    },
+    {
+      "file": "12-classic-gingham.webp",
+      "name": "Classic Gingham",
+      "tags": [
+        "gingham",
+        "pink",
+        "picnic"
+      ]
+    }
+  ]
+}
