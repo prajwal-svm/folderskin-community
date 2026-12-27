@@ -1,0 +1,195 @@
+{
+  "version": 1,
+  "name": "Coquette Pink",
+  "author": "prajwal-svm",
+  "license": "CC0-1.0",
+  "tags": [
+    "coquette",
+    "pink",
+    "bows",
+    "ribbons",
+    "pastel"
+  ],
+  "skins": [
+    {
+      "file": "01-peach-gingham-dot-bow.webp",
+      "name": "Peach Gingham Bow",
+      "tags": [
+        "gingham",
+        "polka-dot-bow",
+        "blush"
+      ]
+    },
+    {
+      "file": "02-diagonal-plaid-ballet-bow.webp",
+      "name": "Ballet Plaid Bow",
+      "tags": [
+        "plaid",
+        "ballet-bow",
+        "pink"
+      ]
+    },
+    {
+      "file": "03-blush-tartan-long-bow.webp",
+      "name": "Tartan Long Ribbon",
+      "tags": [
+        "tartan",
+        "ribbon",
+        "pastel"
+      ]
+    },
+    {
+      "file": "04-berry-argyle-velvet-bow.webp",
+      "name": "Velvet Argyle Bow",
+      "tags": [
+        "argyle",
+        "velvet-bow",
+        "berry"
+      ]
+    },
+    {
+      "file": "05-mini-hearts-lace-bow.webp",
+      "name": "Mini Hearts Lace Bow",
+      "tags": [
+        "hearts",
+        "lace-bow",
+        "dainty"
+      ]
+    },
+    {
+      "file": "06-heart-argyle-ribbon.webp",
+      "name": "Heart Argyle Ribbon",
+      "tags": [
+        "argyle",
+        "hearts",
+        "satin"
+      ]
+    },
+    {
+      "file": "07-floral-toile-pearl-bow.webp",
+      "name": "Pearl Floral Bow",
+      "tags": [
+        "pearls",
+        "floral",
+        "vintage"
+      ]
+    },
+    {
+      "file": "08-bow-stripe-dot-ribbon.webp",
+      "name": "Striped Dotted Bow",
+      "tags": [
+        "stripes",
+        "bows",
+        "coquette"
+      ]
+    },
+    {
+      "file": "09-pink-gingham-tied-bow.webp",
+      "name": "Petite Gingham Bow",
+      "tags": [
+        "gingham",
+        "pink",
+        "bow"
+      ]
+    },
+    {
+      "file": "10-heart-checker-double-bow.webp",
+      "name": "Heart Checker Double Bow",
+      "tags": [
+        "hearts",
+        "checkerboard",
+        "ribbon"
+      ]
+    },
+    {
+      "file": "11-blush-bows-side-bow.webp",
+      "name": "Blush Silk Bow",
+      "tags": [
+        "pastel",
+        "minimal",
+        "silk"
+      ]
+    },
+    {
+      "file": "12-classic-gingham-side-bow.webp",
+      "name": "Gingham Side Bow",
+      "tags": [
+        "gingham",
+        "picnic",
+        "bow"
+      ]
+    },
+    {
+      "file": "13-polka-dots-flat-bow.webp",
+      "name": "Polka Dot Wide Bow",
+      "tags": [
+        "polka-dots",
+        "white",
+        "minimal"
+      ]
+    },
+    {
+      "file": "14-pastel-stars-puffy-bow.webp",
+      "name": "Starry Puffy Bow",
+      "tags": [
+        "stars",
+        "lilac-pink",
+        "cute"
+      ]
+    },
+    {
+      "file": "15-candy-stripe-sheer-bow.webp",
+      "name": "Candy Stripe Organza Bow",
+      "tags": [
+        "stripes",
+        "organza",
+        "ribbon"
+      ]
+    },
+    {
+      "file": "16-botanical-vine-double-bow.webp",
+      "name": "Botanical Vine Bow",
+      "tags": [
+        "floral",
+        "vintage",
+        "stripes"
+      ]
+    },
+    {
+      "file": "17-pink-lace-ribbon-bow.webp",
+      "name": "Vintage Lace Ribbon",
+      "tags": [
+        "lace",
+        "floral",
+        "coquette"
+      ]
+    },
+    {
+      "file": "18-pastel-chevron-mini-bow.webp",
+      "name": "Chevron Mini Bow",
+      "tags": [
+        "chevron",
+        "zigzag",
+        "pastel"
+      ]
+    },
+    {
+      "file": "19-dainty-floral-ballet-bow.webp",
+      "name": "Dainty Floral Ballet Bow",
+      "tags": [
+        "floral",
+        "daisies",
+        "ballet"
+      ]
+    },
+    {
+      "file": "20-vintage-roses-silk-bow.webp",
+      "name": "Vintage Roses Silk Bow",
+      "tags": [
+        "roses",
+        "floral",
+        "romantic"
+      ]
+    }
+  ]
+}
