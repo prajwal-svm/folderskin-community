@@ -1,0 +1,267 @@
+{
+  "version": 1,
+  "name": "Coquette Colorful",
+  "author": "prajwal-svm",
+  "license": "CC0-1.0",
+  "tags": [
+    "coquette",
+    "colorful",
+    "bows",
+    "ribbons",
+    "pastel"
+  ],
+  "skins": [
+    {
+      "file": "01-blue-toile-gingham-bow.webp",
+      "name": "Blue Toile Gingham Bow",
+      "tags": [
+        "toile",
+        "blue",
+        "gingham-bow"
+      ]
+    },
+    {
+      "file": "02-sage-polka-gingham-bow.webp",
+      "name": "Sage Polka Gingham Bow",
+      "tags": [
+        "polka-dots",
+        "sage",
+        "gingham-bow"
+      ]
+    },
+    {
+      "file": "03-lemon-stripes-satin-bow.webp",
+      "name": "Lemon Stripes Satin Bow",
+      "tags": [
+        "lemons",
+        "yellow",
+        "stripes"
+      ]
+    },
+    {
+      "file": "04-terracotta-checker-bow.webp",
+      "name": "Terracotta Checker Bow",
+      "tags": [
+        "checkerboard",
+        "terracotta",
+        "wavy"
+      ]
+    },
+    {
+      "file": "05-crimson-heart-stripe-bow.webp",
+      "name": "Crimson Heart Stripe Bow",
+      "tags": [
+        "hearts",
+        "red",
+        "stripes"
+      ]
+    },
+    {
+      "file": "06-blush-plaid-gingham-bow.webp",
+      "name": "Blush Plaid Gingham Bow",
+      "tags": [
+        "plaid",
+        "pink",
+        "gingham-bow"
+      ]
+    },
+    {
+      "file": "07-violet-tile-silk-bow.webp",
+      "name": "Violet Tile Silk Bow",
+      "tags": [
+        "mosaic",
+        "purple",
+        "silk-bow"
+      ]
+    },
+    {
+      "file": "08-periwinkle-gingham-bow.webp",
+      "name": "Periwinkle Gingham Bow",
+      "tags": [
+        "gingham",
+        "periwinkle",
+        "ribbon"
+      ]
+    },
+    {
+      "file": "09-sage-botanical-satin-bow.webp",
+      "name": "Sage Botanical Satin Bow",
+      "tags": [
+        "botanical",
+        "sage",
+        "floral"
+      ]
+    },
+    {
+      "file": "10-butter-daisy-gingham-bow.webp",
+      "name": "Butter Daisy Gingham Bow",
+      "tags": [
+        "daisy",
+        "yellow",
+        "gingham-bow"
+      ]
+    },
+    {
+      "file": "11-coral-tile-pearl-bow.webp",
+      "name": "Coral Tile Pearl Bow",
+      "tags": [
+        "pearls",
+        "coral",
+        "mosaic"
+      ]
+    },
+    {
+      "file": "12-cherry-stripe-bow.webp",
+      "name": "Cherry Stripe Bow",
+      "tags": [
+        "cherries",
+        "red",
+        "striped-bow"
+      ]
+    },
+    {
+      "file": "13-rose-argyle-silk-bow.webp",
+      "name": "Rose Argyle Silk Bow",
+      "tags": [
+        "argyle",
+        "pink",
+        "hearts"
+      ]
+    },
+    {
+      "file": "14-lilac-butterfly-bow.webp",
+      "name": "Lilac Butterfly Bow",
+      "tags": [
+        "butterflies",
+        "lilac",
+        "checkerboard"
+      ]
+    },
+    {
+      "file": "15-navy-argyle-slate-bow.webp",
+      "name": "Navy Argyle Slate Bow",
+      "tags": [
+        "argyle",
+        "navy",
+        "preppy"
+      ]
+    },
+    {
+      "file": "16-matcha-plaid-gingham-bow.webp",
+      "name": "Matcha Plaid Gingham Bow",
+      "tags": [
+        "plaid",
+        "matcha",
+        "gingham-bow"
+      ]
+    },
+    {
+      "file": "17-sunshine-arch-satin-bow.webp",
+      "name": "Sunshine Arch Satin Bow",
+      "tags": [
+        "arches",
+        "yellow",
+        "retro"
+      ]
+    },
+    {
+      "file": "18-tangerine-retro-dots-bow.webp",
+      "name": "Tangerine Retro Dots Bow",
+      "tags": [
+        "retro",
+        "orange",
+        "polka-dots"
+      ]
+    },
+    {
+      "file": "19-ruby-harlequin-bow.webp",
+      "name": "Ruby Harlequin Bow",
+      "tags": [
+        "harlequin",
+        "red",
+        "diamonds"
+      ]
+    },
+    {
+      "file": "20-bubblegum-plaid-silk-bow.webp",
+      "name": "Bubblegum Plaid Silk Bow",
+      "tags": [
+        "plaid",
+        "pink",
+        "ribbon"
+      ]
+    },
+    {
+      "file": "21-lavender-damask-bow.webp",
+      "name": "Lavender Damask Bow",
+      "tags": [
+        "damask",
+        "lavender",
+        "dainty"
+      ]
+    },
+    {
+      "file": "22-pastel-plaid-pearl-bow.webp",
+      "name": "Pastel Plaid Pearl Bow",
+      "tags": [
+        "pearls",
+        "plaid",
+        "pastel-blue"
+      ]
+    },
+    {
+      "file": "23-olive-gingham-check-bow.webp",
+      "name": "Olive Gingham Check Bow",
+      "tags": [
+        "gingham",
+        "olive",
+        "sage"
+      ]
+    },
+    {
+      "file": "24-cream-gingham-butter-bow.webp",
+      "name": "Cream Gingham Butter Bow",
+      "tags": [
+        "gingham",
+        "butter-yellow",
+        "pastel"
+      ]
+    },
+    {
+      "file": "25-azulejo-tile-amber-bow.webp",
+      "name": "Azulejo Tile Amber Bow",
+      "tags": [
+        "azulejo",
+        "tiles",
+        "amber"
+      ]
+    },
+    {
+      "file": "26-scarlet-hearts-gingham-bow.webp",
+      "name": "Scarlet Hearts Gingham Bow",
+      "tags": [
+        "hearts",
+        "red",
+        "gingham-bow"
+      ]
+    },
+    {
+      "file": "27-pink-bows-gingham-bow.webp",
+      "name": "Pink Bows Gingham Bow",
+      "tags": [
+        "bows",
+        "pink",
+        "gingham-bow"
+      ]
+    },
+    {
+      "file": "28-lilac-ribbon-lattice-bow.webp",
+      "name": "Lilac Ribbon Lattice Bow",
+      "tags": [
+        "lattice",
+        "lilac",
+        "ribbon"
+      ]
+    }
+  ]
+}
