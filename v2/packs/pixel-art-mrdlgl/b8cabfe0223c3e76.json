@@ -1,0 +1,329 @@
+{
+  "version": 2,
+  "id": "pixel-art-mrdlgl",
+  "hash": "b8cabfe0223c3e76",
+  "name": "Pixel Art",
+  "author": "prajwal-svm",
+  "license": "CC0-1.0",
+  "tags": [
+    "pixel art",
+    "retro",
+    "8-bit",
+    "gaming",
+    "colourful"
+  ],
+  "skins": [
+    {
+      "file": "01-games.webp",
+      "name": "Games",
+      "tags": [
+        "games",
+        "joystick",
+        "yellow"
+      ],
+      "sha256": "1ad5f5514ad172709b92942920a64eb4fb2f78f8712fa0c735afb111013e7bed",
+      "bytes": 838,
+      "w": 1024,
+      "h": 1024
+    },
+    {
+      "file": "02-music.webp",
+      "name": "Music",
+      "tags": [
+        "music",
+        "note",
+        "teal"
+      ],
+      "sha256": "9c2629fc1b1d91c5c8a74eda81ca14bd691ce2bebf8339cce448b26829c7cde4",
+      "bytes": 852,
+      "w": 1024,
+      "h": 1024
+    },
+    {
+      "file": "03-photos.webp",
+      "name": "Photos",
+      "tags": [
+        "photos",
+        "camera",
+        "orange"
+      ],
+      "sha256": "06e0fb6a300a522fcfa843bb5ed8a560b770f14221a9684d33ccf741ca1c99b3",
+      "bytes": 870,
+      "w": 1024,
+      "h": 1024
+    },
+    {
+      "file": "04-videos.webp",
+      "name": "Videos",
+      "tags": [
+        "videos",
+        "tv",
+        "green"
+      ],
+      "sha256": "3e4eb9276ddb71f2f7caf97ca66accf1e0195e0c4f90beeee455170f4b02109d",
+      "bytes": 828,
+      "w": 1024,
+      "h": 1024
+    },
+    {
+      "file": "05-documents.webp",
+      "name": "Documents",
+      "tags": [
+        "documents",
+        "paper",
+        "blue"
+      ],
+      "sha256": "0982990bdb0e2894fcc9f26bc434d8e2e619e5d7a036a1f8aa35ba9ca7340fe2",
+      "bytes": 832,
+      "w": 1024,
+      "h": 1024
+    },
+    {
+      "file": "06-downloads.webp",
+      "name": "Downloads",
+      "tags": [
+        "downloads",
+        "arrow",
+        "purple"
+      ],
+      "sha256": "19b9c9ba4dab3208e501692b8d8fb2937834805bff29873bd2fa1edd3b183cc9",
+      "bytes": 864,
+      "w": 1024,
+      "h": 1024
+    },
+    {
+      "file": "07-code.webp",
+      "name": "Code",
+      "tags": [
+        "code",
+        "terminal",
+        "slate"
+      ],
+      "sha256": "5f3d5811518cd4298ac559e9b4dadc4e7eb8c8d122d3640253e8cc2b9f5c7766",
+      "bytes": 804,
+      "w": 1024,
+      "h": 1024
+    },
+    {
+      "file": "08-saves.webp",
+      "name": "Saves",
+      "tags": [
+        "saves",
+        "floppy",
+        "crimson"
+      ],
+      "sha256": "8a936e8e9265e0c09e679d9d7828d659eadd98d7b06ae39dc51fb1bdac758650",
+      "bytes": 840,
+      "w": 1024,
+      "h": 1024
+    },
+    {
+      "file": "09-coins.webp",
+      "name": "Coins",
+      "tags": [
+        "coins",
+        "gold",
+        "purple"
+      ],
+      "sha256": "9ea85b6ab874974c7013e964bcdac9d948a28f9a78bd51619e9133e1efbf7bac",
+      "bytes": 842,
+      "w": 1024,
+      "h": 1024
+    },
+    {
+      "file": "10-favorites.webp",
+      "name": "Favorites",
+      "tags": [
+        "favorites",
+        "heart",
+        "blue"
+      ],
+      "sha256": "9b1c30521f5da51e4a3110560b0237c7126aa63c37aa832f063294a51def78d0",
+      "bytes": 826,
+      "w": 1024,
+      "h": 1024
+    },
+    {
+      "file": "11-trophies.webp",
+      "name": "Trophies",
+      "tags": [
+        "trophies",
+        "cup",
+        "crimson"
+      ],
+      "sha256": "b027e5cee8c5a6fe0b8af3ca0981250de9fb68340e1e21fab9a5d988070d26f0",
+      "bytes": 868,
+      "w": 1024,
+      "h": 1024
+    },
+    {
+      "file": "12-levels.webp",
+      "name": "Levels",
+      "tags": [
+        "levels",
+        "flag",
+        "orange"
+      ],
+      "sha256": "96111e43d7caa9bf93cc9d8d2cd8c03905ce3918ff0b258c69cad413247bf14d",
+      "bytes": 848,
+      "w": 1024,
+      "h": 1024
+    },
+    {
+      "file": "13-inventory.webp",
+      "name": "Inventory",
+      "tags": [
+        "inventory",
+        "chest",
+        "teal"
+      ],
+      "sha256": "d3c3bd66b7317aa1701f625df3652e39606a5768f010152616faeb52be771211",
+      "bytes": 834,
+      "w": 1024,
+      "h": 1024
+    },
+    {
+      "file": "14-quests.webp",
+      "name": "Quests",
+      "tags": [
+        "quests",
+        "map",
+        "green"
+      ],
+      "sha256": "ff49f0633c49d4edbb6a929297714d7a51770c6a0c6fff0b8360e4ed03c3b7bc",
+      "bytes": 826,
+      "w": 1024,
+      "h": 1024
+    },
+    {
+      "file": "15-energy.webp",
+      "name": "Energy",
+      "tags": [
+        "energy",
+        "lightning",
+        "purple"
+      ],
+      "sha256": "1fa11a6429bdfbeb8bcd5c3ff09d15d11c89c1684c4c4eeb0b333d32087db7eb",
+      "bytes": 838,
+      "w": 1024,
+      "h": 1024
+    },
+    {
+      "file": "16-potions.webp",
+      "name": "Potions",
+      "tags": [
+        "potions",
+        "flask",
+        "blue"
+      ],
+      "sha256": "6b6bcdae974ddcc8435ee360d8e0f801bd3a500234a180e265b4869897ac5376",
+      "bytes": 830,
+      "w": 1024,
+      "h": 1024
+    },
+    {
+      "file": "17-settings.webp",
+      "name": "Settings",
+      "tags": [
+        "settings",
+        "gear",
+        "crimson"
+      ],
+      "sha256": "8f81b7c132b2773a66998eea4ffe43aae3406f0cf5df5aae78f05d70f2b3d588",
+      "bytes": 872,
+      "w": 1024,
+      "h": 1024
+    },
+    {
+      "file": "18-messages.webp",
+      "name": "Messages",
+      "tags": [
+        "messages",
+        "chat",
+        "pink"
+      ],
+      "sha256": "094382de968fa81f4e0889881f05e844330063f4cda992e5053cf272489ef294",
+      "bytes": 826,
+      "w": 1024,
+      "h": 1024
+    },
+    {
+      "file": "19-space.webp",
+      "name": "Space",
+      "tags": [
+        "space",
+        "rocket",
+        "blue"
+      ],
+      "sha256": "739a0f4daa5345c5b9fc2f9a15cef7b0d29cbc3d7b1f3640d00be09281690425",
+      "bytes": 860,
+      "w": 1024,
+      "h": 1024
+    },
+    {
+      "file": "20-pets.webp",
+      "name": "Pets",
+      "tags": [
+        "pets",
+        "cat",
+        "green"
+      ],
+      "sha256": "93b89837779802788906da35089fc30e1988767b5a61489a08e76a07b2d3dd4f",
+      "bytes": 850,
+      "w": 1024,
+      "h": 1024
+    },
+    {
+      "file": "21-food.webp",
+      "name": "Food",
+      "tags": [
+        "food",
+        "pizza",
+        "crimson"
+      ],
+      "sha256": "1122d10dd81676c58b4397f7ff99894b9d3e1cbf039dcaee73fab6f548cc6ee8",
+      "bytes": 868,
+      "w": 1024,
+      "h": 1024
+    },
+    {
+      "file": "22-notes.webp",
+      "name": "Notes",
+      "tags": [
+        "notes",
+        "pencil",
+        "orange"
+      ],
+      "sha256": "2b64355261aa70b25a0f2eefc51099a3d35c124834da46b8158b4893d5ca0b15",
+      "bytes": 810,
+      "w": 1024,
+      "h": 1024
+    },
+    {
+      "file": "23-security.webp",
+      "name": "Security",
+      "tags": [
+        "security",
+        "lock",
+        "teal"
+      ],
+      "sha256": "3e4d72e7e3b73ed5038c1b8d12cbf284148baf913fd9daf307436d17309de605",
+      "bytes": 846,
+      "w": 1024,
+      "h": 1024
+    },
+    {
+      "file": "24-gems.webp",
+      "name": "Gems",
+      "tags": [
+        "gems",
+        "diamond",
+        "pink"
+      ],
+      "sha256": "b791756e0ccc9785ca545cc5498fa1f148c1c34542549aa70494d151200a10cc",
+      "bytes": 864,
+      "w": 1024,
+      "h": 1024
+    }
+  ]
+}
