@@ -1,0 +1,240 @@
+{
+  "version": 1,
+  "name": "Attack on Titan",
+  "author": "prajwal-svm",
+  "license": "CC0-1.0",
+  "tags": [
+    "anime",
+    "attack-on-titan",
+    "titans",
+    "scouts",
+    "manga"
+  ],
+  "skins": [
+    {
+      "file": "01-levi-ackerman.webp",
+      "name": "Levi Ackerman",
+      "tags": [
+        "levi",
+        "scouts",
+        "portrait"
+      ]
+    },
+    {
+      "file": "02-eren-yeager.webp",
+      "name": "Eren Yeager",
+      "tags": [
+        "eren",
+        "titans",
+        "portrait"
+      ]
+    },
+    {
+      "file": "03-mikasa-ackerman.webp",
+      "name": "Mikasa Ackerman",
+      "tags": [
+        "mikasa",
+        "scouts",
+        "portrait"
+      ]
+    },
+    {
+      "file": "04-armin-arlert.webp",
+      "name": "Armin Arlert",
+      "tags": [
+        "armin",
+        "scouts",
+        "portrait"
+      ]
+    },
+    {
+      "file": "05-erwin-smith.webp",
+      "name": "Erwin Smith",
+      "tags": [
+        "erwin",
+        "commander",
+        "portrait"
+      ]
+    },
+    {
+      "file": "06-hange-zoe.webp",
+      "name": "Hange Zoe",
+      "tags": [
+        "hange",
+        "scouts",
+        "portrait"
+      ]
+    },
+    {
+      "file": "07-sasha-braus.webp",
+      "name": "Sasha Braus",
+      "tags": [
+        "sasha",
+        "scouts",
+        "portrait"
+      ]
+    },
+    {
+      "file": "08-jean-kirstein.webp",
+      "name": "Jean Kirstein",
+      "tags": [
+        "jean",
+        "scouts",
+        "portrait"
+      ]
+    },
+    {
+      "file": "09-wings-of-freedom.webp",
+      "name": "Wings of Freedom",
+      "tags": [
+        "scouts",
+        "crest",
+        "wings"
+      ]
+    },
+    {
+      "file": "10-garrison-roses.webp",
+      "name": "Garrison Roses",
+      "tags": [
+        "garrison",
+        "crest",
+        "roses"
+      ]
+    },
+    {
+      "file": "11-military-police-unicorn.webp",
+      "name": "Military Police Unicorn",
+      "tags": [
+        "police",
+        "crest",
+        "unicorn"
+      ]
+    },
+    {
+      "file": "12-cadet-corps-blades.webp",
+      "name": "Cadet Corps Blades",
+      "tags": [
+        "cadets",
+        "crest",
+        "blades"
+      ]
+    },
+    {
+      "file": "13-wall-maria-crest.webp",
+      "name": "Wall Maria Crest",
+      "tags": [
+        "maria",
+        "wall",
+        "crest"
+      ]
+    },
+    {
+      "file": "14-wall-rose-crest.webp",
+      "name": "Wall Rose Crest",
+      "tags": [
+        "rose",
+        "wall",
+        "crest"
+      ]
+    },
+    {
+      "file": "15-wall-sina-crest.webp",
+      "name": "Wall Sina Crest",
+      "tags": [
+        "sina",
+        "wall",
+        "crest"
+      ]
+    },
+    {
+      "file": "16-scout-starburst-crest.webp",
+      "name": "Scout Starburst Crest",
+      "tags": [
+        "scouts",
+        "starburst",
+        "crest"
+      ]
+    },
+    {
+      "file": "17-eldian-scallop-crest.webp",
+      "name": "Eldian Scallop Crest",
+      "tags": [
+        "eldian",
+        "crest",
+        "emblem"
+      ]
+    },
+    {
+      "file": "18-colossal-titan.webp",
+      "name": "Colossal Titan",
+      "tags": [
+        "colossal",
+        "titan",
+        "peek"
+      ]
+    },
+    {
+      "file": "19-armored-titan.webp",
+      "name": "Armored Titan",
+      "tags": [
+        "armored",
+        "titan",
+        "peek"
+      ]
+    },
+    {
+      "file": "20-female-titan.webp",
+      "name": "Female Titan",
+      "tags": [
+        "female",
+        "titan",
+        "peek"
+      ]
+    },
+    {
+      "file": "21-attack-titan.webp",
+      "name": "Attack Titan",
+      "tags": [
+        "attack",
+        "titan",
+        "peek"
+      ]
+    },
+    {
+      "file": "22-beast-titan.webp",
+      "name": "Beast Titan",
+      "tags": [
+        "beast",
+        "titan",
+        "peek"
+      ]
+    },
+    {
+      "file": "23-jaw-titan.webp",
+      "name": "Jaw Titan",
+      "tags": [
+        "jaw",
+        "titan",
+        "peek"
+      ]
+    },
+    {
+      "file": "24-smiling-titan.webp",
+      "name": "Smiling Titan",
+      "tags": [
+        "smiling",
+        "titan",
+        "peek"
+      ]
+    },
+    {
+      "file": "25-cart-titan.webp",
+      "name": "Cart Titan",
+      "tags": [
+        "cart",
+        "titan",
+        "peek"
+      ]
+    }
+  ]
+}

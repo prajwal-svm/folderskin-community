@@ -1,0 +1,231 @@
+{
+  "version": 1,
+  "name": "Demon Slayer",
+  "author": "prajwal-svm",
+  "license": "CC0-1.0",
+  "tags": [
+    "anime",
+    "demon-slayer",
+    "katana",
+    "haori",
+    "manga"
+  ],
+  "skins": [
+    {
+      "file": "01-tanjiro-kamado.webp",
+      "name": "Tanjiro Kamado",
+      "tags": [
+        "tanjiro",
+        "slayer",
+        "portrait"
+      ]
+    },
+    {
+      "file": "02-nezuko-kamado.webp",
+      "name": "Nezuko Kamado",
+      "tags": [
+        "nezuko",
+        "demon",
+        "portrait"
+      ]
+    },
+    {
+      "file": "03-zenitsu-agatsuma.webp",
+      "name": "Zenitsu Agatsuma",
+      "tags": [
+        "zenitsu",
+        "thunder",
+        "portrait"
+      ]
+    },
+    {
+      "file": "04-kyojuro-rengoku.webp",
+      "name": "Kyojuro Rengoku",
+      "tags": [
+        "rengoku",
+        "flame",
+        "portrait"
+      ]
+    },
+    {
+      "file": "05-inosuke-hashibira.webp",
+      "name": "Inosuke Hashibira",
+      "tags": [
+        "inosuke",
+        "beast",
+        "portrait"
+      ]
+    },
+    {
+      "file": "06-shinobu-kocho.webp",
+      "name": "Shinobu Kocho",
+      "tags": [
+        "shinobu",
+        "insect",
+        "portrait"
+      ]
+    },
+    {
+      "file": "07-inosuke-boar-mask.webp",
+      "name": "Inosuke Boar Mask",
+      "tags": [
+        "inosuke",
+        "boar",
+        "mask"
+      ]
+    },
+    {
+      "file": "08-muzan-kibutsuji.webp",
+      "name": "Muzan Kibutsuji",
+      "tags": [
+        "muzan",
+        "demon",
+        "portrait"
+      ]
+    },
+    {
+      "file": "09-tanjiro-haori.webp",
+      "name": "Tanjiro Haori",
+      "tags": [
+        "tanjiro",
+        "haori",
+        "checker"
+      ]
+    },
+    {
+      "file": "10-nezuko-kimono.webp",
+      "name": "Nezuko Kimono",
+      "tags": [
+        "nezuko",
+        "kimono",
+        "pink"
+      ]
+    },
+    {
+      "file": "11-zenitsu-haori.webp",
+      "name": "Zenitsu Haori",
+      "tags": [
+        "zenitsu",
+        "haori",
+        "gold"
+      ]
+    },
+    {
+      "file": "12-inosuke-fur.webp",
+      "name": "Inosuke Fur & Sash",
+      "tags": [
+        "inosuke",
+        "boar",
+        "indigo"
+      ]
+    },
+    {
+      "file": "13-shinobu-haori.webp",
+      "name": "Shinobu Haori",
+      "tags": [
+        "shinobu",
+        "butterfly",
+        "haori"
+      ]
+    },
+    {
+      "file": "14-rengoku-flame-cape.webp",
+      "name": "Rengoku Flame Cape",
+      "tags": [
+        "rengoku",
+        "flame",
+        "cape"
+      ]
+    },
+    {
+      "file": "15-mitsuri-haori.webp",
+      "name": "Mitsuri Haori",
+      "tags": [
+        "mitsuri",
+        "sakura",
+        "pastel"
+      ]
+    },
+    {
+      "file": "16-giyu-haori.webp",
+      "name": "Giyu Haori",
+      "tags": [
+        "giyu",
+        "water",
+        "haori"
+      ]
+    },
+    {
+      "file": "17-shinobu-stinger-blade.webp",
+      "name": "Shinobu Stinger Blade",
+      "tags": [
+        "shinobu",
+        "katana",
+        "nichirin"
+      ]
+    },
+    {
+      "file": "18-zenitsu-thunder-blade.webp",
+      "name": "Zenitsu Thunder Blade",
+      "tags": [
+        "zenitsu",
+        "katana",
+        "nichirin"
+      ]
+    },
+    {
+      "file": "19-nezuko-pink-blade.webp",
+      "name": "Nezuko Rose Blade",
+      "tags": [
+        "nezuko",
+        "katana",
+        "nichirin"
+      ]
+    },
+    {
+      "file": "20-tanjiro-black-blade.webp",
+      "name": "Tanjiro Black Blade",
+      "tags": [
+        "tanjiro",
+        "katana",
+        "nichirin"
+      ]
+    },
+    {
+      "file": "21-giyu-water-blade.webp",
+      "name": "Giyu Water Blade",
+      "tags": [
+        "giyu",
+        "katana",
+        "nichirin"
+      ]
+    },
+    {
+      "file": "22-inosuke-serrated-blade.webp",
+      "name": "Inosuke Serrated Blade",
+      "tags": [
+        "inosuke",
+        "katana",
+        "nichirin"
+      ]
+    },
+    {
+      "file": "23-rengoku-flame-blade.webp",
+      "name": "Rengoku Flame Blade",
+      "tags": [
+        "rengoku",
+        "katana",
+        "nichirin"
+      ]
+    },
+    {
+      "file": "24-tengen-patterned-blade.webp",
+      "name": "Tengen Patterned Blade",
+      "tags": [
+        "tengen",
+        "katana",
+        "nichirin"
+      ]
+    }
+  ]
+}

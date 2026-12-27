@@ -1,0 +1,231 @@
+{
+  "version": 1,
+  "name": "One Piece",
+  "author": "prajwal-svm",
+  "license": "CC0-1.0",
+  "tags": [
+    "anime",
+    "one-piece",
+    "pirates",
+    "straw-hat",
+    "manga"
+  ],
+  "skins": [
+    {
+      "file": "01-monkey-d-luffy.webp",
+      "name": "Monkey D. Luffy",
+      "tags": [
+        "luffy",
+        "straw-hat",
+        "portrait"
+      ]
+    },
+    {
+      "file": "02-roronoa-zoro.webp",
+      "name": "Roronoa Zoro",
+      "tags": [
+        "zoro",
+        "swordsman",
+        "portrait"
+      ]
+    },
+    {
+      "file": "03-nami.webp",
+      "name": "Nami",
+      "tags": [
+        "nami",
+        "navigator",
+        "portrait"
+      ]
+    },
+    {
+      "file": "04-tony-tony-chopper.webp",
+      "name": "Tony Tony Chopper",
+      "tags": [
+        "chopper",
+        "reindeer",
+        "portrait"
+      ]
+    },
+    {
+      "file": "05-nico-robin.webp",
+      "name": "Nico Robin",
+      "tags": [
+        "robin",
+        "archaeologist",
+        "portrait"
+      ]
+    },
+    {
+      "file": "06-sanji.webp",
+      "name": "Sanji",
+      "tags": [
+        "sanji",
+        "cook",
+        "portrait"
+      ]
+    },
+    {
+      "file": "07-pirate-sake-barrel.webp",
+      "name": "Pirate Sake Barrel",
+      "tags": [
+        "pirates",
+        "barrel",
+        "sake"
+      ]
+    },
+    {
+      "file": "08-pirate-meat-bone.webp",
+      "name": "Pirate Meat on the Bone",
+      "tags": [
+        "pirates",
+        "meat",
+        "feast"
+      ]
+    },
+    {
+      "file": "09-ivory-sea-map.webp",
+      "name": "Ivory Sea Map",
+      "tags": [
+        "map",
+        "scroll",
+        "ivory"
+      ]
+    },
+    {
+      "file": "10-crimson-sea-map.webp",
+      "name": "Crimson Sea Map",
+      "tags": [
+        "map",
+        "scroll",
+        "crimson"
+      ]
+    },
+    {
+      "file": "11-chestnut-sea-map.webp",
+      "name": "Chestnut Sea Map",
+      "tags": [
+        "map",
+        "scroll",
+        "brown"
+      ]
+    },
+    {
+      "file": "12-cobalt-sea-map.webp",
+      "name": "Cobalt Sea Map",
+      "tags": [
+        "map",
+        "scroll",
+        "cobalt"
+      ]
+    },
+    {
+      "file": "13-gold-sea-map.webp",
+      "name": "Gold Sea Map",
+      "tags": [
+        "map",
+        "scroll",
+        "gold"
+      ]
+    },
+    {
+      "file": "14-tangerine-sea-map.webp",
+      "name": "Tangerine Sea Map",
+      "tags": [
+        "map",
+        "scroll",
+        "orange"
+      ]
+    },
+    {
+      "file": "15-sky-sea-map.webp",
+      "name": "Sky Sea Map",
+      "tags": [
+        "map",
+        "scroll",
+        "blue"
+      ]
+    },
+    {
+      "file": "16-navy-sea-map.webp",
+      "name": "Navy Sea Map",
+      "tags": [
+        "map",
+        "scroll",
+        "navy"
+      ]
+    },
+    {
+      "file": "17-luffy-jolly-roger.webp",
+      "name": "Luffy Jolly Roger",
+      "tags": [
+        "luffy",
+        "flag",
+        "jolly-roger"
+      ]
+    },
+    {
+      "file": "18-nami-jolly-roger.webp",
+      "name": "Nami Jolly Roger",
+      "tags": [
+        "nami",
+        "flag",
+        "jolly-roger"
+      ]
+    },
+    {
+      "file": "19-robin-jolly-roger.webp",
+      "name": "Robin Jolly Roger",
+      "tags": [
+        "robin",
+        "flag",
+        "jolly-roger"
+      ]
+    },
+    {
+      "file": "20-zoro-jolly-roger.webp",
+      "name": "Zoro Jolly Roger",
+      "tags": [
+        "zoro",
+        "flag",
+        "jolly-roger"
+      ]
+    },
+    {
+      "file": "21-chopper-jolly-roger.webp",
+      "name": "Chopper Jolly Roger",
+      "tags": [
+        "chopper",
+        "flag",
+        "jolly-roger"
+      ]
+    },
+    {
+      "file": "22-sanji-jolly-roger.webp",
+      "name": "Sanji Jolly Roger",
+      "tags": [
+        "sanji",
+        "flag",
+        "jolly-roger"
+      ]
+    },
+    {
+      "file": "23-franky-jolly-roger.webp",
+      "name": "Franky Jolly Roger",
+      "tags": [
+        "franky",
+        "flag",
+        "jolly-roger"
+      ]
+    },
+    {
+      "file": "24-usopp-jolly-roger.webp",
+      "name": "Usopp Jolly Roger",
+      "tags": [
+        "usopp",
+        "flag",
+        "jolly-roger"
+      ]
+    }
+  ]
+}

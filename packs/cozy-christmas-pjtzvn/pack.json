@@ -1,0 +1,231 @@
+{
+  "version": 1,
+  "name": "Cozy Christmas",
+  "author": "prajwal-svm",
+  "license": "CC0-1.0",
+  "tags": [
+    "christmas",
+    "holiday",
+    "winter",
+    "cozy",
+    "festive"
+  ],
+  "skins": [
+    {
+      "file": "01-snow-globe-tree.webp",
+      "name": "Snow Globe Tree",
+      "tags": [
+        "christmas",
+        "snowglobe",
+        "tree"
+      ]
+    },
+    {
+      "file": "02-happy-reindeer.webp",
+      "name": "Happy Reindeer",
+      "tags": [
+        "christmas",
+        "reindeer",
+        "rudolph"
+      ]
+    },
+    {
+      "file": "03-christmas-wreath.webp",
+      "name": "Christmas Wreath",
+      "tags": [
+        "christmas",
+        "wreath",
+        "holly"
+      ]
+    },
+    {
+      "file": "04-holiday-truck.webp",
+      "name": "Holiday Truck",
+      "tags": [
+        "christmas",
+        "truck",
+        "tree"
+      ]
+    },
+    {
+      "file": "05-santa-hat.webp",
+      "name": "Santa Hat",
+      "tags": [
+        "christmas",
+        "santa",
+        "winter"
+      ]
+    },
+    {
+      "file": "06-holly-berries.webp",
+      "name": "Holly Berries",
+      "tags": [
+        "christmas",
+        "holly",
+        "berries"
+      ]
+    },
+    {
+      "file": "07-wrapped-gift.webp",
+      "name": "Wrapped Gift",
+      "tags": [
+        "christmas",
+        "gift",
+        "present"
+      ]
+    },
+    {
+      "file": "08-candy-canes-bow.webp",
+      "name": "Candy Canes & Bow",
+      "tags": [
+        "christmas",
+        "candy",
+        "ribbon"
+      ]
+    },
+    {
+      "file": "09-holly-red-snowflake.webp",
+      "name": "Holly Red Snowflake",
+      "tags": [
+        "christmas",
+        "snowflake",
+        "red"
+      ]
+    },
+    {
+      "file": "10-peach-blush-snowflake.webp",
+      "name": "Peach Blush Snowflake",
+      "tags": [
+        "christmas",
+        "snowflake",
+        "peach"
+      ]
+    },
+    {
+      "file": "11-mint-pine-snowflake.webp",
+      "name": "Mint Pine Snowflake",
+      "tags": [
+        "christmas",
+        "snowflake",
+        "mint"
+      ]
+    },
+    {
+      "file": "12-forest-moss-snowflake.webp",
+      "name": "Forest Moss Snowflake",
+      "tags": [
+        "christmas",
+        "snowflake",
+        "green"
+      ]
+    },
+    {
+      "file": "13-cranberry-snowflake.webp",
+      "name": "Cranberry Snowflake",
+      "tags": [
+        "christmas",
+        "snowflake",
+        "crimson"
+      ]
+    },
+    {
+      "file": "14-olive-spruce-snowflake.webp",
+      "name": "Olive Spruce Snowflake",
+      "tags": [
+        "christmas",
+        "snowflake",
+        "olive"
+      ]
+    },
+    {
+      "file": "15-deep-pine-snowflake.webp",
+      "name": "Deep Pine Snowflake",
+      "tags": [
+        "christmas",
+        "snowflake",
+        "pine"
+      ]
+    },
+    {
+      "file": "16-gingerbread-snowflake.webp",
+      "name": "Gingerbread Snowflake",
+      "tags": [
+        "christmas",
+        "snowflake",
+        "gingerbread"
+      ]
+    },
+    {
+      "file": "17-cream-fairy-lights.webp",
+      "name": "Cream Fairy Lights",
+      "tags": [
+        "christmas",
+        "lights",
+        "cream"
+      ]
+    },
+    {
+      "file": "18-pine-fairy-lights.webp",
+      "name": "Pine Fairy Lights",
+      "tags": [
+        "christmas",
+        "lights",
+        "pine"
+      ]
+    },
+    {
+      "file": "19-olive-fairy-lights.webp",
+      "name": "Olive Fairy Lights",
+      "tags": [
+        "christmas",
+        "lights",
+        "olive"
+      ]
+    },
+    {
+      "file": "20-cranberry-fairy-lights.webp",
+      "name": "Cranberry Fairy Lights",
+      "tags": [
+        "christmas",
+        "lights",
+        "red"
+      ]
+    },
+    {
+      "file": "21-moss-fairy-lights.webp",
+      "name": "Moss Fairy Lights",
+      "tags": [
+        "christmas",
+        "lights",
+        "moss"
+      ]
+    },
+    {
+      "file": "22-mint-fairy-lights.webp",
+      "name": "Mint Fairy Lights",
+      "tags": [
+        "christmas",
+        "lights",
+        "mint"
+      ]
+    },
+    {
+      "file": "23-peach-fairy-lights.webp",
+      "name": "Peach Fairy Lights",
+      "tags": [
+        "christmas",
+        "lights",
+        "peach"
+      ]
+    },
+    {
+      "file": "24-holly-red-fairy-lights.webp",
+      "name": "Holly Red Fairy Lights",
+      "tags": [
+        "christmas",
+        "lights",
+        "holly"
+      ]
+    }
+  ]
+}
