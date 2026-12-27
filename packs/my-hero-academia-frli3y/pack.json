@@ -1,0 +1,231 @@
+{
+  "version": 1,
+  "name": "My Hero Academia",
+  "author": "prajwal-svm",
+  "license": "CC0-1.0",
+  "tags": [
+    "anime",
+    "my hero academia",
+    "manga",
+    "comic",
+    "heroes"
+  ],
+  "skins": [
+    {
+      "file": "01-bakugo-suit.webp",
+      "name": "Bakugo Suit",
+      "tags": [
+        "suit",
+        "orange",
+        "charcoal"
+      ]
+    },
+    {
+      "file": "02-todoroki-suit.webp",
+      "name": "Todoroki Suit",
+      "tags": [
+        "suit",
+        "navy",
+        "harness"
+      ]
+    },
+    {
+      "file": "03-uraraka-suit.webp",
+      "name": "Uraraka Suit",
+      "tags": [
+        "suit",
+        "pink",
+        "white"
+      ]
+    },
+    {
+      "file": "04-deku-suit.webp",
+      "name": "Deku Suit",
+      "tags": [
+        "suit",
+        "green",
+        "belt"
+      ]
+    },
+    {
+      "file": "05-mineta-suit.webp",
+      "name": "Mineta Suit",
+      "tags": [
+        "suit",
+        "purple",
+        "gold"
+      ]
+    },
+    {
+      "file": "06-froppy-suit.webp",
+      "name": "Froppy Suit",
+      "tags": [
+        "suit",
+        "teal",
+        "visor"
+      ]
+    },
+    {
+      "file": "07-ua-uniform.webp",
+      "name": "U.A. Uniform",
+      "tags": [
+        "uniform",
+        "grey",
+        "tie"
+      ]
+    },
+    {
+      "file": "08-ua-gym-suit.webp",
+      "name": "U.A. Gym Suit",
+      "tags": [
+        "gym",
+        "navy",
+        "red"
+      ]
+    },
+    {
+      "file": "09-izuku-midoriya.webp",
+      "name": "Izuku Midoriya",
+      "tags": [
+        "deku",
+        "portrait",
+        "green"
+      ]
+    },
+    {
+      "file": "10-katsuki-bakugo.webp",
+      "name": "Katsuki Bakugo",
+      "tags": [
+        "bakugo",
+        "portrait",
+        "dark"
+      ]
+    },
+    {
+      "file": "11-shoto-todoroki.webp",
+      "name": "Shoto Todoroki",
+      "tags": [
+        "todoroki",
+        "portrait",
+        "navy"
+      ]
+    },
+    {
+      "file": "12-ochaco-uraraka.webp",
+      "name": "Ochaco Uraraka",
+      "tags": [
+        "uraraka",
+        "portrait",
+        "pink"
+      ]
+    },
+    {
+      "file": "13-dabi.webp",
+      "name": "Dabi",
+      "tags": [
+        "villain",
+        "portrait",
+        "dark"
+      ]
+    },
+    {
+      "file": "14-tsuyu-asui.webp",
+      "name": "Tsuyu Asui",
+      "tags": [
+        "froppy",
+        "portrait",
+        "teal"
+      ]
+    },
+    {
+      "file": "15-himiko-toga.webp",
+      "name": "Himiko Toga",
+      "tags": [
+        "villain",
+        "portrait",
+        "cream"
+      ]
+    },
+    {
+      "file": "16-minoru-mineta.webp",
+      "name": "Minoru Mineta",
+      "tags": [
+        "mineta",
+        "portrait",
+        "purple"
+      ]
+    },
+    {
+      "file": "17-class-1a-manga.webp",
+      "name": "Class 1-A Manga",
+      "tags": [
+        "manga",
+        "monochrome",
+        "group"
+      ]
+    },
+    {
+      "file": "18-bakugo-manga.webp",
+      "name": "Bakugo Manga",
+      "tags": [
+        "bakugo",
+        "manga",
+        "monochrome"
+      ]
+    },
+    {
+      "file": "19-hawks-manga.webp",
+      "name": "Hawks Manga",
+      "tags": [
+        "hawks",
+        "manga",
+        "monochrome"
+      ]
+    },
+    {
+      "file": "20-all-might-manga.webp",
+      "name": "All Might Manga",
+      "tags": [
+        "all might",
+        "manga",
+        "monochrome"
+      ]
+    },
+    {
+      "file": "21-eraser-head-manga.webp",
+      "name": "Eraser Head Manga",
+      "tags": [
+        "aizawa",
+        "manga",
+        "monochrome"
+      ]
+    },
+    {
+      "file": "22-tokoyami-manga.webp",
+      "name": "Tokoyami Manga",
+      "tags": [
+        "tokoyami",
+        "manga",
+        "monochrome"
+      ]
+    },
+    {
+      "file": "23-kirishima-manga.webp",
+      "name": "Kirishima Manga",
+      "tags": [
+        "red riot",
+        "manga",
+        "monochrome"
+      ]
+    },
+    {
+      "file": "24-midnight-manga.webp",
+      "name": "Midnight Manga",
+      "tags": [
+        "midnight",
+        "manga",
+        "monochrome"
+      ]
+    }
+  ]
+}

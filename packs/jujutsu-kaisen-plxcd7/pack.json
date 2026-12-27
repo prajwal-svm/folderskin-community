@@ -1,0 +1,231 @@
+{
+  "version": 1,
+  "name": "Jujutsu Kaisen",
+  "author": "prajwal-svm",
+  "license": "CC0-1.0",
+  "tags": [
+    "anime",
+    "jujutsu kaisen",
+    "cursed",
+    "comic",
+    "sorcerers"
+  ],
+  "skins": [
+    {
+      "file": "01-cursed-orange.webp",
+      "name": "Cursed Orange",
+      "tags": [
+        "sukuna",
+        "orange",
+        "minimal"
+      ]
+    },
+    {
+      "file": "02-cursed-crimson.webp",
+      "name": "Cursed Crimson",
+      "tags": [
+        "sukuna",
+        "red",
+        "minimal"
+      ]
+    },
+    {
+      "file": "03-cursed-mint.webp",
+      "name": "Cursed Mint",
+      "tags": [
+        "sukuna",
+        "mint",
+        "minimal"
+      ]
+    },
+    {
+      "file": "04-cursed-berry.webp",
+      "name": "Cursed Berry",
+      "tags": [
+        "sukuna",
+        "berry",
+        "minimal"
+      ]
+    },
+    {
+      "file": "05-cursed-blue.webp",
+      "name": "Cursed Blue",
+      "tags": [
+        "sukuna",
+        "blue",
+        "minimal"
+      ]
+    },
+    {
+      "file": "06-cursed-lavender.webp",
+      "name": "Cursed Lavender",
+      "tags": [
+        "sukuna",
+        "lavender",
+        "minimal"
+      ]
+    },
+    {
+      "file": "07-cursed-lilac.webp",
+      "name": "Cursed Lilac",
+      "tags": [
+        "sukuna",
+        "lilac",
+        "minimal"
+      ]
+    },
+    {
+      "file": "08-cursed-teal.webp",
+      "name": "Cursed Teal",
+      "tags": [
+        "sukuna",
+        "teal",
+        "minimal"
+      ]
+    },
+    {
+      "file": "09-yuji-itadori.webp",
+      "name": "Yuji Itadori",
+      "tags": [
+        "yuji",
+        "portrait",
+        "coral"
+      ]
+    },
+    {
+      "file": "10-megumi-fushiguro.webp",
+      "name": "Megumi Fushiguro",
+      "tags": [
+        "megumi",
+        "portrait",
+        "blue"
+      ]
+    },
+    {
+      "file": "11-nobara-kugisaki.webp",
+      "name": "Nobara Kugisaki",
+      "tags": [
+        "nobara",
+        "portrait",
+        "crimson"
+      ]
+    },
+    {
+      "file": "12-satoru-gojo.webp",
+      "name": "Satoru Gojo",
+      "tags": [
+        "gojo",
+        "portrait",
+        "lilac"
+      ]
+    },
+    {
+      "file": "13-ryomen-sukuna.webp",
+      "name": "Ryomen Sukuna",
+      "tags": [
+        "sukuna",
+        "portrait",
+        "berry"
+      ]
+    },
+    {
+      "file": "14-panda.webp",
+      "name": "Panda",
+      "tags": [
+        "panda",
+        "portrait",
+        "lilac"
+      ]
+    },
+    {
+      "file": "15-kento-nanami.webp",
+      "name": "Kento Nanami",
+      "tags": [
+        "nanami",
+        "portrait",
+        "orange"
+      ]
+    },
+    {
+      "file": "16-gojo-blindfold.webp",
+      "name": "Gojo Blindfold",
+      "tags": [
+        "gojo",
+        "portrait",
+        "teal"
+      ]
+    },
+    {
+      "file": "17-ratio-emblem.webp",
+      "name": "Ratio Emblem",
+      "tags": [
+        "nanami",
+        "emblem",
+        "orange"
+      ]
+    },
+    {
+      "file": "18-infinity-emblem.webp",
+      "name": "Infinity Emblem",
+      "tags": [
+        "gojo",
+        "emblem",
+        "blue"
+      ]
+    },
+    {
+      "file": "19-straw-doll-emblem.webp",
+      "name": "Straw Doll Emblem",
+      "tags": [
+        "nobara",
+        "emblem",
+        "crimson"
+      ]
+    },
+    {
+      "file": "20-curse-stitch-emblem.webp",
+      "name": "Curse Stitch Emblem",
+      "tags": [
+        "emblem",
+        "lavender",
+        "seal"
+      ]
+    },
+    {
+      "file": "21-cursed-speech-emblem.webp",
+      "name": "Cursed Speech Emblem",
+      "tags": [
+        "inumaki",
+        "emblem",
+        "mint"
+      ]
+    },
+    {
+      "file": "22-panda-emblem.webp",
+      "name": "Panda Emblem",
+      "tags": [
+        "panda",
+        "emblem",
+        "lilac"
+      ]
+    },
+    {
+      "file": "23-vessel-emblem.webp",
+      "name": "Vessel Emblem",
+      "tags": [
+        "sukuna",
+        "emblem",
+        "berry"
+      ]
+    },
+    {
+      "file": "24-ten-shadows-emblem.webp",
+      "name": "Ten Shadows Emblem",
+      "tags": [
+        "megumi",
+        "emblem",
+        "teal"
+      ]
+    }
+  ]
+}

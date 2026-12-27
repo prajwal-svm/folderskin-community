@@ -1,0 +1,231 @@
+{
+  "version": 1,
+  "name": "Tokyo Ghoul",
+  "author": "prajwal-svm",
+  "license": "CC0-1.0",
+  "tags": [
+    "anime",
+    "tokyo ghoul",
+    "manga",
+    "gothic",
+    "dark"
+  ],
+  "skins": [
+    {
+      "file": "01-mask-white.webp",
+      "name": "Mask White",
+      "tags": [
+        "mask",
+        "white",
+        "black"
+      ]
+    },
+    {
+      "file": "02-eyepatch-crimson.webp",
+      "name": "Eyepatch Crimson",
+      "tags": [
+        "eyepatch",
+        "crimson",
+        "white"
+      ]
+    },
+    {
+      "file": "03-kagune-white.webp",
+      "name": "Kagune White",
+      "tags": [
+        "kagune",
+        "white",
+        "crimson"
+      ]
+    },
+    {
+      "file": "04-kakugan-white.webp",
+      "name": "Kakugan White",
+      "tags": [
+        "kakugan",
+        "white",
+        "eyes"
+      ]
+    },
+    {
+      "file": "05-kakugan-crimson.webp",
+      "name": "Kakugan Crimson",
+      "tags": [
+        "kakugan",
+        "crimson",
+        "eyes"
+      ]
+    },
+    {
+      "file": "06-kagune-obsidian.webp",
+      "name": "Kagune Obsidian",
+      "tags": [
+        "kagune",
+        "black",
+        "crimson"
+      ]
+    },
+    {
+      "file": "07-eyepatch-obsidian.webp",
+      "name": "Eyepatch Obsidian",
+      "tags": [
+        "eyepatch",
+        "black",
+        "white"
+      ]
+    },
+    {
+      "file": "08-mask-crimson.webp",
+      "name": "Mask Crimson",
+      "tags": [
+        "mask",
+        "crimson",
+        "black"
+      ]
+    },
+    {
+      "file": "09-uta.webp",
+      "name": "Uta",
+      "tags": [
+        "mask maker",
+        "portrait",
+        "dark"
+      ]
+    },
+    {
+      "file": "10-juuzou-suzuya.webp",
+      "name": "Juuzou Suzuya",
+      "tags": [
+        "juuzou",
+        "portrait",
+        "white"
+      ]
+    },
+    {
+      "file": "11-touka-kirishima.webp",
+      "name": "Touka Kirishima",
+      "tags": [
+        "touka",
+        "portrait",
+        "indigo"
+      ]
+    },
+    {
+      "file": "12-ken-kaneki.webp",
+      "name": "Ken Kaneki",
+      "tags": [
+        "kaneki",
+        "portrait",
+        "eyepatch"
+      ]
+    },
+    {
+      "file": "13-awakened-kaneki.webp",
+      "name": "Awakened Kaneki",
+      "tags": [
+        "kaneki",
+        "portrait",
+        "dark"
+      ]
+    },
+    {
+      "file": "14-juuzou-re.webp",
+      "name": "Juuzou Suzuya Black",
+      "tags": [
+        "juuzou",
+        "portrait",
+        "crimson"
+      ]
+    },
+    {
+      "file": "15-shuu-tsukiyama.webp",
+      "name": "Shuu Tsukiyama",
+      "tags": [
+        "tsukiyama",
+        "portrait",
+        "violet"
+      ]
+    },
+    {
+      "file": "16-akira-mado.webp",
+      "name": "Akira Mado",
+      "tags": [
+        "akira",
+        "portrait",
+        "slate"
+      ]
+    },
+    {
+      "file": "17-kagune-manga.webp",
+      "name": "Kagune Manga",
+      "tags": [
+        "kagune",
+        "manga",
+        "monochrome"
+      ]
+    },
+    {
+      "file": "18-awakening-manga.webp",
+      "name": "Awakening Manga",
+      "tags": [
+        "kaneki",
+        "manga",
+        "monochrome"
+      ]
+    },
+    {
+      "file": "19-spider-lily-manga.webp",
+      "name": "Spider Lily Manga",
+      "tags": [
+        "higanbana",
+        "manga",
+        "black"
+      ]
+    },
+    {
+      "file": "20-black-reaper-manga.webp",
+      "name": "Black Reaper Manga",
+      "tags": [
+        "kaneki",
+        "manga",
+        "monochrome"
+      ]
+    },
+    {
+      "file": "21-xiii-manga.webp",
+      "name": "XIII Manga",
+      "tags": [
+        "juuzou",
+        "manga",
+        "monochrome"
+      ]
+    },
+    {
+      "file": "22-checkerboard-mind-manga.webp",
+      "name": "Checkerboard Mind",
+      "tags": [
+        "surreal",
+        "manga",
+        "monochrome"
+      ]
+    },
+    {
+      "file": "23-rabbit-manga.webp",
+      "name": "Rabbit Manga",
+      "tags": [
+        "touka",
+        "manga",
+        "monochrome"
+      ]
+    },
+    {
+      "file": "24-mask-maker-manga.webp",
+      "name": "Mask Maker Manga",
+      "tags": [
+        "uta",
+        "manga",
+        "monochrome"
+      ]
+    }
+  ]
+}
