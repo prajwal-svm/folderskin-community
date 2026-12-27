@@ -1,26 +1,34 @@
 {
   "version": 2,
-  "generation": "73cb71c0c1958fa7",
-  "packs": 35,
-  "skins": 608,
+  "generation": "deef7873a9bf8f42",
+  "packs": 36,
+  "skins": 632,
   "catalog": {
-    "url": "catalog/73cb71c0c1958fa7.sqlite.gz",
-    "sha256": "9ad08c4090e81b8dd2f03302a62659f8993b6b2bb23b08cd1ee3db8ad99b77a9",
-    "bytes": 223401
+    "url": "catalog/deef7873a9bf8f42.sqlite.gz",
+    "sha256": "78231576a84a5044fc8dcefd3a378ca30bb3537ebf426023b4263a52010bb785",
+    "bytes": 227135
   },
   "featured": [
+    "illustrated-premium-q5ra4y",
     "scientists-pop-art-nb3dfx",
     "classic-art-5rxas2",
-    "watercolour-world-rt2klu"
+    "watercolour-world-rt2klu",
+    "jujutsu-kaisen-plxcd7",
+    "my-hero-academia-frli3y",
+    "tokyo-ghoul-oemh27"
   ],
   "official": [
     "classic-art-5rxas2",
     "countries-in-paper-lhadao",
     "greek-art-djsofb",
+    "illustrated-premium-q5ra4y",
+    "jujutsu-kaisen-plxcd7",
     "motivation-posters-4jccig",
+    "my-hero-academia-frli3y",
     "pop-art-weekdays-da7mt7",
     "scientists-pop-art-nb3dfx",
     "soft-rainbow-7towm2",
+    "tokyo-ghoul-oemh27",
     "us-national-parks-c6setq",
     "watercolour-world-rt2klu"
   ],

@@ -1,0 +1,329 @@
+{
+  "version": 2,
+  "id": "illustrated-premium-q5ra4y",
+  "hash": "b6f6da938dd54544",
+  "name": "Illustrated Premium",
+  "author": "prajwal-svm",
+  "license": "CC0-1.0",
+  "tags": [
+    "illustrated",
+    "minimal",
+    "colourful",
+    "clean",
+    "categories"
+  ],
+  "skins": [
+    {
+      "file": "01-projects.webp",
+      "name": "Projects",
+      "tags": [
+        "projects",
+        "blueprint",
+        "blue"
+      ],
+      "sha256": "1c50cbcde98c053ad9993f7cfc164626ae8cf511ed7d90c17dc58be251bc7134",
+      "bytes": 133010,
+      "w": 1024,
+      "h": 1024
+    },
+    {
+      "file": "02-fitness.webp",
+      "name": "Fitness",
+      "tags": [
+        "fitness",
+        "workout",
+        "coral"
+      ],
+      "sha256": "86b0db144b37d000a161571925ad4d22ae2ae9d9a2ac03fbfec26b32d1b4298a",
+      "bytes": 100280,
+      "w": 1024,
+      "h": 1024
+    },
+    {
+      "file": "03-library.webp",
+      "name": "Library",
+      "tags": [
+        "library",
+        "books",
+        "purple"
+      ],
+      "sha256": "e69418ce3a30871f42adde3cf020a3125287251bff36e49d7c09e7964c2a2f1b",
+      "bytes": 94534,
+      "w": 1024,
+      "h": 1024
+    },
+    {
+      "file": "04-plants.webp",
+      "name": "Plants",
+      "tags": [
+        "plants",
+        "botanical",
+        "green"
+      ],
+      "sha256": "0ec655d4f96c5b230aa04a38d6f746f1d1cecd5e69035b674b2707fcfdc8a5a1",
+      "bytes": 94518,
+      "w": 1024,
+      "h": 1024
+    },
+    {
+      "file": "05-photos.webp",
+      "name": "Photos",
+      "tags": [
+        "photos",
+        "polaroid",
+        "amber"
+      ],
+      "sha256": "80abffd43d5eab5c5a26166bb5e02f2d0f017994987b57649de1032edb92bc49",
+      "bytes": 131966,
+      "w": 1024,
+      "h": 1024
+    },
+    {
+      "file": "06-music.webp",
+      "name": "Music",
+      "tags": [
+        "music",
+        "vinyl",
+        "pink"
+      ],
+      "sha256": "9334052b32a8ffe49c9e57e07ddf64298e8ba06945d165921edf4a604f169334",
+      "bytes": 97094,
+      "w": 1024,
+      "h": 1024
+    },
+    {
+      "file": "07-videos.webp",
+      "name": "Videos",
+      "tags": [
+        "videos",
+        "cinema",
+        "red"
+      ],
+      "sha256": "5470914ec71e54aa0ce95893cb9fa15e849624bc7e9a0db195ccbc755c0136a7",
+      "bytes": 97816,
+      "w": 1024,
+      "h": 1024
+    },
+    {
+      "file": "08-letters.webp",
+      "name": "Letters",
+      "tags": [
+        "letters",
+        "mail",
+        "sky"
+      ],
+      "sha256": "e8839ef517cc23423ca3c9af5885590bc613adf0336bfb1ed7b10142e0def928",
+      "bytes": 113500,
+      "w": 1024,
+      "h": 1024
+    },
+    {
+      "file": "09-travel.webp",
+      "name": "Travel",
+      "tags": [
+        "travel",
+        "map",
+        "teal"
+      ],
+      "sha256": "ea3a624706958d333f00e6c91cbb3564e0beefe4b57db2d15c114bb9654d8466",
+      "bytes": 128262,
+      "w": 1024,
+      "h": 1024
+    },
+    {
+      "file": "10-finance.webp",
+      "name": "Finance",
+      "tags": [
+        "finance",
+        "money",
+        "indigo"
+      ],
+      "sha256": "0cf33c5a369b9739dde2365d87026f8e5105e831e8f7fbda5d82302f7ebf4e53",
+      "bytes": 93298,
+      "w": 1024,
+      "h": 1024
+    },
+    {
+      "file": "11-code.webp",
+      "name": "Code",
+      "tags": [
+        "code",
+        "developer",
+        "slate"
+      ],
+      "sha256": "4c3f5604e45f2353a2a69bbf23a1ea8fc2976ed8395a627484d3cf61796df030",
+      "bytes": 84740,
+      "w": 1024,
+      "h": 1024
+    },
+    {
+      "file": "12-design.webp",
+      "name": "Design",
+      "tags": [
+        "design",
+        "vector",
+        "orange"
+      ],
+      "sha256": "4931a9334d057f85c58b249175fec760e09e53275a5ed1e961146b91556b410a",
+      "bytes": 73090,
+      "w": 1024,
+      "h": 1024
+    },
+    {
+      "file": "13-school.webp",
+      "name": "School",
+      "tags": [
+        "school",
+        "study",
+        "yellow"
+      ],
+      "sha256": "9a256d120b40d6c0ec327cd31262f77895fb4918915abcff76c7d4f0d7d34594",
+      "bytes": 103810,
+      "w": 1024,
+      "h": 1024
+    },
+    {
+      "file": "14-work.webp",
+      "name": "Work",
+      "tags": [
+        "work",
+        "office",
+        "steel"
+      ],
+      "sha256": "7491fd2957585fb17d79b8a1f080bf7e450cd276745eecc0e727426153940107",
+      "bytes": 86710,
+      "w": 1024,
+      "h": 1024
+    },
+    {
+      "file": "15-downloads.webp",
+      "name": "Downloads",
+      "tags": [
+        "downloads",
+        "cloud",
+        "cyan"
+      ],
+      "sha256": "a6ab3f1ac998a053be76cfc6edfd1a496c6a98e39eecd25a34fca81020a95086",
+      "bytes": 73066,
+      "w": 1024,
+      "h": 1024
+    },
+    {
+      "file": "16-health.webp",
+      "name": "Health",
+      "tags": [
+        "health",
+        "medical",
+        "rose"
+      ],
+      "sha256": "526c531d08b12081476ade2f396c903a81d23b5d3914738f90d12971138a509f",
+      "bytes": 88106,
+      "w": 1024,
+      "h": 1024
+    },
+    {
+      "file": "17-pets.webp",
+      "name": "Pets",
+      "tags": [
+        "pets",
+        "dog",
+        "tan"
+      ],
+      "sha256": "2f9e67fb344f8e3a33871ed459fdacb837e8cfb0fdada841c5b96c7b56ea504f",
+      "bytes": 100618,
+      "w": 1024,
+      "h": 1024
+    },
+    {
+      "file": "18-kids.webp",
+      "name": "Kids",
+      "tags": [
+        "kids",
+        "play",
+        "lime"
+      ],
+      "sha256": "06c86e239994fadf1feef34771a8975e78bd3c4dd3cc37a0e12ffa13e6c2710a",
+      "bytes": 90844,
+      "w": 1024,
+      "h": 1024
+    },
+    {
+      "file": "19-cooking.webp",
+      "name": "Cooking",
+      "tags": [
+        "cooking",
+        "recipes",
+        "terracotta"
+      ],
+      "sha256": "99c4bdd9d0b409a952df86aec81c0b8354fde64f26ae4f268df7260543ad3598",
+      "bytes": 108434,
+      "w": 1024,
+      "h": 1024
+    },
+    {
+      "file": "20-games.webp",
+      "name": "Games",
+      "tags": [
+        "games",
+        "controller",
+        "violet"
+      ],
+      "sha256": "9d3f1e01984f8b480f636994eb896020128ccdc46bae845de4bda986876e8aef",
+      "bytes": 87822,
+      "w": 1024,
+      "h": 1024
+    },
+    {
+      "file": "21-shopping.webp",
+      "name": "Shopping",
+      "tags": [
+        "shopping",
+        "retail",
+        "magenta"
+      ],
+      "sha256": "2460d5fad3ee9414e288f6ee6d547106c3df6250fdd4624c5b881ab54189dd79",
+      "bytes": 73322,
+      "w": 1024,
+      "h": 1024
+    },
+    {
+      "file": "22-notes.webp",
+      "name": "Notes",
+      "tags": [
+        "notes",
+        "sticky-notes",
+        "beige"
+      ],
+      "sha256": "4fad27ad013bbe14fc1fddf45c27a948bc63bf219c3693549b652791b6f507f4",
+      "bytes": 87346,
+      "w": 1024,
+      "h": 1024
+    },
+    {
+      "file": "23-backups.webp",
+      "name": "Backups",
+      "tags": [
+        "backups",
+        "sync",
+        "aqua"
+      ],
+      "sha256": "dce149d2c12bef46ee4841d096630ccc30c9a6d3e481f36f321d981e0fba8954",
+      "bytes": 69548,
+      "w": 1024,
+      "h": 1024
+    },
+    {
+      "file": "24-ideas.webp",
+      "name": "Ideas",
+      "tags": [
+        "ideas",
+        "lightbulb",
+        "midnight"
+      ],
+      "sha256": "f31db1f7d2ae98125d9106ed04b937a53caffa485733d03cdf4e257f6e36be05",
+      "bytes": 137596,
+      "w": 1024,
+      "h": 1024
+    }
+  ]
+}
