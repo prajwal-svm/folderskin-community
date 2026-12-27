@@ -1,0 +1,204 @@
+{
+  "version": 1,
+  "name": "Purple Coquette",
+  "author": "prajwal-svm",
+  "license": "CC0-1.0",
+  "tags": [
+    "coquette",
+    "purple",
+    "lavender",
+    "bows",
+    "pastel"
+  ],
+  "skins": [
+    {
+      "file": "01-lilac-gingham-pearl-bow.webp",
+      "name": "Lilac Gingham Pearl Bow",
+      "tags": [
+        "pearls",
+        "gingham",
+        "lilac"
+      ]
+    },
+    {
+      "file": "02-violet-tartan-lace-bow.webp",
+      "name": "Violet Tartan Lace Bow",
+      "tags": [
+        "tartan",
+        "lace-bow",
+        "violet"
+      ]
+    },
+    {
+      "file": "03-periwinkle-hearts-ribbon.webp",
+      "name": "Periwinkle Hearts Ribbon",
+      "tags": [
+        "hearts",
+        "periwinkle",
+        "ribbon"
+      ]
+    },
+    {
+      "file": "04-lilac-dots-ruffle-bow.webp",
+      "name": "Lilac Dots Ruffle Bow",
+      "tags": [
+        "polka-dots",
+        "ruffle-bow",
+        "lilac"
+      ]
+    },
+    {
+      "file": "05-diagonal-lavender-bow.webp",
+      "name": "Diagonal Lavender Bow",
+      "tags": [
+        "gingham",
+        "diagonal",
+        "lavender"
+      ]
+    },
+    {
+      "file": "06-lavender-chevron-bow.webp",
+      "name": "Lavender Chevron Bow",
+      "tags": [
+        "chevron",
+        "zigzag",
+        "lavender"
+      ]
+    },
+    {
+      "file": "07-lilac-argyle-satin-bow.webp",
+      "name": "Lilac Argyle Satin Bow",
+      "tags": [
+        "argyle",
+        "lilac",
+        "satin-bow"
+      ]
+    },
+    {
+      "file": "08-mauve-polka-dot-bow.webp",
+      "name": "Mauve Polka Dot Bow",
+      "tags": [
+        "polka-dots",
+        "mauve",
+        "vintage"
+      ]
+    },
+    {
+      "file": "09-mosaic-squares-bow.webp",
+      "name": "Mosaic Squares Bow",
+      "tags": [
+        "mosaic",
+        "pixel",
+        "orchid"
+      ]
+    },
+    {
+      "file": "10-violet-checker-ribbon.webp",
+      "name": "Violet Checker Ribbon",
+      "tags": [
+        "checkerboard",
+        "violet",
+        "ribbon"
+      ]
+    },
+    {
+      "file": "11-lavender-sprigs-bow.webp",
+      "name": "Lavender Sprigs Bow",
+      "tags": [
+        "lavender",
+        "botanical",
+        "floral"
+      ]
+    },
+    {
+      "file": "12-purple-sequin-puffy-bow.webp",
+      "name": "Purple Sequin Puffy Bow",
+      "tags": [
+        "sequins",
+        "glitter",
+        "puffy-bow"
+      ]
+    },
+    {
+      "file": "13-ditsy-meadow-mini-bow.webp",
+      "name": "Ditsy Meadow Mini Bow",
+      "tags": [
+        "ditsy",
+        "floral",
+        "meadow"
+      ]
+    },
+    {
+      "file": "14-pastel-plaid-heart-bow.webp",
+      "name": "Pastel Plaid Heart Bow",
+      "tags": [
+        "plaid",
+        "hearts",
+        "pastel"
+      ]
+    },
+    {
+      "file": "15-lilac-hearts-pearl-bow.webp",
+      "name": "Lilac Hearts Pearl Bow",
+      "tags": [
+        "pearls",
+        "hearts",
+        "lilac"
+      ]
+    },
+    {
+      "file": "16-watercolor-daisy-bow.webp",
+      "name": "Watercolor Daisy Bow",
+      "tags": [
+        "watercolor",
+        "daisy-bow",
+        "plaid"
+      ]
+    },
+    {
+      "file": "17-lavender-field-bow.webp",
+      "name": "Lavender Field Bow",
+      "tags": [
+        "lavender",
+        "meadow",
+        "gingham-bow"
+      ]
+    },
+    {
+      "file": "18-botanical-sketch-bow.webp",
+      "name": "Botanical Sketch Bow",
+      "tags": [
+        "botanical",
+        "sketch",
+        "floral"
+      ]
+    },
+    {
+      "file": "19-dusty-violet-checker-bow.webp",
+      "name": "Dusty Violet Checker Bow",
+      "tags": [
+        "checkerboard",
+        "mauve",
+        "polka-dot-bow"
+      ]
+    },
+    {
+      "file": "20-purple-tulip-ribbon-bow.webp",
+      "name": "Purple Tulip Ribbon Bow",
+      "tags": [
+        "tulips",
+        "crocus",
+        "purple"
+      ]
+    },
+    {
+      "file": "21-orchid-gingham-silk-bow.webp",
+      "name": "Orchid Gingham Silk Bow",
+      "tags": [
+        "gingham",
+        "orchid",
+        "silk-bow"
+      ]
+    }
+  ]
+}
