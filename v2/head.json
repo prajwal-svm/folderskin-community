@@ -1,12 +1,12 @@
 {
   "version": 2,
-  "generation": "c304d29116f4c269",
-  "packs": 56,
-  "skins": 1082,
+  "generation": "f5e719dc1a6f7170",
+  "packs": 59,
+  "skins": 1154,
   "catalog": {
-    "url": "catalog/c304d29116f4c269.sqlite.gz",
-    "sha256": "44c67d561e243da7834f0e29f5dc8c4fe7d6320647f72555df4ce8330c8c0247",
-    "bytes": 266676
+    "url": "catalog/f5e719dc1a6f7170.sqlite.gz",
+    "sha256": "46a2885b898ab201ab5b482d4a8f4344a6067ef7933ea7720808a5adbcd00397",
+    "bytes": 271805
   },
   "featured": [
     "illustrated-premium-q5ra4y",
@@ -35,10 +35,14 @@
     "spy-x-family-se4cvq",
     "dragon-ball-zznlvr",
     "death-note-qyvdl4",
-    "cowboy-bebop-5744lg"
+    "cowboy-bebop-5744lg",
+    "dr-stone-hoxqij",
+    "black-clover-fp2rff",
+    "zom-100-q6f5l5"
   ],
   "official": [
     "attack-on-titan-yc6hph",
+    "black-clover-fp2rff",
     "classic-art-5rxas2",
     "coquette-colorful-rcl5mq",
     "coquette-pink-unejqc",
@@ -48,6 +52,7 @@
     "cutesy-pink-gqp6ts",
     "death-note-qyvdl4",
     "demon-slayer-7gpflq",
+    "dr-stone-hoxqij",
     "dragon-ball-zznlvr",
     "futuristic-mpv2x6",
     "greek-art-djsofb",
@@ -70,7 +75,8 @@
     "tokyo-ghoul-oemh27",
     "us-national-parks-c6setq",
     "watercolour-world-rt2klu",
-    "y2k-chrome-oqpxgw"
+    "y2k-chrome-oqpxgw",
+    "zom-100-q6f5l5"
   ],
   "mirrors": [
     "https://packs.folderskin.app"
