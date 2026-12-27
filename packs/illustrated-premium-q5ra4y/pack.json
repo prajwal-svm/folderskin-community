@@ -1,0 +1,231 @@
+{
+  "version": 1,
+  "name": "Illustrated Premium",
+  "author": "prajwal-svm",
+  "license": "CC0-1.0",
+  "tags": [
+    "illustrated",
+    "minimal",
+    "colourful",
+    "clean",
+    "categories"
+  ],
+  "skins": [
+    {
+      "file": "01-projects.webp",
+      "name": "Projects",
+      "tags": [
+        "projects",
+        "blueprint",
+        "blue"
+      ]
+    },
+    {
+      "file": "02-fitness.webp",
+      "name": "Fitness",
+      "tags": [
+        "fitness",
+        "workout",
+        "coral"
+      ]
+    },
+    {
+      "file": "03-library.webp",
+      "name": "Library",
+      "tags": [
+        "library",
+        "books",
+        "purple"
+      ]
+    },
+    {
+      "file": "04-plants.webp",
+      "name": "Plants",
+      "tags": [
+        "plants",
+        "botanical",
+        "green"
+      ]
+    },
+    {
+      "file": "05-photos.webp",
+      "name": "Photos",
+      "tags": [
+        "photos",
+        "polaroid",
+        "amber"
+      ]
+    },
+    {
+      "file": "06-music.webp",
+      "name": "Music",
+      "tags": [
+        "music",
+        "vinyl",
+        "pink"
+      ]
+    },
+    {
+      "file": "07-videos.webp",
+      "name": "Videos",
+      "tags": [
+        "videos",
+        "cinema",
+        "red"
+      ]
+    },
+    {
+      "file": "08-letters.webp",
+      "name": "Letters",
+      "tags": [
+        "letters",
+        "mail",
+        "sky"
+      ]
+    },
+    {
+      "file": "09-travel.webp",
+      "name": "Travel",
+      "tags": [
+        "travel",
+        "map",
+        "teal"
+      ]
+    },
+    {
+      "file": "10-finance.webp",
+      "name": "Finance",
+      "tags": [
+        "finance",
+        "money",
+        "indigo"
+      ]
+    },
+    {
+      "file": "11-code.webp",
+      "name": "Code",
+      "tags": [
+        "code",
+        "developer",
+        "slate"
+      ]
+    },
+    {
+      "file": "12-design.webp",
+      "name": "Design",
+      "tags": [
+        "design",
+        "vector",
+        "orange"
+      ]
+    },
+    {
+      "file": "13-school.webp",
+      "name": "School",
+      "tags": [
+        "school",
+        "study",
+        "yellow"
+      ]
+    },
+    {
+      "file": "14-work.webp",
+      "name": "Work",
+      "tags": [
+        "work",
+        "office",
+        "steel"
+      ]
+    },
+    {
+      "file": "15-downloads.webp",
+      "name": "Downloads",
+      "tags": [
+        "downloads",
+        "cloud",
+        "cyan"
+      ]
+    },
+    {
+      "file": "16-health.webp",
+      "name": "Health",
+      "tags": [
+        "health",
+        "medical",
+        "rose"
+      ]
+    },
+    {
+      "file": "17-pets.webp",
+      "name": "Pets",
+      "tags": [
+        "pets",
+        "dog",
+        "tan"
+      ]
+    },
+    {
+      "file": "18-kids.webp",
+      "name": "Kids",
+      "tags": [
+        "kids",
+        "play",
+        "lime"
+      ]
+    },
+    {
+      "file": "19-cooking.webp",
+      "name": "Cooking",
+      "tags": [
+        "cooking",
+        "recipes",
+        "terracotta"
+      ]
+    },
+    {
+      "file": "20-games.webp",
+      "name": "Games",
+      "tags": [
+        "games",
+        "controller",
+        "violet"
+      ]
+    },
+    {
+      "file": "21-shopping.webp",
+      "name": "Shopping",
+      "tags": [
+        "shopping",
+        "retail",
+        "magenta"
+      ]
+    },
+    {
+      "file": "22-notes.webp",
+      "name": "Notes",
+      "tags": [
+        "notes",
+        "sticky-notes",
+        "beige"
+      ]
+    },
+    {
+      "file": "23-backups.webp",
+      "name": "Backups",
+      "tags": [
+        "backups",
+        "sync",
+        "aqua"
+      ]
+    },
+    {
+      "file": "24-ideas.webp",
+      "name": "Ideas",
+      "tags": [
+        "ideas",
+        "lightbulb",
+        "midnight"
+      ]
+    }
+  ]
+}
