@@ -1,0 +1,172 @@
+{
+  "version": 2,
+  "id": "money-work-liquid-glass-ya7mdx",
+  "hash": "e344826fa1862578",
+  "name": "Money & Work — Liquid Glass",
+  "author": "prajwal-svm",
+  "license": "CC0-1.0",
+  "tags": [
+    "finance",
+    "work",
+    "glass",
+    "dark"
+  ],
+  "skins": [
+    {
+      "file": "01-investments.webp",
+      "name": "Investments",
+      "tags": [
+        "finance",
+        "investing",
+        "green"
+      ],
+      "sha256": "bbb0da0cef39a53565ec38858beb58def32ffd665461f1d1466e1b054d1f289b",
+      "bytes": 214154,
+      "w": 1024,
+      "h": 1024
+    },
+    {
+      "file": "02-savings.webp",
+      "name": "Savings",
+      "tags": [
+        "finance",
+        "savings",
+        "gold"
+      ],
+      "sha256": "6312cd86bc4a9e582f6ebd7173f71d8648bfb5c5dd871bfa540b94157a7ce4c9",
+      "bytes": 225906,
+      "w": 1024,
+      "h": 1024
+    },
+    {
+      "file": "03-taxes.webp",
+      "name": "Taxes",
+      "tags": [
+        "finance",
+        "taxes",
+        "red"
+      ],
+      "sha256": "8c48504df5cbd4bbc790f414d3885b139722a6742a500e5404a7b4a308a8ac81",
+      "bytes": 211494,
+      "w": 1024,
+      "h": 1024
+    },
+    {
+      "file": "04-invoices.webp",
+      "name": "Invoices",
+      "tags": [
+        "finance",
+        "invoices",
+        "blue"
+      ],
+      "sha256": "0c7520e2c51733ad3d80f55bd61ba91fe23fed9dd8646e2c31eb0cc70442c232",
+      "bytes": 199204,
+      "w": 1024,
+      "h": 1024
+    },
+    {
+      "file": "05-budget.webp",
+      "name": "Budget",
+      "tags": [
+        "finance",
+        "budget",
+        "planning"
+      ],
+      "sha256": "3746011315ce3676525ee8045f9e9bbc4083948f5e11c34e5b97f532acf9bf59",
+      "bytes": 215136,
+      "w": 1024,
+      "h": 1024
+    },
+    {
+      "file": "06-vault.webp",
+      "name": "Vault",
+      "tags": [
+        "security",
+        "vault",
+        "dark"
+      ],
+      "sha256": "5ab6f97099830198f10a89bf86f1449b6cf397995a597a4dd933ba9dd24dca4f",
+      "bytes": 227260,
+      "w": 1024,
+      "h": 1024
+    },
+    {
+      "file": "07-work.webp",
+      "name": "Work",
+      "tags": [
+        "work",
+        "office",
+        "blue"
+      ],
+      "sha256": "1919ab6881857833243f4125f1d7ce0d5557abec2ab2f8c3cceb457776b06297",
+      "bytes": 194560,
+      "w": 1024,
+      "h": 1024
+    },
+    {
+      "file": "08-clients.webp",
+      "name": "Clients",
+      "tags": [
+        "work",
+        "clients",
+        "brown"
+      ],
+      "sha256": "07aa52302a1022aae29597a4b2dbe78b84ad10e7339d3f5e799f0bb261f3e8d2",
+      "bytes": 202382,
+      "w": 1024,
+      "h": 1024
+    },
+    {
+      "file": "09-contracts.webp",
+      "name": "Contracts",
+      "tags": [
+        "work",
+        "legal",
+        "red"
+      ],
+      "sha256": "90841c94945708aa96be618bba509222c430e743759034571efb9da510bbda78",
+      "bytes": 197400,
+      "w": 1024,
+      "h": 1024
+    },
+    {
+      "file": "10-strategy.webp",
+      "name": "Strategy",
+      "tags": [
+        "work",
+        "strategy",
+        "teal"
+      ],
+      "sha256": "dd8b2cc6a49549ff3ceb8a4cc84020eeaddc1e007b6df91774b8f18e50326892",
+      "bytes": 218456,
+      "w": 1024,
+      "h": 1024
+    },
+    {
+      "file": "11-career.webp",
+      "name": "Career",
+      "tags": [
+        "work",
+        "career",
+        "dark"
+      ],
+      "sha256": "25ff148f70874fc1bbbb93d1fdcf842d42497e5e7859bbe52913fd8e94fb8e97",
+      "bytes": 184286,
+      "w": 1024,
+      "h": 1024
+    },
+    {
+      "file": "12-out-of-office.webp",
+      "name": "Out of Office",
+      "tags": [
+        "travel",
+        "vacation",
+        "warm"
+      ],
+      "sha256": "829c37658b06c95fa9d8b43d3d090c5114bbcc13ef70cd9ff16ca01f2c03aa4d",
+      "bytes": 169668,
+      "w": 1024,
+      "h": 1024
+    }
+  ]
+}

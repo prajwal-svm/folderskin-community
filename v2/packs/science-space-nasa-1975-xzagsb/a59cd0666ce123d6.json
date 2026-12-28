@@ -1,0 +1,172 @@
+{
+  "version": 2,
+  "id": "science-space-nasa-1975-xzagsb",
+  "hash": "a59cd0666ce123d6",
+  "name": "Science & Space — NASA 1975",
+  "author": "prajwal-svm",
+  "license": "CC0-1.0",
+  "tags": [
+    "science",
+    "space",
+    "retro",
+    "minimal"
+  ],
+  "skins": [
+    {
+      "file": "01-cosmos.webp",
+      "name": "Cosmos",
+      "tags": [
+        "space",
+        "galaxy",
+        "dark"
+      ],
+      "sha256": "b38537d3261413fc0abf7d95ef9e53bf9ce641991fd90a3ee2d96ef0afa15619",
+      "bytes": 57630,
+      "w": 1024,
+      "h": 1024
+    },
+    {
+      "file": "02-missions.webp",
+      "name": "Missions",
+      "tags": [
+        "space",
+        "rocket",
+        "orange"
+      ],
+      "sha256": "0d0e7011b2117b4ab4ff5974f655e53339167126397fd8ef5d99455d80e5b8a4",
+      "bytes": 48342,
+      "w": 1024,
+      "h": 1024
+    },
+    {
+      "file": "03-observatory.webp",
+      "name": "Observatory",
+      "tags": [
+        "space",
+        "telescope",
+        "gold"
+      ],
+      "sha256": "dd69fb466985ccea7eff03a652068067542eb745bd87ac260e40784ed20d4d20",
+      "bytes": 49130,
+      "w": 1024,
+      "h": 1024
+    },
+    {
+      "file": "04-physics.webp",
+      "name": "Physics",
+      "tags": [
+        "science",
+        "physics",
+        "blue"
+      ],
+      "sha256": "0372cfff20877642d64fae5bfdd967cba93c1ec9b1bc04963a101f3db6519afd",
+      "bytes": 89654,
+      "w": 1024,
+      "h": 1024
+    },
+    {
+      "file": "05-chemistry.webp",
+      "name": "Chemistry",
+      "tags": [
+        "science",
+        "chemistry",
+        "green"
+      ],
+      "sha256": "0ce0fe2f8d2ec906c9a7b8493ec67c81212b954c00d1008ed17cbf8aba125ef4",
+      "bytes": 53696,
+      "w": 1024,
+      "h": 1024
+    },
+    {
+      "file": "06-biology.webp",
+      "name": "Biology",
+      "tags": [
+        "science",
+        "biology",
+        "teal"
+      ],
+      "sha256": "10eabc8efc8e85da7abf6dd488c00f3619c3b14a90abd0e5adf312a1959646ff",
+      "bytes": 47882,
+      "w": 1024,
+      "h": 1024
+    },
+    {
+      "file": "07-neuroscience.webp",
+      "name": "Neuroscience",
+      "tags": [
+        "science",
+        "brain",
+        "purple"
+      ],
+      "sha256": "c354c2baab50d5e60ccc3e1d1cabbea5cf98e8b7a528c9595dac650fe138b6b6",
+      "bytes": 61084,
+      "w": 1024,
+      "h": 1024
+    },
+    {
+      "file": "08-botany.webp",
+      "name": "Botany",
+      "tags": [
+        "science",
+        "botany",
+        "green"
+      ],
+      "sha256": "4da64b5475dfe6db791bbfa7466a7920794d1b5d759aaff0066a2de8a9f43b9c",
+      "bytes": 45246,
+      "w": 1024,
+      "h": 1024
+    },
+    {
+      "file": "09-geology.webp",
+      "name": "Geology",
+      "tags": [
+        "science",
+        "geology",
+        "earth"
+      ],
+      "sha256": "4ef24af0d4a50f1e6bf2e5fdb50e1001e12963f1d884590d4d18e8216ea6b824",
+      "bytes": 52098,
+      "w": 1024,
+      "h": 1024
+    },
+    {
+      "file": "10-electronics.webp",
+      "name": "Electronics",
+      "tags": [
+        "science",
+        "electronics",
+        "copper"
+      ],
+      "sha256": "4b0e74a321a68738e1a406dd7ed38de13b794a4d3d503ec723b7e125e202a31c",
+      "bytes": 35018,
+      "w": 1024,
+      "h": 1024
+    },
+    {
+      "file": "11-mathematics.webp",
+      "name": "Mathematics",
+      "tags": [
+        "science",
+        "math",
+        "gold"
+      ],
+      "sha256": "2140220dcd2142ab04110f5f40a098f9f1eaf6adb7d77ebbf29893602eab6892",
+      "bytes": 42720,
+      "w": 1024,
+      "h": 1024
+    },
+    {
+      "file": "12-research.webp",
+      "name": "Research",
+      "tags": [
+        "science",
+        "research",
+        "blue"
+      ],
+      "sha256": "5264c7a63195feed718bd0b49973cc456802d598748b08c1d63e2aa95e4d7547",
+      "bytes": 39944,
+      "w": 1024,
+      "h": 1024
+    }
+  ]
+}
