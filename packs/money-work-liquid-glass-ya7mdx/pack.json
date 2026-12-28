@@ -1,0 +1,122 @@
+{
+  "version": 1,
+  "name": "Money & Work \u2014 Liquid Glass",
+  "author": "prajwal-svm",
+  "license": "CC0-1.0",
+  "tags": [
+    "finance",
+    "work",
+    "glass",
+    "dark"
+  ],
+  "skins": [
+    {
+      "file": "01-investments.webp",
+      "name": "Investments",
+      "tags": [
+        "finance",
+        "investing",
+        "green"
+      ]
+    },
+    {
+      "file": "02-savings.webp",
+      "name": "Savings",
+      "tags": [
+        "finance",
+        "savings",
+        "gold"
+      ]
+    },
+    {
+      "file": "03-taxes.webp",
+      "name": "Taxes",
+      "tags": [
+        "finance",
+        "taxes",
+        "red"
+      ]
+    },
+    {
+      "file": "04-invoices.webp",
+      "name": "Invoices",
+      "tags": [
+        "finance",
+        "invoices",
+        "blue"
+      ]
+    },
+    {
+      "file": "05-budget.webp",
+      "name": "Budget",
+      "tags": [
+        "finance",
+        "budget",
+        "planning"
+      ]
+    },
+    {
+      "file": "06-vault.webp",
+      "name": "Vault",
+      "tags": [
+        "security",
+        "vault",
+        "dark"
+      ]
+    },
+    {
+      "file": "07-work.webp",
+      "name": "Work",
+      "tags": [
+        "work",
+        "office",
+        "blue"
+      ]
+    },
+    {
+      "file": "08-clients.webp",
+      "name": "Clients",
+      "tags": [
+        "work",
+        "clients",
+        "brown"
+      ]
+    },
+    {
+      "file": "09-contracts.webp",
+      "name": "Contracts",
+      "tags": [
+        "work",
+        "legal",
+        "red"
+      ]
+    },
+    {
+      "file": "10-strategy.webp",
+      "name": "Strategy",
+      "tags": [
+        "work",
+        "strategy",
+        "teal"
+      ]
+    },
+    {
+      "file": "11-career.webp",
+      "name": "Career",
+      "tags": [
+        "work",
+        "career",
+        "dark"
+      ]
+    },
+    {
+      "file": "12-out-of-office.webp",
+      "name": "Out of Office",
+      "tags": [
+        "travel",
+        "vacation",
+        "warm"
+      ]
+    }
+  ]
+}

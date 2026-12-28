@@ -4,80 +4,118 @@
   "author": "prajwal-svm",
   "license": "CC0-1.0",
   "tags": [
-    "money",
-    "work",
     "finance",
-    "office",
-    "savings"
+    "work",
+    "3d",
+    "minimal"
   ],
   "skins": [
     {
-      "file": "investments.webp",
+      "file": "01-investments.webp",
       "name": "Investments",
       "tags": [
+        "finance",
         "investing",
-        "stocks",
-        "markets"
+        "green"
       ]
     },
     {
-      "file": "work.webp",
-      "name": "Work",
-      "tags": [
-        "job",
-        "laptop"
-      ]
-    },
-    {
-      "file": "savings.webp",
+      "file": "02-savings.webp",
       "name": "Savings",
       "tags": [
-        "piggy bank",
-        "budget"
+        "finance",
+        "savings",
+        "gold"
       ]
     },
     {
-      "file": "deadline.webp",
-      "name": "Deadline",
+      "file": "03-taxes.webp",
+      "name": "Taxes",
       "tags": [
-        "deadline",
-        "stress",
-        "typewriter"
+        "finance",
+        "taxes",
+        "red"
       ]
     },
     {
-      "file": "plans.webp",
-      "name": "Plans",
+      "file": "04-invoices.webp",
+      "name": "Invoices",
       "tags": [
-        "plans",
-        "strategy",
-        "goals"
+        "finance",
+        "invoices",
+        "blue"
       ]
     },
     {
-      "file": "nest-egg.webp",
-      "name": "Nest Egg",
+      "file": "05-budget.webp",
+      "name": "Budget",
       "tags": [
-        "retirement",
-        "nest egg"
+        "finance",
+        "budget",
+        "planning"
       ]
     },
     {
-      "file": "out-of-office.webp",
-      "name": "Out of Office",
-      "tags": [
-        "vacation",
-        "out of office",
-        "holiday"
-      ]
-    },
-    {
-      "file": "vault.webp",
+      "file": "06-vault.webp",
       "name": "Vault",
       "tags": [
+        "security",
         "vault",
-        "safe",
-        "secure"
+        "dark"
+      ]
+    },
+    {
+      "file": "07-work.webp",
+      "name": "Work",
+      "tags": [
+        "work",
+        "office",
+        "blue"
+      ]
+    },
+    {
+      "file": "08-clients.webp",
+      "name": "Clients",
+      "tags": [
+        "work",
+        "clients",
+        "brown"
+      ]
+    },
+    {
+      "file": "09-contracts.webp",
+      "name": "Contracts",
+      "tags": [
+        "work",
+        "legal",
+        "red"
+      ]
+    },
+    {
+      "file": "10-strategy.webp",
+      "name": "Strategy",
+      "tags": [
+        "work",
+        "strategy",
+        "teal"
+      ]
+    },
+    {
+      "file": "11-career.webp",
+      "name": "Career",
+      "tags": [
+        "work",
+        "career",
+        "dark"
+      ]
+    },
+    {
+      "file": "12-out-of-office.webp",
+      "name": "Out of Office",
+      "tags": [
+        "travel",
+        "vacation",
+        "warm"
       ]
     }
   ]

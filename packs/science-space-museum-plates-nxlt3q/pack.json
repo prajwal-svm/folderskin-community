@@ -1,0 +1,122 @@
+{
+  "version": 1,
+  "name": "Science & Space \u2014 Museum Plates",
+  "author": "prajwal-svm",
+  "license": "CC0-1.0",
+  "tags": [
+    "science",
+    "space",
+    "vintage",
+    "archival"
+  ],
+  "skins": [
+    {
+      "file": "01-cosmos.webp",
+      "name": "Cosmos",
+      "tags": [
+        "space",
+        "galaxy",
+        "dark"
+      ]
+    },
+    {
+      "file": "02-missions.webp",
+      "name": "Missions",
+      "tags": [
+        "space",
+        "rocket",
+        "orange"
+      ]
+    },
+    {
+      "file": "03-observatory.webp",
+      "name": "Observatory",
+      "tags": [
+        "space",
+        "telescope",
+        "gold"
+      ]
+    },
+    {
+      "file": "04-physics.webp",
+      "name": "Physics",
+      "tags": [
+        "science",
+        "physics",
+        "blue"
+      ]
+    },
+    {
+      "file": "05-chemistry.webp",
+      "name": "Chemistry",
+      "tags": [
+        "science",
+        "chemistry",
+        "green"
+      ]
+    },
+    {
+      "file": "06-biology.webp",
+      "name": "Biology",
+      "tags": [
+        "science",
+        "biology",
+        "teal"
+      ]
+    },
+    {
+      "file": "07-neuroscience.webp",
+      "name": "Neuroscience",
+      "tags": [
+        "science",
+        "brain",
+        "purple"
+      ]
+    },
+    {
+      "file": "08-botany.webp",
+      "name": "Botany",
+      "tags": [
+        "science",
+        "botany",
+        "green"
+      ]
+    },
+    {
+      "file": "09-geology.webp",
+      "name": "Geology",
+      "tags": [
+        "science",
+        "geology",
+        "earth"
+      ]
+    },
+    {
+      "file": "10-electronics.webp",
+      "name": "Electronics",
+      "tags": [
+        "science",
+        "electronics",
+        "copper"
+      ]
+    },
+    {
+      "file": "11-mathematics.webp",
+      "name": "Mathematics",
+      "tags": [
+        "science",
+        "math",
+        "gold"
+      ]
+    },
+    {
+      "file": "12-research.webp",
+      "name": "Research",
+      "tags": [
+        "science",
+        "research",
+        "blue"
+      ]
+    }
+  ]
+}
