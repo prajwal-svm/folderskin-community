@@ -1,0 +1,328 @@
+{
+  "version": 2,
+  "id": "one-punch-man-ouvyra",
+  "hash": "5a08d409630a4b0a",
+  "name": "One-Punch Man",
+  "author": "prajwal-svm",
+  "license": "CC0-1.0",
+  "tags": [
+    "anime",
+    "hero",
+    "illustrated",
+    "manga"
+  ],
+  "skins": [
+    {
+      "file": "01-saitama.webp",
+      "name": "Saitama",
+      "tags": [
+        "anime",
+        "hero",
+        "portrait"
+      ],
+      "sha256": "f651b983d96ab082facc18cb18dff93c5289179cbf435f197925cbe52f6af3dd",
+      "bytes": 162128,
+      "w": 1024,
+      "h": 1024
+    },
+    {
+      "file": "02-genos.webp",
+      "name": "Genos",
+      "tags": [
+        "anime",
+        "hero",
+        "portrait"
+      ],
+      "sha256": "1bbf22a0dada02b5c60c6955e3f9eed70417a7b71f60229e8d6e7293f70f76bc",
+      "bytes": 215010,
+      "w": 1024,
+      "h": 1024
+    },
+    {
+      "file": "03-tatsumaki.webp",
+      "name": "Tatsumaki",
+      "tags": [
+        "anime",
+        "hero",
+        "portrait"
+      ],
+      "sha256": "bc788a1e860d1ad362fb9c0fd05cc66ef73b7b13777291c1f768aa084f674c4d",
+      "bytes": 298740,
+      "w": 1024,
+      "h": 1024
+    },
+    {
+      "file": "04-garou.webp",
+      "name": "Garou",
+      "tags": [
+        "anime",
+        "hero",
+        "portrait"
+      ],
+      "sha256": "f8b31ac991e0b8b565bcaeb601a70cb864c3eac60fb6d14542a816f94be15bf9",
+      "bytes": 224206,
+      "w": 1024,
+      "h": 1024
+    },
+    {
+      "file": "05-fubuki.webp",
+      "name": "Fubuki",
+      "tags": [
+        "anime",
+        "hero",
+        "portrait"
+      ],
+      "sha256": "9cf55e222a767f8926795c5a27877dd8b9e4ee087557d0345850993fa70ca7e9",
+      "bytes": 227706,
+      "w": 1024,
+      "h": 1024
+    },
+    {
+      "file": "06-sonic.webp",
+      "name": "Speed-o'-Sound Sonic",
+      "tags": [
+        "anime",
+        "hero",
+        "portrait"
+      ],
+      "sha256": "0d8186602061cad3b1c69c37abde2ba8c633d4a6d7a71c5996ff3ad1ea5ba375",
+      "bytes": 197102,
+      "w": 1024,
+      "h": 1024
+    },
+    {
+      "file": "07-metal-bat.webp",
+      "name": "Metal Bat",
+      "tags": [
+        "anime",
+        "hero",
+        "portrait"
+      ],
+      "sha256": "b6fb67c210e956adb22620c3bc3791c1bc6e46dc6724df00ffb6d4e49d559f63",
+      "bytes": 208192,
+      "w": 1024,
+      "h": 1024
+    },
+    {
+      "file": "08-mumen-rider.webp",
+      "name": "Mumen Rider",
+      "tags": [
+        "anime",
+        "hero",
+        "portrait"
+      ],
+      "sha256": "7508d9104f38389c87be7a9a8d280458c248cedc92c672a9575fa1d7ebc86d4b",
+      "bytes": 235872,
+      "w": 1024,
+      "h": 1024
+    },
+    {
+      "file": "09-saitama-white-folder.webp",
+      "name": "Saitama White Folder",
+      "tags": [
+        "anime",
+        "saitama",
+        "minimal"
+      ],
+      "sha256": "17d632c0193cf7d2b8f49ee9d17e19b88e5a1c89960673871a3c7144f5b697c4",
+      "bytes": 17536,
+      "w": 1024,
+      "h": 1024
+    },
+    {
+      "file": "10-saitama-silver-folder.webp",
+      "name": "Saitama Silver Folder",
+      "tags": [
+        "anime",
+        "saitama",
+        "minimal"
+      ],
+      "sha256": "93c9e6724225fe853fa912e115f76da905abbfbb6863e02746a934812801c754",
+      "bytes": 18898,
+      "w": 1024,
+      "h": 1024
+    },
+    {
+      "file": "11-saitama-yellow-folder.webp",
+      "name": "Saitama Yellow Folder",
+      "tags": [
+        "anime",
+        "saitama",
+        "minimal"
+      ],
+      "sha256": "030646d5df2ba9fb99c094b9d4b0b8a555e3efa25cbd6e53918b16363fd9055b",
+      "bytes": 21852,
+      "w": 1024,
+      "h": 1024
+    },
+    {
+      "file": "12-saitama-ochre-folder.webp",
+      "name": "Saitama Ochre Folder",
+      "tags": [
+        "anime",
+        "saitama",
+        "minimal"
+      ],
+      "sha256": "ebf0b7168dc579939683c43cdc40f976966ab5d94642f4096677a0a52c902913",
+      "bytes": 21432,
+      "w": 1024,
+      "h": 1024
+    },
+    {
+      "file": "13-saitama-vermilion-folder.webp",
+      "name": "Saitama Vermilion Folder",
+      "tags": [
+        "anime",
+        "saitama",
+        "minimal"
+      ],
+      "sha256": "4ab340f5c6883620d848bd3af7c961c96ede21261640c3cc6a4bd1b1081b3139",
+      "bytes": 21244,
+      "w": 1024,
+      "h": 1024
+    },
+    {
+      "file": "14-saitama-crimson-folder.webp",
+      "name": "Saitama Crimson Folder",
+      "tags": [
+        "anime",
+        "saitama",
+        "minimal"
+      ],
+      "sha256": "be72c563d864b302e0a7e0087c972cd566560b02330cc2fd1a0924b998b1808a",
+      "bytes": 19140,
+      "w": 1024,
+      "h": 1024
+    },
+    {
+      "file": "15-saitama-peach-folder.webp",
+      "name": "Saitama Peach Folder",
+      "tags": [
+        "anime",
+        "saitama",
+        "minimal"
+      ],
+      "sha256": "376630f0f0510dd3770645a7f6b8320f3b64d14a9eb7f2f1e1ec6e7fc674763f",
+      "bytes": 22264,
+      "w": 1024,
+      "h": 1024
+    },
+    {
+      "file": "16-saitama-tan-folder.webp",
+      "name": "Saitama Tan Folder",
+      "tags": [
+        "anime",
+        "saitama",
+        "minimal"
+      ],
+      "sha256": "773b3024d025267b0adff8ae6f91860118a3aedd2a73ee71d40079908e65a7dd",
+      "bytes": 21256,
+      "w": 1024,
+      "h": 1024
+    },
+    {
+      "file": "17-saitama-tan-doc.webp",
+      "name": "Saitama Tan Doc",
+      "tags": [
+        "anime",
+        "saitama",
+        "document"
+      ],
+      "sha256": "5cc1a2c065e970611a7ac90c001689d86ff44bc0af7cbb65641cf4eb47d7d008",
+      "bytes": 21500,
+      "w": 1024,
+      "h": 1024
+    },
+    {
+      "file": "18-saitama-peach-doc.webp",
+      "name": "Saitama Peach Doc",
+      "tags": [
+        "anime",
+        "saitama",
+        "document"
+      ],
+      "sha256": "9200ee38eba4c6057e93302b689f44b4a370c378f70799fd993025723f400e94",
+      "bytes": 22768,
+      "w": 1024,
+      "h": 1024
+    },
+    {
+      "file": "19-saitama-crimson-doc.webp",
+      "name": "Saitama Crimson Doc",
+      "tags": [
+        "anime",
+        "saitama",
+        "document"
+      ],
+      "sha256": "a75edb324e2848005334c66f1f2cdb292948ad8410917712f6d5d7af5f4954db",
+      "bytes": 20448,
+      "w": 1024,
+      "h": 1024
+    },
+    {
+      "file": "20-saitama-vermilion-doc.webp",
+      "name": "Saitama Vermilion Doc",
+      "tags": [
+        "anime",
+        "saitama",
+        "document"
+      ],
+      "sha256": "96c39894dadea8b3647bdc23493eca3d3069cd73609d214f7ce6d094b217b2a0",
+      "bytes": 21486,
+      "w": 1024,
+      "h": 1024
+    },
+    {
+      "file": "21-saitama-ochre-doc.webp",
+      "name": "Saitama Ochre Doc",
+      "tags": [
+        "anime",
+        "saitama",
+        "document"
+      ],
+      "sha256": "7eb6a2ce90589369b6ff2e4738a9d926cbc994410bbbc2a0f229dbc5a6c4f0a8",
+      "bytes": 21628,
+      "w": 1024,
+      "h": 1024
+    },
+    {
+      "file": "22-saitama-yellow-doc.webp",
+      "name": "Saitama Yellow Doc",
+      "tags": [
+        "anime",
+        "saitama",
+        "document"
+      ],
+      "sha256": "3037489a2019a237cb48abedeafc89f1fdb7766dfbf13f85e424f8a7cbbb3ddf",
+      "bytes": 22632,
+      "w": 1024,
+      "h": 1024
+    },
+    {
+      "file": "23-saitama-silver-doc.webp",
+      "name": "Saitama Silver Doc",
+      "tags": [
+        "anime",
+        "saitama",
+        "document"
+      ],
+      "sha256": "acd644764637ec82b3712af901292141b0ce077c8fe437af0ac50083d35619e3",
+      "bytes": 18212,
+      "w": 1024,
+      "h": 1024
+    },
+    {
+      "file": "24-saitama-white-doc.webp",
+      "name": "Saitama White Doc",
+      "tags": [
+        "anime",
+        "saitama",
+        "document"
+      ],
+      "sha256": "5eb1f4e9d8dd019b190aaa23983e0dd4160ff99eb361d88f39ee875734e9538b",
+      "bytes": 17964,
+      "w": 1024,
+      "h": 1024
+    }
+  ]
+}

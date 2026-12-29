@@ -2,6 +2,26 @@
   "version": 1,
   "packs": [
     {
+      "id": "adventure-time-2wzifa",
+      "name": "Adventure Time",
+      "author": "prajwal-svm",
+      "license": "CC0-1.0",
+      "tags": [
+        "cartoon",
+        "cute",
+        "illustrated",
+        "colorful",
+        "character",
+        "folder",
+        "minimal",
+        "note"
+      ],
+      "count": 24,
+      "hash": "c16045aa3713c1e2",
+      "added": 1798503610,
+      "official": true
+    },
+    {
       "id": "attack-on-titan-yc6hph",
       "name": "Attack on Titan",
       "author": "prajwal-svm",
@@ -51,6 +71,25 @@
       "count": 25,
       "hash": "f0df46d149a5ab83",
       "added": 1798366466,
+      "official": true
+    },
+    {
+      "id": "bambi-fslnog",
+      "name": "Bambi",
+      "author": "prajwal-svm",
+      "license": "CC0-1.0",
+      "tags": [
+        "woodland",
+        "vintage",
+        "cute",
+        "nature",
+        "portrait",
+        "leaf",
+        "scroll"
+      ],
+      "count": 24,
+      "hash": "bd9d37feaeaf2833",
+      "added": 1798503610,
       "official": true
     },
     {
@@ -913,6 +952,24 @@
       "official": true
     },
     {
+      "id": "cute-bunny-6s7mhv",
+      "name": "Cute Bunny",
+      "author": "prajwal-svm",
+      "license": "CC0-1.0",
+      "tags": [
+        "kawaii",
+        "bunny",
+        "cute",
+        "pastel",
+        "minimal",
+        "document"
+      ],
+      "count": 24,
+      "hash": "3dc3f1a7e88ea20c",
+      "added": 1798503610,
+      "official": true
+    },
+    {
       "id": "cutesy-pink-gqp6ts",
       "name": "Cutesy Pink",
       "author": "prajwal-svm",
@@ -952,6 +1009,25 @@
       "count": 12,
       "hash": "54f1948846c60fb5",
       "added": 1798359578,
+      "official": true
+    },
+    {
+      "id": "daisy-flower-og3ahi",
+      "name": "Daisy Flower",
+      "author": "prajwal-svm",
+      "license": "CC0-1.0",
+      "tags": [
+        "floral",
+        "aesthetic",
+        "nature",
+        "pastel",
+        "daisy",
+        "gingham",
+        "folio"
+      ],
+      "count": 24,
+      "hash": "61ba49d1408e4d53",
+      "added": 1798503610,
       "official": true
     },
     {
@@ -1567,6 +1643,43 @@
       "official": true
     },
     {
+      "id": "haikyu-s6nao7",
+      "name": "Haikyu!!",
+      "author": "prajwal-svm",
+      "license": "CC0-1.0",
+      "tags": [
+        "anime",
+        "sports",
+        "manga",
+        "illustrated",
+        "portrait",
+        "cute",
+        "milk"
+      ],
+      "count": 24,
+      "hash": "a2d8c22c1ecb6067",
+      "added": 1798503610,
+      "official": true
+    },
+    {
+      "id": "howl-s-moving-castle-lpso3z",
+      "name": "Howl's Moving Castle",
+      "author": "prajwal-svm",
+      "license": "CC0-1.0",
+      "tags": [
+        "anime",
+        "ghibli",
+        "magic",
+        "illustrated",
+        "character",
+        "scroll"
+      ],
+      "count": 24,
+      "hash": "81bd724e7c34ff44",
+      "added": 1798503610,
+      "official": true
+    },
+    {
       "id": "illustrated-premium-q5ra4y",
       "name": "Illustrated Premium",
       "author": "prajwal-svm",
@@ -1741,6 +1854,24 @@
       "official": true
     },
     {
+      "id": "kuromi-t7fyri",
+      "name": "Kuromi",
+      "author": "prajwal-svm",
+      "license": "CC0-1.0",
+      "tags": [
+        "kawaii",
+        "cute",
+        "pastel",
+        "goth",
+        "character",
+        "document"
+      ],
+      "count": 24,
+      "hash": "c1cb2dc6c1849542",
+      "added": 1798503610,
+      "official": true
+    },
+    {
       "id": "labubu-afjs57",
       "name": "Labubu",
       "author": "prajwal-svm",
@@ -1804,6 +1935,24 @@
       "count": 5,
       "hash": "1e6408da0536da5c",
       "added": 1790296298
+    },
+    {
+      "id": "molang-4hk3jk",
+      "name": "Molang",
+      "author": "prajwal-svm",
+      "license": "CC0-1.0",
+      "tags": [
+        "kawaii",
+        "cute",
+        "bunny",
+        "pastel",
+        "minimal",
+        "document"
+      ],
+      "count": 27,
+      "hash": "6d0d4fc495501d3d",
+      "added": 1798503610,
+      "official": true
     },
     {
       "id": "money-work-k2umqg",
@@ -2056,6 +2205,26 @@
       "count": 24,
       "hash": "e8493c2a39b8804b",
       "added": 1798366466,
+      "official": true
+    },
+    {
+      "id": "one-punch-man-ouvyra",
+      "name": "One-Punch Man",
+      "author": "prajwal-svm",
+      "license": "CC0-1.0",
+      "tags": [
+        "anime",
+        "hero",
+        "illustrated",
+        "manga",
+        "portrait",
+        "saitama",
+        "minimal",
+        "document"
+      ],
+      "count": 24,
+      "hash": "5a08d409630a4b0a",
+      "added": 1798503610,
       "official": true
     },
     {
@@ -2314,6 +2483,24 @@
       "official": true
     },
     {
+      "id": "ponyo-z52n6y",
+      "name": "Ponyo",
+      "author": "prajwal-svm",
+      "license": "CC0-1.0",
+      "tags": [
+        "anime",
+        "ghibli",
+        "ocean",
+        "cute",
+        "seashell",
+        "letter"
+      ],
+      "count": 24,
+      "hash": "60782e40e4b51edb",
+      "added": 1798503610,
+      "official": true
+    },
+    {
       "id": "pop-art-weekdays-da7mt7",
       "name": "Pop Art Weekdays",
       "author": "prajwal-svm",
@@ -2349,6 +2536,25 @@
       "count": 7,
       "hash": "f0799bd615d44c9c",
       "added": 1790296298,
+      "official": true
+    },
+    {
+      "id": "princess-mononoke-is7dgb",
+      "name": "Princess Mononoke",
+      "author": "prajwal-svm",
+      "license": "CC0-1.0",
+      "tags": [
+        "anime",
+        "ghibli",
+        "fantasy",
+        "illustrated",
+        "character",
+        "nature",
+        "scroll"
+      ],
+      "count": 24,
+      "hash": "e898de0e1b5331a7",
+      "added": 1798503610,
       "official": true
     },
     {
@@ -3007,6 +3213,24 @@
       "count": 1,
       "hash": "97625de26fab27bf",
       "added": 1790303632
+    },
+    {
+      "id": "trippy-wwcah4",
+      "name": "Trippy",
+      "author": "prajwal-svm",
+      "license": "CC0-1.0",
+      "tags": [
+        "psychedelic",
+        "neon",
+        "retro",
+        "colorful",
+        "swirl",
+        "document"
+      ],
+      "count": 24,
+      "hash": "9e3f945b36b1f92e",
+      "added": 1798503610,
+      "official": true
     },
     {
       "id": "us-national-parks-c6setq",

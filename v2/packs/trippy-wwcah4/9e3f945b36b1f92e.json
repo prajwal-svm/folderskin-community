@@ -1,0 +1,328 @@
+{
+  "version": 2,
+  "id": "trippy-wwcah4",
+  "hash": "9e3f945b36b1f92e",
+  "name": "Trippy",
+  "author": "prajwal-svm",
+  "license": "CC0-1.0",
+  "tags": [
+    "psychedelic",
+    "neon",
+    "retro",
+    "colorful"
+  ],
+  "skins": [
+    {
+      "file": "01-all-seeing-eye.webp",
+      "name": "All-Seeing Eye",
+      "tags": [
+        "psychedelic",
+        "neon",
+        "retro"
+      ],
+      "sha256": "cbf518426a30789d1cd86b7bae2f0ede86c132d617e7a7abcb98848577862393",
+      "bytes": 53228,
+      "w": 1024,
+      "h": 1024
+    },
+    {
+      "file": "02-neon-rainbow.webp",
+      "name": "Neon Rainbow",
+      "tags": [
+        "psychedelic",
+        "neon",
+        "retro"
+      ],
+      "sha256": "65f31e628344fd0dbfca8121839849323b06c280afe70af566483c898542ee4d",
+      "bytes": 70380,
+      "w": 1024,
+      "h": 1024
+    },
+    {
+      "file": "03-eyeball-lips.webp",
+      "name": "Eyeball Lips",
+      "tags": [
+        "psychedelic",
+        "neon",
+        "retro"
+      ],
+      "sha256": "cc4f1cdc9ffa76c41051fc478d6c09f3af567e58a6d4ad8abca4e4b4c1abb92f",
+      "bytes": 45228,
+      "w": 1024,
+      "h": 1024
+    },
+    {
+      "file": "04-mint-skull.webp",
+      "name": "Mint Skull",
+      "tags": [
+        "psychedelic",
+        "neon",
+        "retro"
+      ],
+      "sha256": "f86f4937930cd1eb8db1d860d849f18fafa8a4c95afa320ae63d036fb69b9040",
+      "bytes": 28334,
+      "w": 1024,
+      "h": 1024
+    },
+    {
+      "file": "05-psychedelic-leaf.webp",
+      "name": "Psychedelic Leaf",
+      "tags": [
+        "psychedelic",
+        "neon",
+        "retro"
+      ],
+      "sha256": "586d88f4db305ce76bf09332353b69d03272aa3fcbb7a5de1eb9996e4c0866d2",
+      "bytes": 33488,
+      "w": 1024,
+      "h": 1024
+    },
+    {
+      "file": "06-spotted-mushrooms.webp",
+      "name": "Spotted Mushrooms",
+      "tags": [
+        "psychedelic",
+        "neon",
+        "retro"
+      ],
+      "sha256": "1167039e1505b627ac88f76d19d400cedab70a06d10840a7be581d1087e3f3e9",
+      "bytes": 37242,
+      "w": 1024,
+      "h": 1024
+    },
+    {
+      "file": "07-cosmic-planet.webp",
+      "name": "Cosmic Planet",
+      "tags": [
+        "psychedelic",
+        "neon",
+        "retro"
+      ],
+      "sha256": "763d4d982c085834f641ad2db423b5c689ec6d28a8d9b660fb41561fd1c68d8a",
+      "bytes": 63266,
+      "w": 1024,
+      "h": 1024
+    },
+    {
+      "file": "08-fanged-lips.webp",
+      "name": "Fanged Lips",
+      "tags": [
+        "psychedelic",
+        "neon",
+        "retro"
+      ],
+      "sha256": "48845b50e1f4a655d5c4e01c51ccec671f9d885163ed2e9289d72a14c36aff14",
+      "bytes": 41616,
+      "w": 1024,
+      "h": 1024
+    },
+    {
+      "file": "09-mint-cyan-swirl.webp",
+      "name": "Mint Cyan Swirl",
+      "tags": [
+        "psychedelic",
+        "swirl",
+        "colorful"
+      ],
+      "sha256": "f3b0d4161c6f1fd924741661356e7dff54bd38a2e7f495d6efa25b12a915beb2",
+      "bytes": 405486,
+      "w": 1024,
+      "h": 1024
+    },
+    {
+      "file": "10-pastel-acid-swirl.webp",
+      "name": "Pastel Acid Swirl",
+      "tags": [
+        "psychedelic",
+        "swirl",
+        "colorful"
+      ],
+      "sha256": "6d17d233382bbc3f48863cb5a101134de6205aa6da231cffd235d1ea6a4e04aa",
+      "bytes": 375630,
+      "w": 1024,
+      "h": 1024
+    },
+    {
+      "file": "11-lime-violet-swirl.webp",
+      "name": "Lime Violet Swirl",
+      "tags": [
+        "psychedelic",
+        "swirl",
+        "colorful"
+      ],
+      "sha256": "81a1db116b4003c3e93741e6a1fed873b7874eba3740ab209a6435543227aa1e",
+      "bytes": 399202,
+      "w": 1024,
+      "h": 1024
+    },
+    {
+      "file": "12-magenta-cyan-swirl.webp",
+      "name": "Magenta Cyan Swirl",
+      "tags": [
+        "psychedelic",
+        "swirl",
+        "colorful"
+      ],
+      "sha256": "d50eda2419d10562a2e24d9cb598804ae2bb04e5a33c0c497e89390fa9b10099",
+      "bytes": 391814,
+      "w": 1024,
+      "h": 1024
+    },
+    {
+      "file": "13-magenta-teal-swirl.webp",
+      "name": "Magenta Teal Swirl",
+      "tags": [
+        "psychedelic",
+        "swirl",
+        "colorful"
+      ],
+      "sha256": "889d78a64232e510a53f245673dab14c4600af0b6c03279954804306dcd20067",
+      "bytes": 411742,
+      "w": 1024,
+      "h": 1024
+    },
+    {
+      "file": "14-indigo-amber-swirl.webp",
+      "name": "Indigo Amber Swirl",
+      "tags": [
+        "psychedelic",
+        "swirl",
+        "colorful"
+      ],
+      "sha256": "3c0c3c1a4d3fa4e8c54763d3cbbfbeec52bc5a8b56582d6a8468a70d12bc7fa1",
+      "bytes": 402454,
+      "w": 1024,
+      "h": 1024
+    },
+    {
+      "file": "15-crimson-lime-swirl.webp",
+      "name": "Crimson Lime Swirl",
+      "tags": [
+        "psychedelic",
+        "swirl",
+        "colorful"
+      ],
+      "sha256": "86c33d430683dfb64181e4f763c99552218d68d85f0e4d3ffbda59948f837e26",
+      "bytes": 391984,
+      "w": 1024,
+      "h": 1024
+    },
+    {
+      "file": "16-neon-prism-swirl.webp",
+      "name": "Neon Prism Swirl",
+      "tags": [
+        "psychedelic",
+        "swirl",
+        "colorful"
+      ],
+      "sha256": "c0a1c4da33d6e5bb83d1d3d3715b106da127dad0815fe21d7ee22b2f8c872146",
+      "bytes": 389274,
+      "w": 1024,
+      "h": 1024
+    },
+    {
+      "file": "17-neon-spring-doc.webp",
+      "name": "Neon Spring Doc",
+      "tags": [
+        "psychedelic",
+        "neon",
+        "document"
+      ],
+      "sha256": "3834333e7943fb4cff6133394964192da7c7bfcd09924e4f8045b66f89d6d0e0",
+      "bytes": 8524,
+      "w": 1024,
+      "h": 1024
+    },
+    {
+      "file": "18-neon-cyan-doc.webp",
+      "name": "Neon Cyan Doc",
+      "tags": [
+        "psychedelic",
+        "neon",
+        "document"
+      ],
+      "sha256": "7a614547eb83b23af3083dcbe2b584ed4ce1fc8f4dc2c68573601e05c15a74b9",
+      "bytes": 8736,
+      "w": 1024,
+      "h": 1024
+    },
+    {
+      "file": "19-neon-cobalt-doc.webp",
+      "name": "Neon Cobalt Doc",
+      "tags": [
+        "psychedelic",
+        "neon",
+        "document"
+      ],
+      "sha256": "790c70f52eaae5420bbf02810a190eb13e417d7564d84c4e234d4bf26b7cd422",
+      "bytes": 8066,
+      "w": 1024,
+      "h": 1024
+    },
+    {
+      "file": "20-neon-hotpink-doc.webp",
+      "name": "Neon Hotpink Doc",
+      "tags": [
+        "psychedelic",
+        "neon",
+        "document"
+      ],
+      "sha256": "4ad923b7719668b82ed13d01c023bc65ff4718af85c5af0b2e36277fcf894166",
+      "bytes": 8550,
+      "w": 1024,
+      "h": 1024
+    },
+    {
+      "file": "21-neon-yellow-doc.webp",
+      "name": "Neon Yellow Doc",
+      "tags": [
+        "psychedelic",
+        "neon",
+        "document"
+      ],
+      "sha256": "96260c909d5a3ea3d85a460e3662dec0206b17f59ac4823eef5547bd0f7c6f23",
+      "bytes": 8738,
+      "w": 1024,
+      "h": 1024
+    },
+    {
+      "file": "22-neon-lime-doc.webp",
+      "name": "Neon Lime Doc",
+      "tags": [
+        "psychedelic",
+        "neon",
+        "document"
+      ],
+      "sha256": "d7ffc43637e9cb1b9f65073a1922bda464f5d70028612d29e83d02d195c979d7",
+      "bytes": 8838,
+      "w": 1024,
+      "h": 1024
+    },
+    {
+      "file": "23-neon-orange-doc.webp",
+      "name": "Neon Orange Doc",
+      "tags": [
+        "psychedelic",
+        "neon",
+        "document"
+      ],
+      "sha256": "daa40ed6c4879ca0cd7695046bb70d4c33c380368f0ed698f83f8abfa3084aa6",
+      "bytes": 8346,
+      "w": 1024,
+      "h": 1024
+    },
+    {
+      "file": "24-neon-magenta-doc.webp",
+      "name": "Neon Magenta Doc",
+      "tags": [
+        "psychedelic",
+        "neon",
+        "document"
+      ],
+      "sha256": "b07c38076bf03bb69f292aa9e80435c3afb408c6827ffcc35ad64e107545c355",
+      "bytes": 8596,
+      "w": 1024,
+      "h": 1024
+    }
+  ]
+}
