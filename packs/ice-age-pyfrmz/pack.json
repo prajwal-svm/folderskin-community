@@ -1,0 +1,141 @@
+{
+  "version": 1,
+  "name": "Ice Age",
+  "author": "prajwal-svm",
+  "license": "CC0-1.0",
+  "tags": [
+    "ice-age",
+    "movies",
+    "animation",
+    "family",
+    "folder"
+  ],
+  "skins": [
+    {
+      "file": "01-ice-age-classic-vertical.webp",
+      "name": "Ice Age (Vertical)",
+      "tags": [
+        "ice-age",
+        "animation",
+        "folder"
+      ]
+    },
+    {
+      "file": "02-dawn-of-the-dinosaurs-horizontal.webp",
+      "name": "Dawn of the Dinosaurs (Horizontal)",
+      "tags": [
+        "ice-age",
+        "animation",
+        "folder"
+      ]
+    },
+    {
+      "file": "03-collision-course-vertical.webp",
+      "name": "Collision Course (Vertical)",
+      "tags": [
+        "ice-age",
+        "animation",
+        "folder"
+      ]
+    },
+    {
+      "file": "04-boiling-point-horizontal.webp",
+      "name": "Boiling Point (Horizontal)",
+      "tags": [
+        "ice-age",
+        "animation",
+        "folder"
+      ]
+    },
+    {
+      "file": "05-ice-age-classic-horizontal.webp",
+      "name": "Ice Age (Horizontal)",
+      "tags": [
+        "ice-age",
+        "animation",
+        "folder"
+      ]
+    },
+    {
+      "file": "06-the-meltdown-vertical.webp",
+      "name": "The Meltdown (Vertical)",
+      "tags": [
+        "ice-age",
+        "animation",
+        "folder"
+      ]
+    },
+    {
+      "file": "07-the-meltdown-horizontal.webp",
+      "name": "The Meltdown (Horizontal)",
+      "tags": [
+        "ice-age",
+        "animation",
+        "folder"
+      ]
+    },
+    {
+      "file": "08-dawn-of-the-dinosaurs-vertical.webp",
+      "name": "Dawn of the Dinosaurs (Vertical)",
+      "tags": [
+        "ice-age",
+        "animation",
+        "folder"
+      ]
+    },
+    {
+      "file": "09-continental-drift-vertical.webp",
+      "name": "Continental Drift (Vertical)",
+      "tags": [
+        "ice-age",
+        "animation",
+        "folder"
+      ]
+    },
+    {
+      "file": "10-continental-drift-horizontal.webp",
+      "name": "Continental Drift (Horizontal)",
+      "tags": [
+        "ice-age",
+        "animation",
+        "folder"
+      ]
+    },
+    {
+      "file": "11-collision-course-horizontal.webp",
+      "name": "Collision Course (Horizontal)",
+      "tags": [
+        "ice-age",
+        "animation",
+        "folder"
+      ]
+    },
+    {
+      "file": "12-adventures-of-buck-wild-vertical.webp",
+      "name": "Adventures of Buck Wild (Vertical)",
+      "tags": [
+        "ice-age",
+        "animation",
+        "folder"
+      ]
+    },
+    {
+      "file": "13-adventures-of-buck-wild-horizontal.webp",
+      "name": "Adventures of Buck Wild (Horizontal)",
+      "tags": [
+        "ice-age",
+        "animation",
+        "folder"
+      ]
+    },
+    {
+      "file": "14-boiling-point-vertical.webp",
+      "name": "Boiling Point (Vertical)",
+      "tags": [
+        "ice-age",
+        "animation",
+        "folder"
+      ]
+    }
+  ]
+}

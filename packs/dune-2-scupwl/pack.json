@@ -1,0 +1,96 @@
+{
+  "version": 1,
+  "name": "Dune 2",
+  "author": "prajwal-svm",
+  "license": "CC0-1.0",
+  "tags": [
+    "dune",
+    "movies",
+    "scifi",
+    "desert",
+    "folder"
+  ],
+  "skins": [
+    {
+      "file": "01-worm-rider-vertical.webp",
+      "name": "Sandworm Rider (Vertical)",
+      "tags": [
+        "dune",
+        "scifi",
+        "folder"
+      ]
+    },
+    {
+      "file": "02-crimson-theatrical-vertical.webp",
+      "name": "Crimson Ensemble (Vertical)",
+      "tags": [
+        "dune",
+        "scifi",
+        "folder"
+      ]
+    },
+    {
+      "file": "03-sunlit-couple-vertical.webp",
+      "name": "Sunlit Desert Warriors (Vertical)",
+      "tags": [
+        "dune",
+        "scifi",
+        "folder"
+      ]
+    },
+    {
+      "file": "04-amber-ensemble-horizontal.webp",
+      "name": "Amber Sun Ensemble (Horizontal)",
+      "tags": [
+        "dune",
+        "scifi",
+        "folder"
+      ]
+    },
+    {
+      "file": "05-twin-worms-army-vertical.webp",
+      "name": "Twin Sandworms Army (Vertical)",
+      "tags": [
+        "dune",
+        "scifi",
+        "folder"
+      ]
+    },
+    {
+      "file": "06-blade-silhouette-vertical.webp",
+      "name": "Raised Blade Silhouette (Vertical)",
+      "tags": [
+        "dune",
+        "scifi",
+        "folder"
+      ]
+    },
+    {
+      "file": "07-crimson-sandworm-vertical.webp",
+      "name": "Crimson Sandworm Maw (Vertical)",
+      "tags": [
+        "dune",
+        "scifi",
+        "folder"
+      ]
+    },
+    {
+      "file": "08-amber-ensemble-vertical.webp",
+      "name": "Amber Sun Ensemble (Vertical)",
+      "tags": [
+        "dune",
+        "scifi",
+        "folder"
+      ]
+    },
+    {
+      "file": "09-crimson-theatrical-horizontal.webp",
+      "name": "Crimson Ensemble (Horizontal)",
+      "tags": [
+        "dune",
+        "scifi",
+        "folder"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,78 @@
+{
+  "version": 1,
+  "name": "Ray Gunn",
+  "author": "prajwal-svm",
+  "license": "CC0-1.0",
+  "tags": [
+    "ray-gunn",
+    "movies",
+    "scifi",
+    "noir",
+    "folder"
+  ],
+  "skins": [
+    {
+      "file": "01-noir-femme-fatale-vertical.webp",
+      "name": "Noir Metropolis (Vertical)",
+      "tags": [
+        "ray-gunn",
+        "scifi",
+        "folder"
+      ]
+    },
+    {
+      "file": "02-cyan-art-deco-vertical.webp",
+      "name": "Cyan Art Deco (Vertical)",
+      "tags": [
+        "ray-gunn",
+        "scifi",
+        "folder"
+      ]
+    },
+    {
+      "file": "03-golden-beam-noir-vertical.webp",
+      "name": "Golden Beam Silhouette (Vertical)",
+      "tags": [
+        "ray-gunn",
+        "scifi",
+        "folder"
+      ]
+    },
+    {
+      "file": "04-jetpack-flight-horizontal.webp",
+      "name": "Jetpack Flight (Horizontal)",
+      "tags": [
+        "ray-gunn",
+        "scifi",
+        "folder"
+      ]
+    },
+    {
+      "file": "05-noir-femme-fatale-horizontal.webp",
+      "name": "Noir Metropolis (Horizontal)",
+      "tags": [
+        "ray-gunn",
+        "scifi",
+        "folder"
+      ]
+    },
+    {
+      "file": "06-jetpack-flight-vertical.webp",
+      "name": "Jetpack Flight (Vertical)",
+      "tags": [
+        "ray-gunn",
+        "scifi",
+        "folder"
+      ]
+    },
+    {
+      "file": "07-detective-ensemble-vertical.webp",
+      "name": "Retro Sci-Fi Ensemble (Vertical)",
+      "tags": [
+        "ray-gunn",
+        "scifi",
+        "folder"
+      ]
+    }
+  ]
+}

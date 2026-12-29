@@ -1,0 +1,96 @@
+{
+  "version": 1,
+  "name": "Dune 3",
+  "author": "prajwal-svm",
+  "license": "CC0-1.0",
+  "tags": [
+    "dune",
+    "movies",
+    "scifi",
+    "desert",
+    "folder"
+  ],
+  "skins": [
+    {
+      "file": "01-golden-throne-hall-vertical.webp",
+      "name": "Golden Monolith Throne (Vertical)",
+      "tags": [
+        "dune",
+        "scifi",
+        "folder"
+      ]
+    },
+    {
+      "file": "02-radial-sandworm-maw-vertical.webp",
+      "name": "Radial Sandworm Storm (Vertical)",
+      "tags": [
+        "dune",
+        "scifi",
+        "folder"
+      ]
+    },
+    {
+      "file": "03-rippled-sands-horizontal.webp",
+      "name": "Rippled Golden Sands (Horizontal)",
+      "tags": [
+        "dune",
+        "scifi",
+        "folder"
+      ]
+    },
+    {
+      "file": "04-emperor-cloak-horizontal.webp",
+      "name": "Emperor Across the Dunes (Horizontal)",
+      "tags": [
+        "dune",
+        "scifi",
+        "folder"
+      ]
+    },
+    {
+      "file": "05-colossus-worm-vertical.webp",
+      "name": "Colossus Sandworm (Vertical)",
+      "tags": [
+        "dune",
+        "scifi",
+        "folder"
+      ]
+    },
+    {
+      "file": "06-royal-couple-vertical.webp",
+      "name": "Desert Emperor & Warrior (Vertical)",
+      "tags": [
+        "dune",
+        "scifi",
+        "folder"
+      ]
+    },
+    {
+      "file": "07-sun-duel-vertical.webp",
+      "name": "Horizon Duel (Vertical)",
+      "tags": [
+        "dune",
+        "scifi",
+        "folder"
+      ]
+    },
+    {
+      "file": "08-rippled-sands-vertical.webp",
+      "name": "Rippled Golden Sands (Vertical)",
+      "tags": [
+        "dune",
+        "scifi",
+        "folder"
+      ]
+    },
+    {
+      "file": "09-emperor-cloak-vertical.webp",
+      "name": "Emperor Across the Dunes (Vertical)",
+      "tags": [
+        "dune",
+        "scifi",
+        "folder"
+      ]
+    }
+  ]
+}

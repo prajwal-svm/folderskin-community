@@ -1,0 +1,123 @@
+{
+  "version": 1,
+  "name": "Stargate",
+  "author": "prajwal-svm",
+  "license": "CC0-1.0",
+  "tags": [
+    "stargate",
+    "scifi",
+    "tv",
+    "movies",
+    "folder"
+  ],
+  "skins": [
+    {
+      "file": "01-stargate-classic.webp",
+      "name": "Stargate (1994)",
+      "tags": [
+        "stargate",
+        "scifi",
+        "folder"
+      ]
+    },
+    {
+      "file": "02-stargate-atlantis-s1.webp",
+      "name": "Stargate Atlantis · Season 1",
+      "tags": [
+        "stargate",
+        "scifi",
+        "folder"
+      ]
+    },
+    {
+      "file": "03-stargate-universe-s1.webp",
+      "name": "Stargate Universe · Season 1",
+      "tags": [
+        "stargate",
+        "scifi",
+        "folder"
+      ]
+    },
+    {
+      "file": "04-stargate-children-of-the-gods.webp",
+      "name": "Children of the Gods",
+      "tags": [
+        "stargate",
+        "scifi",
+        "folder"
+      ]
+    },
+    {
+      "file": "05-stargate-continuum.webp",
+      "name": "Stargate: Continuum",
+      "tags": [
+        "stargate",
+        "scifi",
+        "folder"
+      ]
+    },
+    {
+      "file": "06-stargate-ark-of-truth.webp",
+      "name": "The Ark of Truth",
+      "tags": [
+        "stargate",
+        "scifi",
+        "folder"
+      ]
+    },
+    {
+      "file": "07-stargate-origins.webp",
+      "name": "Stargate: Origins",
+      "tags": [
+        "stargate",
+        "scifi",
+        "folder"
+      ]
+    },
+    {
+      "file": "08-stargate-universe-s2.webp",
+      "name": "Stargate Universe · Season 2",
+      "tags": [
+        "stargate",
+        "scifi",
+        "folder"
+      ]
+    },
+    {
+      "file": "09-stargate-atlantis-s2.webp",
+      "name": "Stargate Atlantis · Season 2",
+      "tags": [
+        "stargate",
+        "scifi",
+        "folder"
+      ]
+    },
+    {
+      "file": "10-stargate-atlantis-s3.webp",
+      "name": "Stargate Atlantis · Season 3",
+      "tags": [
+        "stargate",
+        "scifi",
+        "folder"
+      ]
+    },
+    {
+      "file": "11-stargate-atlantis-s4.webp",
+      "name": "Stargate Atlantis · Season 4",
+      "tags": [
+        "stargate",
+        "scifi",
+        "folder"
+      ]
+    },
+    {
+      "file": "12-stargate-atlantis-s5.webp",
+      "name": "Stargate Atlantis · Season 5",
+      "tags": [
+        "stargate",
+        "scifi",
+        "folder"
+      ]
+    }
+  ]
+}

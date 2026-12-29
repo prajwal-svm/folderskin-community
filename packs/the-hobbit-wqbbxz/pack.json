@@ -1,0 +1,150 @@
+{
+  "version": 1,
+  "name": "The Hobbit",
+  "author": "prajwal-svm",
+  "license": "CC0-1.0",
+  "tags": [
+    "hobbit",
+    "movies",
+    "fantasy",
+    "tolkien",
+    "folder"
+  ],
+  "skins": [
+    {
+      "file": "01-unexpected-journey-ensemble-vertical.webp",
+      "name": "An Unexpected Journey Ensemble (Vertical)",
+      "tags": [
+        "hobbit",
+        "fantasy",
+        "folder"
+      ]
+    },
+    {
+      "file": "02-desolation-of-smaug-hoard-vertical.webp",
+      "name": "Smaug's Gold Hoard (Vertical)",
+      "tags": [
+        "hobbit",
+        "fantasy",
+        "folder"
+      ]
+    },
+    {
+      "file": "03-five-armies-archway-horizontal.webp",
+      "name": "Battle of Five Armies Archway (Horizontal)",
+      "tags": [
+        "hobbit",
+        "fantasy",
+        "folder"
+      ]
+    },
+    {
+      "file": "04-desolation-of-smaug-gate-vertical.webp",
+      "name": "Erebor Moonlit Gate (Vertical)",
+      "tags": [
+        "hobbit",
+        "fantasy",
+        "folder"
+      ]
+    },
+    {
+      "file": "05-unexpected-journey-ensemble-horizontal.webp",
+      "name": "An Unexpected Journey Ensemble (Horizontal)",
+      "tags": [
+        "hobbit",
+        "fantasy",
+        "folder"
+      ]
+    },
+    {
+      "file": "06-unexpected-journey-sword-vertical.webp",
+      "name": "Bilbo & Sting (Vertical)",
+      "tags": [
+        "hobbit",
+        "fantasy",
+        "folder"
+      ]
+    },
+    {
+      "file": "07-unexpected-journey-peaks-vertical.webp",
+      "name": "Misty Mountains Journey (Vertical)",
+      "tags": [
+        "hobbit",
+        "fantasy",
+        "folder"
+      ]
+    },
+    {
+      "file": "08-unexpected-journey-peaks-horizontal.webp",
+      "name": "Misty Mountains Journey (Horizontal)",
+      "tags": [
+        "hobbit",
+        "fantasy",
+        "folder"
+      ]
+    },
+    {
+      "file": "09-desolation-of-smaug-ensemble-horizontal.webp",
+      "name": "Desolation of Smaug Ensemble (Horizontal)",
+      "tags": [
+        "hobbit",
+        "fantasy",
+        "folder"
+      ]
+    },
+    {
+      "file": "10-desolation-of-smaug-ensemble-vertical.webp",
+      "name": "Desolation of Smaug Ensemble (Vertical)",
+      "tags": [
+        "hobbit",
+        "fantasy",
+        "folder"
+      ]
+    },
+    {
+      "file": "11-desolation-of-smaug-gate-horizontal.webp",
+      "name": "Erebor Moonlit Gate (Horizontal)",
+      "tags": [
+        "hobbit",
+        "fantasy",
+        "folder"
+      ]
+    },
+    {
+      "file": "12-five-armies-ensemble-horizontal.webp",
+      "name": "Battle of Five Armies Ensemble (Horizontal)",
+      "tags": [
+        "hobbit",
+        "fantasy",
+        "folder"
+      ]
+    },
+    {
+      "file": "13-five-armies-ensemble-vertical.webp",
+      "name": "Battle of Five Armies Ensemble (Vertical)",
+      "tags": [
+        "hobbit",
+        "fantasy",
+        "folder"
+      ]
+    },
+    {
+      "file": "14-five-armies-blade-vertical.webp",
+      "name": "Battle of Five Armies Blade (Vertical)",
+      "tags": [
+        "hobbit",
+        "fantasy",
+        "folder"
+      ]
+    },
+    {
+      "file": "15-five-armies-archway-vertical.webp",
+      "name": "Battle of Five Armies Archway (Vertical)",
+      "tags": [
+        "hobbit",
+        "fantasy",
+        "folder"
+      ]
+    }
+  ]
+}

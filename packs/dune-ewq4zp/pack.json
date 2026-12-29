@@ -1,0 +1,96 @@
+{
+  "version": 1,
+  "name": "Dune",
+  "author": "prajwal-svm",
+  "license": "CC0-1.0",
+  "tags": [
+    "dune",
+    "movies",
+    "scifi",
+    "desert",
+    "folder"
+  ],
+  "skins": [
+    {
+      "file": "01-sandworm-twin-moons-vertical.webp",
+      "name": "Sandworm & Twin Moons (Vertical)",
+      "tags": [
+        "dune",
+        "scifi",
+        "folder"
+      ]
+    },
+    {
+      "file": "02-arrakis-eclipse-vertical.webp",
+      "name": "Arrakis Solar Eclipse (Vertical)",
+      "tags": [
+        "dune",
+        "scifi",
+        "folder"
+      ]
+    },
+    {
+      "file": "03-ensemble-mist-horizontal.webp",
+      "name": "Arrakis Ensemble (Horizontal)",
+      "tags": [
+        "dune",
+        "scifi",
+        "folder"
+      ]
+    },
+    {
+      "file": "04-golden-dune-curve-horizontal.webp",
+      "name": "Golden Dune Crest (Horizontal)",
+      "tags": [
+        "dune",
+        "scifi",
+        "folder"
+      ]
+    },
+    {
+      "file": "05-cyan-horizon-vertical.webp",
+      "name": "Cyan Desert Horizon (Vertical)",
+      "tags": [
+        "dune",
+        "scifi",
+        "folder"
+      ]
+    },
+    {
+      "file": "06-sunset-ridge-vertical.webp",
+      "name": "Sunset Ridge (Vertical)",
+      "tags": [
+        "dune",
+        "scifi",
+        "folder"
+      ]
+    },
+    {
+      "file": "07-stillsuit-prince-vertical.webp",
+      "name": "Stillsuit Prince (Vertical)",
+      "tags": [
+        "dune",
+        "scifi",
+        "folder"
+      ]
+    },
+    {
+      "file": "08-ensemble-mist-vertical.webp",
+      "name": "Arrakis Ensemble (Vertical)",
+      "tags": [
+        "dune",
+        "scifi",
+        "folder"
+      ]
+    },
+    {
+      "file": "09-golden-dune-curve-vertical.webp",
+      "name": "Golden Dune Crest (Vertical)",
+      "tags": [
+        "dune",
+        "scifi",
+        "folder"
+      ]
+    }
+  ]
+}
