@@ -1,0 +1,147 @@
+{
+  "version": 2,
+  "id": "the-super-mario-bros-movie-gdqfiz",
+  "hash": "cceba066a8f5f1fe",
+  "name": "The Super Mario Bros. Movie",
+  "author": "prajwal-svm",
+  "license": "CC0-1.0",
+  "tags": [
+    "mario",
+    "super-mario",
+    "animation",
+    "movies",
+    "folder"
+  ],
+  "skins": [
+    {
+      "file": "01-mushroom-kingdom-vista-vertical.webp",
+      "name": "Mushroom Kingdom Vista (Vertical)",
+      "tags": [
+        "mario",
+        "animation",
+        "folder"
+      ],
+      "sha256": "74b34724c48f90c2a327a7087a85618872305e0bef93c5e70653cc8c25b7b951",
+      "bytes": 801970,
+      "w": 1024,
+      "h": 1024
+    },
+    {
+      "file": "02-galaxy-cosmic-clash-horizontal.webp",
+      "name": "Super Mario Galaxy Clash (Horizontal)",
+      "tags": [
+        "mario",
+        "animation",
+        "folder"
+      ],
+      "sha256": "2bd24466c49286f3701df6fb43de95fdf9b89b6fd7f182a6eea69b61b8b900c3",
+      "bytes": 792842,
+      "w": 1024,
+      "h": 1024
+    },
+    {
+      "file": "03-cosmic-portal-leap-vertical.webp",
+      "name": "Cosmic Portal Leap (Vertical)",
+      "tags": [
+        "mario",
+        "animation",
+        "folder"
+      ],
+      "sha256": "610c5a88a3b598bb10789e927047ab186d9c8b00c891e420e07b0c5d83d40224",
+      "bytes": 766470,
+      "w": 1024,
+      "h": 1024
+    },
+    {
+      "file": "04-brooklyn-plumbing-van-horizontal.webp",
+      "name": "Brooklyn Plumbing Van (Horizontal)",
+      "tags": [
+        "mario",
+        "animation",
+        "folder"
+      ],
+      "sha256": "e23c27daf13e223c224b077a7f15833b1cbac6909fdc801d26d9ff5bc0e5c423",
+      "bytes": 725030,
+      "w": 1024,
+      "h": 1024
+    },
+    {
+      "file": "05-mushroom-kingdom-clash-vertical.webp",
+      "name": "Mushroom Kingdom Clash (Vertical)",
+      "tags": [
+        "mario",
+        "animation",
+        "folder"
+      ],
+      "sha256": "9759a96edbeace10afe09ace567574058722813f828d77d1a39699b66d9f7eb4",
+      "bytes": 795898,
+      "w": 1024,
+      "h": 1024
+    },
+    {
+      "file": "06-mushroom-kingdom-clash-horizontal.webp",
+      "name": "Mushroom Kingdom Clash (Horizontal)",
+      "tags": [
+        "mario",
+        "animation",
+        "folder"
+      ],
+      "sha256": "7909e458ed79744e91e9abffb5be8c2ff6a0c4811b2cfa35443923bc04dbbdef",
+      "bytes": 724118,
+      "w": 1024,
+      "h": 1024
+    },
+    {
+      "file": "07-brooklyn-plumbing-van-vertical.webp",
+      "name": "Brooklyn Plumbing Van (Vertical)",
+      "tags": [
+        "mario",
+        "animation",
+        "folder"
+      ],
+      "sha256": "f6320788ae3863988cb796fd4511293861b765d523ab2d84129d5548dff4b0a4",
+      "bytes": 792432,
+      "w": 1024,
+      "h": 1024
+    },
+    {
+      "file": "08-galaxy-cosmic-clash-vertical.webp",
+      "name": "Super Mario Galaxy Clash (Vertical)",
+      "tags": [
+        "mario",
+        "animation",
+        "folder"
+      ],
+      "sha256": "58f7bd8e9992e47534895f769ece61a0901ff820cd289a39fcf6cd30b8e49df7",
+      "bytes": 843814,
+      "w": 1024,
+      "h": 1024
+    },
+    {
+      "file": "09-starlight-nebula-ridge-vertical.webp",
+      "name": "Starlight Nebula Ridge (Vertical)",
+      "tags": [
+        "mario",
+        "animation",
+        "folder"
+      ],
+      "sha256": "1be105b30e8ad245f44f492affd38e5987d2f2dc9f407cf7f2c25db899e3e2e4",
+      "bytes": 717638,
+      "w": 1024,
+      "h": 1024
+    },
+    {
+      "file": "10-starlight-nebula-ridge-horizontal.webp",
+      "name": "Starlight Nebula Ridge (Horizontal)",
+      "tags": [
+        "mario",
+        "animation",
+        "folder"
+      ],
+      "sha256": "8b323fc18fc458daa161608fe6c3745ab6432298fe1a040200bbea09c6f56ece",
+      "bytes": 674100,
+      "w": 1024,
+      "h": 1024
+    }
+  ]
+}

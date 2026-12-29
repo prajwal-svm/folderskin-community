@@ -1,0 +1,95 @@
+{
+  "version": 2,
+  "id": "house-of-the-dragon-6o3pme",
+  "hash": "a1674aed703bd04c",
+  "name": "House of the Dragon",
+  "author": "prajwal-svm",
+  "license": "CC0-1.0",
+  "tags": [
+    "house-of-the-dragon",
+    "fantasy",
+    "dragons",
+    "series",
+    "folder"
+  ],
+  "skins": [
+    {
+      "file": "01-season-2-dragon-eye-vertical.webp",
+      "name": "Season 2 — Dragon Eye (Vertical)",
+      "tags": [
+        "dragons",
+        "fantasy",
+        "folder"
+      ],
+      "sha256": "201d3cf2788833a55f35dbdffe8166df290cf7ae581209a49a72abb4bfb1b8b3",
+      "bytes": 731082,
+      "w": 1024,
+      "h": 1024
+    },
+    {
+      "file": "02-season-3-throne-war-horizontal.webp",
+      "name": "Season 3 — Throne War (Horizontal)",
+      "tags": [
+        "dragons",
+        "fantasy",
+        "folder"
+      ],
+      "sha256": "afc029a5ec897ea91bfd7a3db5d11b9991c886ab8edb7c7f340c469441b2a860",
+      "bytes": 750094,
+      "w": 1024,
+      "h": 1024
+    },
+    {
+      "file": "03-season-3-crowned-queen-vertical.webp",
+      "name": "Season 3 — Crowned Queen (Vertical)",
+      "tags": [
+        "dragons",
+        "fantasy",
+        "folder"
+      ],
+      "sha256": "4c606cbe1d37b4a7dfdcc092b28f62998bbead0d7a1de7fe0b79452098d5a40b",
+      "bytes": 710850,
+      "w": 1024,
+      "h": 1024
+    },
+    {
+      "file": "04-season-2-dragon-eye-horizontal.webp",
+      "name": "Season 2 — Dragon Eye (Horizontal)",
+      "tags": [
+        "dragons",
+        "fantasy",
+        "folder"
+      ],
+      "sha256": "e994667c9fab2df838a23cc81d8bf8b1af6e57428b9d4ee668f2e544470dd3c1",
+      "bytes": 695636,
+      "w": 1024,
+      "h": 1024
+    },
+    {
+      "file": "05-season-2-rival-queens-vertical.webp",
+      "name": "Season 2 — Rival Queens (Vertical)",
+      "tags": [
+        "dragons",
+        "fantasy",
+        "folder"
+      ],
+      "sha256": "e7044c53a3fddd3badbb268b50f1deaf3845b234da89375916d8db4215da63f9",
+      "bytes": 769412,
+      "w": 1024,
+      "h": 1024
+    },
+    {
+      "file": "06-season-3-throne-war-vertical.webp",
+      "name": "Season 3 — Throne War (Vertical)",
+      "tags": [
+        "dragons",
+        "fantasy",
+        "folder"
+      ],
+      "sha256": "4d57c3a69c6285e4acd8e9cac38e0b63d80ac24202507c5ea0898981be24f3ae",
+      "bytes": 801310,
+      "w": 1024,
+      "h": 1024
+    }
+  ]
+}

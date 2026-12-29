@@ -1,0 +1,95 @@
+{
+  "version": 2,
+  "id": "street-fighter-edic2y",
+  "hash": "12145292979fe03a",
+  "name": "Street Fighter",
+  "author": "prajwal-svm",
+  "license": "CC0-1.0",
+  "tags": [
+    "street-fighter",
+    "arcade",
+    "fighting",
+    "movies",
+    "folder"
+  ],
+  "skins": [
+    {
+      "file": "01-hadouken-energy.webp",
+      "name": "Hadouken Energy",
+      "tags": [
+        "arcade",
+        "action",
+        "folder"
+      ],
+      "sha256": "efcfa8cea6f812096d18989f0315640d294bf680df655479ffe88817cb118ab2",
+      "bytes": 644078,
+      "w": 1024,
+      "h": 1024
+    },
+    {
+      "file": "02-sunset-clash.webp",
+      "name": "Sunset Clash",
+      "tags": [
+        "arcade",
+        "action",
+        "folder"
+      ],
+      "sha256": "693b884a4888c22a9c49318b91624ab986319c71fddde12efcd7e84d4d7d880b",
+      "bytes": 794152,
+      "w": 1024,
+      "h": 1024
+    },
+    {
+      "file": "03-white-rivals.webp",
+      "name": "White Rivals",
+      "tags": [
+        "arcade",
+        "action",
+        "folder"
+      ],
+      "sha256": "46862992fa276ae34e17c5216ebad8728028ec088d9279bc234e57b6d7553125",
+      "bytes": 683598,
+      "w": 1024,
+      "h": 1024
+    },
+    {
+      "file": "04-arcade-ensemble.webp",
+      "name": "Arcade Ensemble",
+      "tags": [
+        "arcade",
+        "action",
+        "folder"
+      ],
+      "sha256": "306ef1d83ee95e08879b6acc7df4996f26a20c0455eba93eb72aa877edead1aa",
+      "bytes": 813362,
+      "w": 1024,
+      "h": 1024
+    },
+    {
+      "file": "05-street-fighter-crimson.webp",
+      "name": "Tournament Crimson",
+      "tags": [
+        "arcade",
+        "action",
+        "folder"
+      ],
+      "sha256": "7f5e42020bcc8b4b589be8fd2ddbd34127c7e516621cb32dfce714d1f131c17c",
+      "bytes": 719010,
+      "w": 1024,
+      "h": 1024
+    },
+    {
+      "file": "06-street-fighter-parchment.webp",
+      "name": "Vintage Parchment",
+      "tags": [
+        "arcade",
+        "action",
+        "folder"
+      ],
+      "sha256": "0cde62d92e0b90d1340cafe9406db09934a27975156caa12d6981f44b2a71682",
+      "bytes": 781068,
+      "w": 1024,
+      "h": 1024
+    }
+  ]
+}

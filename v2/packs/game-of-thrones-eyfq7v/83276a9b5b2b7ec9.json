@@ -1,0 +1,173 @@
+{
+  "version": 2,
+  "id": "game-of-thrones-eyfq7v",
+  "hash": "83276a9b5b2b7ec9",
+  "name": "Game of Thrones",
+  "author": "prajwal-svm",
+  "license": "CC0-1.0",
+  "tags": [
+    "game-of-thrones",
+    "fantasy",
+    "series",
+    "iron-throne",
+    "folder"
+  ],
+  "skins": [
+    {
+      "file": "01-night-king-iron-throne.webp",
+      "name": "Night King — Iron Throne",
+      "tags": [
+        "got",
+        "fantasy",
+        "folder"
+      ],
+      "sha256": "be1e31f2baaf44c4f4c2ceb74a10652f9143d39528acb3e439a7d023667b7faf",
+      "bytes": 763246,
+      "w": 1024,
+      "h": 1024
+    },
+    {
+      "file": "02-hall-of-faces-jon.webp",
+      "name": "Hall of Faces — Jon",
+      "tags": [
+        "got",
+        "fantasy",
+        "folder"
+      ],
+      "sha256": "f8ae976229d36c4baed885ed7421209b7d0b5e80e4939b88a34e3a749faa9dce",
+      "bytes": 495562,
+      "w": 1024,
+      "h": 1024
+    },
+    {
+      "file": "03-daenerys-iron-throne.webp",
+      "name": "Daenerys — Iron Throne",
+      "tags": [
+        "got",
+        "fantasy",
+        "folder"
+      ],
+      "sha256": "f8e86cf31912a1b9e21542fbd047578ebda0b0279da7879ed67cedca785e0881",
+      "bytes": 722312,
+      "w": 1024,
+      "h": 1024
+    },
+    {
+      "file": "04-hall-of-faces-daenerys.webp",
+      "name": "Hall of Faces — Daenerys",
+      "tags": [
+        "got",
+        "fantasy",
+        "folder"
+      ],
+      "sha256": "283bea8654c498210b96f91a4d9f9a3abddbf5e98716e69842852718fd43bbda",
+      "bytes": 496504,
+      "w": 1024,
+      "h": 1024
+    },
+    {
+      "file": "05-arya-iron-throne.webp",
+      "name": "Arya — Iron Throne",
+      "tags": [
+        "got",
+        "fantasy",
+        "folder"
+      ],
+      "sha256": "38f2f162b74a06cfb06bd12ca1f1324ac9466a96b018430aea6bb9e924bcc53f",
+      "bytes": 731148,
+      "w": 1024,
+      "h": 1024
+    },
+    {
+      "file": "06-cersei-iron-throne.webp",
+      "name": "Cersei — Iron Throne",
+      "tags": [
+        "got",
+        "fantasy",
+        "folder"
+      ],
+      "sha256": "23ecca8202dd5b9c999c86037f42d135f120a1ef8f4a17a4c012dcf02a51e3f1",
+      "bytes": 743184,
+      "w": 1024,
+      "h": 1024
+    },
+    {
+      "file": "07-tyrion-iron-throne.webp",
+      "name": "Tyrion — Iron Throne",
+      "tags": [
+        "got",
+        "fantasy",
+        "folder"
+      ],
+      "sha256": "a8715bb9755470d47ad11c57e6c188e08961f3aeaaeb8d2702855be44e609506",
+      "bytes": 723630,
+      "w": 1024,
+      "h": 1024
+    },
+    {
+      "file": "08-sansa-iron-throne.webp",
+      "name": "Sansa — Iron Throne",
+      "tags": [
+        "got",
+        "fantasy",
+        "folder"
+      ],
+      "sha256": "c972c206938dae58f6eb2c3bcdc4aa850370e947e6320932535bb6cdd6c5e7f2",
+      "bytes": 740930,
+      "w": 1024,
+      "h": 1024
+    },
+    {
+      "file": "09-brienne-iron-throne.webp",
+      "name": "Brienne — Iron Throne",
+      "tags": [
+        "got",
+        "fantasy",
+        "folder"
+      ],
+      "sha256": "5c0e2a89bc618820e3e13b4ca7c9c59c9b89e2151ed1da64e54c850fe3d430ab",
+      "bytes": 798492,
+      "w": 1024,
+      "h": 1024
+    },
+    {
+      "file": "10-hound-iron-throne.webp",
+      "name": "The Hound — Iron Throne",
+      "tags": [
+        "got",
+        "fantasy",
+        "folder"
+      ],
+      "sha256": "e328287865fd1f98fb0e5c717fe0a70cd8f8d07c7d4ff35f12d2e97a1bd06b3d",
+      "bytes": 745152,
+      "w": 1024,
+      "h": 1024
+    },
+    {
+      "file": "11-hall-of-faces-tyrion.webp",
+      "name": "Hall of Faces — Tyrion",
+      "tags": [
+        "got",
+        "fantasy",
+        "folder"
+      ],
+      "sha256": "c40fce5fb8d8090cef8ed941998b851b72de5ba2bd78f2d8b0141beee99b4a37",
+      "bytes": 537340,
+      "w": 1024,
+      "h": 1024
+    },
+    {
+      "file": "12-hall-of-faces-arya.webp",
+      "name": "Hall of Faces — Arya",
+      "tags": [
+        "got",
+        "fantasy",
+        "folder"
+      ],
+      "sha256": "1a9f43a7f18491879ade45f966e952eed5aa176ddaa7678706bf989ea9926e6c",
+      "bytes": 425682,
+      "w": 1024,
+      "h": 1024
+    }
+  ]
+}

@@ -79,6 +79,23 @@
       "official": true
     },
     {
+      "id": "avengers-doomsday-fuq3vt",
+      "name": "Avengers Doomsday",
+      "author": "prajwal-svm",
+      "license": "CC0-1.0",
+      "tags": [
+        "avengers",
+        "doomsday",
+        "superheroes",
+        "movies",
+        "folder"
+      ],
+      "count": 10,
+      "hash": "2aa3be9aa385a76f",
+      "added": 1798574150,
+      "official": true
+    },
+    {
       "id": "back-to-school-p35eec",
       "name": "Back to School",
       "author": "prajwal-svm",
@@ -1843,6 +1860,24 @@
       "official": true
     },
     {
+      "id": "game-of-thrones-eyfq7v",
+      "name": "Game of Thrones",
+      "author": "prajwal-svm",
+      "license": "CC0-1.0",
+      "tags": [
+        "game-of-thrones",
+        "fantasy",
+        "series",
+        "iron-throne",
+        "folder",
+        "got"
+      ],
+      "count": 12,
+      "hash": "83276a9b5b2b7ec9",
+      "added": 1798574150,
+      "official": true
+    },
+    {
       "id": "greek-art-djsofb",
       "name": "Greek Art",
       "author": "prajwal-svm",
@@ -2019,6 +2054,23 @@
       "count": 32,
       "hash": "d1b3ca34d111ac2c",
       "added": 1798506404,
+      "official": true
+    },
+    {
+      "id": "house-of-the-dragon-6o3pme",
+      "name": "House of the Dragon",
+      "author": "prajwal-svm",
+      "license": "CC0-1.0",
+      "tags": [
+        "house-of-the-dragon",
+        "fantasy",
+        "dragons",
+        "series",
+        "folder"
+      ],
+      "count": 6,
+      "hash": "a1674aed703bd04c",
+      "added": 1798574150,
       "official": true
     },
     {
@@ -3668,6 +3720,24 @@
       "official": true
     },
     {
+      "id": "street-fighter-edic2y",
+      "name": "Street Fighter",
+      "author": "prajwal-svm",
+      "license": "CC0-1.0",
+      "tags": [
+        "street-fighter",
+        "arcade",
+        "fighting",
+        "movies",
+        "folder",
+        "action"
+      ],
+      "count": 6,
+      "hash": "12145292979fe03a",
+      "added": 1798574150,
+      "official": true
+    },
+    {
       "id": "subjects-polmmo",
       "name": "Subjects",
       "author": "prajwal-svm",
@@ -3791,6 +3861,23 @@
       "count": 15,
       "hash": "7258bb45f7a13225",
       "added": 1798522949,
+      "official": true
+    },
+    {
+      "id": "the-super-mario-bros-movie-gdqfiz",
+      "name": "The Super Mario Bros. Movie",
+      "author": "prajwal-svm",
+      "license": "CC0-1.0",
+      "tags": [
+        "mario",
+        "super-mario",
+        "animation",
+        "movies",
+        "folder"
+      ],
+      "count": 10,
+      "hash": "cceba066a8f5f1fe",
+      "added": 1798574150,
       "official": true
     },
     {

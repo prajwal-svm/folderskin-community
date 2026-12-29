@@ -1,0 +1,147 @@
+{
+  "version": 2,
+  "id": "avengers-doomsday-fuq3vt",
+  "hash": "2aa3be9aa385a76f",
+  "name": "Avengers Doomsday",
+  "author": "prajwal-svm",
+  "license": "CC0-1.0",
+  "tags": [
+    "avengers",
+    "doomsday",
+    "superheroes",
+    "movies",
+    "folder"
+  ],
+  "skins": [
+    {
+      "file": "01-emerald-magic.webp",
+      "name": "Emerald Sorcery",
+      "tags": [
+        "avengers",
+        "movies",
+        "folder"
+      ],
+      "sha256": "c6fe88eeb77cd5579fd653ee63092d5b27320aceee9a5621db2be0867a1b1fd5",
+      "bytes": 726350,
+      "w": 1024,
+      "h": 1024
+    },
+    {
+      "file": "02-stained-glass-sovereign.webp",
+      "name": "Stained Glass Sovereign",
+      "tags": [
+        "avengers",
+        "movies",
+        "folder"
+      ],
+      "sha256": "a4322d026659d819222111cb29b0fe18090419f167d009b81791be1dcd648930",
+      "bytes": 737372,
+      "w": 1024,
+      "h": 1024
+    },
+    {
+      "file": "03-visor-squad.webp",
+      "name": "Tactical Visor Squad",
+      "tags": [
+        "avengers",
+        "movies",
+        "folder"
+      ],
+      "sha256": "24227749121922d4a019cf3579d58923060aa9fbb06b1f0ada619540c919c380",
+      "bytes": 633948,
+      "w": 1024,
+      "h": 1024
+    },
+    {
+      "file": "04-storm-monarch.webp",
+      "name": "Storm Monarch",
+      "tags": [
+        "avengers",
+        "movies",
+        "folder"
+      ],
+      "sha256": "fe07e4df2a45771230e6b027e69c20ac7b51e08ae96e481314d5d57adb242f97",
+      "bytes": 630876,
+      "w": 1024,
+      "h": 1024
+    },
+    {
+      "file": "05-throne-of-doom.webp",
+      "name": "Iron Throne Sovereign",
+      "tags": [
+        "avengers",
+        "movies",
+        "folder"
+      ],
+      "sha256": "1394bc447ef079e39969fb88d825d2092cf1d32fb973729a9991a74f5f60cb5e",
+      "bytes": 662986,
+      "w": 1024,
+      "h": 1024
+    },
+    {
+      "file": "06-emerald-flare.webp",
+      "name": "Emerald Flare",
+      "tags": [
+        "avengers",
+        "movies",
+        "folder"
+      ],
+      "sha256": "a8afa58482b5ef338732bb6c88e6f854c7fb1fb0c5c0e7c5e5b6bac64ca80881",
+      "bytes": 715900,
+      "w": 1024,
+      "h": 1024
+    },
+    {
+      "file": "07-horned-squad.webp",
+      "name": "Horned Alliance",
+      "tags": [
+        "avengers",
+        "movies",
+        "folder"
+      ],
+      "sha256": "1edce89e16daf14f7b7acb959b7562994f341be38ac842553cc8049d1534eda9",
+      "bytes": 590890,
+      "w": 1024,
+      "h": 1024
+    },
+    {
+      "file": "08-sunlit-cloak.webp",
+      "name": "Sunlit Corridor Cloak",
+      "tags": [
+        "avengers",
+        "movies",
+        "folder"
+      ],
+      "sha256": "91f83dc1f7f1bdf58da882032e73a65361f32437745fd82ca5ed02cf9a968164",
+      "bytes": 684304,
+      "w": 1024,
+      "h": 1024
+    },
+    {
+      "file": "09-thunder-squad.webp",
+      "name": "Thunder Vanguard",
+      "tags": [
+        "avengers",
+        "movies",
+        "folder"
+      ],
+      "sha256": "2a7185eb5a384ccbc97ad741338585a387b70e69adeeffef5c0a7fdb2860e026",
+      "bytes": 692048,
+      "w": 1024,
+      "h": 1024
+    },
+    {
+      "file": "10-oracle-shadow.webp",
+      "name": "Oracle in Shadow",
+      "tags": [
+        "avengers",
+        "movies",
+        "folder"
+      ],
+      "sha256": "c888ed471fd06faf05b6018e7bd4219d475b35ae730095fccddf42dfc5b4101b",
+      "bytes": 692232,
+      "w": 1024,
+      "h": 1024
+    }
+  ]
+}
