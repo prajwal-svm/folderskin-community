@@ -1,0 +1,285 @@
+{
+  "version": 1,
+  "name": "Glassy — Glass File",
+  "author": "prajwal-svm",
+  "license": "CC0-1.0",
+  "tags": [
+    "glass",
+    "glass-file",
+    "translucent",
+    "minimal",
+    "folder"
+  ],
+  "skins": [
+    {
+      "file": "01-apricot.webp",
+      "name": "Apricot (Glass File)",
+      "tags": [
+        "glass",
+        "apricot",
+        "folder"
+      ]
+    },
+    {
+      "file": "02-mint.webp",
+      "name": "Mint (Glass File)",
+      "tags": [
+        "glass",
+        "mint",
+        "folder"
+      ]
+    },
+    {
+      "file": "03-lilac.webp",
+      "name": "Lilac (Glass File)",
+      "tags": [
+        "glass",
+        "lilac",
+        "folder"
+      ]
+    },
+    {
+      "file": "04-sky.webp",
+      "name": "Sky (Glass File)",
+      "tags": [
+        "glass",
+        "sky",
+        "folder"
+      ]
+    },
+    {
+      "file": "05-blush.webp",
+      "name": "Blush (Glass File)",
+      "tags": [
+        "glass",
+        "blush",
+        "folder"
+      ]
+    },
+    {
+      "file": "06-rose.webp",
+      "name": "Rose (Glass File)",
+      "tags": [
+        "glass",
+        "rose",
+        "folder"
+      ]
+    },
+    {
+      "file": "07-coral.webp",
+      "name": "Coral (Glass File)",
+      "tags": [
+        "glass",
+        "coral",
+        "folder"
+      ]
+    },
+    {
+      "file": "08-peach.webp",
+      "name": "Peach (Glass File)",
+      "tags": [
+        "glass",
+        "peach",
+        "folder"
+      ]
+    },
+    {
+      "file": "09-butter.webp",
+      "name": "Butter (Glass File)",
+      "tags": [
+        "glass",
+        "butter",
+        "folder"
+      ]
+    },
+    {
+      "file": "10-sand.webp",
+      "name": "Sand (Glass File)",
+      "tags": [
+        "glass",
+        "sand",
+        "folder"
+      ]
+    },
+    {
+      "file": "11-lime.webp",
+      "name": "Lime (Glass File)",
+      "tags": [
+        "glass",
+        "lime",
+        "folder"
+      ]
+    },
+    {
+      "file": "12-matcha.webp",
+      "name": "Matcha (Glass File)",
+      "tags": [
+        "glass",
+        "matcha",
+        "folder"
+      ]
+    },
+    {
+      "file": "13-sage.webp",
+      "name": "Sage (Glass File)",
+      "tags": [
+        "glass",
+        "sage",
+        "folder"
+      ]
+    },
+    {
+      "file": "14-aqua.webp",
+      "name": "Aqua (Glass File)",
+      "tags": [
+        "glass",
+        "aqua",
+        "folder"
+      ]
+    },
+    {
+      "file": "15-periwinkle.webp",
+      "name": "Periwinkle (Glass File)",
+      "tags": [
+        "glass",
+        "periwinkle",
+        "folder"
+      ]
+    },
+    {
+      "file": "16-orchid.webp",
+      "name": "Orchid (Glass File)",
+      "tags": [
+        "glass",
+        "orchid",
+        "folder"
+      ]
+    },
+    {
+      "file": "17-mauve.webp",
+      "name": "Mauve (Glass File)",
+      "tags": [
+        "glass",
+        "mauve",
+        "folder"
+      ]
+    },
+    {
+      "file": "18-pearl.webp",
+      "name": "Pearl (Glass File)",
+      "tags": [
+        "glass",
+        "pearl",
+        "folder"
+      ]
+    },
+    {
+      "file": "19-cherry.webp",
+      "name": "Cherry (Glass File)",
+      "tags": [
+        "glass",
+        "cherry",
+        "folder"
+      ]
+    },
+    {
+      "file": "20-tangerine.webp",
+      "name": "Tangerine (Glass File)",
+      "tags": [
+        "glass",
+        "tangerine",
+        "folder"
+      ]
+    },
+    {
+      "file": "21-mustard.webp",
+      "name": "Mustard (Glass File)",
+      "tags": [
+        "glass",
+        "mustard",
+        "folder"
+      ]
+    },
+    {
+      "file": "22-olive.webp",
+      "name": "Olive (Glass File)",
+      "tags": [
+        "glass",
+        "olive",
+        "folder"
+      ]
+    },
+    {
+      "file": "23-forest.webp",
+      "name": "Forest (Glass File)",
+      "tags": [
+        "glass",
+        "forest",
+        "folder"
+      ]
+    },
+    {
+      "file": "24-teal.webp",
+      "name": "Teal (Glass File)",
+      "tags": [
+        "glass",
+        "teal",
+        "folder"
+      ]
+    },
+    {
+      "file": "25-denim.webp",
+      "name": "Denim (Glass File)",
+      "tags": [
+        "glass",
+        "denim",
+        "folder"
+      ]
+    },
+    {
+      "file": "26-navy.webp",
+      "name": "Navy (Glass File)",
+      "tags": [
+        "glass",
+        "navy",
+        "folder"
+      ]
+    },
+    {
+      "file": "27-plum.webp",
+      "name": "Plum (Glass File)",
+      "tags": [
+        "glass",
+        "plum",
+        "folder"
+      ]
+    },
+    {
+      "file": "28-cocoa.webp",
+      "name": "Cocoa (Glass File)",
+      "tags": [
+        "glass",
+        "cocoa",
+        "folder"
+      ]
+    },
+    {
+      "file": "29-stone.webp",
+      "name": "Stone (Glass File)",
+      "tags": [
+        "glass",
+        "stone",
+        "folder"
+      ]
+    },
+    {
+      "file": "30-graphite.webp",
+      "name": "Graphite (Glass File)",
+      "tags": [
+        "glass",
+        "graphite",
+        "folder"
+      ]
+    }
+  ]
+}

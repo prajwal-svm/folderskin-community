@@ -1,0 +1,285 @@
+{
+  "version": 1,
+  "name": "Glassy — Clear Glass",
+  "author": "prajwal-svm",
+  "license": "CC0-1.0",
+  "tags": [
+    "glass",
+    "clear-glass",
+    "translucent",
+    "frosted",
+    "folder"
+  ],
+  "skins": [
+    {
+      "file": "01-coral.webp",
+      "name": "Coral (Clear Glass)",
+      "tags": [
+        "glass",
+        "coral",
+        "folder"
+      ]
+    },
+    {
+      "file": "02-lilac.webp",
+      "name": "Lilac (Clear Glass)",
+      "tags": [
+        "glass",
+        "lilac",
+        "folder"
+      ]
+    },
+    {
+      "file": "03-aqua.webp",
+      "name": "Aqua (Clear Glass)",
+      "tags": [
+        "glass",
+        "aqua",
+        "folder"
+      ]
+    },
+    {
+      "file": "04-peach.webp",
+      "name": "Peach (Clear Glass)",
+      "tags": [
+        "glass",
+        "peach",
+        "folder"
+      ]
+    },
+    {
+      "file": "05-blush.webp",
+      "name": "Blush (Clear Glass)",
+      "tags": [
+        "glass",
+        "blush",
+        "folder"
+      ]
+    },
+    {
+      "file": "06-rose.webp",
+      "name": "Rose (Clear Glass)",
+      "tags": [
+        "glass",
+        "rose",
+        "folder"
+      ]
+    },
+    {
+      "file": "07-apricot.webp",
+      "name": "Apricot (Clear Glass)",
+      "tags": [
+        "glass",
+        "apricot",
+        "folder"
+      ]
+    },
+    {
+      "file": "08-butter.webp",
+      "name": "Butter (Clear Glass)",
+      "tags": [
+        "glass",
+        "butter",
+        "folder"
+      ]
+    },
+    {
+      "file": "09-sand.webp",
+      "name": "Sand (Clear Glass)",
+      "tags": [
+        "glass",
+        "sand",
+        "folder"
+      ]
+    },
+    {
+      "file": "10-lime.webp",
+      "name": "Lime (Clear Glass)",
+      "tags": [
+        "glass",
+        "lime",
+        "folder"
+      ]
+    },
+    {
+      "file": "11-matcha.webp",
+      "name": "Matcha (Clear Glass)",
+      "tags": [
+        "glass",
+        "matcha",
+        "folder"
+      ]
+    },
+    {
+      "file": "12-sage.webp",
+      "name": "Sage (Clear Glass)",
+      "tags": [
+        "glass",
+        "sage",
+        "folder"
+      ]
+    },
+    {
+      "file": "13-mint.webp",
+      "name": "Mint (Clear Glass)",
+      "tags": [
+        "glass",
+        "mint",
+        "folder"
+      ]
+    },
+    {
+      "file": "14-sky.webp",
+      "name": "Sky (Clear Glass)",
+      "tags": [
+        "glass",
+        "sky",
+        "folder"
+      ]
+    },
+    {
+      "file": "15-periwinkle.webp",
+      "name": "Periwinkle (Clear Glass)",
+      "tags": [
+        "glass",
+        "periwinkle",
+        "folder"
+      ]
+    },
+    {
+      "file": "16-orchid.webp",
+      "name": "Orchid (Clear Glass)",
+      "tags": [
+        "glass",
+        "orchid",
+        "folder"
+      ]
+    },
+    {
+      "file": "17-mauve.webp",
+      "name": "Mauve (Clear Glass)",
+      "tags": [
+        "glass",
+        "mauve",
+        "folder"
+      ]
+    },
+    {
+      "file": "18-pearl.webp",
+      "name": "Pearl (Clear Glass)",
+      "tags": [
+        "glass",
+        "pearl",
+        "folder"
+      ]
+    },
+    {
+      "file": "19-cherry.webp",
+      "name": "Cherry (Clear Glass)",
+      "tags": [
+        "glass",
+        "cherry",
+        "folder"
+      ]
+    },
+    {
+      "file": "20-tangerine.webp",
+      "name": "Tangerine (Clear Glass)",
+      "tags": [
+        "glass",
+        "tangerine",
+        "folder"
+      ]
+    },
+    {
+      "file": "21-mustard.webp",
+      "name": "Mustard (Clear Glass)",
+      "tags": [
+        "glass",
+        "mustard",
+        "folder"
+      ]
+    },
+    {
+      "file": "22-olive.webp",
+      "name": "Olive (Clear Glass)",
+      "tags": [
+        "glass",
+        "olive",
+        "folder"
+      ]
+    },
+    {
+      "file": "23-forest.webp",
+      "name": "Forest (Clear Glass)",
+      "tags": [
+        "glass",
+        "forest",
+        "folder"
+      ]
+    },
+    {
+      "file": "24-teal.webp",
+      "name": "Teal (Clear Glass)",
+      "tags": [
+        "glass",
+        "teal",
+        "folder"
+      ]
+    },
+    {
+      "file": "25-denim.webp",
+      "name": "Denim (Clear Glass)",
+      "tags": [
+        "glass",
+        "denim",
+        "folder"
+      ]
+    },
+    {
+      "file": "26-navy.webp",
+      "name": "Navy (Clear Glass)",
+      "tags": [
+        "glass",
+        "navy",
+        "folder"
+      ]
+    },
+    {
+      "file": "27-plum.webp",
+      "name": "Plum (Clear Glass)",
+      "tags": [
+        "glass",
+        "plum",
+        "folder"
+      ]
+    },
+    {
+      "file": "28-cocoa.webp",
+      "name": "Cocoa (Clear Glass)",
+      "tags": [
+        "glass",
+        "cocoa",
+        "folder"
+      ]
+    },
+    {
+      "file": "29-stone.webp",
+      "name": "Stone (Clear Glass)",
+      "tags": [
+        "glass",
+        "stone",
+        "folder"
+      ]
+    },
+    {
+      "file": "30-graphite.webp",
+      "name": "Graphite (Clear Glass)",
+      "tags": [
+        "glass",
+        "graphite",
+        "folder"
+      ]
+    }
+  ]
+}
