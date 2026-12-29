@@ -1542,6 +1542,57 @@
       "added": 1790296298
     },
     {
+      "id": "dune-2-scupwl",
+      "name": "Dune 2",
+      "author": "prajwal-svm",
+      "license": "CC0-1.0",
+      "tags": [
+        "dune",
+        "movies",
+        "scifi",
+        "desert",
+        "folder"
+      ],
+      "count": 9,
+      "hash": "3b0343378b86b6de",
+      "added": 1798522949,
+      "official": true
+    },
+    {
+      "id": "dune-3-vmedzb",
+      "name": "Dune 3",
+      "author": "prajwal-svm",
+      "license": "CC0-1.0",
+      "tags": [
+        "dune",
+        "movies",
+        "scifi",
+        "desert",
+        "folder"
+      ],
+      "count": 9,
+      "hash": "cb655e3170a363a9",
+      "added": 1798522949,
+      "official": true
+    },
+    {
+      "id": "dune-ewq4zp",
+      "name": "Dune",
+      "author": "prajwal-svm",
+      "license": "CC0-1.0",
+      "tags": [
+        "dune",
+        "movies",
+        "scifi",
+        "desert",
+        "folder"
+      ],
+      "count": 9,
+      "hash": "0a48b832bde9fe62",
+      "added": 1798522949,
+      "official": true
+    },
+    {
       "id": "electronics-workbench-xwrxam",
       "name": "Electronics Workbench",
       "author": "prajwal-svm",
@@ -1938,6 +1989,23 @@
       "count": 48,
       "hash": "80431d303f212470",
       "added": 1798503610,
+      "official": true
+    },
+    {
+      "id": "ice-age-pyfrmz",
+      "name": "Ice Age",
+      "author": "prajwal-svm",
+      "license": "CC0-1.0",
+      "tags": [
+        "ice-age",
+        "movies",
+        "animation",
+        "family",
+        "folder"
+      ],
+      "count": 14,
+      "hash": "cdd1c9bc05a6214f",
+      "added": 1798522949,
       "official": true
     },
     {
@@ -2950,6 +3018,23 @@
       "official": true
     },
     {
+      "id": "ray-gunn-m5wogy",
+      "name": "Ray Gunn",
+      "author": "prajwal-svm",
+      "license": "CC0-1.0",
+      "tags": [
+        "ray-gunn",
+        "movies",
+        "scifi",
+        "noir",
+        "folder"
+      ],
+      "count": 7,
+      "hash": "2c39d0bc64c76116",
+      "added": 1798522949,
+      "official": true
+    },
+    {
       "id": "retro-travel-posters-qklhfd",
       "name": "Retro Travel Posters",
       "author": "prajwal-svm",
@@ -3429,6 +3514,23 @@
       "official": true
     },
     {
+      "id": "stargate-jr3pvn",
+      "name": "Stargate",
+      "author": "prajwal-svm",
+      "license": "CC0-1.0",
+      "tags": [
+        "stargate",
+        "scifi",
+        "tv",
+        "movies",
+        "folder"
+      ],
+      "count": 12,
+      "hash": "750edb4bd0b26e86",
+      "added": 1798522949,
+      "official": true
+    },
+    {
       "id": "subjects-polmmo",
       "name": "Subjects",
       "author": "prajwal-svm",
@@ -3502,6 +3604,23 @@
       "count": 20,
       "hash": "47a88b186e47fbe3",
       "added": 1790273008
+    },
+    {
+      "id": "the-hobbit-wqbbxz",
+      "name": "The Hobbit",
+      "author": "prajwal-svm",
+      "license": "CC0-1.0",
+      "tags": [
+        "hobbit",
+        "movies",
+        "fantasy",
+        "tolkien",
+        "folder"
+      ],
+      "count": 15,
+      "hash": "7258bb45f7a13225",
+      "added": 1798522949,
+      "official": true
     },
     {
       "id": "tokyo-ghoul-oemh27",

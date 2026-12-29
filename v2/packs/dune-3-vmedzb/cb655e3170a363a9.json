@@ -1,0 +1,134 @@
+{
+  "version": 2,
+  "id": "dune-3-vmedzb",
+  "hash": "cb655e3170a363a9",
+  "name": "Dune 3",
+  "author": "prajwal-svm",
+  "license": "CC0-1.0",
+  "tags": [
+    "dune",
+    "movies",
+    "scifi",
+    "desert",
+    "folder"
+  ],
+  "skins": [
+    {
+      "file": "01-golden-throne-hall-vertical.webp",
+      "name": "Golden Monolith Throne (Vertical)",
+      "tags": [
+        "dune",
+        "scifi",
+        "folder"
+      ],
+      "sha256": "6930d17cecf8f6084ea8b77131ff74dd3adb7689e05afc97ee35ccbc9e01aad0",
+      "bytes": 711160,
+      "w": 1024,
+      "h": 1024
+    },
+    {
+      "file": "02-radial-sandworm-maw-vertical.webp",
+      "name": "Radial Sandworm Storm (Vertical)",
+      "tags": [
+        "dune",
+        "scifi",
+        "folder"
+      ],
+      "sha256": "d4f3f81f404f974c9e88384fa1ad7fc0012f6fe93e780f6b19dffabfe8345314",
+      "bytes": 775064,
+      "w": 1024,
+      "h": 1024
+    },
+    {
+      "file": "03-rippled-sands-horizontal.webp",
+      "name": "Rippled Golden Sands (Horizontal)",
+      "tags": [
+        "dune",
+        "scifi",
+        "folder"
+      ],
+      "sha256": "15e61cfeee63bb2f120e1fee0cd0f73a81aea589e0b509eecfd6b146128bb4af",
+      "bytes": 711802,
+      "w": 1024,
+      "h": 1024
+    },
+    {
+      "file": "04-emperor-cloak-horizontal.webp",
+      "name": "Emperor Across the Dunes (Horizontal)",
+      "tags": [
+        "dune",
+        "scifi",
+        "folder"
+      ],
+      "sha256": "cd220e6807c1df6a84e1f811207629c61a9f01f85aef16a6ec41839b6f757be1",
+      "bytes": 685734,
+      "w": 1024,
+      "h": 1024
+    },
+    {
+      "file": "05-colossus-worm-vertical.webp",
+      "name": "Colossus Sandworm (Vertical)",
+      "tags": [
+        "dune",
+        "scifi",
+        "folder"
+      ],
+      "sha256": "4c96677456fa2dfdf9c43a7156e92a81bc2dc8c56a8b8037730626a24abc9624",
+      "bytes": 685090,
+      "w": 1024,
+      "h": 1024
+    },
+    {
+      "file": "06-royal-couple-vertical.webp",
+      "name": "Desert Emperor & Warrior (Vertical)",
+      "tags": [
+        "dune",
+        "scifi",
+        "folder"
+      ],
+      "sha256": "f22f917e56121e6daa6ba0a5f57cffdcf0e1d44319f33523ff892b698a8d1d0a",
+      "bytes": 751836,
+      "w": 1024,
+      "h": 1024
+    },
+    {
+      "file": "07-sun-duel-vertical.webp",
+      "name": "Horizon Duel (Vertical)",
+      "tags": [
+        "dune",
+        "scifi",
+        "folder"
+      ],
+      "sha256": "f8e9d2f109fb45822daddb55fc2569bf4eb8e39451dd6950e17b726771ebba1d",
+      "bytes": 515030,
+      "w": 1024,
+      "h": 1024
+    },
+    {
+      "file": "08-rippled-sands-vertical.webp",
+      "name": "Rippled Golden Sands (Vertical)",
+      "tags": [
+        "dune",
+        "scifi",
+        "folder"
+      ],
+      "sha256": "390aaf9fac325c5e348a3494e3fa9e7f19ba42501ce534f25a096b5a99f48791",
+      "bytes": 769410,
+      "w": 1024,
+      "h": 1024
+    },
+    {
+      "file": "09-emperor-cloak-vertical.webp",
+      "name": "Emperor Across the Dunes (Vertical)",
+      "tags": [
+        "dune",
+        "scifi",
+        "folder"
+      ],
+      "sha256": "3ebd1de88306d53770a52d4aa6ef782be10deb1179f0a58cbc66aba6bf71ccba",
+      "bytes": 732328,
+      "w": 1024,
+      "h": 1024
+    }
+  ]
+}

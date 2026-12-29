@@ -1,0 +1,108 @@
+{
+  "version": 2,
+  "id": "ray-gunn-m5wogy",
+  "hash": "2c39d0bc64c76116",
+  "name": "Ray Gunn",
+  "author": "prajwal-svm",
+  "license": "CC0-1.0",
+  "tags": [
+    "ray-gunn",
+    "movies",
+    "scifi",
+    "noir",
+    "folder"
+  ],
+  "skins": [
+    {
+      "file": "01-noir-femme-fatale-vertical.webp",
+      "name": "Noir Metropolis (Vertical)",
+      "tags": [
+        "ray-gunn",
+        "scifi",
+        "folder"
+      ],
+      "sha256": "2be95894b17822be6c54c2c3e6add7d87bdd24ef27a4adf36c59509f101281bf",
+      "bytes": 692446,
+      "w": 1024,
+      "h": 1024
+    },
+    {
+      "file": "02-cyan-art-deco-vertical.webp",
+      "name": "Cyan Art Deco (Vertical)",
+      "tags": [
+        "ray-gunn",
+        "scifi",
+        "folder"
+      ],
+      "sha256": "6694c31699afeb7ae8782702a2f204fc69553c8171f307efc16c3cc17095ee70",
+      "bytes": 797302,
+      "w": 1024,
+      "h": 1024
+    },
+    {
+      "file": "03-golden-beam-noir-vertical.webp",
+      "name": "Golden Beam Silhouette (Vertical)",
+      "tags": [
+        "ray-gunn",
+        "scifi",
+        "folder"
+      ],
+      "sha256": "003010dbeacd58630a387d1f303deac026d47328adb121aeca8a8809ee88742f",
+      "bytes": 667814,
+      "w": 1024,
+      "h": 1024
+    },
+    {
+      "file": "04-jetpack-flight-horizontal.webp",
+      "name": "Jetpack Flight (Horizontal)",
+      "tags": [
+        "ray-gunn",
+        "scifi",
+        "folder"
+      ],
+      "sha256": "b5ccd0074325b52f2d5ef6fe749015fe800cd67c21d1584d8e55163f0e2cdd5c",
+      "bytes": 703250,
+      "w": 1024,
+      "h": 1024
+    },
+    {
+      "file": "05-noir-femme-fatale-horizontal.webp",
+      "name": "Noir Metropolis (Horizontal)",
+      "tags": [
+        "ray-gunn",
+        "scifi",
+        "folder"
+      ],
+      "sha256": "f449afb6005c872ac08f98d1403c7f4a82392a36f71e77b13f7ce67ecc366ad8",
+      "bytes": 680766,
+      "w": 1024,
+      "h": 1024
+    },
+    {
+      "file": "06-jetpack-flight-vertical.webp",
+      "name": "Jetpack Flight (Vertical)",
+      "tags": [
+        "ray-gunn",
+        "scifi",
+        "folder"
+      ],
+      "sha256": "2bc44a891791218e2a3f3306d15a07e16228b5f868f078b608e7fcadfe61af59",
+      "bytes": 738042,
+      "w": 1024,
+      "h": 1024
+    },
+    {
+      "file": "07-detective-ensemble-vertical.webp",
+      "name": "Retro Sci-Fi Ensemble (Vertical)",
+      "tags": [
+        "ray-gunn",
+        "scifi",
+        "folder"
+      ],
+      "sha256": "f25a020386c44c1cac2a1cc3846d18a0e1529e86b6d00f379021a4a91141dd9d",
+      "bytes": 748230,
+      "w": 1024,
+      "h": 1024
+    }
+  ]
+}

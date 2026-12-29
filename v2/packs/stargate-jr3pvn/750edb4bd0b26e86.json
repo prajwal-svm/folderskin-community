@@ -1,0 +1,173 @@
+{
+  "version": 2,
+  "id": "stargate-jr3pvn",
+  "hash": "750edb4bd0b26e86",
+  "name": "Stargate",
+  "author": "prajwal-svm",
+  "license": "CC0-1.0",
+  "tags": [
+    "stargate",
+    "scifi",
+    "tv",
+    "movies",
+    "folder"
+  ],
+  "skins": [
+    {
+      "file": "01-stargate-classic.webp",
+      "name": "Stargate (1994)",
+      "tags": [
+        "stargate",
+        "scifi",
+        "folder"
+      ],
+      "sha256": "7b1ee7a5c4ffddafde2f77c62d82f71ee048d26d9de91240f57b6eeadc3cede4",
+      "bytes": 660280,
+      "w": 1024,
+      "h": 1024
+    },
+    {
+      "file": "02-stargate-atlantis-s1.webp",
+      "name": "Stargate Atlantis · Season 1",
+      "tags": [
+        "stargate",
+        "scifi",
+        "folder"
+      ],
+      "sha256": "afc99ca9572e5aa2b5d52d59ec6b28ab59c40862eac88aaf5c629e263778fb2d",
+      "bytes": 666960,
+      "w": 1024,
+      "h": 1024
+    },
+    {
+      "file": "03-stargate-universe-s1.webp",
+      "name": "Stargate Universe · Season 1",
+      "tags": [
+        "stargate",
+        "scifi",
+        "folder"
+      ],
+      "sha256": "b4961c17e0e65c6d8da2f3bca7013f9bc2be420128f534977bf3f9a203e35b9e",
+      "bytes": 579994,
+      "w": 1024,
+      "h": 1024
+    },
+    {
+      "file": "04-stargate-children-of-the-gods.webp",
+      "name": "Children of the Gods",
+      "tags": [
+        "stargate",
+        "scifi",
+        "folder"
+      ],
+      "sha256": "a61607cb84ccf342b89beb62ff3665153eed8264f5ef776567293f454df2f945",
+      "bytes": 666064,
+      "w": 1024,
+      "h": 1024
+    },
+    {
+      "file": "05-stargate-continuum.webp",
+      "name": "Stargate: Continuum",
+      "tags": [
+        "stargate",
+        "scifi",
+        "folder"
+      ],
+      "sha256": "d801756d61e2081fd66ad9d99e6bfead8e59c25acc4053a5d3c75848b930fbcc",
+      "bytes": 604322,
+      "w": 1024,
+      "h": 1024
+    },
+    {
+      "file": "06-stargate-ark-of-truth.webp",
+      "name": "The Ark of Truth",
+      "tags": [
+        "stargate",
+        "scifi",
+        "folder"
+      ],
+      "sha256": "719a7165ea63ef59e26971c2a3814b51a410c648ea09bd65372c972d3d51c0f6",
+      "bytes": 646118,
+      "w": 1024,
+      "h": 1024
+    },
+    {
+      "file": "07-stargate-origins.webp",
+      "name": "Stargate: Origins",
+      "tags": [
+        "stargate",
+        "scifi",
+        "folder"
+      ],
+      "sha256": "1246c224d4257401483e67b151b98f37da5f784a255860b5cafe876f8f418f84",
+      "bytes": 637872,
+      "w": 1024,
+      "h": 1024
+    },
+    {
+      "file": "08-stargate-universe-s2.webp",
+      "name": "Stargate Universe · Season 2",
+      "tags": [
+        "stargate",
+        "scifi",
+        "folder"
+      ],
+      "sha256": "d9e082b1d909b3c3b28b2f607a52054abc7cf2175096ab6af5cd0a1530f51690",
+      "bytes": 565284,
+      "w": 1024,
+      "h": 1024
+    },
+    {
+      "file": "09-stargate-atlantis-s2.webp",
+      "name": "Stargate Atlantis · Season 2",
+      "tags": [
+        "stargate",
+        "scifi",
+        "folder"
+      ],
+      "sha256": "dad22dd21f0ad3157b8674eba84015ea36e2da6f5aec7e0ad97e01c067addf46",
+      "bytes": 680164,
+      "w": 1024,
+      "h": 1024
+    },
+    {
+      "file": "10-stargate-atlantis-s3.webp",
+      "name": "Stargate Atlantis · Season 3",
+      "tags": [
+        "stargate",
+        "scifi",
+        "folder"
+      ],
+      "sha256": "c97f6a917e9dabc27fbd97c772d852ba3945bcfb85288b6af312aa6e1a689cf8",
+      "bytes": 643200,
+      "w": 1024,
+      "h": 1024
+    },
+    {
+      "file": "11-stargate-atlantis-s4.webp",
+      "name": "Stargate Atlantis · Season 4",
+      "tags": [
+        "stargate",
+        "scifi",
+        "folder"
+      ],
+      "sha256": "7f332c272fa21b804a0080e85899d0b07fe8b0d585f134d752baa9edece80ec1",
+      "bytes": 646168,
+      "w": 1024,
+      "h": 1024
+    },
+    {
+      "file": "12-stargate-atlantis-s5.webp",
+      "name": "Stargate Atlantis · Season 5",
+      "tags": [
+        "stargate",
+        "scifi",
+        "folder"
+      ],
+      "sha256": "e25232bbb422ab90045b41576d850de217e489c3c2c6b4377130406abf317fd6",
+      "bytes": 674720,
+      "w": 1024,
+      "h": 1024
+    }
+  ]
+}

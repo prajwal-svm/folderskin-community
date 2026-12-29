@@ -1,0 +1,134 @@
+{
+  "version": 2,
+  "id": "dune-ewq4zp",
+  "hash": "0a48b832bde9fe62",
+  "name": "Dune",
+  "author": "prajwal-svm",
+  "license": "CC0-1.0",
+  "tags": [
+    "dune",
+    "movies",
+    "scifi",
+    "desert",
+    "folder"
+  ],
+  "skins": [
+    {
+      "file": "01-sandworm-twin-moons-vertical.webp",
+      "name": "Sandworm & Twin Moons (Vertical)",
+      "tags": [
+        "dune",
+        "scifi",
+        "folder"
+      ],
+      "sha256": "b4b7c29dd816fa674ba4e7ac73571372086492d97191d48b5d51192269819d04",
+      "bytes": 724934,
+      "w": 1024,
+      "h": 1024
+    },
+    {
+      "file": "02-arrakis-eclipse-vertical.webp",
+      "name": "Arrakis Solar Eclipse (Vertical)",
+      "tags": [
+        "dune",
+        "scifi",
+        "folder"
+      ],
+      "sha256": "3063169b4f7eb01fdcd90d5ff3fb285c5dd6c015a4878ed5f855ea0f64e51202",
+      "bytes": 371610,
+      "w": 1024,
+      "h": 1024
+    },
+    {
+      "file": "03-ensemble-mist-horizontal.webp",
+      "name": "Arrakis Ensemble (Horizontal)",
+      "tags": [
+        "dune",
+        "scifi",
+        "folder"
+      ],
+      "sha256": "f06b501429b0f49f59fe1fddc925cbbea394f47d2b7c4af493a7f535a6262ea4",
+      "bytes": 726864,
+      "w": 1024,
+      "h": 1024
+    },
+    {
+      "file": "04-golden-dune-curve-horizontal.webp",
+      "name": "Golden Dune Crest (Horizontal)",
+      "tags": [
+        "dune",
+        "scifi",
+        "folder"
+      ],
+      "sha256": "3f2cfa43d9abdd75d65cfbdaff7c40354af588beeeb9c42d00d47dd70fad26d7",
+      "bytes": 614860,
+      "w": 1024,
+      "h": 1024
+    },
+    {
+      "file": "05-cyan-horizon-vertical.webp",
+      "name": "Cyan Desert Horizon (Vertical)",
+      "tags": [
+        "dune",
+        "scifi",
+        "folder"
+      ],
+      "sha256": "93fbcb6f426760bccab61e3ddaba67a4d8f64f7e16d34f59b1bb9c76d555744c",
+      "bytes": 636712,
+      "w": 1024,
+      "h": 1024
+    },
+    {
+      "file": "06-sunset-ridge-vertical.webp",
+      "name": "Sunset Ridge (Vertical)",
+      "tags": [
+        "dune",
+        "scifi",
+        "folder"
+      ],
+      "sha256": "717e238763be7ac14c8b9978d8edc383970ed7f1aa0e385fe1d67b02d49cd97e",
+      "bytes": 688256,
+      "w": 1024,
+      "h": 1024
+    },
+    {
+      "file": "07-stillsuit-prince-vertical.webp",
+      "name": "Stillsuit Prince (Vertical)",
+      "tags": [
+        "dune",
+        "scifi",
+        "folder"
+      ],
+      "sha256": "115e565ac4908a1413109fa67c43689916c8c883538cc5eab4b9b36881bb8c02",
+      "bytes": 751006,
+      "w": 1024,
+      "h": 1024
+    },
+    {
+      "file": "08-ensemble-mist-vertical.webp",
+      "name": "Arrakis Ensemble (Vertical)",
+      "tags": [
+        "dune",
+        "scifi",
+        "folder"
+      ],
+      "sha256": "5780a702c1597b5de2227070cada4ab6cbed769ac62c473616d0ab423271d64f",
+      "bytes": 790904,
+      "w": 1024,
+      "h": 1024
+    },
+    {
+      "file": "09-golden-dune-curve-vertical.webp",
+      "name": "Golden Dune Crest (Vertical)",
+      "tags": [
+        "dune",
+        "scifi",
+        "folder"
+      ],
+      "sha256": "40c4032df600b37269a63ee2fd0e5586ae1a95c678e36d5c34bd91dca29c5a16",
+      "bytes": 656794,
+      "w": 1024,
+      "h": 1024
+    }
+  ]
+}

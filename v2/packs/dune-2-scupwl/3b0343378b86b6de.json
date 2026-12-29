@@ -1,0 +1,134 @@
+{
+  "version": 2,
+  "id": "dune-2-scupwl",
+  "hash": "3b0343378b86b6de",
+  "name": "Dune 2",
+  "author": "prajwal-svm",
+  "license": "CC0-1.0",
+  "tags": [
+    "dune",
+    "movies",
+    "scifi",
+    "desert",
+    "folder"
+  ],
+  "skins": [
+    {
+      "file": "01-worm-rider-vertical.webp",
+      "name": "Sandworm Rider (Vertical)",
+      "tags": [
+        "dune",
+        "scifi",
+        "folder"
+      ],
+      "sha256": "22900c81048b6f18ed25c57e8db4013139077cb7859778a796268057e747d9b0",
+      "bytes": 793804,
+      "w": 1024,
+      "h": 1024
+    },
+    {
+      "file": "02-crimson-theatrical-vertical.webp",
+      "name": "Crimson Ensemble (Vertical)",
+      "tags": [
+        "dune",
+        "scifi",
+        "folder"
+      ],
+      "sha256": "0047abe0e10041db85e8c077429feb7c1f4ee6f03d56e4593e69751820be005f",
+      "bytes": 790968,
+      "w": 1024,
+      "h": 1024
+    },
+    {
+      "file": "03-sunlit-couple-vertical.webp",
+      "name": "Sunlit Desert Warriors (Vertical)",
+      "tags": [
+        "dune",
+        "scifi",
+        "folder"
+      ],
+      "sha256": "80c9e6ab340f3af9e4336b94c0ad3a0348d4df03ed8ed3fb9a96a739c73be60f",
+      "bytes": 716872,
+      "w": 1024,
+      "h": 1024
+    },
+    {
+      "file": "04-amber-ensemble-horizontal.webp",
+      "name": "Amber Sun Ensemble (Horizontal)",
+      "tags": [
+        "dune",
+        "scifi",
+        "folder"
+      ],
+      "sha256": "876896af543371c38dec21ccea39611d6a567e51cec40ce47e3f089b4843862c",
+      "bytes": 735138,
+      "w": 1024,
+      "h": 1024
+    },
+    {
+      "file": "05-twin-worms-army-vertical.webp",
+      "name": "Twin Sandworms Army (Vertical)",
+      "tags": [
+        "dune",
+        "scifi",
+        "folder"
+      ],
+      "sha256": "f915e312ebf51fa2823830f6325c7d44940d1cca524ab0af444d60eb59696726",
+      "bytes": 755432,
+      "w": 1024,
+      "h": 1024
+    },
+    {
+      "file": "06-blade-silhouette-vertical.webp",
+      "name": "Raised Blade Silhouette (Vertical)",
+      "tags": [
+        "dune",
+        "scifi",
+        "folder"
+      ],
+      "sha256": "2753f5db3f82dd689af23182894648d73bfe6416cff0ef662658c7bdaa482c39",
+      "bytes": 580012,
+      "w": 1024,
+      "h": 1024
+    },
+    {
+      "file": "07-crimson-sandworm-vertical.webp",
+      "name": "Crimson Sandworm Maw (Vertical)",
+      "tags": [
+        "dune",
+        "scifi",
+        "folder"
+      ],
+      "sha256": "758731b506347659411b41cc6f1d20abfec8b9f2913ba2ce16adce5183b244d2",
+      "bytes": 769974,
+      "w": 1024,
+      "h": 1024
+    },
+    {
+      "file": "08-amber-ensemble-vertical.webp",
+      "name": "Amber Sun Ensemble (Vertical)",
+      "tags": [
+        "dune",
+        "scifi",
+        "folder"
+      ],
+      "sha256": "ff8c51a1bace1cbf08ee10f6fd00187635b34172bab13c08f15d96f616e628ab",
+      "bytes": 782032,
+      "w": 1024,
+      "h": 1024
+    },
+    {
+      "file": "09-crimson-theatrical-horizontal.webp",
+      "name": "Crimson Ensemble (Horizontal)",
+      "tags": [
+        "dune",
+        "scifi",
+        "folder"
+      ],
+      "sha256": "2fed4312735605a3113822cb7115fb2b5a9d6b4a4f538dc8599d869aa13f0500",
+      "bytes": 757238,
+      "w": 1024,
+      "h": 1024
+    }
+  ]
+}

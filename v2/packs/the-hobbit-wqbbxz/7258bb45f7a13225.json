@@ -1,0 +1,212 @@
+{
+  "version": 2,
+  "id": "the-hobbit-wqbbxz",
+  "hash": "7258bb45f7a13225",
+  "name": "The Hobbit",
+  "author": "prajwal-svm",
+  "license": "CC0-1.0",
+  "tags": [
+    "hobbit",
+    "movies",
+    "fantasy",
+    "tolkien",
+    "folder"
+  ],
+  "skins": [
+    {
+      "file": "01-unexpected-journey-ensemble-vertical.webp",
+      "name": "An Unexpected Journey Ensemble (Vertical)",
+      "tags": [
+        "hobbit",
+        "fantasy",
+        "folder"
+      ],
+      "sha256": "153cfb7d9f6ad4db1584be72a78773032c702817ce6f3a455d1d30d235c7f95d",
+      "bytes": 767982,
+      "w": 1024,
+      "h": 1024
+    },
+    {
+      "file": "02-desolation-of-smaug-hoard-vertical.webp",
+      "name": "Smaug's Gold Hoard (Vertical)",
+      "tags": [
+        "hobbit",
+        "fantasy",
+        "folder"
+      ],
+      "sha256": "a2803999dc40cf0309c55a418aa9c239735890620164044730c5a99529867eab",
+      "bytes": 766424,
+      "w": 1024,
+      "h": 1024
+    },
+    {
+      "file": "03-five-armies-archway-horizontal.webp",
+      "name": "Battle of Five Armies Archway (Horizontal)",
+      "tags": [
+        "hobbit",
+        "fantasy",
+        "folder"
+      ],
+      "sha256": "bc796c8b0d448d42373152c05f012f9a733129b4dddef94c1d1caecea497e24e",
+      "bytes": 693556,
+      "w": 1024,
+      "h": 1024
+    },
+    {
+      "file": "04-desolation-of-smaug-gate-vertical.webp",
+      "name": "Erebor Moonlit Gate (Vertical)",
+      "tags": [
+        "hobbit",
+        "fantasy",
+        "folder"
+      ],
+      "sha256": "758722a126a2175b280430db3644a03485aca656395fee2a26c6efcf76ccbe92",
+      "bytes": 758472,
+      "w": 1024,
+      "h": 1024
+    },
+    {
+      "file": "05-unexpected-journey-ensemble-horizontal.webp",
+      "name": "An Unexpected Journey Ensemble (Horizontal)",
+      "tags": [
+        "hobbit",
+        "fantasy",
+        "folder"
+      ],
+      "sha256": "831359c3b0a384d1ee6583f72ef4c97cfe6ff044d797bd993d9fa09c95b548e5",
+      "bytes": 716888,
+      "w": 1024,
+      "h": 1024
+    },
+    {
+      "file": "06-unexpected-journey-sword-vertical.webp",
+      "name": "Bilbo & Sting (Vertical)",
+      "tags": [
+        "hobbit",
+        "fantasy",
+        "folder"
+      ],
+      "sha256": "ab5830262b06ca78dfb25f2028601494627d7451b4ea9fcb792b29bd49833fb3",
+      "bytes": 743484,
+      "w": 1024,
+      "h": 1024
+    },
+    {
+      "file": "07-unexpected-journey-peaks-vertical.webp",
+      "name": "Misty Mountains Journey (Vertical)",
+      "tags": [
+        "hobbit",
+        "fantasy",
+        "folder"
+      ],
+      "sha256": "e5a7ba3b28e4ad21c00ed0d3fc3842ce66ac21a651be8fb2af210ec5cdc43188",
+      "bytes": 752344,
+      "w": 1024,
+      "h": 1024
+    },
+    {
+      "file": "08-unexpected-journey-peaks-horizontal.webp",
+      "name": "Misty Mountains Journey (Horizontal)",
+      "tags": [
+        "hobbit",
+        "fantasy",
+        "folder"
+      ],
+      "sha256": "6c28deb59c24b2f3ba9dd1715e03146cfd56ad898d94cd42eadf7a8fc27a4a8c",
+      "bytes": 697246,
+      "w": 1024,
+      "h": 1024
+    },
+    {
+      "file": "09-desolation-of-smaug-ensemble-horizontal.webp",
+      "name": "Desolation of Smaug Ensemble (Horizontal)",
+      "tags": [
+        "hobbit",
+        "fantasy",
+        "folder"
+      ],
+      "sha256": "2fd06630a638d6fe1403cc7613999b4b47cb6c85b116950f61d35a288fc5220a",
+      "bytes": 726210,
+      "w": 1024,
+      "h": 1024
+    },
+    {
+      "file": "10-desolation-of-smaug-ensemble-vertical.webp",
+      "name": "Desolation of Smaug Ensemble (Vertical)",
+      "tags": [
+        "hobbit",
+        "fantasy",
+        "folder"
+      ],
+      "sha256": "f339c4dedf5875c7192d14f68b5a6fd26b17657609bebdbfd3203ffeb0e8b711",
+      "bytes": 749476,
+      "w": 1024,
+      "h": 1024
+    },
+    {
+      "file": "11-desolation-of-smaug-gate-horizontal.webp",
+      "name": "Erebor Moonlit Gate (Horizontal)",
+      "tags": [
+        "hobbit",
+        "fantasy",
+        "folder"
+      ],
+      "sha256": "dabbf596e897c95ee86b6fcf851a22fdc1f9081b761abc0d3b5886406829b70b",
+      "bytes": 694980,
+      "w": 1024,
+      "h": 1024
+    },
+    {
+      "file": "12-five-armies-ensemble-horizontal.webp",
+      "name": "Battle of Five Armies Ensemble (Horizontal)",
+      "tags": [
+        "hobbit",
+        "fantasy",
+        "folder"
+      ],
+      "sha256": "5eb08369022edf501d9b2dcbdf1046367f57198587c36c3de63eb95775ab8463",
+      "bytes": 726730,
+      "w": 1024,
+      "h": 1024
+    },
+    {
+      "file": "13-five-armies-ensemble-vertical.webp",
+      "name": "Battle of Five Armies Ensemble (Vertical)",
+      "tags": [
+        "hobbit",
+        "fantasy",
+        "folder"
+      ],
+      "sha256": "470f9f69e9219582cb079a0609650f8ca45c36c5658e81a380e0e8079a4496b7",
+      "bytes": 791132,
+      "w": 1024,
+      "h": 1024
+    },
+    {
+      "file": "14-five-armies-blade-vertical.webp",
+      "name": "Battle of Five Armies Blade (Vertical)",
+      "tags": [
+        "hobbit",
+        "fantasy",
+        "folder"
+      ],
+      "sha256": "d001529d49353e7449247ef569ce85b55d66544cd4687c6666686e24f99e2331",
+      "bytes": 749206,
+      "w": 1024,
+      "h": 1024
+    },
+    {
+      "file": "15-five-armies-archway-vertical.webp",
+      "name": "Battle of Five Armies Archway (Vertical)",
+      "tags": [
+        "hobbit",
+        "fantasy",
+        "folder"
+      ],
+      "sha256": "94adc4a35562a417611852510a273d0b99080b8eb44c39826c9882b830933c41",
+      "bytes": 749962,
+      "w": 1024,
+      "h": 1024
+    }
+  ]
+}
