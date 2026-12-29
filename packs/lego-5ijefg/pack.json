@@ -1,0 +1,105 @@
+{
+  "version": 1,
+  "name": "Lego",
+  "author": "prajwal-svm",
+  "license": "CC0-1.0",
+  "tags": [
+    "lego",
+    "movies",
+    "animation",
+    "bricks",
+    "folder"
+  ],
+  "skins": [
+    {
+      "file": "01-lego-batman-movie-vertical.webp",
+      "name": "The LEGO Batman Movie (Vertical)",
+      "tags": [
+        "lego",
+        "animation",
+        "folder"
+      ]
+    },
+    {
+      "file": "02-lego-ninjago-movie-horizontal.webp",
+      "name": "The LEGO Ninjago Movie (Horizontal)",
+      "tags": [
+        "lego",
+        "animation",
+        "folder"
+      ]
+    },
+    {
+      "file": "03-lego-movie-2-vertical.webp",
+      "name": "The LEGO Movie 2 (Vertical)",
+      "tags": [
+        "lego",
+        "animation",
+        "folder"
+      ]
+    },
+    {
+      "file": "04-lego-movie-horizontal.webp",
+      "name": "The LEGO Movie (Horizontal)",
+      "tags": [
+        "lego",
+        "animation",
+        "folder"
+      ]
+    },
+    {
+      "file": "05-lego-dc-super-heroes-vertical.webp",
+      "name": "DC Super Heroes Unite (Vertical)",
+      "tags": [
+        "lego",
+        "animation",
+        "folder"
+      ]
+    },
+    {
+      "file": "06-lego-dc-super-heroes-horizontal.webp",
+      "name": "DC Super Heroes Unite (Horizontal)",
+      "tags": [
+        "lego",
+        "animation",
+        "folder"
+      ]
+    },
+    {
+      "file": "07-lego-movie-vertical.webp",
+      "name": "The LEGO Movie (Vertical)",
+      "tags": [
+        "lego",
+        "animation",
+        "folder"
+      ]
+    },
+    {
+      "file": "08-lego-batman-movie-horizontal.webp",
+      "name": "The LEGO Batman Movie (Horizontal)",
+      "tags": [
+        "lego",
+        "animation",
+        "folder"
+      ]
+    },
+    {
+      "file": "09-lego-ninjago-movie-vertical.webp",
+      "name": "The LEGO Ninjago Movie (Vertical)",
+      "tags": [
+        "lego",
+        "animation",
+        "folder"
+      ]
+    },
+    {
+      "file": "10-lego-movie-2-horizontal.webp",
+      "name": "The LEGO Movie 2 (Horizontal)",
+      "tags": [
+        "lego",
+        "animation",
+        "folder"
+      ]
+    }
+  ]
+}

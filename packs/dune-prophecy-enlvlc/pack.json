@@ -1,0 +1,51 @@
+{
+  "version": 1,
+  "name": "Dune Prophecy",
+  "author": "prajwal-svm",
+  "license": "CC0-1.0",
+  "tags": [
+    "dune",
+    "tv",
+    "scifi",
+    "drama",
+    "folder"
+  ],
+  "skins": [
+    {
+      "file": "01-prophecy-ensemble-vertical.webp",
+      "name": "Prophecy Ensemble (Vertical)",
+      "tags": [
+        "dune",
+        "scifi",
+        "folder"
+      ]
+    },
+    {
+      "file": "02-sisterhood-veil-vertical.webp",
+      "name": "Sisterhood Veil (Vertical)",
+      "tags": [
+        "dune",
+        "scifi",
+        "folder"
+      ]
+    },
+    {
+      "file": "03-prophecy-ensemble-horizontal.webp",
+      "name": "Prophecy Ensemble (Horizontal)",
+      "tags": [
+        "dune",
+        "scifi",
+        "folder"
+      ]
+    },
+    {
+      "file": "04-sisterhood-veil-horizontal.webp",
+      "name": "Sisterhood Veil (Horizontal)",
+      "tags": [
+        "dune",
+        "scifi",
+        "folder"
+      ]
+    }
+  ]
+}

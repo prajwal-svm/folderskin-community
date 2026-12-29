@@ -1,0 +1,105 @@
+{
+  "version": 1,
+  "name": "Toy Story",
+  "author": "prajwal-svm",
+  "license": "CC0-1.0",
+  "tags": [
+    "toy-story",
+    "movies",
+    "animation",
+    "pixar",
+    "folder"
+  ],
+  "skins": [
+    {
+      "file": "01-toy-story-vertical.webp",
+      "name": "Toy Story (Vertical)",
+      "tags": [
+        "toy-story",
+        "animation",
+        "folder"
+      ]
+    },
+    {
+      "file": "02-toy-story-2-horizontal.webp",
+      "name": "Toy Story 2 (Horizontal)",
+      "tags": [
+        "toy-story",
+        "animation",
+        "folder"
+      ]
+    },
+    {
+      "file": "03-toy-story-4-vertical.webp",
+      "name": "Toy Story 4 (Vertical)",
+      "tags": [
+        "toy-story",
+        "animation",
+        "folder"
+      ]
+    },
+    {
+      "file": "04-toy-story-5-horizontal.webp",
+      "name": "Toy Story 5 (Horizontal)",
+      "tags": [
+        "toy-story",
+        "animation",
+        "folder"
+      ]
+    },
+    {
+      "file": "05-toy-story-horizontal.webp",
+      "name": "Toy Story (Horizontal)",
+      "tags": [
+        "toy-story",
+        "animation",
+        "folder"
+      ]
+    },
+    {
+      "file": "06-toy-story-2-vertical.webp",
+      "name": "Toy Story 2 (Vertical)",
+      "tags": [
+        "toy-story",
+        "animation",
+        "folder"
+      ]
+    },
+    {
+      "file": "07-toy-story-3-vertical.webp",
+      "name": "Toy Story 3 (Vertical)",
+      "tags": [
+        "toy-story",
+        "animation",
+        "folder"
+      ]
+    },
+    {
+      "file": "08-toy-story-3-horizontal.webp",
+      "name": "Toy Story 3 (Horizontal)",
+      "tags": [
+        "toy-story",
+        "animation",
+        "folder"
+      ]
+    },
+    {
+      "file": "09-toy-story-4-horizontal.webp",
+      "name": "Toy Story 4 (Horizontal)",
+      "tags": [
+        "toy-story",
+        "animation",
+        "folder"
+      ]
+    },
+    {
+      "file": "10-toy-story-5-vertical.webp",
+      "name": "Toy Story 5 (Vertical)",
+      "tags": [
+        "toy-story",
+        "animation",
+        "folder"
+      ]
+    }
+  ]
+}

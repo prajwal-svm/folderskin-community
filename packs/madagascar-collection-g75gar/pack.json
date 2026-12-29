@@ -1,0 +1,69 @@
+{
+  "version": 1,
+  "name": "Madagascar Collection",
+  "author": "prajwal-svm",
+  "license": "CC0-1.0",
+  "tags": [
+    "madagascar",
+    "movies",
+    "animation",
+    "animals",
+    "folder"
+  ],
+  "skins": [
+    {
+      "file": "01-madagascar-zoo-vertical.webp",
+      "name": "Madagascar (Vertical)",
+      "tags": [
+        "madagascar",
+        "animation",
+        "folder"
+      ]
+    },
+    {
+      "file": "02-escape-2-africa-horizontal.webp",
+      "name": "Escape 2 Africa (Horizontal)",
+      "tags": [
+        "madagascar",
+        "animation",
+        "folder"
+      ]
+    },
+    {
+      "file": "03-europes-most-wanted-vertical.webp",
+      "name": "Europe's Most Wanted (Vertical)",
+      "tags": [
+        "madagascar",
+        "animation",
+        "folder"
+      ]
+    },
+    {
+      "file": "04-madagascar-zoo-horizontal.webp",
+      "name": "Madagascar (Horizontal)",
+      "tags": [
+        "madagascar",
+        "animation",
+        "folder"
+      ]
+    },
+    {
+      "file": "05-escape-2-africa-vertical.webp",
+      "name": "Escape 2 Africa (Vertical)",
+      "tags": [
+        "madagascar",
+        "animation",
+        "folder"
+      ]
+    },
+    {
+      "file": "06-europes-most-wanted-horizontal.webp",
+      "name": "Europe's Most Wanted (Horizontal)",
+      "tags": [
+        "madagascar",
+        "animation",
+        "folder"
+      ]
+    }
+  ]
+}
