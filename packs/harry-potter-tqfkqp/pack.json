@@ -1,0 +1,159 @@
+{
+  "version": 1,
+  "name": "Harry Potter",
+  "author": "prajwal-svm",
+  "license": "CC0-1.0",
+  "tags": [
+    "harry-potter",
+    "movies",
+    "fantasy",
+    "magic",
+    "folder"
+  ],
+  "skins": [
+    {
+      "file": "01-philosophers-stone-vertical.webp",
+      "name": "Philosopher's Stone (Vertical)",
+      "tags": [
+        "harry-potter",
+        "fantasy",
+        "folder"
+      ]
+    },
+    {
+      "file": "02-chamber-of-secrets-horizontal.webp",
+      "name": "Chamber of Secrets (Horizontal)",
+      "tags": [
+        "harry-potter",
+        "fantasy",
+        "folder"
+      ]
+    },
+    {
+      "file": "03-goblet-of-fire-vertical.webp",
+      "name": "Goblet of Fire (Vertical)",
+      "tags": [
+        "harry-potter",
+        "fantasy",
+        "folder"
+      ]
+    },
+    {
+      "file": "04-order-of-the-phoenix-horizontal.webp",
+      "name": "Order of the Phoenix (Horizontal)",
+      "tags": [
+        "harry-potter",
+        "fantasy",
+        "folder"
+      ]
+    },
+    {
+      "file": "05-philosophers-stone-horizontal.webp",
+      "name": "Philosopher's Stone (Horizontal)",
+      "tags": [
+        "harry-potter",
+        "fantasy",
+        "folder"
+      ]
+    },
+    {
+      "file": "06-chamber-of-secrets-vertical.webp",
+      "name": "Chamber of Secrets (Vertical)",
+      "tags": [
+        "harry-potter",
+        "fantasy",
+        "folder"
+      ]
+    },
+    {
+      "file": "07-prisoner-of-azkaban-vertical.webp",
+      "name": "Prisoner of Azkaban (Vertical)",
+      "tags": [
+        "harry-potter",
+        "fantasy",
+        "folder"
+      ]
+    },
+    {
+      "file": "08-prisoner-of-azkaban-horizontal.webp",
+      "name": "Prisoner of Azkaban (Horizontal)",
+      "tags": [
+        "harry-potter",
+        "fantasy",
+        "folder"
+      ]
+    },
+    {
+      "file": "09-goblet-of-fire-horizontal.webp",
+      "name": "Goblet of Fire (Horizontal)",
+      "tags": [
+        "harry-potter",
+        "fantasy",
+        "folder"
+      ]
+    },
+    {
+      "file": "10-order-of-the-phoenix-vertical.webp",
+      "name": "Order of the Phoenix (Vertical)",
+      "tags": [
+        "harry-potter",
+        "fantasy",
+        "folder"
+      ]
+    },
+    {
+      "file": "11-half-blood-prince-vertical.webp",
+      "name": "Half-Blood Prince (Vertical)",
+      "tags": [
+        "harry-potter",
+        "fantasy",
+        "folder"
+      ]
+    },
+    {
+      "file": "12-half-blood-prince-horizontal.webp",
+      "name": "Half-Blood Prince (Horizontal)",
+      "tags": [
+        "harry-potter",
+        "fantasy",
+        "folder"
+      ]
+    },
+    {
+      "file": "13-deathly-hallows-part-1-vertical.webp",
+      "name": "Deathly Hallows Part 1 (Vertical)",
+      "tags": [
+        "harry-potter",
+        "fantasy",
+        "folder"
+      ]
+    },
+    {
+      "file": "14-deathly-hallows-part-1-horizontal.webp",
+      "name": "Deathly Hallows Part 1 (Horizontal)",
+      "tags": [
+        "harry-potter",
+        "fantasy",
+        "folder"
+      ]
+    },
+    {
+      "file": "15-deathly-hallows-part-2-vertical.webp",
+      "name": "Deathly Hallows Part 2 (Vertical)",
+      "tags": [
+        "harry-potter",
+        "fantasy",
+        "folder"
+      ]
+    },
+    {
+      "file": "16-deathly-hallows-part-2-horizontal.webp",
+      "name": "Deathly Hallows Part 2 (Horizontal)",
+      "tags": [
+        "harry-potter",
+        "fantasy",
+        "folder"
+      ]
+    }
+  ]
+}

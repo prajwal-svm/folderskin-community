@@ -1,0 +1,150 @@
+{
+  "version": 1,
+  "name": "Lord of the Rings",
+  "author": "prajwal-svm",
+  "license": "CC0-1.0",
+  "tags": [
+    "lord-of-the-rings",
+    "movies",
+    "fantasy",
+    "tolkien",
+    "folder"
+  ],
+  "skins": [
+    {
+      "file": "01-fellowship-one-ring-vertical.webp",
+      "name": "Fellowship One Ring (Vertical)",
+      "tags": [
+        "lord-of-the-rings",
+        "fantasy",
+        "folder"
+      ]
+    },
+    {
+      "file": "02-two-towers-ensemble-horizontal.webp",
+      "name": "Two Towers Ensemble (Horizontal)",
+      "tags": [
+        "lord-of-the-rings",
+        "fantasy",
+        "folder"
+      ]
+    },
+    {
+      "file": "03-return-of-the-king-portrait-vertical.webp",
+      "name": "Return of the King Portrait (Vertical)",
+      "tags": [
+        "lord-of-the-rings",
+        "fantasy",
+        "folder"
+      ]
+    },
+    {
+      "file": "04-two-towers-one-ring-vertical.webp",
+      "name": "Two Towers One Ring (Vertical)",
+      "tags": [
+        "lord-of-the-rings",
+        "fantasy",
+        "folder"
+      ]
+    },
+    {
+      "file": "05-fellowship-ensemble-horizontal.webp",
+      "name": "Fellowship Ensemble (Horizontal)",
+      "tags": [
+        "lord-of-the-rings",
+        "fantasy",
+        "folder"
+      ]
+    },
+    {
+      "file": "06-fellowship-ensemble-vertical.webp",
+      "name": "Fellowship Ensemble (Vertical)",
+      "tags": [
+        "lord-of-the-rings",
+        "fantasy",
+        "folder"
+      ]
+    },
+    {
+      "file": "07-fellowship-ringbearer-vertical.webp",
+      "name": "Fellowship Ring-Bearer (Vertical)",
+      "tags": [
+        "lord-of-the-rings",
+        "fantasy",
+        "folder"
+      ]
+    },
+    {
+      "file": "08-fellowship-ringbearer-horizontal.webp",
+      "name": "Fellowship Ring-Bearer (Horizontal)",
+      "tags": [
+        "lord-of-the-rings",
+        "fantasy",
+        "folder"
+      ]
+    },
+    {
+      "file": "09-two-towers-ensemble-vertical.webp",
+      "name": "Two Towers Ensemble (Vertical)",
+      "tags": [
+        "lord-of-the-rings",
+        "fantasy",
+        "folder"
+      ]
+    },
+    {
+      "file": "10-two-towers-fortresses-vertical.webp",
+      "name": "Two Towers Fortresses (Vertical)",
+      "tags": [
+        "lord-of-the-rings",
+        "fantasy",
+        "folder"
+      ]
+    },
+    {
+      "file": "11-two-towers-fortresses-horizontal.webp",
+      "name": "Two Towers Fortresses (Horizontal)",
+      "tags": [
+        "lord-of-the-rings",
+        "fantasy",
+        "folder"
+      ]
+    },
+    {
+      "file": "12-return-of-the-king-one-ring-vertical.webp",
+      "name": "Return of the King One Ring (Vertical)",
+      "tags": [
+        "lord-of-the-rings",
+        "fantasy",
+        "folder"
+      ]
+    },
+    {
+      "file": "13-return-of-the-king-ensemble-horizontal.webp",
+      "name": "Return of the King Ensemble (Horizontal)",
+      "tags": [
+        "lord-of-the-rings",
+        "fantasy",
+        "folder"
+      ]
+    },
+    {
+      "file": "14-return-of-the-king-ensemble-vertical.webp",
+      "name": "Return of the King Ensemble (Vertical)",
+      "tags": [
+        "lord-of-the-rings",
+        "fantasy",
+        "folder"
+      ]
+    },
+    {
+      "file": "15-return-of-the-king-portrait-horizontal.webp",
+      "name": "Return of the King Portrait (Horizontal)",
+      "tags": [
+        "lord-of-the-rings",
+        "fantasy",
+        "folder"
+      ]
+    }
+  ]
+}
