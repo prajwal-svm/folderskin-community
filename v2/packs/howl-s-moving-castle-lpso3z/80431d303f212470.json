@@ -1,0 +1,640 @@
+{
+  "version": 2,
+  "id": "howl-s-moving-castle-lpso3z",
+  "hash": "80431d303f212470",
+  "name": "Howl's Moving Castle",
+  "author": "prajwal-svm",
+  "license": "CC0-1.0",
+  "tags": [
+    "anime",
+    "ghibli",
+    "magic",
+    "illustrated"
+  ],
+  "skins": [
+    {
+      "file": "01-calcifer.webp",
+      "name": "Calcifer",
+      "tags": [
+        "anime",
+        "ghibli",
+        "character"
+      ],
+      "sha256": "e3e33c1bf31bb39763f2facf983a6f0ff893722d83d20dd82b58df7f27657925",
+      "bytes": 36460,
+      "w": 1024,
+      "h": 1024
+    },
+    {
+      "file": "02-howl.webp",
+      "name": "Howl",
+      "tags": [
+        "anime",
+        "ghibli",
+        "character"
+      ],
+      "sha256": "8037803ff07beb9e73385850997bf481b5ffd6b72ec406e04b3be1526db9ae0b",
+      "bytes": 38478,
+      "w": 1024,
+      "h": 1024
+    },
+    {
+      "file": "03-sophie.webp",
+      "name": "Sophie",
+      "tags": [
+        "anime",
+        "ghibli",
+        "character"
+      ],
+      "sha256": "f27e94c090fe1fbce8c4b0bc89d15b5b0b24fecd08e06e9ce0fe7407b2d4bd67",
+      "bytes": 38430,
+      "w": 1024,
+      "h": 1024
+    },
+    {
+      "file": "04-magic-door-dial.webp",
+      "name": "Magic Door Dial",
+      "tags": [
+        "anime",
+        "ghibli",
+        "character"
+      ],
+      "sha256": "9bc6ef8b4b210cf4962457cff29c017aa72a5a951d23c0a32542ce8a20c81d9d",
+      "bytes": 27720,
+      "w": 1024,
+      "h": 1024
+    },
+    {
+      "file": "05-turnip-head.webp",
+      "name": "Turnip Head",
+      "tags": [
+        "anime",
+        "ghibli",
+        "character"
+      ],
+      "sha256": "12d8a9d28b9aced25d9c2a11a0a61a16c3099277d3115d39378f7a6264e29e85",
+      "bytes": 31572,
+      "w": 1024,
+      "h": 1024
+    },
+    {
+      "file": "06-markl.webp",
+      "name": "Markl",
+      "tags": [
+        "anime",
+        "ghibli",
+        "character"
+      ],
+      "sha256": "9b43871bc32417792b2724d612238cc2be03e3c93690b9f591e72e1d9b157a2b",
+      "bytes": 28368,
+      "w": 1024,
+      "h": 1024
+    },
+    {
+      "file": "07-sophies-hat.webp",
+      "name": "Sophie's Hat",
+      "tags": [
+        "anime",
+        "ghibli",
+        "character"
+      ],
+      "sha256": "cf4642cbf8a0edf49f53d5fed34edcd7ec7f4a4512bb5ba3dd7b25768400b6af",
+      "bytes": 32790,
+      "w": 1024,
+      "h": 1024
+    },
+    {
+      "file": "08-heen-dog.webp",
+      "name": "Heen",
+      "tags": [
+        "anime",
+        "ghibli",
+        "character"
+      ],
+      "sha256": "d7933790c02973507e6540c4c5d077d619e8699380b6106511b1a8fe8eb939ec",
+      "bytes": 35864,
+      "w": 1024,
+      "h": 1024
+    },
+    {
+      "file": "09-amber-spellbook.webp",
+      "name": "Amber Spellbook",
+      "tags": [
+        "anime",
+        "ghibli",
+        "magic"
+      ],
+      "sha256": "54b79e555b06e29728bfddfa971809004e2c22609efbe18d63a1dc747fccfca1",
+      "bytes": 34776,
+      "w": 1024,
+      "h": 1024
+    },
+    {
+      "file": "10-crimson-spellbook.webp",
+      "name": "Crimson Spellbook",
+      "tags": [
+        "anime",
+        "ghibli",
+        "magic"
+      ],
+      "sha256": "beca991b3021b44a291ae4ea3a59ddd9b7ca43ddf2b08f6d5eb06dfcc01cf440",
+      "bytes": 34358,
+      "w": 1024,
+      "h": 1024
+    },
+    {
+      "file": "11-rose-spellbook.webp",
+      "name": "Rose Spellbook",
+      "tags": [
+        "anime",
+        "ghibli",
+        "magic"
+      ],
+      "sha256": "8e174ce4c24fed800426933e52b3918ea54a7e4911664983dccffaa3ac458838",
+      "bytes": 36026,
+      "w": 1024,
+      "h": 1024
+    },
+    {
+      "file": "12-moss-spellbook.webp",
+      "name": "Moss Spellbook",
+      "tags": [
+        "anime",
+        "ghibli",
+        "magic"
+      ],
+      "sha256": "fbdfa969cb5ad73b7daf8cf364a20d89aaae6255d81eb33cac1dddeabc582ea5",
+      "bytes": 33840,
+      "w": 1024,
+      "h": 1024
+    },
+    {
+      "file": "13-silver-spellbook.webp",
+      "name": "Silver Spellbook",
+      "tags": [
+        "anime",
+        "ghibli",
+        "magic"
+      ],
+      "sha256": "316affeecc49d15d7ccea3a5fc59723d834895daad2524e631591589fb5e52cf",
+      "bytes": 36312,
+      "w": 1024,
+      "h": 1024
+    },
+    {
+      "file": "14-lilac-spellbook.webp",
+      "name": "Lilac Spellbook",
+      "tags": [
+        "anime",
+        "ghibli",
+        "magic"
+      ],
+      "sha256": "320e4c2d76994069d92edca1e052b6938303c596c34024ff4b2fba2d3123ec0b",
+      "bytes": 35920,
+      "w": 1024,
+      "h": 1024
+    },
+    {
+      "file": "15-cerulean-spellbook.webp",
+      "name": "Cerulean Spellbook",
+      "tags": [
+        "anime",
+        "ghibli",
+        "magic"
+      ],
+      "sha256": "4fa361d57a1d7641d2e4fa5ce1dd7599c064c8e72f8c2d968d568aea79bdaf5b",
+      "bytes": 35060,
+      "w": 1024,
+      "h": 1024
+    },
+    {
+      "file": "16-charcoal-spellbook.webp",
+      "name": "Charcoal Spellbook",
+      "tags": [
+        "anime",
+        "ghibli",
+        "magic"
+      ],
+      "sha256": "4fc1f5b9d4d6a0015df352ae2d543ecfdef3ea0140eb802c432afd105b89c646",
+      "bytes": 32750,
+      "w": 1024,
+      "h": 1024
+    },
+    {
+      "file": "17-red-ribbon-scroll.webp",
+      "name": "Red Ribbon Scroll",
+      "tags": [
+        "anime",
+        "ghibli",
+        "scroll"
+      ],
+      "sha256": "0b36894168548ab7ed0b03d84c5247f45b3cb6ee0047ea20aed539ce37590609",
+      "bytes": 29036,
+      "w": 1024,
+      "h": 1024
+    },
+    {
+      "file": "18-pink-seal-contract.webp",
+      "name": "Pink Seal Contract",
+      "tags": [
+        "anime",
+        "ghibli",
+        "scroll"
+      ],
+      "sha256": "4be002c428f9031f303ee07f7b679f0b66be64fadc40a05a2c9052a134fa2a27",
+      "bytes": 17416,
+      "w": 1024,
+      "h": 1024
+    },
+    {
+      "file": "19-blue-ribbon-scroll.webp",
+      "name": "Blue Ribbon Scroll",
+      "tags": [
+        "anime",
+        "ghibli",
+        "scroll"
+      ],
+      "sha256": "36a6ef42e84a54c7913b908a52f7d7c22a411eb782cee12d30e304fe69ea3d7f",
+      "bytes": 30692,
+      "w": 1024,
+      "h": 1024
+    },
+    {
+      "file": "20-crimson-seal-contract.webp",
+      "name": "Crimson Seal Contract",
+      "tags": [
+        "anime",
+        "ghibli",
+        "scroll"
+      ],
+      "sha256": "5aabc78557bf12d1b39c6baa0facb34ed0e908f910b5fb03fc4a8ef2200c3fae",
+      "bytes": 16398,
+      "w": 1024,
+      "h": 1024
+    },
+    {
+      "file": "21-green-ribbon-scroll.webp",
+      "name": "Green Ribbon Scroll",
+      "tags": [
+        "anime",
+        "ghibli",
+        "scroll"
+      ],
+      "sha256": "e9575932c0e7bac515a9f4f907d153e985cc54178d03eb762736bd78dbcc682e",
+      "bytes": 30094,
+      "w": 1024,
+      "h": 1024
+    },
+    {
+      "file": "22-blue-seal-contract.webp",
+      "name": "Blue Seal Contract",
+      "tags": [
+        "anime",
+        "ghibli",
+        "scroll"
+      ],
+      "sha256": "790b227ab469d6d314e4c698fb7093512e7ee3b8eea5b3e75502b3c9c68fa2a2",
+      "bytes": 17350,
+      "w": 1024,
+      "h": 1024
+    },
+    {
+      "file": "23-pink-ribbon-scroll.webp",
+      "name": "Pink Ribbon Scroll",
+      "tags": [
+        "anime",
+        "ghibli",
+        "scroll"
+      ],
+      "sha256": "fa7409dbc13a1113805aaf6596fb6d3b9882497335bec40384f8c6b78c0d250f",
+      "bytes": 31314,
+      "w": 1024,
+      "h": 1024
+    },
+    {
+      "file": "24-emerald-seal-contract.webp",
+      "name": "Emerald Seal Contract",
+      "tags": [
+        "anime",
+        "ghibli",
+        "scroll"
+      ],
+      "sha256": "341937b65beb3c5bcb04b4555d4c69fde8ed0485b8b568620f4bcaa1208896fe",
+      "bytes": 16774,
+      "w": 1024,
+      "h": 1024
+    },
+    {
+      "file": "25-amber-spellbook-icon.webp",
+      "name": "Amber Spellbook (Book)",
+      "tags": [
+        "ghibli",
+        "magic",
+        "book"
+      ],
+      "sha256": "05b27e650298de55f0a5ebb6f748fbc31e116b6b312dbe8a1dd24f1a9d4c2168",
+      "bytes": 33736,
+      "w": 1024,
+      "h": 1024
+    },
+    {
+      "file": "26-crimson-spellbook-icon.webp",
+      "name": "Crimson Spellbook (Book)",
+      "tags": [
+        "ghibli",
+        "magic",
+        "book"
+      ],
+      "sha256": "bebe68cf5062e8cdd1a7be1cccf636e4056cb1fc97dc6f736c8ede2edfe35da6",
+      "bytes": 33394,
+      "w": 1024,
+      "h": 1024
+    },
+    {
+      "file": "27-rose-spellbook-icon.webp",
+      "name": "Rose Spellbook (Book)",
+      "tags": [
+        "ghibli",
+        "magic",
+        "book"
+      ],
+      "sha256": "e6361bd203e6b39924468a4cea9804a1e936963290609491bc2d966c1407e654",
+      "bytes": 34730,
+      "w": 1024,
+      "h": 1024
+    },
+    {
+      "file": "28-moss-spellbook-icon.webp",
+      "name": "Moss Spellbook (Book)",
+      "tags": [
+        "ghibli",
+        "magic",
+        "book"
+      ],
+      "sha256": "e8aa0d43eb2bea35692db3a1471d6fdfc0ba6d6417125f820fcd5eb9c60fd5ea",
+      "bytes": 32878,
+      "w": 1024,
+      "h": 1024
+    },
+    {
+      "file": "29-silver-spellbook-icon.webp",
+      "name": "Silver Spellbook (Book)",
+      "tags": [
+        "ghibli",
+        "magic",
+        "book"
+      ],
+      "sha256": "5209c4463e13615cab4b94a342253b27b823c84da140b2624d49efb8458c9ffc",
+      "bytes": 33050,
+      "w": 1024,
+      "h": 1024
+    },
+    {
+      "file": "30-lilac-spellbook-icon.webp",
+      "name": "Lilac Spellbook (Book)",
+      "tags": [
+        "ghibli",
+        "magic",
+        "book"
+      ],
+      "sha256": "0d498400fdd7bc5c7631e76c90714f0992e927fdadb41129afa4404ecfa8e104",
+      "bytes": 34564,
+      "w": 1024,
+      "h": 1024
+    },
+    {
+      "file": "31-cerulean-spellbook-icon.webp",
+      "name": "Cerulean Spellbook (Book)",
+      "tags": [
+        "ghibli",
+        "magic",
+        "book"
+      ],
+      "sha256": "60923b66429bb40047585d4d68afa4fafdc3292a71bc51d3db7d56fd50b332fc",
+      "bytes": 33958,
+      "w": 1024,
+      "h": 1024
+    },
+    {
+      "file": "32-charcoal-spellbook-icon.webp",
+      "name": "Charcoal Spellbook (Book)",
+      "tags": [
+        "ghibli",
+        "magic",
+        "book"
+      ],
+      "sha256": "9cf4589c8e77a6779884a9f45ea2b96bd4c67dc11565f2d605eb5f1ec5811180",
+      "bytes": 31478,
+      "w": 1024,
+      "h": 1024
+    },
+    {
+      "file": "33-calcifer-character.webp",
+      "name": "Calcifer (Character)",
+      "tags": [
+        "ghibli",
+        "magic",
+        "character"
+      ],
+      "sha256": "1f43766ef218f060ac7bf7fe12f882e860244167483d618a363658cc1e2d9028",
+      "bytes": 78800,
+      "w": 1024,
+      "h": 1024
+    },
+    {
+      "file": "34-howl-avatar.webp",
+      "name": "Howl (Avatar)",
+      "tags": [
+        "ghibli",
+        "magic",
+        "character"
+      ],
+      "sha256": "aa61602956c2142fef605c72edf36d21b5588c889b9e16fbeb1a35fa1ef2aa36",
+      "bytes": 98512,
+      "w": 1024,
+      "h": 1024
+    },
+    {
+      "file": "35-sophie-avatar.webp",
+      "name": "Sophie (Avatar)",
+      "tags": [
+        "ghibli",
+        "magic",
+        "character"
+      ],
+      "sha256": "5c03d4b91a5c83c45fd58179d1ae460c59497d760dddbe2a511f5bd13d976d37",
+      "bytes": 91920,
+      "w": 1024,
+      "h": 1024
+    },
+    {
+      "file": "36-magic-door-dial-icon.webp",
+      "name": "Magic Door Dial (Icon)",
+      "tags": [
+        "ghibli",
+        "magic",
+        "icon"
+      ],
+      "sha256": "094cfeee79f19df65a7ea8ef55f64dd81a0b6005c4d5f992f4ce95a701d47866",
+      "bytes": 47814,
+      "w": 1024,
+      "h": 1024
+    },
+    {
+      "file": "37-turnip-head-avatar.webp",
+      "name": "Turnip Head (Avatar)",
+      "tags": [
+        "ghibli",
+        "magic",
+        "character"
+      ],
+      "sha256": "27d5054d0e944d4cdad5195968514210bbe39d9f830c9eada026e0a4db4c38d8",
+      "bytes": 61268,
+      "w": 1024,
+      "h": 1024
+    },
+    {
+      "file": "38-markl-avatar.webp",
+      "name": "Markl (Avatar)",
+      "tags": [
+        "ghibli",
+        "magic",
+        "character"
+      ],
+      "sha256": "86c0f054d84dc4ec1e0da43ddae3c29bf4b9d3834dbd09bd96dd6400cb75d58a",
+      "bytes": 65396,
+      "w": 1024,
+      "h": 1024
+    },
+    {
+      "file": "39-sophies-hat-icon.webp",
+      "name": "Sophie's Hat (Icon)",
+      "tags": [
+        "ghibli",
+        "magic",
+        "icon"
+      ],
+      "sha256": "b01d736f91a9785aac4136c6e78075b413ae6cd0865e7103f37bd7350d59e659",
+      "bytes": 55986,
+      "w": 1024,
+      "h": 1024
+    },
+    {
+      "file": "40-heen-dog-avatar.webp",
+      "name": "Heen (Character)",
+      "tags": [
+        "ghibli",
+        "magic",
+        "character"
+      ],
+      "sha256": "dad6ed39376193b6cf3bbadd282882be5cbee5d5fd8ed05adcbff2bd9e65b4da",
+      "bytes": 71512,
+      "w": 1024,
+      "h": 1024
+    },
+    {
+      "file": "41-red-ribbon-scroll-file.webp",
+      "name": "Red Ribbon Scroll (Scroll)",
+      "tags": [
+        "ghibli",
+        "magic",
+        "scroll"
+      ],
+      "sha256": "c70ed4db4f3e514ef7eea18dadf0d77df1f7228c880527e192f8eb7d391bda4b",
+      "bytes": 61028,
+      "w": 1024,
+      "h": 1024
+    },
+    {
+      "file": "42-pink-seal-contract-file.webp",
+      "name": "Pink Seal Contract (File)",
+      "tags": [
+        "ghibli",
+        "magic",
+        "file"
+      ],
+      "sha256": "47534cc2c8c242ea651124ed70f9b44d2dbfcb643a8d6a63cfc7407d814f0659",
+      "bytes": 19062,
+      "w": 1024,
+      "h": 1024
+    },
+    {
+      "file": "43-blue-ribbon-scroll-file.webp",
+      "name": "Blue Ribbon Scroll (Scroll)",
+      "tags": [
+        "ghibli",
+        "magic",
+        "scroll"
+      ],
+      "sha256": "f6ecd1838c60a3799a833d689775101acb507d2aff5d98e74d818842d6a62959",
+      "bytes": 63504,
+      "w": 1024,
+      "h": 1024
+    },
+    {
+      "file": "44-crimson-seal-contract-file.webp",
+      "name": "Crimson Seal Contract (File)",
+      "tags": [
+        "ghibli",
+        "magic",
+        "file"
+      ],
+      "sha256": "195d01f8e2af5cf3336fef2655a4eeb7f65847cfbca34533ac4b57f399507b22",
+      "bytes": 18158,
+      "w": 1024,
+      "h": 1024
+    },
+    {
+      "file": "45-green-ribbon-scroll-file.webp",
+      "name": "Green Ribbon Scroll (Scroll)",
+      "tags": [
+        "ghibli",
+        "magic",
+        "scroll"
+      ],
+      "sha256": "22534370750574add1e31def7ba1fdf88fa6c18e28f713ce9c3d1263138c6baf",
+      "bytes": 62310,
+      "w": 1024,
+      "h": 1024
+    },
+    {
+      "file": "46-blue-seal-contract-file.webp",
+      "name": "Blue Seal Contract (File)",
+      "tags": [
+        "ghibli",
+        "magic",
+        "file"
+      ],
+      "sha256": "c434d910eca2892052070b2bcadfcd77b2229bdcdfabd65a729e0148123ea4eb",
+      "bytes": 16170,
+      "w": 1024,
+      "h": 1024
+    },
+    {
+      "file": "47-pink-ribbon-scroll-file.webp",
+      "name": "Pink Ribbon Scroll (Scroll)",
+      "tags": [
+        "ghibli",
+        "magic",
+        "scroll"
+      ],
+      "sha256": "429512120674c08ef5c57e70cd12ceea8119ac449b5188bc3ff5a0b488d93a1a",
+      "bytes": 57582,
+      "w": 1024,
+      "h": 1024
+    },
+    {
+      "file": "48-emerald-seal-contract-file.webp",
+      "name": "Emerald Seal Contract (File)",
+      "tags": [
+        "ghibli",
+        "magic",
+        "file"
+      ],
+      "sha256": "26089329eeb50639a28fde9899d91e0a61c8c978c7c88d303d4bc91b31ba9904",
+      "bytes": 18466,
+      "w": 1024,
+      "h": 1024
+    }
+  ]
+}

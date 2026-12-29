@@ -1,0 +1,639 @@
+{
+  "version": 2,
+  "id": "dr-stone-hoxqij",
+  "hash": "69ff275c06b806da",
+  "name": "Dr. Stone",
+  "author": "prajwal-svm",
+  "license": "CC0-1.0",
+  "tags": [
+    "anime",
+    "illustrated",
+    "folder"
+  ],
+  "skins": [
+    {
+      "file": "01-senku-ishigami.webp",
+      "name": "Senku Ishigami",
+      "tags": [
+        "anime",
+        "portrait",
+        "science"
+      ],
+      "sha256": "75cb88d042cce2631c66eb3d839c310ab5574812fad492d25c932d25da9fdd98",
+      "bytes": 190568,
+      "w": 1024,
+      "h": 1024
+    },
+    {
+      "file": "02-kohaku.webp",
+      "name": "Kohaku",
+      "tags": [
+        "anime",
+        "portrait",
+        "warrior"
+      ],
+      "sha256": "d3942a68947bd79f3c3d1a13b3bc7a65e515c735b771f255e033dba2d7c88068",
+      "bytes": 217644,
+      "w": 1024,
+      "h": 1024
+    },
+    {
+      "file": "03-gen-asagiri.webp",
+      "name": "Gen Asagiri",
+      "tags": [
+        "anime",
+        "portrait",
+        "mentalist"
+      ],
+      "sha256": "328b041979ecb0830ceccf9d3e922d78647d875a17b6889736efcc6ec5bd1419",
+      "bytes": 247412,
+      "w": 1024,
+      "h": 1024
+    },
+    {
+      "file": "04-tsukasa-shishio.webp",
+      "name": "Tsukasa Shishio",
+      "tags": [
+        "anime",
+        "portrait",
+        "warrior"
+      ],
+      "sha256": "3a178ce4da04ef5c12a69d1a0892018864267f972567049b0010b5e86f62a010",
+      "bytes": 277010,
+      "w": 1024,
+      "h": 1024
+    },
+    {
+      "file": "05-taiju-oki.webp",
+      "name": "Taiju Oki",
+      "tags": [
+        "anime",
+        "portrait",
+        "strong"
+      ],
+      "sha256": "83e219bd0ed81f3b15fe35a4e3190342b5284ec1bc24413a18864b50b69bec2b",
+      "bytes": 177526,
+      "w": 1024,
+      "h": 1024
+    },
+    {
+      "file": "06-yuzuriha-ogawa.webp",
+      "name": "Yuzuriha Ogawa",
+      "tags": [
+        "anime",
+        "portrait",
+        "craft"
+      ],
+      "sha256": "0a1be5692bfbb6ec22da46c082b910b912452c76ccb4c8ac506bf4f150491502",
+      "bytes": 238940,
+      "w": 1024,
+      "h": 1024
+    },
+    {
+      "file": "07-chrome.webp",
+      "name": "Chrome",
+      "tags": [
+        "anime",
+        "portrait",
+        "science"
+      ],
+      "sha256": "128884d4995042a0709118af31b1c5e1acb95d8c56ed7f2540661cfa8bf8ef33",
+      "bytes": 180544,
+      "w": 1024,
+      "h": 1024
+    },
+    {
+      "file": "08-ruri.webp",
+      "name": "Ruri",
+      "tags": [
+        "anime",
+        "portrait",
+        "village"
+      ],
+      "sha256": "e0c11935f10a3623756009775c32da01ec28812d4587c4a84e0af4fbf14b6698",
+      "bytes": 268006,
+      "w": 1024,
+      "h": 1024
+    },
+    {
+      "file": "09-red-round-flask.webp",
+      "name": "Red Round Flask",
+      "tags": [
+        "anime",
+        "science",
+        "chemistry"
+      ],
+      "sha256": "1c33c109cb4a02a25181569831d8a8ec7b5021691b7344149cc79e2c5cf804cb",
+      "bytes": 36328,
+      "w": 1024,
+      "h": 1024
+    },
+    {
+      "file": "10-suika-melon-helmet.webp",
+      "name": "Suika Melon Helmet",
+      "tags": [
+        "anime",
+        "cute",
+        "green"
+      ],
+      "sha256": "71c411a353cd8456817d60ad3d9296c2e470a9fe8a11f350b81c9be08e0bc935",
+      "bytes": 39814,
+      "w": 1024,
+      "h": 1024
+    },
+    {
+      "file": "11-orange-erlenmeyer-flask.webp",
+      "name": "Orange Erlenmeyer Flask",
+      "tags": [
+        "anime",
+        "science",
+        "chemistry"
+      ],
+      "sha256": "c3a46dbd0251780dbd04e979ba517eacbc9ff84c1c0451c7f621943c225621e4",
+      "bytes": 21260,
+      "w": 1024,
+      "h": 1024
+    },
+    {
+      "file": "12-senku-cola-bottle.webp",
+      "name": "Senku Cola Bottle",
+      "tags": [
+        "anime",
+        "drink",
+        "science"
+      ],
+      "sha256": "937f58a435023d85c60916d4a56a9fd0705a4a8c12d46c55067541777a8d044f",
+      "bytes": 31518,
+      "w": 1024,
+      "h": 1024
+    },
+    {
+      "file": "13-green-angled-flask.webp",
+      "name": "Green Angled Flask",
+      "tags": [
+        "anime",
+        "science",
+        "chemistry"
+      ],
+      "sha256": "64f4605022f7f2da4596f09d89680532fb8bcde68791590ce78de940aa387ac0",
+      "bytes": 37482,
+      "w": 1024,
+      "h": 1024
+    },
+    {
+      "file": "14-napa-cabbage.webp",
+      "name": "Napa Cabbage",
+      "tags": [
+        "anime",
+        "green",
+        "funny"
+      ],
+      "sha256": "edf7032ea077a496941275774e993f7f8f27db3f1a526e200d46920faf9747bd",
+      "bytes": 36572,
+      "w": 1024,
+      "h": 1024
+    },
+    {
+      "file": "15-pink-graduated-beaker.webp",
+      "name": "Pink Graduated Beaker",
+      "tags": [
+        "anime",
+        "science",
+        "pink"
+      ],
+      "sha256": "695ec0088b474710d64fe0613e166ac9c4e62ac10e95b63ca4592d9923e79950",
+      "bytes": 40128,
+      "w": 1024,
+      "h": 1024
+    },
+    {
+      "file": "16-blue-test-tube.webp",
+      "name": "Blue Test Tube",
+      "tags": [
+        "anime",
+        "science",
+        "blue"
+      ],
+      "sha256": "88800beb0b645f7a3af8137ccd9b3a039b55f9433179c62a0ba839b578e9ea58",
+      "bytes": 28884,
+      "w": 1024,
+      "h": 1024
+    },
+    {
+      "file": "17-formula-methylamine.webp",
+      "name": "Methylamine Formula",
+      "tags": [
+        "anime",
+        "science",
+        "formula"
+      ],
+      "sha256": "8fbe69cba0ece65a38f1131bfb880be007af46895fc933e277338106ce69018b",
+      "bytes": 20076,
+      "w": 1024,
+      "h": 1024
+    },
+    {
+      "file": "18-formula-triazole.webp",
+      "name": "Triazole Ring Formula",
+      "tags": [
+        "anime",
+        "science",
+        "formula"
+      ],
+      "sha256": "6b5e5e7dea9fc008f4427c1d9eb23fe7166c3070ec8c0b5a175b98f5b63a0246",
+      "bytes": 21030,
+      "w": 1024,
+      "h": 1024
+    },
+    {
+      "file": "19-formula-poynting.webp",
+      "name": "Poynting Vector Formula",
+      "tags": [
+        "anime",
+        "physics",
+        "formula"
+      ],
+      "sha256": "4421af947ac957b2e024dbe6b88fe06b97681f4a9496be9efe687914a33c5bb1",
+      "bytes": 22672,
+      "w": 1024,
+      "h": 1024
+    },
+    {
+      "file": "20-formula-wavefunction.webp",
+      "name": "Wavefunction Formula",
+      "tags": [
+        "anime",
+        "physics",
+        "formula"
+      ],
+      "sha256": "369e3bb47c30d75f998213dd7639b31f4adb001f11ed0edb107d4acdd5fbc309",
+      "bytes": 18370,
+      "w": 1024,
+      "h": 1024
+    },
+    {
+      "file": "21-formula-transistor-gain.webp",
+      "name": "Transistor Gain Formula",
+      "tags": [
+        "anime",
+        "electronics",
+        "formula"
+      ],
+      "sha256": "ebd7262ff1c4eddc726c940e8bde14d738f1b94329802798ccadd6b49363a475",
+      "bytes": 22868,
+      "w": 1024,
+      "h": 1024
+    },
+    {
+      "file": "22-formula-avogadro.webp",
+      "name": "Avogadro Molar Formula",
+      "tags": [
+        "anime",
+        "chemistry",
+        "formula"
+      ],
+      "sha256": "682a800323705a797ef1247bc7a3a63997a942a252a2bf5aca76ea899709500a",
+      "bytes": 22326,
+      "w": 1024,
+      "h": 1024
+    },
+    {
+      "file": "23-formula-ohms-circuit.webp",
+      "name": "Circuit Current Formula",
+      "tags": [
+        "anime",
+        "physics",
+        "formula"
+      ],
+      "sha256": "286f153b755537afd26f4223883af470666ee1163a9609352b181dc995cd590d",
+      "bytes": 22416,
+      "w": 1024,
+      "h": 1024
+    },
+    {
+      "file": "24-formula-e-mc2.webp",
+      "name": "E = MC2 Formula",
+      "tags": [
+        "anime",
+        "physics",
+        "formula"
+      ],
+      "sha256": "20fbee571a9d2768a8ab78caeb2f306009a3cb073f825b74d4e4fa4c5d376839",
+      "bytes": 23922,
+      "w": 1024,
+      "h": 1024
+    },
+    {
+      "file": "25-red-round-flask-icon.webp",
+      "name": "Red Round Flask (Icon)",
+      "tags": [
+        "anime",
+        "science",
+        "icon"
+      ],
+      "sha256": "00e67886e32c4fc7b517fd1076c8dbc40defd058ddda578e7915733bdf3265c6",
+      "bytes": 60734,
+      "w": 1024,
+      "h": 1024
+    },
+    {
+      "file": "26-suika-melon-helmet-icon.webp",
+      "name": "Suika Melon Helmet (Icon)",
+      "tags": [
+        "anime",
+        "science",
+        "icon"
+      ],
+      "sha256": "748112ff25067aec6c7e8304776d128d7c737d78896b9b7dd51a75cc6b1a391a",
+      "bytes": 79104,
+      "w": 1024,
+      "h": 1024
+    },
+    {
+      "file": "27-orange-erlenmeyer-icon.webp",
+      "name": "Orange Erlenmeyer (Icon)",
+      "tags": [
+        "anime",
+        "science",
+        "icon"
+      ],
+      "sha256": "81cbececfb45a9f4e77fa28292303d8de18f33bd8e37322ad6b29b735e33e054",
+      "bytes": 41112,
+      "w": 1024,
+      "h": 1024
+    },
+    {
+      "file": "28-senku-cola-bottle-icon.webp",
+      "name": "Senku Cola Bottle (Icon)",
+      "tags": [
+        "anime",
+        "science",
+        "icon"
+      ],
+      "sha256": "d4cc0e30344b93b15b7b8a12540b2c4ff4d73726709520e2c3d6e617030c6cbd",
+      "bytes": 53266,
+      "w": 1024,
+      "h": 1024
+    },
+    {
+      "file": "29-green-angled-flask-icon.webp",
+      "name": "Green Flask (Icon)",
+      "tags": [
+        "anime",
+        "science",
+        "icon"
+      ],
+      "sha256": "291d0b0d0363658883ff8974cb30e5051019dd236301743e96c2b6dbf81ba40e",
+      "bytes": 63310,
+      "w": 1024,
+      "h": 1024
+    },
+    {
+      "file": "30-napa-cabbage-icon.webp",
+      "name": "Napa Cabbage (Icon)",
+      "tags": [
+        "anime",
+        "science",
+        "icon"
+      ],
+      "sha256": "4aa6cd2a680b18aa34ac1d40d3032b3179e74d1ffa820da6bb7f3852abb08ee8",
+      "bytes": 62474,
+      "w": 1024,
+      "h": 1024
+    },
+    {
+      "file": "31-pink-beaker-icon.webp",
+      "name": "Pink Beaker (Icon)",
+      "tags": [
+        "anime",
+        "science",
+        "icon"
+      ],
+      "sha256": "c5f537e191dba562dc59eacb933a5e285c9cb74180fc6aa1981c80919dd143f6",
+      "bytes": 72480,
+      "w": 1024,
+      "h": 1024
+    },
+    {
+      "file": "32-blue-test-tube-icon.webp",
+      "name": "Blue Test Tube (Icon)",
+      "tags": [
+        "anime",
+        "science",
+        "icon"
+      ],
+      "sha256": "75f6e51e1121a858556ad2f9202cad032edd48458483283c18fc2348e449c44b",
+      "bytes": 54356,
+      "w": 1024,
+      "h": 1024
+    },
+    {
+      "file": "33-senku-ishigami-avatar.webp",
+      "name": "Senku Ishigami (Avatar)",
+      "tags": [
+        "anime",
+        "science",
+        "avatar"
+      ],
+      "sha256": "3b60c4d980455982e40019aa9401b36915934279977d3b4865ee68fe4cc6ea75",
+      "bytes": 342890,
+      "w": 1024,
+      "h": 1024
+    },
+    {
+      "file": "34-kohaku-avatar.webp",
+      "name": "Kohaku (Avatar)",
+      "tags": [
+        "anime",
+        "science",
+        "avatar"
+      ],
+      "sha256": "12d94a89febfdd253b738800da8fca04456f7c987429603f4d708e6e5175ad69",
+      "bytes": 360298,
+      "w": 1024,
+      "h": 1024
+    },
+    {
+      "file": "35-gen-asagiri-avatar.webp",
+      "name": "Gen Asagiri (Avatar)",
+      "tags": [
+        "anime",
+        "science",
+        "avatar"
+      ],
+      "sha256": "4afeac052b5df202c14dc0611c5741fd57dbeb4dc9dc632cf4c4cf14d37032ba",
+      "bytes": 434496,
+      "w": 1024,
+      "h": 1024
+    },
+    {
+      "file": "36-tsukasa-shishio-avatar.webp",
+      "name": "Tsukasa Shishio (Avatar)",
+      "tags": [
+        "anime",
+        "science",
+        "avatar"
+      ],
+      "sha256": "b941f58b14e51147de45789d138a669344ad0dc7c61479481e07e128214c873f",
+      "bytes": 469904,
+      "w": 1024,
+      "h": 1024
+    },
+    {
+      "file": "37-taiju-oki-avatar.webp",
+      "name": "Taiju Oki (Avatar)",
+      "tags": [
+        "anime",
+        "science",
+        "avatar"
+      ],
+      "sha256": "0bf451d9a703977889a11475a3ca6d1a1c47a3ee0d7a8699180e1b60da2225ee",
+      "bytes": 325166,
+      "w": 1024,
+      "h": 1024
+    },
+    {
+      "file": "38-yuzuriha-ogawa-avatar.webp",
+      "name": "Yuzuriha Ogawa (Avatar)",
+      "tags": [
+        "anime",
+        "science",
+        "avatar"
+      ],
+      "sha256": "134b201c1eebba4e7f175efc3445b416dabe163ab178d8827934f076ae83c099",
+      "bytes": 459146,
+      "w": 1024,
+      "h": 1024
+    },
+    {
+      "file": "39-chrome-avatar.webp",
+      "name": "Chrome (Avatar)",
+      "tags": [
+        "anime",
+        "science",
+        "avatar"
+      ],
+      "sha256": "10e5185e065282ab6759c3b7303aa078fb27e41999438d55c5f65a2eda7c384f",
+      "bytes": 324542,
+      "w": 1024,
+      "h": 1024
+    },
+    {
+      "file": "40-ruri-avatar.webp",
+      "name": "Ruri (Avatar)",
+      "tags": [
+        "anime",
+        "science",
+        "avatar"
+      ],
+      "sha256": "d704879b60c3bb763f2f6d9c94df341e3ed181b94d113f3ab14dfe49508507c3",
+      "bytes": 518174,
+      "w": 1024,
+      "h": 1024
+    },
+    {
+      "file": "41-formula-methylamine-note.webp",
+      "name": "Methylamine Formula (Note)",
+      "tags": [
+        "anime",
+        "science",
+        "file"
+      ],
+      "sha256": "d1400b69b246b09eef62e67dd8bd951e0b31ea61051be3ff807f6a4cf52ee469",
+      "bytes": 11792,
+      "w": 1024,
+      "h": 1024
+    },
+    {
+      "file": "42-formula-triazole-note.webp",
+      "name": "Triazole Formula (Note)",
+      "tags": [
+        "anime",
+        "science",
+        "file"
+      ],
+      "sha256": "6ab8a0175126bda8d4d4f90aaf19e764b6b1bb812b36b7327d70a4caae1b56ec",
+      "bytes": 12654,
+      "w": 1024,
+      "h": 1024
+    },
+    {
+      "file": "43-formula-poynting-note.webp",
+      "name": "Poynting Vector (Note)",
+      "tags": [
+        "anime",
+        "science",
+        "file"
+      ],
+      "sha256": "84416ddb6915dbc60befb7f4357253b717b59fede548050aaefd2a6b6cb3b5c0",
+      "bytes": 14316,
+      "w": 1024,
+      "h": 1024
+    },
+    {
+      "file": "44-formula-wavefunction-note.webp",
+      "name": "Wavefunction Formula (Note)",
+      "tags": [
+        "anime",
+        "science",
+        "file"
+      ],
+      "sha256": "3afdd20b5fed919fe3a87d68bd4d2b4c10facb598b0e1f8a2dba20a860baaba4",
+      "bytes": 10706,
+      "w": 1024,
+      "h": 1024
+    },
+    {
+      "file": "45-formula-transistor-note.webp",
+      "name": "Transistor Gain (Note)",
+      "tags": [
+        "anime",
+        "science",
+        "file"
+      ],
+      "sha256": "ea3de3ff4ca16f3aedac24396a2ff506901ccdc741b375c2a5c17617fdb59ed4",
+      "bytes": 11650,
+      "w": 1024,
+      "h": 1024
+    },
+    {
+      "file": "46-formula-avogadro-note.webp",
+      "name": "Avogadro Formula (Note)",
+      "tags": [
+        "anime",
+        "science",
+        "file"
+      ],
+      "sha256": "e64ef394ac7eeccc2fead570a5c31341d03564137b1cadb2e10a7d25c60152f1",
+      "bytes": 13312,
+      "w": 1024,
+      "h": 1024
+    },
+    {
+      "file": "47-formula-ohms-note.webp",
+      "name": "Ohm's Law Circuit (Note)",
+      "tags": [
+        "anime",
+        "science",
+        "file"
+      ],
+      "sha256": "c1dd5edd260ac499ecec4e21789e457b54672c80a26578d87addb66b72738b11",
+      "bytes": 12248,
+      "w": 1024,
+      "h": 1024
+    },
+    {
+      "file": "48-formula-e-mc2-note.webp",
+      "name": "E = mc2 Formula (Note)",
+      "tags": [
+        "anime",
+        "science",
+        "file"
+      ],
+      "sha256": "5fb3d9c5b79c2ddcb3f6cdea3d8019f4993041e6b3d1f33f0c396bef9ab3066a",
+      "bytes": 13310,
+      "w": 1024,
+      "h": 1024
+    }
+  ]
+}

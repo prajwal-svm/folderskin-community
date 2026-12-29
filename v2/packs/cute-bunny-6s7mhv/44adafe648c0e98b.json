@@ -1,0 +1,536 @@
+{
+  "version": 2,
+  "id": "cute-bunny-6s7mhv",
+  "hash": "44adafe648c0e98b",
+  "name": "Cute Bunny",
+  "author": "prajwal-svm",
+  "license": "CC0-1.0",
+  "tags": [
+    "kawaii",
+    "bunny",
+    "cute",
+    "pastel"
+  ],
+  "skins": [
+    {
+      "file": "01-bunny-and-chick.webp",
+      "name": "Bunny & Chick",
+      "tags": [
+        "kawaii",
+        "bunny",
+        "cute"
+      ],
+      "sha256": "2d80bfeab173a8c0a1376160aa0bab0622dfffdba4b463181c3cc3da9bdf7413",
+      "bytes": 34172,
+      "w": 1024,
+      "h": 1024
+    },
+    {
+      "file": "02-peach-bunny.webp",
+      "name": "Peach Bunny",
+      "tags": [
+        "kawaii",
+        "bunny",
+        "cute"
+      ],
+      "sha256": "46f2f1566f2b49841a3958027b0ecf3b858c185baa31de4c82ca96c9d1600c41",
+      "bytes": 35636,
+      "w": 1024,
+      "h": 1024
+    },
+    {
+      "file": "03-charcoal-bunny.webp",
+      "name": "Charcoal Bunny",
+      "tags": [
+        "kawaii",
+        "bunny",
+        "cute"
+      ],
+      "sha256": "d39d40ec00ebcf0bee423e70b6a99f1a3975a9ab2bf97960d2a5a40dc0fda210",
+      "bytes": 31522,
+      "w": 1024,
+      "h": 1024
+    },
+    {
+      "file": "04-clover-bunny.webp",
+      "name": "Clover Bunny",
+      "tags": [
+        "kawaii",
+        "bunny",
+        "cute"
+      ],
+      "sha256": "6ead9be0439a7cb84a3917e17eaeecea42208e39184c74f46da017b8f4bcc655",
+      "bytes": 35696,
+      "w": 1024,
+      "h": 1024
+    },
+    {
+      "file": "05-chestnut-bunny.webp",
+      "name": "Chestnut Bunny",
+      "tags": [
+        "kawaii",
+        "bunny",
+        "cute"
+      ],
+      "sha256": "5361ac2b9f890829a31fd770aa8081c68f0b02d5b30f11b3c496aec155d7b5f2",
+      "bytes": 32676,
+      "w": 1024,
+      "h": 1024
+    },
+    {
+      "file": "06-carrot-bunny.webp",
+      "name": "Carrot Bunny",
+      "tags": [
+        "kawaii",
+        "bunny",
+        "cute"
+      ],
+      "sha256": "22dafcf06d4f7f15b424f8831364ffba4c7b1782dcc825a7b794c22256c01a9b",
+      "bytes": 38558,
+      "w": 1024,
+      "h": 1024
+    },
+    {
+      "file": "07-rolling-bunny.webp",
+      "name": "Rolling Bunny",
+      "tags": [
+        "kawaii",
+        "bunny",
+        "cute"
+      ],
+      "sha256": "a7c9e6a5867f65c81a1ced9bcd49b5e3076a389a0f0725a33bfafd7404222b2d",
+      "bytes": 31022,
+      "w": 1024,
+      "h": 1024
+    },
+    {
+      "file": "08-white-bunny.webp",
+      "name": "White Bunny",
+      "tags": [
+        "kawaii",
+        "bunny",
+        "cute"
+      ],
+      "sha256": "b0c0afd57fc8e7662815970b3d19b9587ee32a4a66d606b24675fbf65eda84fc",
+      "bytes": 30596,
+      "w": 1024,
+      "h": 1024
+    },
+    {
+      "file": "09-golden-peek-folder.webp",
+      "name": "Golden Peek Folder",
+      "tags": [
+        "kawaii",
+        "bunny",
+        "minimal"
+      ],
+      "sha256": "3a90d551d2c8d2f87e49f58e43cb40e972537df06daa9ad7bad09a63a6156454",
+      "bytes": 25906,
+      "w": 1024,
+      "h": 1024
+    },
+    {
+      "file": "10-spotted-cream-peek-folder.webp",
+      "name": "Spotted Cream Peek Folder",
+      "tags": [
+        "kawaii",
+        "bunny",
+        "minimal"
+      ],
+      "sha256": "0c991d30ad94318567619e99f3b35c68cf328ea04a675ebee03109ef0db628f5",
+      "bytes": 27658,
+      "w": 1024,
+      "h": 1024
+    },
+    {
+      "file": "11-cocoa-peek-folder.webp",
+      "name": "Cocoa Peek Folder",
+      "tags": [
+        "kawaii",
+        "bunny",
+        "minimal"
+      ],
+      "sha256": "8d6eac8dcb07d769be6f145dfdd8dae98f958d1fab96b5e15cb88a13aa460c8c",
+      "bytes": 21350,
+      "w": 1024,
+      "h": 1024
+    },
+    {
+      "file": "12-peach-peek-folder.webp",
+      "name": "Peach Peek Folder",
+      "tags": [
+        "kawaii",
+        "bunny",
+        "minimal"
+      ],
+      "sha256": "2ec67ac94a82e21c7921346c7ed08a2e691796fed5dc533f38a929e768093045",
+      "bytes": 25352,
+      "w": 1024,
+      "h": 1024
+    },
+    {
+      "file": "13-snow-peek-folder.webp",
+      "name": "Snow Peek Folder",
+      "tags": [
+        "kawaii",
+        "bunny",
+        "minimal"
+      ],
+      "sha256": "986fc51cf8e052f33e1ed295208167e192a91167f586276754c62d9a06cdd252",
+      "bytes": 24050,
+      "w": 1024,
+      "h": 1024
+    },
+    {
+      "file": "14-charcoal-peek-folder.webp",
+      "name": "Charcoal Peek Folder",
+      "tags": [
+        "kawaii",
+        "bunny",
+        "minimal"
+      ],
+      "sha256": "2efde4e16a5eebd60e3dfdee89ff57cb8653a479977a3f95506be50a938585f5",
+      "bytes": 22930,
+      "w": 1024,
+      "h": 1024
+    },
+    {
+      "file": "15-caramel-peek-folder.webp",
+      "name": "Caramel Peek Folder",
+      "tags": [
+        "kawaii",
+        "bunny",
+        "minimal"
+      ],
+      "sha256": "195784540a7d8b65a5832714c3e7f8d50a9b7982787f7ad4708a7ccb87be542b",
+      "bytes": 25340,
+      "w": 1024,
+      "h": 1024
+    },
+    {
+      "file": "16-panda-peek-folder.webp",
+      "name": "Panda Peek Folder",
+      "tags": [
+        "kawaii",
+        "bunny",
+        "minimal"
+      ],
+      "sha256": "6f714987076be42aeb6ae8dc45f81297287e470a3675c310d4cb9708f3e49202",
+      "bytes": 25790,
+      "w": 1024,
+      "h": 1024
+    },
+    {
+      "file": "17-golden-bunny-doc.webp",
+      "name": "Golden Bunny Doc",
+      "tags": [
+        "kawaii",
+        "bunny",
+        "document"
+      ],
+      "sha256": "b94c2f7fa4a4e6f4c43487c5ba5574fc2968359f005827bd0947b9bdf3f96d15",
+      "bytes": 30192,
+      "w": 1024,
+      "h": 1024
+    },
+    {
+      "file": "18-spotted-cream-bunny-doc.webp",
+      "name": "Spotted Cream Bunny Doc",
+      "tags": [
+        "kawaii",
+        "bunny",
+        "document"
+      ],
+      "sha256": "eb29e54d9e514b3a07f946e37784b10f95364e05b2a9f1780b70ca231623433e",
+      "bytes": 31796,
+      "w": 1024,
+      "h": 1024
+    },
+    {
+      "file": "19-cocoa-bunny-doc.webp",
+      "name": "Cocoa Bunny Doc",
+      "tags": [
+        "kawaii",
+        "bunny",
+        "document"
+      ],
+      "sha256": "47ed49a94f5fa88c94f02878283ef7c3fd92a1ec0882b88470d816c7e3cec24e",
+      "bytes": 25064,
+      "w": 1024,
+      "h": 1024
+    },
+    {
+      "file": "20-peach-bunny-doc.webp",
+      "name": "Peach Bunny Doc",
+      "tags": [
+        "kawaii",
+        "bunny",
+        "document"
+      ],
+      "sha256": "3a70fc867c803ff328ec70f2865f9ac0ea31653d315afc6756f41d9b4e0ed629",
+      "bytes": 28992,
+      "w": 1024,
+      "h": 1024
+    },
+    {
+      "file": "21-snow-bunny-doc.webp",
+      "name": "Snow Bunny Doc",
+      "tags": [
+        "kawaii",
+        "bunny",
+        "document"
+      ],
+      "sha256": "cd0262ddb3699ad6c45911b8c26189bc9704213432eada724cf2cdd6f4eda159",
+      "bytes": 28742,
+      "w": 1024,
+      "h": 1024
+    },
+    {
+      "file": "22-charcoal-bunny-doc.webp",
+      "name": "Charcoal Bunny Doc",
+      "tags": [
+        "kawaii",
+        "bunny",
+        "document"
+      ],
+      "sha256": "4da4f81a243febbc8d292f7111cd3ed9b135f5d63633f2b8c67113117cf09769",
+      "bytes": 27398,
+      "w": 1024,
+      "h": 1024
+    },
+    {
+      "file": "23-caramel-bunny-doc.webp",
+      "name": "Caramel Bunny Doc",
+      "tags": [
+        "kawaii",
+        "bunny",
+        "document"
+      ],
+      "sha256": "b22722738c023bcf1e68ecdcd3bbd7bdb2583c1f3c9d42fd5c86dfef6e37766b",
+      "bytes": 29978,
+      "w": 1024,
+      "h": 1024
+    },
+    {
+      "file": "24-espresso-bunny-doc.webp",
+      "name": "Espresso Bunny Doc",
+      "tags": [
+        "kawaii",
+        "bunny",
+        "document"
+      ],
+      "sha256": "d7714c8b7fd16ece1324d3f27646a4be4001c3c48f95e807757ec6e7c9fac539",
+      "bytes": 26272,
+      "w": 1024,
+      "h": 1024
+    },
+    {
+      "file": "25-bunny-and-chick-icon.webp",
+      "name": "Bunny & Chick (Character)",
+      "tags": [
+        "kawaii",
+        "bunny",
+        "character"
+      ],
+      "sha256": "1f2b0db6899006d1ae60cee5901fbfe633de92dac1aac47f7677c6b997a8f1e9",
+      "bytes": 66386,
+      "w": 1024,
+      "h": 1024
+    },
+    {
+      "file": "26-peach-bunny-icon.webp",
+      "name": "Peach Bunny (Character)",
+      "tags": [
+        "kawaii",
+        "bunny",
+        "character"
+      ],
+      "sha256": "7106841706778156d2c2b2df6b1217cbc2f143fdef2b53c16c4ab1156cd7e5b0",
+      "bytes": 61434,
+      "w": 1024,
+      "h": 1024
+    },
+    {
+      "file": "27-charcoal-bunny-icon.webp",
+      "name": "Charcoal Bunny (Character)",
+      "tags": [
+        "kawaii",
+        "bunny",
+        "character"
+      ],
+      "sha256": "f2a5cae0bd6ac60a8d588665efce8b3512887a86346daae04c5249be1a403aa4",
+      "bytes": 56232,
+      "w": 1024,
+      "h": 1024
+    },
+    {
+      "file": "28-clover-bunny-icon.webp",
+      "name": "Clover Bunny (Character)",
+      "tags": [
+        "kawaii",
+        "bunny",
+        "character"
+      ],
+      "sha256": "3c302f47d1f8e59c67bcd45bdc7ff1430eb7a5e1017f41cf9aa4508ac07c964d",
+      "bytes": 71570,
+      "w": 1024,
+      "h": 1024
+    },
+    {
+      "file": "29-chestnut-bunny-icon.webp",
+      "name": "Chestnut Bunny (Character)",
+      "tags": [
+        "kawaii",
+        "bunny",
+        "character"
+      ],
+      "sha256": "caf8b1713038db791850f2c88706acfc6686cf303cbfe7dd3b971028b361acb9",
+      "bytes": 55954,
+      "w": 1024,
+      "h": 1024
+    },
+    {
+      "file": "30-carrot-bunny-icon.webp",
+      "name": "Carrot Bunny (Character)",
+      "tags": [
+        "kawaii",
+        "bunny",
+        "character"
+      ],
+      "sha256": "b23d1feaba3cb672ac999680915718ebf28fc0bdabc4ff04cd6d3b71eb81b98a",
+      "bytes": 71662,
+      "w": 1024,
+      "h": 1024
+    },
+    {
+      "file": "31-rolling-bunny-icon.webp",
+      "name": "Rolling Bunny (Character)",
+      "tags": [
+        "kawaii",
+        "bunny",
+        "character"
+      ],
+      "sha256": "18b8faee4ed285bbdb6dbe43f448c6c481ed6217f469f5289b9c88a8f01211e0",
+      "bytes": 50574,
+      "w": 1024,
+      "h": 1024
+    },
+    {
+      "file": "32-white-bunny-icon.webp",
+      "name": "White Bunny (Character)",
+      "tags": [
+        "kawaii",
+        "bunny",
+        "character"
+      ],
+      "sha256": "314bacb8a977490c0f32a8d2c2eeca86983cbb1fb4a7fc8437d3d9010f71a6f4",
+      "bytes": 55822,
+      "w": 1024,
+      "h": 1024
+    },
+    {
+      "file": "33-golden-bunny-file.webp",
+      "name": "Golden Bunny (File)",
+      "tags": [
+        "kawaii",
+        "bunny",
+        "file"
+      ],
+      "sha256": "573f085cdbc49b2d4aebb88329c31d2c1d003f8816bac5380c9c5b720e3dd9ff",
+      "bytes": 32792,
+      "w": 1024,
+      "h": 1024
+    },
+    {
+      "file": "34-spotted-cream-bunny-file.webp",
+      "name": "Spotted Cream Bunny (File)",
+      "tags": [
+        "kawaii",
+        "bunny",
+        "file"
+      ],
+      "sha256": "ba6bad93d3bdda52767b1930e98cda54b0b9dd35e956f078ce3f1fb51e6d9f91",
+      "bytes": 35758,
+      "w": 1024,
+      "h": 1024
+    },
+    {
+      "file": "35-cocoa-bunny-file.webp",
+      "name": "Cocoa Bunny (File)",
+      "tags": [
+        "kawaii",
+        "bunny",
+        "file"
+      ],
+      "sha256": "ec9ee9518b4299798c265545b155bb83d49610d33def662312c6288b89b1d967",
+      "bytes": 26524,
+      "w": 1024,
+      "h": 1024
+    },
+    {
+      "file": "36-peach-bunny-file.webp",
+      "name": "Peach Bunny (File)",
+      "tags": [
+        "kawaii",
+        "bunny",
+        "file"
+      ],
+      "sha256": "48b1283685d9f34c0661c5372242329feb5876fda8bf470aa663feb1caf0dd70",
+      "bytes": 32754,
+      "w": 1024,
+      "h": 1024
+    },
+    {
+      "file": "37-snow-bunny-file.webp",
+      "name": "Snow Bunny (File)",
+      "tags": [
+        "kawaii",
+        "bunny",
+        "file"
+      ],
+      "sha256": "5aeda0723ecc6ca285b1ffd97d44c6d8da5a1dcd5d035a7300c7e0f3b7b58f30",
+      "bytes": 31262,
+      "w": 1024,
+      "h": 1024
+    },
+    {
+      "file": "38-charcoal-bunny-file.webp",
+      "name": "Charcoal Bunny (File)",
+      "tags": [
+        "kawaii",
+        "bunny",
+        "file"
+      ],
+      "sha256": "7b3ff11e0346006612f695373366d03f3ba162d81f17f2bdc88673567361b6db",
+      "bytes": 29672,
+      "w": 1024,
+      "h": 1024
+    },
+    {
+      "file": "39-caramel-bunny-file.webp",
+      "name": "Caramel Bunny (File)",
+      "tags": [
+        "kawaii",
+        "bunny",
+        "file"
+      ],
+      "sha256": "273ab5d5109e343524dce00d2bb4de897c7afd3a397749a2387cfb6e5926db41",
+      "bytes": 34078,
+      "w": 1024,
+      "h": 1024
+    },
+    {
+      "file": "40-espresso-bunny-file.webp",
+      "name": "Espresso Bunny (File)",
+      "tags": [
+        "kawaii",
+        "bunny",
+        "file"
+      ],
+      "sha256": "03da197cc25c33b7e67835e6ab0641ddb699bc6d4b01d3a9bdee57bd55c03c9e",
+      "bytes": 26604,
+      "w": 1024,
+      "h": 1024
+    }
+  ]
+}

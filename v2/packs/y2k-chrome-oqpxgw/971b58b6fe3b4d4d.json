@@ -1,0 +1,537 @@
+{
+  "version": 2,
+  "id": "y2k-chrome-oqpxgw",
+  "hash": "971b58b6fe3b4d4d",
+  "name": "Y2K Chrome",
+  "author": "prajwal-svm",
+  "license": "CC0-1.0",
+  "tags": [
+    "y2k",
+    "chrome",
+    "metallic",
+    "cyber",
+    "pastel"
+  ],
+  "skins": [
+    {
+      "file": "01-chrome-flower.webp",
+      "name": "Chrome Flower",
+      "tags": [
+        "y2k",
+        "chrome",
+        "flower"
+      ],
+      "sha256": "49a741c3ea62afd8da12ed66b376e52fc6182bbf0cf16a3f024a853af17a15dd",
+      "bytes": 55316,
+      "w": 1024,
+      "h": 1024
+    },
+    {
+      "file": "02-ice-blue-chrome.webp",
+      "name": "Ice Blue Chrome",
+      "tags": [
+        "y2k",
+        "ice",
+        "blue"
+      ],
+      "sha256": "5185a642075dd3d155332ef94d8fbeb7925fd0b947c8234a30656fe91c0bfafa",
+      "bytes": 13706,
+      "w": 1024,
+      "h": 1024
+    },
+    {
+      "file": "03-chrome-planet.webp",
+      "name": "Chrome Planet",
+      "tags": [
+        "y2k",
+        "chrome",
+        "planet"
+      ],
+      "sha256": "bc804b63e1bad37dd525ed631542fad252ba62410e610df19d12ccb9285e0547",
+      "bytes": 72684,
+      "w": 1024,
+      "h": 1024
+    },
+    {
+      "file": "04-bubblegum-chrome.webp",
+      "name": "Bubblegum Chrome",
+      "tags": [
+        "y2k",
+        "bubblegum",
+        "chrome"
+      ],
+      "sha256": "c2495e406a231056ddbed97409e22673f49afc39fc15739ddba745940efc6e65",
+      "bytes": 15164,
+      "w": 1024,
+      "h": 1024
+    },
+    {
+      "file": "05-chrome-star.webp",
+      "name": "Chrome Star",
+      "tags": [
+        "y2k",
+        "chrome",
+        "star"
+      ],
+      "sha256": "35d5e02d448ac525672dbe0b8003f82f1baa0d84a6b4bee82621f539fb09cfeb",
+      "bytes": 50326,
+      "w": 1024,
+      "h": 1024
+    },
+    {
+      "file": "06-chrome-metaballs.webp",
+      "name": "Chrome Metaballs",
+      "tags": [
+        "y2k",
+        "chrome",
+        "metaballs"
+      ],
+      "sha256": "a5706b17f8d0db962e50186450174b028b26fbe3aad920bede6718e77ac69034",
+      "bytes": 68462,
+      "w": 1024,
+      "h": 1024
+    },
+    {
+      "file": "07-chrome-swirl.webp",
+      "name": "Chrome Swirl",
+      "tags": [
+        "y2k",
+        "chrome",
+        "swirl"
+      ],
+      "sha256": "de5fd98c9ad633111d49c41989f14cd7cf7f74dfec85d230f3e689fb9df13a1b",
+      "bytes": 65916,
+      "w": 1024,
+      "h": 1024
+    },
+    {
+      "file": "08-chrome-orbit.webp",
+      "name": "Chrome Orbit",
+      "tags": [
+        "y2k",
+        "chrome",
+        "orbit"
+      ],
+      "sha256": "91a47bb7c95af010b14ad9a612926edb0bed008adc955af5bed211a95dd3934d",
+      "bytes": 79820,
+      "w": 1024,
+      "h": 1024
+    },
+    {
+      "file": "09-chrome-triblob.webp",
+      "name": "Chrome Triblob",
+      "tags": [
+        "y2k",
+        "chrome",
+        "triblob"
+      ],
+      "sha256": "8f8532d5e0f9b202cabb42e4ce3041267e5d45aad5440704bbee18905bd1ec08",
+      "bytes": 54846,
+      "w": 1024,
+      "h": 1024
+    },
+    {
+      "file": "10-chrome-wings.webp",
+      "name": "Chrome Wings",
+      "tags": [
+        "y2k",
+        "chrome",
+        "wings"
+      ],
+      "sha256": "19ffc37602eb96abde52be23774167b3bba07c0a256a896cd1ca555be7dd881d",
+      "bytes": 70640,
+      "w": 1024,
+      "h": 1024
+    },
+    {
+      "file": "11-rose-chrome.webp",
+      "name": "Rose Chrome",
+      "tags": [
+        "y2k",
+        "rose",
+        "chrome"
+      ],
+      "sha256": "4050f22504d33d7005c4c32af75398cb658472521cf87d29e2b26a86ffb6e179",
+      "bytes": 15180,
+      "w": 1024,
+      "h": 1024
+    },
+    {
+      "file": "12-blush-pearl-chrome.webp",
+      "name": "Blush Pearl Chrome",
+      "tags": [
+        "y2k",
+        "blush",
+        "pearl"
+      ],
+      "sha256": "0e83373e99dbbcdbbe01c9b7f762bcdbc6799f6010bc68866780741a9b532bd5",
+      "bytes": 13798,
+      "w": 1024,
+      "h": 1024
+    },
+    {
+      "file": "13-orchid-chrome.webp",
+      "name": "Orchid Chrome",
+      "tags": [
+        "y2k",
+        "orchid",
+        "chrome"
+      ],
+      "sha256": "82fb9e55baf23ca7f1ee3e033186972639aa14616e4cef8f820d4133c84448cf",
+      "bytes": 13600,
+      "w": 1024,
+      "h": 1024
+    },
+    {
+      "file": "14-lavender-chrome.webp",
+      "name": "Lavender Chrome",
+      "tags": [
+        "y2k",
+        "lavender",
+        "chrome"
+      ],
+      "sha256": "cc66cc78b2b0686614f2b32c1acb9c908ebbece6d5078141611ca9340d4b7b3f",
+      "bytes": 14252,
+      "w": 1024,
+      "h": 1024
+    },
+    {
+      "file": "15-periwinkle-chrome.webp",
+      "name": "Periwinkle Chrome",
+      "tags": [
+        "y2k",
+        "periwinkle",
+        "chrome"
+      ],
+      "sha256": "e2e6cf9946056097f72c081249b4a479c43e021904c24b1d7da162e855de7288",
+      "bytes": 13246,
+      "w": 1024,
+      "h": 1024
+    },
+    {
+      "file": "16-mauve-chrome.webp",
+      "name": "Mauve Chrome",
+      "tags": [
+        "y2k",
+        "mauve",
+        "chrome"
+      ],
+      "sha256": "9ff2f58a530fd0bfc38bff077dd4e45139ce885678c8f01fe034bfe211929585",
+      "bytes": 14922,
+      "w": 1024,
+      "h": 1024
+    },
+    {
+      "file": "17-rose-doc-chrome.webp",
+      "name": "Rose Doc Chrome",
+      "tags": [
+        "y2k",
+        "rose",
+        "doc"
+      ],
+      "sha256": "dafed95369171562b5f50e4d8958f656bba4a50b6ca9a52f9ac538d4bfa32f53",
+      "bytes": 42710,
+      "w": 1024,
+      "h": 1024
+    },
+    {
+      "file": "18-pink-doc-chrome.webp",
+      "name": "Pink Doc Chrome",
+      "tags": [
+        "y2k",
+        "pink",
+        "doc"
+      ],
+      "sha256": "3788efe64f6b1640af26bf8ec28b1091883e45496e39eab529b4a7eb146d089d",
+      "bytes": 44328,
+      "w": 1024,
+      "h": 1024
+    },
+    {
+      "file": "19-ice-doc-chrome.webp",
+      "name": "Ice Doc Chrome",
+      "tags": [
+        "y2k",
+        "ice",
+        "doc"
+      ],
+      "sha256": "1f667517c7c627470f9c0f07babe623f5a7c52201141b12bf812c9568f0a782f",
+      "bytes": 46028,
+      "w": 1024,
+      "h": 1024
+    },
+    {
+      "file": "20-blush-doc-chrome.webp",
+      "name": "Blush Doc Chrome",
+      "tags": [
+        "y2k",
+        "blush",
+        "doc"
+      ],
+      "sha256": "2946faa375263e200bb75e95719b6dedcffb5a1d8d82b56820829db0db2d6194",
+      "bytes": 42712,
+      "w": 1024,
+      "h": 1024
+    },
+    {
+      "file": "21-orchid-doc-chrome.webp",
+      "name": "Orchid Doc Chrome",
+      "tags": [
+        "y2k",
+        "orchid",
+        "doc"
+      ],
+      "sha256": "2639f71e053a88667cf0ef4b54f0c4d7d0465ccce6ad6c879a0f1d7d2c1ac852",
+      "bytes": 44964,
+      "w": 1024,
+      "h": 1024
+    },
+    {
+      "file": "22-lavender-doc-chrome.webp",
+      "name": "Lavender Doc Chrome",
+      "tags": [
+        "y2k",
+        "lavender",
+        "doc"
+      ],
+      "sha256": "7228863c495083f45029384e8b077dce93cd63022a8d273187dc5efb2f8bf210",
+      "bytes": 42464,
+      "w": 1024,
+      "h": 1024
+    },
+    {
+      "file": "23-periwinkle-doc-chrome.webp",
+      "name": "Periwinkle Doc Chrome",
+      "tags": [
+        "y2k",
+        "periwinkle",
+        "doc"
+      ],
+      "sha256": "8b9c78e92672ddc70e61cea5ec5f6d5cdc55b1dc65c309e408599a00eb269024",
+      "bytes": 45384,
+      "w": 1024,
+      "h": 1024
+    },
+    {
+      "file": "24-mauve-doc-chrome.webp",
+      "name": "Mauve Doc Chrome",
+      "tags": [
+        "y2k",
+        "mauve",
+        "doc"
+      ],
+      "sha256": "331550ada79359670afbb4b319907b4a7de2146f4863c33427f4f4dde809d7e0",
+      "bytes": 39952,
+      "w": 1024,
+      "h": 1024
+    },
+    {
+      "file": "25-chrome-flower-icon.webp",
+      "name": "Chrome Flower (Icon)",
+      "tags": [
+        "y2k",
+        "chrome",
+        "icon"
+      ],
+      "sha256": "381b299193fc14ff9cf7eae4edd2806a5e1ad1d637f28ffa6b50d80bfad569b0",
+      "bytes": 192242,
+      "w": 1024,
+      "h": 1024
+    },
+    {
+      "file": "26-chrome-planet-icon.webp",
+      "name": "Chrome Planet (Icon)",
+      "tags": [
+        "y2k",
+        "chrome",
+        "icon"
+      ],
+      "sha256": "665a63d7a84652ed351b927e48daebdb2bb78adc88544fd3fa15a601bdc352e2",
+      "bytes": 106382,
+      "w": 1024,
+      "h": 1024
+    },
+    {
+      "file": "27-chrome-star-icon.webp",
+      "name": "Chrome Star (Icon)",
+      "tags": [
+        "y2k",
+        "chrome",
+        "icon"
+      ],
+      "sha256": "1cf8d1e41f0d17259ac4f7e4c7155d008db879a912ef3c89d1eaa65fe9990ad8",
+      "bytes": 80158,
+      "w": 1024,
+      "h": 1024
+    },
+    {
+      "file": "28-chrome-metaballs-icon.webp",
+      "name": "Chrome Metaballs (Icon)",
+      "tags": [
+        "y2k",
+        "chrome",
+        "icon"
+      ],
+      "sha256": "af9d0c27f01a63f9b8a3945236577ad9912188f2cad98530f8fb7090e61bc561",
+      "bytes": 178122,
+      "w": 1024,
+      "h": 1024
+    },
+    {
+      "file": "29-chrome-swirl-icon.webp",
+      "name": "Chrome Swirl (Icon)",
+      "tags": [
+        "y2k",
+        "chrome",
+        "icon"
+      ],
+      "sha256": "afb29eecd09719f6e9908c78f5cf3271672c11540e5efe545c2bbb573a97d0d2",
+      "bytes": 127856,
+      "w": 1024,
+      "h": 1024
+    },
+    {
+      "file": "30-chrome-orbit-icon.webp",
+      "name": "Chrome Orbit (Icon)",
+      "tags": [
+        "y2k",
+        "chrome",
+        "icon"
+      ],
+      "sha256": "e2b7c017f41274a138656c8a5f6481016fc7e0045c21a9355156cae63dd8bf51",
+      "bytes": 126224,
+      "w": 1024,
+      "h": 1024
+    },
+    {
+      "file": "31-chrome-triblob-icon.webp",
+      "name": "Chrome Tri-Blob (Icon)",
+      "tags": [
+        "y2k",
+        "chrome",
+        "icon"
+      ],
+      "sha256": "8ac86e6fe518462ad062bb56cb3d1f950a6d3b89a967284ab0acb88da61fbf24",
+      "bytes": 120060,
+      "w": 1024,
+      "h": 1024
+    },
+    {
+      "file": "32-chrome-wings-icon.webp",
+      "name": "Chrome Wings (Icon)",
+      "tags": [
+        "y2k",
+        "chrome",
+        "icon"
+      ],
+      "sha256": "377caecb87925ef4f5cc93a72eda862f7f1b19253e8237493cfefdca5fac1813",
+      "bytes": 191170,
+      "w": 1024,
+      "h": 1024
+    },
+    {
+      "file": "33-rose-chrome-file.webp",
+      "name": "Rose Chrome (File)",
+      "tags": [
+        "y2k",
+        "chrome",
+        "file"
+      ],
+      "sha256": "2839544e27e79f74790ddd9c77acf2c6600e8287d6a7a66a6a0701ae9a42bda0",
+      "bytes": 68464,
+      "w": 1024,
+      "h": 1024
+    },
+    {
+      "file": "34-pink-chrome-file.webp",
+      "name": "Pink Chrome (File)",
+      "tags": [
+        "y2k",
+        "chrome",
+        "file"
+      ],
+      "sha256": "5fc044e92c8c58e64524975edf3063b6726f96e34d5049f1651ac5e19d3c680c",
+      "bytes": 69592,
+      "w": 1024,
+      "h": 1024
+    },
+    {
+      "file": "35-ice-chrome-file.webp",
+      "name": "Ice Blue Chrome (File)",
+      "tags": [
+        "y2k",
+        "chrome",
+        "file"
+      ],
+      "sha256": "344fa0f97dd2bfc8256c12ba7bef5b87643d8ee0547bf00d3ccd6a4871484316",
+      "bytes": 75428,
+      "w": 1024,
+      "h": 1024
+    },
+    {
+      "file": "36-blush-chrome-file.webp",
+      "name": "Blush Chrome (File)",
+      "tags": [
+        "y2k",
+        "chrome",
+        "file"
+      ],
+      "sha256": "4189d9fc56fd5ace358b584932637980cc1907b6217f403e038a95a23b84ac69",
+      "bytes": 66106,
+      "w": 1024,
+      "h": 1024
+    },
+    {
+      "file": "37-orchid-chrome-file.webp",
+      "name": "Orchid Chrome (File)",
+      "tags": [
+        "y2k",
+        "chrome",
+        "file"
+      ],
+      "sha256": "40838b15bb7e146c95addf5e70e867061a393e97471c15d9760da015e26222b8",
+      "bytes": 68418,
+      "w": 1024,
+      "h": 1024
+    },
+    {
+      "file": "38-lavender-chrome-file.webp",
+      "name": "Lavender Chrome (File)",
+      "tags": [
+        "y2k",
+        "chrome",
+        "file"
+      ],
+      "sha256": "fb9a41929a3d2381ade7baacc855100964938b84d03cb937582495c9db156197",
+      "bytes": 59008,
+      "w": 1024,
+      "h": 1024
+    },
+    {
+      "file": "39-periwinkle-chrome-file.webp",
+      "name": "Periwinkle Chrome (File)",
+      "tags": [
+        "y2k",
+        "chrome",
+        "file"
+      ],
+      "sha256": "57a4d0e24e6622d071a50a317d7095325eee744f8c04b65800a0d571135f2d7a",
+      "bytes": 76482,
+      "w": 1024,
+      "h": 1024
+    },
+    {
+      "file": "40-mauve-chrome-file.webp",
+      "name": "Mauve Chrome (File)",
+      "tags": [
+        "y2k",
+        "chrome",
+        "file"
+      ],
+      "sha256": "f52038d747159db3b013a4667d94c853641253c267f7adf42c4b249ca0150955",
+      "bytes": 60268,
+      "w": 1024,
+      "h": 1024
+    }
+  ]
+}

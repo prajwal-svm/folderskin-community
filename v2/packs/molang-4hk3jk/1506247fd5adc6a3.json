@@ -1,0 +1,601 @@
+{
+  "version": 2,
+  "id": "molang-4hk3jk",
+  "hash": "1506247fd5adc6a3",
+  "name": "Molang",
+  "author": "prajwal-svm",
+  "license": "CC0-1.0",
+  "tags": [
+    "kawaii",
+    "cute",
+    "bunny",
+    "pastel"
+  ],
+  "skins": [
+    {
+      "file": "01-molang-blanket.webp",
+      "name": "Molang Blanket",
+      "tags": [
+        "kawaii",
+        "bunny",
+        "cute"
+      ],
+      "sha256": "18271c5fabb6d26ef53812055aecc035a2d36a01bf85fd6c961409f2d50f85a6",
+      "bytes": 36394,
+      "w": 1024,
+      "h": 1024
+    },
+    {
+      "file": "02-molang-ice-cream.webp",
+      "name": "Molang Ice Cream",
+      "tags": [
+        "kawaii",
+        "bunny",
+        "cute"
+      ],
+      "sha256": "9184e527051542c2d122f5c58ccc45a35c009759822f36a34db730698566f168",
+      "bytes": 36312,
+      "w": 1024,
+      "h": 1024
+    },
+    {
+      "file": "03-molang-clover.webp",
+      "name": "Molang Clover",
+      "tags": [
+        "kawaii",
+        "bunny",
+        "cute"
+      ],
+      "sha256": "a75178b7b16d0cba55c24921d8c14f1771414cb1e7acabd19d59b5feefdc6de6",
+      "bytes": 41648,
+      "w": 1024,
+      "h": 1024
+    },
+    {
+      "file": "04-molang-side-pose.webp",
+      "name": "Molang Side Pose",
+      "tags": [
+        "kawaii",
+        "bunny",
+        "cute"
+      ],
+      "sha256": "5e4b344b63f4438ae4e733e4ba26eb01ed711e6c063dd103bd01042a6ef0dc16",
+      "bytes": 32438,
+      "w": 1024,
+      "h": 1024
+    },
+    {
+      "file": "05-molang-ballerina.webp",
+      "name": "Molang Ballerina",
+      "tags": [
+        "kawaii",
+        "bunny",
+        "cute"
+      ],
+      "sha256": "c2b886c5a0047a19e1dfb205d7e77ee3a0e7b92fabbe4fef8e5681a582c71471",
+      "bytes": 43586,
+      "w": 1024,
+      "h": 1024
+    },
+    {
+      "file": "06-molang-ukulele.webp",
+      "name": "Molang Ukulele",
+      "tags": [
+        "kawaii",
+        "bunny",
+        "cute"
+      ],
+      "sha256": "4d3da6a0b7205e4f18f4b51ab9eca9118006dde9f9032dad3012014fe49a5426",
+      "bytes": 43290,
+      "w": 1024,
+      "h": 1024
+    },
+    {
+      "file": "07-molang-happy.webp",
+      "name": "Molang Happy",
+      "tags": [
+        "kawaii",
+        "bunny",
+        "cute"
+      ],
+      "sha256": "e50b766dfcb00b6bba7079101cc9bd1d945839040f5f4ef11589d7f79770160b",
+      "bytes": 33024,
+      "w": 1024,
+      "h": 1024
+    },
+    {
+      "file": "08-molang-cactus.webp",
+      "name": "Molang Cactus",
+      "tags": [
+        "kawaii",
+        "bunny",
+        "cute"
+      ],
+      "sha256": "214d0a4495123c20df709465e7910767455f47019b626f41bb99178aac44aa12",
+      "bytes": 41770,
+      "w": 1024,
+      "h": 1024
+    },
+    {
+      "file": "09-molang-piupiu.webp",
+      "name": "Molang & Piu Piu",
+      "tags": [
+        "kawaii",
+        "bunny",
+        "cute"
+      ],
+      "sha256": "31bbe710ae815331d415fed01353409e554d1468634f68903a7374a259f7d910",
+      "bytes": 35310,
+      "w": 1024,
+      "h": 1024
+    },
+    {
+      "file": "10-pure-white-folder.webp",
+      "name": "Pure White Folder",
+      "tags": [
+        "kawaii",
+        "pastel",
+        "minimal"
+      ],
+      "sha256": "623a49bc5a74b6245316dd8702f345a1b0e001acba79faf8fd9d90a58c6b8501",
+      "bytes": 11202,
+      "w": 1024,
+      "h": 1024
+    },
+    {
+      "file": "11-warm-grey-folder.webp",
+      "name": "Warm Grey Folder",
+      "tags": [
+        "kawaii",
+        "pastel",
+        "minimal"
+      ],
+      "sha256": "8114d4c63de2b7a61b1a38af7453ef31bf45794c0077bacca77c82f1c7e770b0",
+      "bytes": 10880,
+      "w": 1024,
+      "h": 1024
+    },
+    {
+      "file": "12-soft-cream-folder.webp",
+      "name": "Soft Cream Folder",
+      "tags": [
+        "kawaii",
+        "pastel",
+        "minimal"
+      ],
+      "sha256": "f322c6a84db67d3a535fafb28f4730b508125f75f03b182c0636630f1890481c",
+      "bytes": 11314,
+      "w": 1024,
+      "h": 1024
+    },
+    {
+      "file": "13-caramel-tan-folder.webp",
+      "name": "Caramel Tan Folder",
+      "tags": [
+        "kawaii",
+        "pastel",
+        "minimal"
+      ],
+      "sha256": "9a533d07b83710e09fedfdcc3db941343c7a1d5c8dfe2ca062e2a60a53751a7e",
+      "bytes": 11174,
+      "w": 1024,
+      "h": 1024
+    },
+    {
+      "file": "14-grey-spotted-folder.webp",
+      "name": "Grey Spotted Folder",
+      "tags": [
+        "kawaii",
+        "pastel",
+        "minimal"
+      ],
+      "sha256": "865a6013795dd4032bb0c01098f43f5d9f70af3623aaf412843b301cb09230c5",
+      "bytes": 15764,
+      "w": 1024,
+      "h": 1024
+    },
+    {
+      "file": "15-caramel-spotted-folder.webp",
+      "name": "Caramel Spotted Folder",
+      "tags": [
+        "kawaii",
+        "pastel",
+        "minimal"
+      ],
+      "sha256": "ba34d718b150ca012163218a94013001f7c951721b8556a21dd0030a1a8731cb",
+      "bytes": 19506,
+      "w": 1024,
+      "h": 1024
+    },
+    {
+      "file": "16-cream-patch-folder.webp",
+      "name": "Cream Patch Folder",
+      "tags": [
+        "kawaii",
+        "pastel",
+        "minimal"
+      ],
+      "sha256": "6029daa4c42b7735ceb4221aab16d0499816113729711e9bb8fec7e15e217c77",
+      "bytes": 16548,
+      "w": 1024,
+      "h": 1024
+    },
+    {
+      "file": "17-caramel-cream-folder.webp",
+      "name": "Caramel Cream Folder",
+      "tags": [
+        "kawaii",
+        "pastel",
+        "minimal"
+      ],
+      "sha256": "2e5ee0eedf56ad308468ecc920488c7afede4e6540b9ec1f7f9a806a400b283f",
+      "bytes": 17584,
+      "w": 1024,
+      "h": 1024
+    },
+    {
+      "file": "18-grey-cream-folder.webp",
+      "name": "Grey Cream Folder",
+      "tags": [
+        "kawaii",
+        "pastel",
+        "minimal"
+      ],
+      "sha256": "76c06ec43d4f4d29d2118cd181a2a35cd23ac632fd3ea5e35a73cf288c3eddcb",
+      "bytes": 14144,
+      "w": 1024,
+      "h": 1024
+    },
+    {
+      "file": "19-pure-white-doc.webp",
+      "name": "Pure White Doc",
+      "tags": [
+        "kawaii",
+        "pastel",
+        "document"
+      ],
+      "sha256": "81bcadd60c45a33c9240e90b81441d47daded9280515949f3669ca370347df64",
+      "bytes": 15330,
+      "w": 1024,
+      "h": 1024
+    },
+    {
+      "file": "20-warm-grey-doc.webp",
+      "name": "Warm Grey Doc",
+      "tags": [
+        "kawaii",
+        "pastel",
+        "document"
+      ],
+      "sha256": "884c3da7244904579c2aa231288368ef195a151de88c3ecfab62ced11571cff6",
+      "bytes": 15226,
+      "w": 1024,
+      "h": 1024
+    },
+    {
+      "file": "21-soft-cream-doc.webp",
+      "name": "Soft Cream Doc",
+      "tags": [
+        "kawaii",
+        "pastel",
+        "document"
+      ],
+      "sha256": "b0f5fa31c186be1e8ad78e34a635e375cd548dd46e0a9d4233f66350b5bee697",
+      "bytes": 15448,
+      "w": 1024,
+      "h": 1024
+    },
+    {
+      "file": "22-caramel-tan-doc.webp",
+      "name": "Caramel Tan Doc",
+      "tags": [
+        "kawaii",
+        "pastel",
+        "document"
+      ],
+      "sha256": "c5170dce0b56461333ecb0e5e0bfb1470d7b88a17d535f14c64f2867ac17dc9d",
+      "bytes": 14754,
+      "w": 1024,
+      "h": 1024
+    },
+    {
+      "file": "23-grey-spotted-doc.webp",
+      "name": "Grey Spotted Doc",
+      "tags": [
+        "kawaii",
+        "pastel",
+        "document"
+      ],
+      "sha256": "a6f49bb243aa43ae4dbe8b46d967267319edbea9e082161cec04077e494346f1",
+      "bytes": 17048,
+      "w": 1024,
+      "h": 1024
+    },
+    {
+      "file": "24-caramel-spotted-doc.webp",
+      "name": "Caramel Spotted Doc",
+      "tags": [
+        "kawaii",
+        "pastel",
+        "document"
+      ],
+      "sha256": "6db368ee588ddf018f6abff7408ff2209cae3ce3e42990137e74ebf6d6aaede6",
+      "bytes": 18718,
+      "w": 1024,
+      "h": 1024
+    },
+    {
+      "file": "25-cream-patch-doc.webp",
+      "name": "Cream Patch Doc",
+      "tags": [
+        "kawaii",
+        "pastel",
+        "document"
+      ],
+      "sha256": "44c02b1a2bfd0541112db7c85989625aec7c3b0dbd2f8e54961ec4db18b73b73",
+      "bytes": 16848,
+      "w": 1024,
+      "h": 1024
+    },
+    {
+      "file": "26-caramel-cream-doc.webp",
+      "name": "Caramel Cream Doc",
+      "tags": [
+        "kawaii",
+        "pastel",
+        "document"
+      ],
+      "sha256": "9a12b5b1363b7ed6b2647f49fcd90bfa5a76d04d6b4a4d5a2e9352e03acb5d80",
+      "bytes": 16336,
+      "w": 1024,
+      "h": 1024
+    },
+    {
+      "file": "27-grey-cream-doc.webp",
+      "name": "Grey Cream Doc",
+      "tags": [
+        "kawaii",
+        "pastel",
+        "document"
+      ],
+      "sha256": "81f46239eecfb642b7d9fec44fce283ea0be1a110a98534e3ca78caa1459c977",
+      "bytes": 16642,
+      "w": 1024,
+      "h": 1024
+    },
+    {
+      "file": "28-molang-blanket-icon.webp",
+      "name": "Molang Blanket (Character)",
+      "tags": [
+        "kawaii",
+        "bunny",
+        "character"
+      ],
+      "sha256": "366d4603454ceb378469737f7baf3b85c126504d2747ed1495e3e60bc4510279",
+      "bytes": 85620,
+      "w": 1024,
+      "h": 1024
+    },
+    {
+      "file": "29-molang-ice-cream-icon.webp",
+      "name": "Molang Ice Cream (Character)",
+      "tags": [
+        "kawaii",
+        "bunny",
+        "character"
+      ],
+      "sha256": "1d973394440980baa5bada26ec72892b88a2ddc1b92abba3ebb3116ff650733c",
+      "bytes": 76950,
+      "w": 1024,
+      "h": 1024
+    },
+    {
+      "file": "30-molang-clover-icon.webp",
+      "name": "Molang Clover (Character)",
+      "tags": [
+        "kawaii",
+        "bunny",
+        "character"
+      ],
+      "sha256": "9ef5cd21e65c01706073b70a72530ec217c81f3560c0a34e51ec8894db0be147",
+      "bytes": 79470,
+      "w": 1024,
+      "h": 1024
+    },
+    {
+      "file": "31-molang-side-pose-icon.webp",
+      "name": "Molang Side Pose (Character)",
+      "tags": [
+        "kawaii",
+        "bunny",
+        "character"
+      ],
+      "sha256": "737785ef4b08a9aeaa9df10396d2b0cb8572290e0067758370fd925967707bc9",
+      "bytes": 65040,
+      "w": 1024,
+      "h": 1024
+    },
+    {
+      "file": "32-molang-ballerina-icon.webp",
+      "name": "Molang Ballerina (Character)",
+      "tags": [
+        "kawaii",
+        "bunny",
+        "character"
+      ],
+      "sha256": "c52b8ec2424d067eb9ba061b47b6f377c7652ea266b017c63170920e4530caa1",
+      "bytes": 81034,
+      "w": 1024,
+      "h": 1024
+    },
+    {
+      "file": "33-molang-ukulele-icon.webp",
+      "name": "Molang Ukulele (Character)",
+      "tags": [
+        "kawaii",
+        "bunny",
+        "character"
+      ],
+      "sha256": "d3a5fabd99df42be03e046faa01a77a7d331f04577786c32e09efa3e4ec11465",
+      "bytes": 80594,
+      "w": 1024,
+      "h": 1024
+    },
+    {
+      "file": "34-molang-happy-icon.webp",
+      "name": "Molang Happy (Character)",
+      "tags": [
+        "kawaii",
+        "bunny",
+        "character"
+      ],
+      "sha256": "9d3d7f0c6248c5d7a8e4b0e3bd1bc6310da9050936dcf662f850a9bc0d1914f6",
+      "bytes": 66656,
+      "w": 1024,
+      "h": 1024
+    },
+    {
+      "file": "35-molang-cactus-icon.webp",
+      "name": "Molang Cactus (Character)",
+      "tags": [
+        "kawaii",
+        "bunny",
+        "character"
+      ],
+      "sha256": "34a3e3bbfc893adbc8be4cf6903e331f3293d0460448e46910c3c15b77243668",
+      "bytes": 82796,
+      "w": 1024,
+      "h": 1024
+    },
+    {
+      "file": "36-molang-piupiu-icon.webp",
+      "name": "Molang & Piu Piu (Character)",
+      "tags": [
+        "kawaii",
+        "bunny",
+        "character"
+      ],
+      "sha256": "bd21cd4d51a4d2f803980fe99f33c629b5029d56fbca7abc89d40a6f273785e4",
+      "bytes": 73008,
+      "w": 1024,
+      "h": 1024
+    },
+    {
+      "file": "37-pure-white-file.webp",
+      "name": "Pure White Molang (File)",
+      "tags": [
+        "kawaii",
+        "pastel",
+        "file"
+      ],
+      "sha256": "f4bfac86394441cee3203b79ecf353eea7c11971fc9390cba8b8549e3814490d",
+      "bytes": 9586,
+      "w": 1024,
+      "h": 1024
+    },
+    {
+      "file": "38-warm-grey-file.webp",
+      "name": "Warm Grey Molang (File)",
+      "tags": [
+        "kawaii",
+        "pastel",
+        "file"
+      ],
+      "sha256": "5072d35d433b3c0c7a89f53344bd086e27c96b86e2ae5d1f85aa6ad8dbe288f6",
+      "bytes": 9096,
+      "w": 1024,
+      "h": 1024
+    },
+    {
+      "file": "39-soft-cream-file.webp",
+      "name": "Soft Cream Molang (File)",
+      "tags": [
+        "kawaii",
+        "pastel",
+        "file"
+      ],
+      "sha256": "35362f4a8fb59b51aa2f96d8746cff6053ce21f41a4253b9e4a8d4c8b7e62d93",
+      "bytes": 9696,
+      "w": 1024,
+      "h": 1024
+    },
+    {
+      "file": "40-caramel-tan-file.webp",
+      "name": "Caramel Tan Molang (File)",
+      "tags": [
+        "kawaii",
+        "pastel",
+        "file"
+      ],
+      "sha256": "ee54f68d05af360c33a4f6f08bed458cee3c854e680785602fdabe8fdb502df6",
+      "bytes": 9348,
+      "w": 1024,
+      "h": 1024
+    },
+    {
+      "file": "41-grey-spotted-file.webp",
+      "name": "Grey Spotted Molang (File)",
+      "tags": [
+        "kawaii",
+        "pastel",
+        "file"
+      ],
+      "sha256": "60a1ca362c5adaf06e35cda631705817d7890e1a1320b2cb02abe26e51073cdb",
+      "bytes": 12696,
+      "w": 1024,
+      "h": 1024
+    },
+    {
+      "file": "42-caramel-spotted-file.webp",
+      "name": "Caramel Spotted Molang (File)",
+      "tags": [
+        "kawaii",
+        "pastel",
+        "file"
+      ],
+      "sha256": "34e7c15c5e851134ca5fb8cfd1c31fda83dac92a266e714d9f9216f4215fa29c",
+      "bytes": 14982,
+      "w": 1024,
+      "h": 1024
+    },
+    {
+      "file": "43-cream-patch-file.webp",
+      "name": "Cream Patch Molang (File)",
+      "tags": [
+        "kawaii",
+        "pastel",
+        "file"
+      ],
+      "sha256": "dde1229e276df55d96e155e05cdf54542aa18297aa9d3cb268c7b1b7152bd5a5",
+      "bytes": 12226,
+      "w": 1024,
+      "h": 1024
+    },
+    {
+      "file": "44-caramel-cream-file.webp",
+      "name": "Caramel Cream Molang (File)",
+      "tags": [
+        "kawaii",
+        "pastel",
+        "file"
+      ],
+      "sha256": "94f0784c016c4c7186185493a5a22148f1ed7940a3bc6850b10823d1b829b62f",
+      "bytes": 12638,
+      "w": 1024,
+      "h": 1024
+    },
+    {
+      "file": "45-grey-cream-file.webp",
+      "name": "Grey Cream Molang (File)",
+      "tags": [
+        "kawaii",
+        "pastel",
+        "file"
+      ],
+      "sha256": "7307723acaaba53ccf4a13d94b5013118c76083d7f130f25064386dc1c0ad7ef",
+      "bytes": 10814,
+      "w": 1024,
+      "h": 1024
+    }
+  ]
+}

@@ -1,0 +1,536 @@
+{
+  "version": 2,
+  "id": "princess-mononoke-is7dgb",
+  "hash": "847a0c735ccd3da0",
+  "name": "Princess Mononoke",
+  "author": "prajwal-svm",
+  "license": "CC0-1.0",
+  "tags": [
+    "anime",
+    "ghibli",
+    "fantasy",
+    "illustrated"
+  ],
+  "skins": [
+    {
+      "file": "01-san-mononoke.webp",
+      "name": "San",
+      "tags": [
+        "anime",
+        "ghibli",
+        "character"
+      ],
+      "sha256": "db75f81725739b3bff3384672392f0fb687b0923d6e9a4642a31297271eb4689",
+      "bytes": 34588,
+      "w": 1024,
+      "h": 1024
+    },
+    {
+      "file": "02-san-mask.webp",
+      "name": "San's Mask",
+      "tags": [
+        "anime",
+        "ghibli",
+        "character"
+      ],
+      "sha256": "3e0e40e69a4a2e6c4bf444d70a470ea15c3bed0224b188cd504ae469614619af",
+      "bytes": 44700,
+      "w": 1024,
+      "h": 1024
+    },
+    {
+      "file": "03-kodama.webp",
+      "name": "Kodama",
+      "tags": [
+        "anime",
+        "ghibli",
+        "character"
+      ],
+      "sha256": "e7291f23aec49024a103250b0a23dd163dd14ff55a9a4a13aa0d0fcf25bfe005",
+      "bytes": 23674,
+      "w": 1024,
+      "h": 1024
+    },
+    {
+      "file": "04-moro-wolf.webp",
+      "name": "Moro",
+      "tags": [
+        "anime",
+        "ghibli",
+        "character"
+      ],
+      "sha256": "f015a9ad40506af4b606b47e621d883907a50e49d6249557e0026844faa434c7",
+      "bytes": 23576,
+      "w": 1024,
+      "h": 1024
+    },
+    {
+      "file": "05-boar-god.webp",
+      "name": "Boar God",
+      "tags": [
+        "anime",
+        "ghibli",
+        "character"
+      ],
+      "sha256": "8caeb3d8db9c94552bd3ab3e8ed7379ee94ea8990ebb31f4df339a68e62a28af",
+      "bytes": 30004,
+      "w": 1024,
+      "h": 1024
+    },
+    {
+      "file": "06-yakul-elk.webp",
+      "name": "Yakul",
+      "tags": [
+        "anime",
+        "ghibli",
+        "character"
+      ],
+      "sha256": "523aefd8859b5630d0cd6caa4a64d238d3a3867055a312de8627c95bea3e5c45",
+      "bytes": 32312,
+      "w": 1024,
+      "h": 1024
+    },
+    {
+      "file": "07-ashitaka-hooded.webp",
+      "name": "Ashitaka",
+      "tags": [
+        "anime",
+        "ghibli",
+        "character"
+      ],
+      "sha256": "5baf0a400308cbc22aae6ed72a1e59d704e367cca93043262976253e9c50ce72",
+      "bytes": 37318,
+      "w": 1024,
+      "h": 1024
+    },
+    {
+      "file": "08-kodama-pair.webp",
+      "name": "Kodama Pair",
+      "tags": [
+        "anime",
+        "ghibli",
+        "character"
+      ],
+      "sha256": "0d9b8f28329b1faf78767895bf1eea6e700873d97414e517134a258a77e09b15",
+      "bytes": 24016,
+      "w": 1024,
+      "h": 1024
+    },
+    {
+      "file": "09-sandstone-folder.webp",
+      "name": "Sandstone Folder",
+      "tags": [
+        "anime",
+        "ghibli",
+        "nature"
+      ],
+      "sha256": "44ccf022ffe0de9942365e4de4399c6df00cf80a86d73b65addc08db0dd98429",
+      "bytes": 8656,
+      "w": 1024,
+      "h": 1024
+    },
+    {
+      "file": "10-parchment-folder.webp",
+      "name": "Parchment Folder",
+      "tags": [
+        "anime",
+        "ghibli",
+        "nature"
+      ],
+      "sha256": "bb03ddcedf6685d4a33e0d2d8f0a4ab065342a65e2991029b9813346a7c7bfc7",
+      "bytes": 7922,
+      "w": 1024,
+      "h": 1024
+    },
+    {
+      "file": "11-terracotta-folder.webp",
+      "name": "Terracotta Folder",
+      "tags": [
+        "anime",
+        "ghibli",
+        "nature"
+      ],
+      "sha256": "93793406eb0af322710d1fd37a67240fff6e5855abc91bcd4b4f977009ba7dbf",
+      "bytes": 8044,
+      "w": 1024,
+      "h": 1024
+    },
+    {
+      "file": "12-slate-blue-folder.webp",
+      "name": "Slate Blue Folder",
+      "tags": [
+        "anime",
+        "ghibli",
+        "nature"
+      ],
+      "sha256": "d0b8958b24bb6dac59a5c26b47f31bc1964f1f325768ac02950cbcd0fc38fc9e",
+      "bytes": 8012,
+      "w": 1024,
+      "h": 1024
+    },
+    {
+      "file": "13-slate-leaf-folder.webp",
+      "name": "Slate Leaf Folder",
+      "tags": [
+        "anime",
+        "ghibli",
+        "nature"
+      ],
+      "sha256": "797022f9aa3aa3ce777da29413f29cd5e570fbde1eb918c09ae54d695e0467ce",
+      "bytes": 19278,
+      "w": 1024,
+      "h": 1024
+    },
+    {
+      "file": "14-terracotta-leaf-folder.webp",
+      "name": "Terracotta Leaf Folder",
+      "tags": [
+        "anime",
+        "ghibli",
+        "nature"
+      ],
+      "sha256": "d1f4ff47bd8f94c2628cf02e7c8534bdc478a699486f0e53ae1fe4ddee836831",
+      "bytes": 18042,
+      "w": 1024,
+      "h": 1024
+    },
+    {
+      "file": "15-parchment-leaf-folder.webp",
+      "name": "Parchment Leaf Folder",
+      "tags": [
+        "anime",
+        "ghibli",
+        "nature"
+      ],
+      "sha256": "4dec971cb4d2b2bcac815bc542b01139a258f82868da58411cf86aa7f24fcbc3",
+      "bytes": 19216,
+      "w": 1024,
+      "h": 1024
+    },
+    {
+      "file": "16-sandstone-leaf-folder.webp",
+      "name": "Sandstone Leaf Folder",
+      "tags": [
+        "anime",
+        "ghibli",
+        "nature"
+      ],
+      "sha256": "25b25e0cdb7396c1f157717445d611d58c5b3f01bf81d0346ef2bd2cf65c39f8",
+      "bytes": 20916,
+      "w": 1024,
+      "h": 1024
+    },
+    {
+      "file": "17-sandstone-scroll.webp",
+      "name": "Sandstone Scroll",
+      "tags": [
+        "anime",
+        "ghibli",
+        "scroll"
+      ],
+      "sha256": "3ebe42dc7da0b55ebae23d91a740722dfc7a4dc1d07a56d4c32ffcbe70cc6189",
+      "bytes": 16716,
+      "w": 1024,
+      "h": 1024
+    },
+    {
+      "file": "18-parchment-scroll.webp",
+      "name": "Parchment Scroll",
+      "tags": [
+        "anime",
+        "ghibli",
+        "scroll"
+      ],
+      "sha256": "307598fb10c396e455f47cc7d47a2484acaae111287cc5570b9ce774a39c5639",
+      "bytes": 15414,
+      "w": 1024,
+      "h": 1024
+    },
+    {
+      "file": "19-terracotta-scroll.webp",
+      "name": "Terracotta Scroll",
+      "tags": [
+        "anime",
+        "ghibli",
+        "scroll"
+      ],
+      "sha256": "f865dc6cd7cc4701af47f90fd2443aa029cadeebbbbe5601b7a39144cad2ccbe",
+      "bytes": 15702,
+      "w": 1024,
+      "h": 1024
+    },
+    {
+      "file": "20-slate-scroll.webp",
+      "name": "Slate Scroll",
+      "tags": [
+        "anime",
+        "ghibli",
+        "scroll"
+      ],
+      "sha256": "986f96af6097ee55177e57d9a180a3b916c41707612a2820f91066a38e911835",
+      "bytes": 15784,
+      "w": 1024,
+      "h": 1024
+    },
+    {
+      "file": "21-slate-leaf-scroll.webp",
+      "name": "Slate Leaf Scroll",
+      "tags": [
+        "anime",
+        "ghibli",
+        "scroll"
+      ],
+      "sha256": "dc43c44864b2f08deca02f310a1fbe635025812b604c15961a957b38a1e4ce98",
+      "bytes": 23384,
+      "w": 1024,
+      "h": 1024
+    },
+    {
+      "file": "22-terracotta-leaf-scroll.webp",
+      "name": "Terracotta Leaf Scroll",
+      "tags": [
+        "anime",
+        "ghibli",
+        "scroll"
+      ],
+      "sha256": "1515400a46eecac958e0a5108792231a1649d2a3e565de65c26c1a7e05d79017",
+      "bytes": 24300,
+      "w": 1024,
+      "h": 1024
+    },
+    {
+      "file": "23-sandstone-leaf-scroll.webp",
+      "name": "Sandstone Leaf Scroll",
+      "tags": [
+        "anime",
+        "ghibli",
+        "scroll"
+      ],
+      "sha256": "ba278343f1e2e91a760c16017d9368db395dae366d68ec24ac73e36a2a50a9fe",
+      "bytes": 24826,
+      "w": 1024,
+      "h": 1024
+    },
+    {
+      "file": "24-parchment-leaf-scroll.webp",
+      "name": "Parchment Leaf Scroll",
+      "tags": [
+        "anime",
+        "ghibli",
+        "scroll"
+      ],
+      "sha256": "0713e23e505dce7af61dc513e7ec8575250872157c05084d241074f43ea26a2c",
+      "bytes": 24050,
+      "w": 1024,
+      "h": 1024
+    },
+    {
+      "file": "25-san-mononoke-avatar.webp",
+      "name": "San (Avatar)",
+      "tags": [
+        "ghibli",
+        "anime",
+        "character"
+      ],
+      "sha256": "8fc21983db42fa104b1ecee7c0aedbbe75bfa3ea25694bd8d3dbbe985dc9ca01",
+      "bytes": 76798,
+      "w": 1024,
+      "h": 1024
+    },
+    {
+      "file": "26-san-mask-icon.webp",
+      "name": "San's Mask (Icon)",
+      "tags": [
+        "ghibli",
+        "anime",
+        "character"
+      ],
+      "sha256": "c88379dca68efe2582311249090c38d118242f4fde82fd2a64bdd9b8d8143aae",
+      "bytes": 105778,
+      "w": 1024,
+      "h": 1024
+    },
+    {
+      "file": "27-kodama-icon.webp",
+      "name": "Kodama Spirit (Icon)",
+      "tags": [
+        "ghibli",
+        "anime",
+        "character"
+      ],
+      "sha256": "851d2f3f4f7b2f8a0a6001ec776e7038bb8f9ca32c5e756818233450c78fb593",
+      "bytes": 47310,
+      "w": 1024,
+      "h": 1024
+    },
+    {
+      "file": "28-moro-wolf-avatar.webp",
+      "name": "Moro Wolf (Avatar)",
+      "tags": [
+        "ghibli",
+        "anime",
+        "character"
+      ],
+      "sha256": "0ce352a6daaa834617be5cad93e7fab904eb9acde3bf14149ecc5b57146a5e93",
+      "bytes": 58770,
+      "w": 1024,
+      "h": 1024
+    },
+    {
+      "file": "29-boar-god-avatar.webp",
+      "name": "Boar God (Avatar)",
+      "tags": [
+        "ghibli",
+        "anime",
+        "character"
+      ],
+      "sha256": "a1b6caed8432f94c7505c460b2ea799f6922ddda16485ae12ad4c5147070c6c0",
+      "bytes": 63048,
+      "w": 1024,
+      "h": 1024
+    },
+    {
+      "file": "30-yakul-elk-avatar.webp",
+      "name": "Yakul Elk (Avatar)",
+      "tags": [
+        "ghibli",
+        "anime",
+        "character"
+      ],
+      "sha256": "b0e7cbf712f3e3d07b69eef1d028a71ce564fb6f2cedbb7bccb3145160586f86",
+      "bytes": 72104,
+      "w": 1024,
+      "h": 1024
+    },
+    {
+      "file": "31-ashitaka-hooded-avatar.webp",
+      "name": "Ashitaka (Avatar)",
+      "tags": [
+        "ghibli",
+        "anime",
+        "character"
+      ],
+      "sha256": "8b9ce4e802cd1ce1b9438ecb4a56098eca346ffc2f5681eea5a168a39827b2ef",
+      "bytes": 81256,
+      "w": 1024,
+      "h": 1024
+    },
+    {
+      "file": "32-kodama-pair-icon.webp",
+      "name": "Kodama Pair (Icon)",
+      "tags": [
+        "ghibli",
+        "anime",
+        "character"
+      ],
+      "sha256": "859eb9a972964a75a829a1143c108aaea9caa079c260cac3a1e6a6564fa9023d",
+      "bytes": 72886,
+      "w": 1024,
+      "h": 1024
+    },
+    {
+      "file": "33-sandstone-scroll-file.webp",
+      "name": "Sandstone Scroll (File)",
+      "tags": [
+        "ghibli",
+        "anime",
+        "scroll"
+      ],
+      "sha256": "01406fa19c362216af00cf0c802ca1b26d480bd4bf505d73ada617cc93034033",
+      "bytes": 14266,
+      "w": 1024,
+      "h": 1024
+    },
+    {
+      "file": "34-parchment-scroll-file.webp",
+      "name": "Parchment Scroll (File)",
+      "tags": [
+        "ghibli",
+        "anime",
+        "scroll"
+      ],
+      "sha256": "f75baa9a21da3b83778ac8d13324534c0c599fa5e30a5b564c67f8d91e5b570a",
+      "bytes": 13164,
+      "w": 1024,
+      "h": 1024
+    },
+    {
+      "file": "35-terracotta-scroll-file.webp",
+      "name": "Terracotta Scroll (File)",
+      "tags": [
+        "ghibli",
+        "anime",
+        "scroll"
+      ],
+      "sha256": "89032b59ffd7052bc06eabab2043b01f49f2f6bd408c0ce2629d82cf01c570ad",
+      "bytes": 12862,
+      "w": 1024,
+      "h": 1024
+    },
+    {
+      "file": "36-slate-scroll-file.webp",
+      "name": "Slate Scroll (File)",
+      "tags": [
+        "ghibli",
+        "anime",
+        "scroll"
+      ],
+      "sha256": "d7c1b401bfada7ddfeea69efde75bac1a1106581dff3a2f5bf0d59e73d92572a",
+      "bytes": 13350,
+      "w": 1024,
+      "h": 1024
+    },
+    {
+      "file": "37-slate-leaf-scroll-file.webp",
+      "name": "Slate Leaf Scroll (File)",
+      "tags": [
+        "ghibli",
+        "anime",
+        "scroll"
+      ],
+      "sha256": "9702a008ae7885d59ba514d2c240a3c7e68b1bbc4a220d3b2c982ea06a096742",
+      "bytes": 24862,
+      "w": 1024,
+      "h": 1024
+    },
+    {
+      "file": "38-terracotta-leaf-scroll-file.webp",
+      "name": "Terracotta Leaf Scroll (File)",
+      "tags": [
+        "ghibli",
+        "anime",
+        "scroll"
+      ],
+      "sha256": "b9e8285beecb6a49282b1a5e49e8255d7c548bae4578b9af649aaa644d4e0b90",
+      "bytes": 25552,
+      "w": 1024,
+      "h": 1024
+    },
+    {
+      "file": "39-sandstone-leaf-scroll-file.webp",
+      "name": "Sandstone Leaf Scroll (File)",
+      "tags": [
+        "ghibli",
+        "anime",
+        "scroll"
+      ],
+      "sha256": "726779ede4823ac6550f90e4de2fcc120eb35e33cf6f027dc35edc4c8aa63689",
+      "bytes": 26250,
+      "w": 1024,
+      "h": 1024
+    },
+    {
+      "file": "40-parchment-leaf-scroll-file.webp",
+      "name": "Parchment Leaf Scroll (File)",
+      "tags": [
+        "ghibli",
+        "anime",
+        "scroll"
+      ],
+      "sha256": "4f739b47898512addbace570d104a246e16c6a30bac35be632843d44f15f96fa",
+      "bytes": 25854,
+      "w": 1024,
+      "h": 1024
+    }
+  ]
+}

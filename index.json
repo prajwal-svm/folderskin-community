@@ -14,10 +14,12 @@
         "character",
         "folder",
         "minimal",
-        "note"
+        "note",
+        "avatar",
+        "file"
       ],
-      "count": 24,
-      "hash": "c16045aa3713c1e2",
+      "count": 40,
+      "hash": "37c0f3c4cc5006e2",
       "added": 1798503610,
       "official": true
     },
@@ -108,10 +110,11 @@
         "nature",
         "portrait",
         "leaf",
-        "scroll"
+        "scroll",
+        "avatar"
       ],
-      "count": 24,
-      "hash": "bd9d37feaeaf2833",
+      "count": 40,
+      "hash": "2a8fa79d830179e0",
       "added": 1798503610,
       "official": true
     },
@@ -1032,10 +1035,12 @@
         "cute",
         "pastel",
         "minimal",
-        "document"
+        "document",
+        "character",
+        "file"
       ],
-      "count": 24,
-      "hash": "3dc3f1a7e88ea20c",
+      "count": 40,
+      "hash": "44adafe648c0e98b",
       "added": 1798503610,
       "official": true
     },
@@ -1130,10 +1135,12 @@
         "pastel",
         "daisy",
         "gingham",
-        "folio"
+        "folio",
+        "emblem",
+        "file"
       ],
-      "count": 24,
-      "hash": "61ba49d1408e4d53",
+      "count": 40,
+      "hash": "7795f481cb4e30c0",
       "added": 1798503610,
       "official": true
     },
@@ -1325,10 +1332,13 @@
         "skull",
         "dessert",
         "paper",
-        "occult"
+        "occult",
+        "icon",
+        "avatar",
+        "file"
       ],
-      "count": 24,
-      "hash": "d0e1fe0b4cdf2259",
+      "count": 48,
+      "hash": "f91c0d68a919d2c3",
       "added": 1798396541,
       "official": true
     },
@@ -1406,10 +1416,13 @@
         "blue",
         "formula",
         "physics",
-        "electronics"
+        "electronics",
+        "icon",
+        "avatar",
+        "file"
       ],
-      "count": 24,
-      "hash": "987100296a4ada12",
+      "count": 48,
+      "hash": "69ff275c06b806da",
       "added": 1798397599,
       "official": true
     },
@@ -1802,10 +1815,12 @@
         "illustrated",
         "portrait",
         "cute",
-        "milk"
+        "milk",
+        "avatar",
+        "file"
       ],
-      "count": 24,
-      "hash": "a2d8c22c1ecb6067",
+      "count": 48,
+      "hash": "b2a320fbbfa04c23",
       "added": 1798503610,
       "official": true
     },
@@ -1858,10 +1873,13 @@
         "magic",
         "illustrated",
         "character",
-        "scroll"
+        "scroll",
+        "book",
+        "icon",
+        "file"
       ],
-      "count": 24,
-      "hash": "81bd724e7c34ff44",
+      "count": 48,
+      "hash": "80431d303f212470",
       "added": 1798503610,
       "official": true
     },
@@ -2073,10 +2091,12 @@
         "pastel",
         "goth",
         "character",
-        "document"
+        "document",
+        "avatar",
+        "file"
       ],
-      "count": 24,
-      "hash": "c1cb2dc6c1849542",
+      "count": 40,
+      "hash": "516fb2c5ee5db6ef",
       "added": 1798503610,
       "official": true
     },
@@ -2174,10 +2194,12 @@
         "bunny",
         "pastel",
         "minimal",
-        "document"
+        "document",
+        "character",
+        "file"
       ],
-      "count": 27,
-      "hash": "6d0d4fc495501d3d",
+      "count": 45,
+      "hash": "1506247fd5adc6a3",
       "added": 1798503610,
       "official": true
     },
@@ -2453,10 +2475,12 @@
         "portrait",
         "saitama",
         "minimal",
-        "document"
+        "document",
+        "avatar",
+        "file"
       ],
-      "count": 24,
-      "hash": "5a08d409630a4b0a",
+      "count": 40,
+      "hash": "886e2c2473b9ba7a",
       "added": 1798503610,
       "official": true
     },
@@ -2728,10 +2752,14 @@
         "ocean",
         "cute",
         "seashell",
-        "letter"
+        "letter",
+        "shell",
+        "character",
+        "icon",
+        "file"
       ],
-      "count": 24,
-      "hash": "60782e40e4b51edb",
+      "count": 48,
+      "hash": "ed1087ac3091b5d9",
       "added": 1798503610,
       "official": true
     },
@@ -2787,8 +2815,8 @@
         "nature",
         "scroll"
       ],
-      "count": 24,
-      "hash": "e898de0e1b5331a7",
+      "count": 40,
+      "hash": "847a0c735ccd3da0",
       "added": 1798503610,
       "official": true
     },
@@ -3467,10 +3495,12 @@
         "retro",
         "colorful",
         "swirl",
-        "document"
+        "document",
+        "icon",
+        "file"
       ],
-      "count": 24,
-      "hash": "9e3f945b36b1f92e",
+      "count": 40,
+      "hash": "8a46e2b597615080",
       "added": 1798503610,
       "official": true
     },
@@ -3758,10 +3788,12 @@
         "periwinkle",
         "mauve",
         "doc",
-        "pink"
+        "pink",
+        "icon",
+        "file"
       ],
-      "count": 24,
-      "hash": "782c29b50fcfe5e4",
+      "count": 40,
+      "hash": "971b58b6fe3b4d4d",
       "added": 1798395048,
       "official": true
     },

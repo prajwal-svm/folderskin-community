@@ -1,0 +1,639 @@
+{
+  "version": 2,
+  "id": "death-note-qyvdl4",
+  "hash": "f91c0d68a919d2c3",
+  "name": "Death Note",
+  "author": "prajwal-svm",
+  "license": "CC0-1.0",
+  "tags": [
+    "anime",
+    "illustrated",
+    "folder"
+  ],
+  "skins": [
+    {
+      "file": "01-light-yagami.webp",
+      "name": "Light Yagami",
+      "tags": [
+        "anime",
+        "portrait",
+        "noir"
+      ],
+      "sha256": "b0e60c5479eec9532b5dd96e20d3474c87f0695453b5828f6f199e96a9c417a1",
+      "bytes": 206214,
+      "w": 1024,
+      "h": 1024
+    },
+    {
+      "file": "02-l-lawliet.webp",
+      "name": "L Lawliet",
+      "tags": [
+        "anime",
+        "portrait",
+        "detective"
+      ],
+      "sha256": "384cb1d96e8e55818818583d71b115707189a2e856b0143c2ff39babaf186244",
+      "bytes": 206606,
+      "w": 1024,
+      "h": 1024
+    },
+    {
+      "file": "03-ryuk.webp",
+      "name": "Ryuk",
+      "tags": [
+        "anime",
+        "portrait",
+        "shinigami"
+      ],
+      "sha256": "c72e0128f52d3ef3bb9f2f5d0cf71c0298d9ce4f3604ed9c1b0b8dca7856d867",
+      "bytes": 176216,
+      "w": 1024,
+      "h": 1024
+    },
+    {
+      "file": "04-misa-amane.webp",
+      "name": "Misa Amane",
+      "tags": [
+        "anime",
+        "portrait",
+        "gothic"
+      ],
+      "sha256": "8938789604e7f3badbb23f75d67ceeb6d1e7d8ae05110d616c36252c6d692775",
+      "bytes": 366486,
+      "w": 1024,
+      "h": 1024
+    },
+    {
+      "file": "05-near.webp",
+      "name": "Near",
+      "tags": [
+        "anime",
+        "portrait",
+        "detective"
+      ],
+      "sha256": "0d7f6cea7d5efaa62fbed404079c3e259b2706c1a085d706544cc234a3a8c601",
+      "bytes": 225170,
+      "w": 1024,
+      "h": 1024
+    },
+    {
+      "file": "06-mello.webp",
+      "name": "Mello",
+      "tags": [
+        "anime",
+        "portrait",
+        "noir"
+      ],
+      "sha256": "625d212811ff7ab6d1fee1a0421e217403a647459f46ff372e80d35f0a4a6a28",
+      "bytes": 253820,
+      "w": 1024,
+      "h": 1024
+    },
+    {
+      "file": "07-rem.webp",
+      "name": "Rem",
+      "tags": [
+        "anime",
+        "portrait",
+        "shinigami"
+      ],
+      "sha256": "b085b14a0b456c8266a35c168742a5181b554cf1e27913ea225b94e5e3a313cc",
+      "bytes": 216468,
+      "w": 1024,
+      "h": 1024
+    },
+    {
+      "file": "08-soichiro-yagami.webp",
+      "name": "Soichiro Yagami",
+      "tags": [
+        "anime",
+        "portrait",
+        "detective"
+      ],
+      "sha256": "3369d28b07f8fd23b514fdb4a5f4322a23569541748fdb41d86c40e9c9ef909d",
+      "bytes": 206228,
+      "w": 1024,
+      "h": 1024
+    },
+    {
+      "file": "09-gothic-l-crest.webp",
+      "name": "Gothic L Crest",
+      "tags": [
+        "anime",
+        "gothic",
+        "dark"
+      ],
+      "sha256": "598807ef631ba72bf63c2df8972eaca5dd796fb10b39008c2a4c2a81fb7ed7f9",
+      "bytes": 17514,
+      "w": 1024,
+      "h": 1024
+    },
+    {
+      "file": "10-espresso-cup.webp",
+      "name": "Espresso Cup",
+      "tags": [
+        "anime",
+        "coffee",
+        "dark"
+      ],
+      "sha256": "f28da3dfeb7fe06cbd56bceebdab78a6f1baef3721173dfcf31eafba95d5fa47",
+      "bytes": 41946,
+      "w": 1024,
+      "h": 1024
+    },
+    {
+      "file": "11-death-note-book.webp",
+      "name": "Death Note Book",
+      "tags": [
+        "anime",
+        "notebook",
+        "dark"
+      ],
+      "sha256": "20d38fd9a275c5bc29b4a77c0032809685a0c7f0b9a23b498ccd72036134ee0f",
+      "bytes": 37354,
+      "w": 1024,
+      "h": 1024
+    },
+    {
+      "file": "12-shinigami-apple.webp",
+      "name": "Shinigami Apple",
+      "tags": [
+        "anime",
+        "apple",
+        "red"
+      ],
+      "sha256": "4e025fa41eb40b45b9b3ba0e6ee4b5188de518b05ad5318f6c73e06579b80396",
+      "bytes": 41658,
+      "w": 1024,
+      "h": 1024
+    },
+    {
+      "file": "13-monochrome-skull.webp",
+      "name": "Monochrome Skull",
+      "tags": [
+        "anime",
+        "skull",
+        "dark"
+      ],
+      "sha256": "6a481e3497d0df6bc2cd528f4ef3e450095b1322111ff5dc32ba95235ed2737e",
+      "bytes": 20326,
+      "w": 1024,
+      "h": 1024
+    },
+    {
+      "file": "14-detective-handcuffs.webp",
+      "name": "Detective Handcuffs",
+      "tags": [
+        "anime",
+        "detective",
+        "dark"
+      ],
+      "sha256": "5458d1d5747caa27773eea7b67e809dc4ff21c56d414ac4ccb4738762c428bca",
+      "bytes": 33314,
+      "w": 1024,
+      "h": 1024
+    },
+    {
+      "file": "15-gothic-k-crest.webp",
+      "name": "Gothic K Crest",
+      "tags": [
+        "anime",
+        "gothic",
+        "dark"
+      ],
+      "sha256": "8e8e7b19cecf9a69a968937526ff3380f89ef1eb9378c2e51e5baaa4c7c3bdbe",
+      "bytes": 25252,
+      "w": 1024,
+      "h": 1024
+    },
+    {
+      "file": "16-strawberry-shortcake.webp",
+      "name": "Strawberry Shortcake",
+      "tags": [
+        "anime",
+        "dessert",
+        "dark"
+      ],
+      "sha256": "da978019b5e795130e0f0e550c587c204f8d8a33ead8a73fd6026de8dadbd2b6",
+      "bytes": 28800,
+      "w": 1024,
+      "h": 1024
+    },
+    {
+      "file": "17-death-note-rule-page.webp",
+      "name": "Death Note Rule Page",
+      "tags": [
+        "anime",
+        "notebook",
+        "paper"
+      ],
+      "sha256": "1c6f72ec2444e51c5821564164c5d021b3cfb02f4342865ef1e421f90a74f641",
+      "bytes": 60402,
+      "w": 1024,
+      "h": 1024
+    },
+    {
+      "file": "18-shinigami-list-page.webp",
+      "name": "Shinigami List Page",
+      "tags": [
+        "anime",
+        "notebook",
+        "paper"
+      ],
+      "sha256": "08aa9b2c81a603f278a65ea1e34175afc76b6b282aeb2ceca762199a1ce9e208",
+      "bytes": 61844,
+      "w": 1024,
+      "h": 1024
+    },
+    {
+      "file": "19-lind-l-tailor-page.webp",
+      "name": "Lind L. Tailor Page",
+      "tags": [
+        "anime",
+        "notebook",
+        "paper"
+      ],
+      "sha256": "74e718920d0c15523f5665df1e98b6fa31e4003ee887050effb55cf036a1c243",
+      "bytes": 31352,
+      "w": 1024,
+      "h": 1024
+    },
+    {
+      "file": "20-investigation-page.webp",
+      "name": "Task Force Case Page",
+      "tags": [
+        "anime",
+        "notebook",
+        "paper"
+      ],
+      "sha256": "4aa4c2ebe171bfea4af6a55498a5f628de5077c15fb2e47e4a8384304f8e4e06",
+      "bytes": 50682,
+      "w": 1024,
+      "h": 1024
+    },
+    {
+      "file": "21-kira-notes-page.webp",
+      "name": "L Lawliet Note Page",
+      "tags": [
+        "anime",
+        "notebook",
+        "paper"
+      ],
+      "sha256": "d3b787f564990f0f9413e80c445dd6bbbae30719009f511a14495df72b410777",
+      "bytes": 23898,
+      "w": 1024,
+      "h": 1024
+    },
+    {
+      "file": "22-ryuk-kanji-page.webp",
+      "name": "Rule I Note Page",
+      "tags": [
+        "anime",
+        "notebook",
+        "paper"
+      ],
+      "sha256": "2a9d671780c2a5314011194b01897923a22144138e0f1e97fcf190c66cfa1121",
+      "bytes": 47950,
+      "w": 1024,
+      "h": 1024
+    },
+    {
+      "file": "23-pentagram-seal-page.webp",
+      "name": "Pentagram Seal Page",
+      "tags": [
+        "anime",
+        "notebook",
+        "occult"
+      ],
+      "sha256": "166f67d5d86d7ff2736c6343dc9d63f9861ec7bc022339df3a7f7379cfaef82c",
+      "bytes": 35246,
+      "w": 1024,
+      "h": 1024
+    },
+    {
+      "file": "24-yagami-entry-page.webp",
+      "name": "Light Yagami Entry Page",
+      "tags": [
+        "anime",
+        "notebook",
+        "paper"
+      ],
+      "sha256": "fd38a4ae6a00c1fc6bca76d5b9215b8ef08bef9e42560ad5e974edd64bb4cb08",
+      "bytes": 50664,
+      "w": 1024,
+      "h": 1024
+    },
+    {
+      "file": "25-gothic-l-crest-icon.webp",
+      "name": "Gothic L Crest (Icon)",
+      "tags": [
+        "anime",
+        "dark",
+        "icon"
+      ],
+      "sha256": "8f0997f4281543bb3f9a6eb5839c45d6be1efb0ca8c04cd5be054d11dca9e4de",
+      "bytes": 28790,
+      "w": 1024,
+      "h": 1024
+    },
+    {
+      "file": "26-espresso-cup-icon.webp",
+      "name": "Espresso Cup (Icon)",
+      "tags": [
+        "anime",
+        "dark",
+        "icon"
+      ],
+      "sha256": "456f29d350983774a95d13ea542fdfa26afdf7f7ab81aec7f96d1124ba6875b9",
+      "bytes": 77916,
+      "w": 1024,
+      "h": 1024
+    },
+    {
+      "file": "27-death-note-book-icon.webp",
+      "name": "Death Note Book (Icon)",
+      "tags": [
+        "anime",
+        "dark",
+        "icon"
+      ],
+      "sha256": "1f548e89c1358d85ce1bc0243371349a2f471030d4e672ec763bf4b0f13e1e98",
+      "bytes": 74442,
+      "w": 1024,
+      "h": 1024
+    },
+    {
+      "file": "28-shinigami-apple-icon.webp",
+      "name": "Shinigami Apple (Icon)",
+      "tags": [
+        "anime",
+        "dark",
+        "icon"
+      ],
+      "sha256": "bb12be2fadc213ce4ec69be28801e2594bbab2221bd54bea56119190a30fd2f5",
+      "bytes": 95632,
+      "w": 1024,
+      "h": 1024
+    },
+    {
+      "file": "29-monochrome-skull-icon.webp",
+      "name": "Monochrome Skull (Icon)",
+      "tags": [
+        "anime",
+        "dark",
+        "icon"
+      ],
+      "sha256": "f6ab94e1308517f057062ecc364930aed1e1ab5dccad4d917d93a612512c1a67",
+      "bytes": 49840,
+      "w": 1024,
+      "h": 1024
+    },
+    {
+      "file": "30-detective-handcuffs-icon.webp",
+      "name": "Detective Handcuffs (Icon)",
+      "tags": [
+        "anime",
+        "dark",
+        "icon"
+      ],
+      "sha256": "7cc3d47d04eec367d36ce18f4d674b2874ee2d9f2f3a3f418522b9ce9e601274",
+      "bytes": 54068,
+      "w": 1024,
+      "h": 1024
+    },
+    {
+      "file": "31-gothic-k-crest-icon.webp",
+      "name": "Gothic K Crest (Icon)",
+      "tags": [
+        "anime",
+        "dark",
+        "icon"
+      ],
+      "sha256": "4f2e11a02c4c5e89454954594323105aca059d870d7e06db923973d98b03f20a",
+      "bytes": 48090,
+      "w": 1024,
+      "h": 1024
+    },
+    {
+      "file": "32-strawberry-shortcake-icon.webp",
+      "name": "Strawberry Shortcake (Icon)",
+      "tags": [
+        "anime",
+        "dark",
+        "icon"
+      ],
+      "sha256": "5b83f1c5406e51e9be6d5b54c02cd3a4522a0b357fc56f12296dcf11d6bdab34",
+      "bytes": 58180,
+      "w": 1024,
+      "h": 1024
+    },
+    {
+      "file": "33-light-yagami-avatar.webp",
+      "name": "Light Yagami (Avatar)",
+      "tags": [
+        "anime",
+        "dark",
+        "avatar"
+      ],
+      "sha256": "f66f07570ce1c21d0a00a76965e745d01c1ea4163fde864b545912ae4e68e0aa",
+      "bytes": 398890,
+      "w": 1024,
+      "h": 1024
+    },
+    {
+      "file": "34-l-lawliet-avatar.webp",
+      "name": "L Lawliet (Avatar)",
+      "tags": [
+        "anime",
+        "dark",
+        "avatar"
+      ],
+      "sha256": "2e7fb45862717a43b75c2c2fa3db1ce7ad016788991246ee80b341bda1792b2b",
+      "bytes": 354470,
+      "w": 1024,
+      "h": 1024
+    },
+    {
+      "file": "35-ryuk-avatar.webp",
+      "name": "Ryuk (Avatar)",
+      "tags": [
+        "anime",
+        "dark",
+        "avatar"
+      ],
+      "sha256": "bb13d767509f80c9413fa2935330fcf30b5855995f9cfad57e8769f1e41b80b2",
+      "bytes": 304686,
+      "w": 1024,
+      "h": 1024
+    },
+    {
+      "file": "36-misa-amane-avatar.webp",
+      "name": "Misa Amane (Avatar)",
+      "tags": [
+        "anime",
+        "dark",
+        "avatar"
+      ],
+      "sha256": "c1f227d5466b972443f6e1f6d22f0f6ed4a690fe71578a0fd1a7c20048ade6a4",
+      "bytes": 605668,
+      "w": 1024,
+      "h": 1024
+    },
+    {
+      "file": "37-near-avatar.webp",
+      "name": "Near (Avatar)",
+      "tags": [
+        "anime",
+        "dark",
+        "avatar"
+      ],
+      "sha256": "4a539d687716623d2b02572bc638cbab5adc4e30c332878219ea4c2f5424bc98",
+      "bytes": 425626,
+      "w": 1024,
+      "h": 1024
+    },
+    {
+      "file": "38-mello-avatar.webp",
+      "name": "Mello (Avatar)",
+      "tags": [
+        "anime",
+        "dark",
+        "avatar"
+      ],
+      "sha256": "5dab034bf4814f1fc049891bb669936814806cac10e392e615e8b82179a73608",
+      "bytes": 487386,
+      "w": 1024,
+      "h": 1024
+    },
+    {
+      "file": "39-rem-avatar.webp",
+      "name": "Rem (Avatar)",
+      "tags": [
+        "anime",
+        "dark",
+        "avatar"
+      ],
+      "sha256": "0a7bed6b67eee2e889d428b8e30f71740e32460f62a49abfa253fa3de5ec57b7",
+      "bytes": 418698,
+      "w": 1024,
+      "h": 1024
+    },
+    {
+      "file": "40-soichiro-yagami-avatar.webp",
+      "name": "Soichiro Yagami (Avatar)",
+      "tags": [
+        "anime",
+        "dark",
+        "avatar"
+      ],
+      "sha256": "e27e5eadef0c95f7248a279336dfd88ca7524257e3018b7e02f09c114d7b85c0",
+      "bytes": 402958,
+      "w": 1024,
+      "h": 1024
+    },
+    {
+      "file": "41-death-note-rule-sheet.webp",
+      "name": "Death Note Rules (Page)",
+      "tags": [
+        "anime",
+        "dark",
+        "file"
+      ],
+      "sha256": "ccb4d1de65f02850f04d654f244daf0f48bd449f91482a7ba7fab6ba140f9010",
+      "bytes": 32558,
+      "w": 1024,
+      "h": 1024
+    },
+    {
+      "file": "42-shinigami-list-sheet.webp",
+      "name": "Shinigami List (Page)",
+      "tags": [
+        "anime",
+        "dark",
+        "file"
+      ],
+      "sha256": "2c49ed7a5930910a90d7c91f2a223232b029f068c00a66a17d0ae2b34961938f",
+      "bytes": 46824,
+      "w": 1024,
+      "h": 1024
+    },
+    {
+      "file": "43-lind-l-tailor-sheet.webp",
+      "name": "Lind L. Tailor (Page)",
+      "tags": [
+        "anime",
+        "dark",
+        "file"
+      ],
+      "sha256": "f9a14009d4acd43a93cbe0e9830e00e7a8d17e6ca0f45e4d498f9621505f3ce6",
+      "bytes": 24380,
+      "w": 1024,
+      "h": 1024
+    },
+    {
+      "file": "44-investigation-sheet.webp",
+      "name": "Kira Case File (Page)",
+      "tags": [
+        "anime",
+        "dark",
+        "file"
+      ],
+      "sha256": "5a5dde1239255ad264691b13eb8aba83cdae1b218b9ddfd4fccd31d2463778c8",
+      "bytes": 39484,
+      "w": 1024,
+      "h": 1024
+    },
+    {
+      "file": "45-kira-notes-sheet.webp",
+      "name": "L Lawliet Note (Page)",
+      "tags": [
+        "anime",
+        "dark",
+        "file"
+      ],
+      "sha256": "f6b0c5f551c870399932b711ad418bc0a758d8cc3c39297740b917ae10824082",
+      "bytes": 18836,
+      "w": 1024,
+      "h": 1024
+    },
+    {
+      "file": "46-ryuk-kanji-sheet.webp",
+      "name": "40 Seconds Rule (Page)",
+      "tags": [
+        "anime",
+        "dark",
+        "file"
+      ],
+      "sha256": "01eedff0265aeb3e7d3dd92a4a091692135a98fcf7a712e88b3e49a4087bfad8",
+      "bytes": 36594,
+      "w": 1024,
+      "h": 1024
+    },
+    {
+      "file": "47-pentagram-seal-sheet.webp",
+      "name": "Pentagram Seal (Page)",
+      "tags": [
+        "anime",
+        "dark",
+        "file"
+      ],
+      "sha256": "a62818896cff678682893ceafb8e211740782ebcd6cdd1878a3d156cad47bd49",
+      "bytes": 28492,
+      "w": 1024,
+      "h": 1024
+    },
+    {
+      "file": "48-yagami-entry-sheet.webp",
+      "name": "Yagami Entry (Page)",
+      "tags": [
+        "anime",
+        "dark",
+        "file"
+      ],
+      "sha256": "81133ef29453172a0e28c18e8e207807d4f33c067a50ab26d7cd67d76e5fd8da",
+      "bytes": 39030,
+      "w": 1024,
+      "h": 1024
+    }
+  ]
+}

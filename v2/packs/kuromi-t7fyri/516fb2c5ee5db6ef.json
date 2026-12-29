@@ -1,0 +1,536 @@
+{
+  "version": 2,
+  "id": "kuromi-t7fyri",
+  "hash": "516fb2c5ee5db6ef",
+  "name": "Kuromi",
+  "author": "prajwal-svm",
+  "license": "CC0-1.0",
+  "tags": [
+    "kawaii",
+    "cute",
+    "pastel",
+    "goth"
+  ],
+  "skins": [
+    {
+      "file": "01-kuromi-wink.webp",
+      "name": "Kuromi Wink",
+      "tags": [
+        "kawaii",
+        "cute",
+        "character"
+      ],
+      "sha256": "71ce25a08578661f87f4ffaa8ddfc56f0f205a1fa6a1d0d2ae5283a520de81ef",
+      "bytes": 42206,
+      "w": 1024,
+      "h": 1024
+    },
+    {
+      "file": "02-kuromi-sleepy.webp",
+      "name": "Kuromi Sleepy",
+      "tags": [
+        "kawaii",
+        "cute",
+        "character"
+      ],
+      "sha256": "89006a199951cc1c080b7f542860e236317a195a09cc291f8a3f741e5c9af646",
+      "bytes": 43420,
+      "w": 1024,
+      "h": 1024
+    },
+    {
+      "file": "03-kuromi-blush.webp",
+      "name": "Kuromi Blush",
+      "tags": [
+        "kawaii",
+        "cute",
+        "character"
+      ],
+      "sha256": "70369141f29a1fcf7ea3cfdb8b879615e077e8b6767d3dbee0c4ccacb967149a",
+      "bytes": 39828,
+      "w": 1024,
+      "h": 1024
+    },
+    {
+      "file": "04-kuromi-love.webp",
+      "name": "Kuromi Love",
+      "tags": [
+        "kawaii",
+        "cute",
+        "character"
+      ],
+      "sha256": "7c14742ce10048a9ced924ebb0a4de11e4705b0938b78453756fddb9e71f3e3b",
+      "bytes": 47422,
+      "w": 1024,
+      "h": 1024
+    },
+    {
+      "file": "05-kuromi-flower.webp",
+      "name": "Kuromi Flower",
+      "tags": [
+        "kawaii",
+        "cute",
+        "character"
+      ],
+      "sha256": "366da5c4e416e19f9e56a4149720389cf06845a0671210794adde646c7aece04",
+      "bytes": 48014,
+      "w": 1024,
+      "h": 1024
+    },
+    {
+      "file": "06-kuromi-crying.webp",
+      "name": "Kuromi Crying",
+      "tags": [
+        "kawaii",
+        "cute",
+        "character"
+      ],
+      "sha256": "31efc6b14c0beb2126a6321e6778ed5b573b0c973a5d7e112a7e939005572a11",
+      "bytes": 47042,
+      "w": 1024,
+      "h": 1024
+    },
+    {
+      "file": "07-kuromi-curious.webp",
+      "name": "Kuromi Curious",
+      "tags": [
+        "kawaii",
+        "cute",
+        "character"
+      ],
+      "sha256": "2fd22f888ee9f3cf3d69b93f5ab70132b64599a02410160409a66c379d5404e5",
+      "bytes": 44044,
+      "w": 1024,
+      "h": 1024
+    },
+    {
+      "file": "08-kuromi-cheeky.webp",
+      "name": "Kuromi Cheeky",
+      "tags": [
+        "kawaii",
+        "cute",
+        "character"
+      ],
+      "sha256": "f0a7606acea2d3cb9581898e57bbb720fd36a1b3ecb34bcdc56c4f8ec34a5e15",
+      "bytes": 43622,
+      "w": 1024,
+      "h": 1024
+    },
+    {
+      "file": "09-rose-pink-folder.webp",
+      "name": "Rose Pink Folder",
+      "tags": [
+        "kawaii",
+        "pastel",
+        "goth"
+      ],
+      "sha256": "6d79fe97bc35597e722551e00bab639f8b62a4f63fa37066c064af7010a44c9b",
+      "bytes": 12262,
+      "w": 1024,
+      "h": 1024
+    },
+    {
+      "file": "10-berry-plum-folder.webp",
+      "name": "Berry Plum Folder",
+      "tags": [
+        "kawaii",
+        "pastel",
+        "goth"
+      ],
+      "sha256": "41eb7b59f90c02b21e1c2e4a5df045f15900318e4f011314390bdab7f421c319",
+      "bytes": 11182,
+      "w": 1024,
+      "h": 1024
+    },
+    {
+      "file": "11-soft-lavender-folder.webp",
+      "name": "Soft Lavender Folder",
+      "tags": [
+        "kawaii",
+        "pastel",
+        "goth"
+      ],
+      "sha256": "9104339b5a0da01ae5e60e1c07b8b24c49b1c43d4b1b901b40507cc783425048",
+      "bytes": 11752,
+      "w": 1024,
+      "h": 1024
+    },
+    {
+      "file": "12-charcoal-black-folder.webp",
+      "name": "Charcoal Black Folder",
+      "tags": [
+        "kawaii",
+        "pastel",
+        "goth"
+      ],
+      "sha256": "f407c6a89a4ed6d40f38ecb43f0854ebd5b01f2a94bcdbef5f0a89a8ceb80e0b",
+      "bytes": 7494,
+      "w": 1024,
+      "h": 1024
+    },
+    {
+      "file": "13-baby-pink-folder.webp",
+      "name": "Baby Pink Folder",
+      "tags": [
+        "kawaii",
+        "pastel",
+        "goth"
+      ],
+      "sha256": "fc9b6f3ab6cd1bc1b006f136ae389cbe215586c5283e9b3d7fd383512a79b6c3",
+      "bytes": 12764,
+      "w": 1024,
+      "h": 1024
+    },
+    {
+      "file": "14-periwinkle-slate-folder.webp",
+      "name": "Periwinkle Slate Folder",
+      "tags": [
+        "kawaii",
+        "pastel",
+        "goth"
+      ],
+      "sha256": "8e0b88f5ca077a37f3c31e743852f3da0448dfd7e7d10053b1dda4a839e6e0f2",
+      "bytes": 12026,
+      "w": 1024,
+      "h": 1024
+    },
+    {
+      "file": "15-dark-graphite-folder.webp",
+      "name": "Dark Graphite Folder",
+      "tags": [
+        "kawaii",
+        "pastel",
+        "goth"
+      ],
+      "sha256": "d94c5b58412e90a26aa45d29306204934611fe0b89e8ef04be276758150db2ab",
+      "bytes": 8746,
+      "w": 1024,
+      "h": 1024
+    },
+    {
+      "file": "16-hot-magenta-folder.webp",
+      "name": "Hot Magenta Folder",
+      "tags": [
+        "kawaii",
+        "pastel",
+        "goth"
+      ],
+      "sha256": "f6e20ecfec8b1ed1850807a0ba248397ca79f96fe58630731b8bc70c68426ff1",
+      "bytes": 12346,
+      "w": 1024,
+      "h": 1024
+    },
+    {
+      "file": "17-pink-skull-doc.webp",
+      "name": "Pink Skull Doc",
+      "tags": [
+        "kawaii",
+        "goth",
+        "document"
+      ],
+      "sha256": "476c587ef3188bf47bf45df2e7cbb2e57e06081554f3aa1f169a52d94a69534b",
+      "bytes": 15160,
+      "w": 1024,
+      "h": 1024
+    },
+    {
+      "file": "18-puff-cloud-doc.webp",
+      "name": "Puff Cloud Doc",
+      "tags": [
+        "kawaii",
+        "goth",
+        "document"
+      ],
+      "sha256": "843b3311f64fb78b72462c1f3c5310fb696b5e558d0496bdbb55f4b9011cdfcb",
+      "bytes": 18820,
+      "w": 1024,
+      "h": 1024
+    },
+    {
+      "file": "19-twin-sparkles-doc.webp",
+      "name": "Twin Sparkles Doc",
+      "tags": [
+        "kawaii",
+        "goth",
+        "document"
+      ],
+      "sha256": "456e5cdac1792dbffaae354f2f38d4860a59146b0e3949c1a3b82b76bffd463f",
+      "bytes": 16258,
+      "w": 1024,
+      "h": 1024
+    },
+    {
+      "file": "20-heart-skull-doc.webp",
+      "name": "Heart Skull Doc",
+      "tags": [
+        "kawaii",
+        "goth",
+        "document"
+      ],
+      "sha256": "d5df870ee218d2d9124c0c0dd58bedd525804d343302da2ae4b3ce3eca4727d0",
+      "bytes": 15180,
+      "w": 1024,
+      "h": 1024
+    },
+    {
+      "file": "21-baku-tapir-doc.webp",
+      "name": "Baku Tapir Doc",
+      "tags": [
+        "kawaii",
+        "goth",
+        "document"
+      ],
+      "sha256": "7b71f378689dc77938c3bcfec4331db66e2355b92c9a1fc5a42c38a16bcfb24b",
+      "bytes": 20334,
+      "w": 1024,
+      "h": 1024
+    },
+    {
+      "file": "22-steam-cloud-doc.webp",
+      "name": "Steam Cloud Doc",
+      "tags": [
+        "kawaii",
+        "goth",
+        "document"
+      ],
+      "sha256": "ebca8d44ab70712e2a543b3b06236f1f3b0012b1719f221ad004f0c9f573f202",
+      "bytes": 18224,
+      "w": 1024,
+      "h": 1024
+    },
+    {
+      "file": "23-melody-peek-doc.webp",
+      "name": "Melody Peek Doc",
+      "tags": [
+        "kawaii",
+        "goth",
+        "document"
+      ],
+      "sha256": "9a44e87a7f4937b6adc62e65899e8017a7eaab9add8305a180bb6b864fe75d6a",
+      "bytes": 24216,
+      "w": 1024,
+      "h": 1024
+    },
+    {
+      "file": "24-mischief-skull-doc.webp",
+      "name": "Mischief Skull Doc",
+      "tags": [
+        "kawaii",
+        "goth",
+        "document"
+      ],
+      "sha256": "d850d031c0248a5a1e853a3fd12b80dd1d6a2a2604023f5c971d66406c66bd8a",
+      "bytes": 15480,
+      "w": 1024,
+      "h": 1024
+    },
+    {
+      "file": "25-kuromi-wink-avatar.webp",
+      "name": "Kuromi Wink (Avatar)",
+      "tags": [
+        "kawaii",
+        "goth",
+        "avatar"
+      ],
+      "sha256": "bccbd2464b62c80c06b3e27fd20c0057476178811f9b628c930313ab1b4fa433",
+      "bytes": 48410,
+      "w": 1024,
+      "h": 1024
+    },
+    {
+      "file": "26-kuromi-sleepy-avatar.webp",
+      "name": "Kuromi Sleepy (Avatar)",
+      "tags": [
+        "kawaii",
+        "goth",
+        "avatar"
+      ],
+      "sha256": "26546732416ca2eb4b1eea2b3961e8a9085e931295bdd0774d2d65fd4b526c7e",
+      "bytes": 51956,
+      "w": 1024,
+      "h": 1024
+    },
+    {
+      "file": "27-kuromi-blush-avatar.webp",
+      "name": "Kuromi Blush (Avatar)",
+      "tags": [
+        "kawaii",
+        "goth",
+        "avatar"
+      ],
+      "sha256": "3506f5cd7a02ce1d619566e6b6c6121a3a4841e83415acab0b6061034e59b4ee",
+      "bytes": 46616,
+      "w": 1024,
+      "h": 1024
+    },
+    {
+      "file": "28-kuromi-love-avatar.webp",
+      "name": "Kuromi Love (Avatar)",
+      "tags": [
+        "kawaii",
+        "goth",
+        "avatar"
+      ],
+      "sha256": "4e1b0ec62c869eb6137552afa3f374055bba28b35fa6dd3d9eaa2822a9232fdd",
+      "bytes": 60776,
+      "w": 1024,
+      "h": 1024
+    },
+    {
+      "file": "29-kuromi-flower-avatar.webp",
+      "name": "Kuromi Flower (Avatar)",
+      "tags": [
+        "kawaii",
+        "goth",
+        "avatar"
+      ],
+      "sha256": "c2dcef5e3df59ef7e443f96a6f3e2f2ccae931aadf06edf840874329a539bde5",
+      "bytes": 59360,
+      "w": 1024,
+      "h": 1024
+    },
+    {
+      "file": "30-kuromi-crying-avatar.webp",
+      "name": "Kuromi Crying (Avatar)",
+      "tags": [
+        "kawaii",
+        "goth",
+        "avatar"
+      ],
+      "sha256": "f40fc60161c0acfefd6e0d92dccfd81ff339944f5f58ca472eeb031f3687e825",
+      "bytes": 60812,
+      "w": 1024,
+      "h": 1024
+    },
+    {
+      "file": "31-kuromi-curious-avatar.webp",
+      "name": "Kuromi Curious (Avatar)",
+      "tags": [
+        "kawaii",
+        "goth",
+        "avatar"
+      ],
+      "sha256": "8a205cd25a3ffc73b9c294e13960f981458bb6b1a6afdab3e93dd3896140743f",
+      "bytes": 53144,
+      "w": 1024,
+      "h": 1024
+    },
+    {
+      "file": "32-kuromi-cheeky-avatar.webp",
+      "name": "Kuromi Cheeky (Avatar)",
+      "tags": [
+        "kawaii",
+        "goth",
+        "avatar"
+      ],
+      "sha256": "0faca10ebc9321733a1f2ca33b9578f42730812e3ef81704cef6dde54bb7cf86",
+      "bytes": 49362,
+      "w": 1024,
+      "h": 1024
+    },
+    {
+      "file": "33-pink-skull-file.webp",
+      "name": "Pink Skull (File)",
+      "tags": [
+        "kawaii",
+        "goth",
+        "file"
+      ],
+      "sha256": "6fcfa3a4612d22b714dcfd6e17ab06b9f1cb835012226f903f4be588867c4773",
+      "bytes": 12872,
+      "w": 1024,
+      "h": 1024
+    },
+    {
+      "file": "34-puff-cloud-file.webp",
+      "name": "Puff Cloud (File)",
+      "tags": [
+        "kawaii",
+        "goth",
+        "file"
+      ],
+      "sha256": "4d875ceae0e5e81341c35b28b40c40882bd3dd2ae4c9c5525930333efca52469",
+      "bytes": 15568,
+      "w": 1024,
+      "h": 1024
+    },
+    {
+      "file": "35-twin-sparkles-file.webp",
+      "name": "Twin Sparkles (File)",
+      "tags": [
+        "kawaii",
+        "goth",
+        "file"
+      ],
+      "sha256": "90ac9647f636179ecd736f9285cf9e267d50410bc86fba7812f51ecc80bbfe84",
+      "bytes": 13332,
+      "w": 1024,
+      "h": 1024
+    },
+    {
+      "file": "36-heart-skull-file.webp",
+      "name": "Heart Skull (File)",
+      "tags": [
+        "kawaii",
+        "goth",
+        "file"
+      ],
+      "sha256": "d5d7c91d6d8f534a0e5c888938b1cbfdd542285f5c1611b73cdcd801193cb725",
+      "bytes": 12942,
+      "w": 1024,
+      "h": 1024
+    },
+    {
+      "file": "37-baku-tapir-file.webp",
+      "name": "Baku Tapir (File)",
+      "tags": [
+        "kawaii",
+        "goth",
+        "file"
+      ],
+      "sha256": "fb2d4e782400a5f5657823062633ce98c52f114061a92a987a25a4ab7b1c6ad0",
+      "bytes": 19208,
+      "w": 1024,
+      "h": 1024
+    },
+    {
+      "file": "38-steam-cloud-file.webp",
+      "name": "Steam Cloud (File)",
+      "tags": [
+        "kawaii",
+        "goth",
+        "file"
+      ],
+      "sha256": "2af64587500849b15d1e7cd7556a66a564fe62fcc40132e6d2392a1ee0ba3a17",
+      "bytes": 14670,
+      "w": 1024,
+      "h": 1024
+    },
+    {
+      "file": "39-melody-peek-file.webp",
+      "name": "Melody Peek (File)",
+      "tags": [
+        "kawaii",
+        "goth",
+        "file"
+      ],
+      "sha256": "cf734fdc30a869ce478aa4568bca46460c57c27d093d1e880287d797619497da",
+      "bytes": 21868,
+      "w": 1024,
+      "h": 1024
+    },
+    {
+      "file": "40-mischief-skull-file.webp",
+      "name": "Mischief Skull (File)",
+      "tags": [
+        "kawaii",
+        "goth",
+        "file"
+      ],
+      "sha256": "332f07900aefb10ade51e2474351fdb063abb59a6e90c836b7bcd36477c404aa",
+      "bytes": 12136,
+      "w": 1024,
+      "h": 1024
+    }
+  ]
+}

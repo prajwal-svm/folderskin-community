@@ -1,0 +1,536 @@
+{
+  "version": 2,
+  "id": "bambi-fslnog",
+  "hash": "2a8fa79d830179e0",
+  "name": "Bambi",
+  "author": "prajwal-svm",
+  "license": "CC0-1.0",
+  "tags": [
+    "woodland",
+    "vintage",
+    "cute",
+    "nature"
+  ],
+  "skins": [
+    {
+      "file": "01-bambi.webp",
+      "name": "Bambi",
+      "tags": [
+        "woodland",
+        "vintage",
+        "portrait"
+      ],
+      "sha256": "ee4e2e514b5c5aef7bc18de644167d3c1af3033cc8729a07eebba310f8dfb046",
+      "bytes": 256116,
+      "w": 1024,
+      "h": 1024
+    },
+    {
+      "file": "02-thumper.webp",
+      "name": "Thumper",
+      "tags": [
+        "woodland",
+        "vintage",
+        "portrait"
+      ],
+      "sha256": "e870e3b6f1f8275e0393da52d4006caa3a9aaa99aa24736de0869398d0d24d50",
+      "bytes": 192380,
+      "w": 1024,
+      "h": 1024
+    },
+    {
+      "file": "03-flower.webp",
+      "name": "Flower",
+      "tags": [
+        "woodland",
+        "vintage",
+        "portrait"
+      ],
+      "sha256": "132095d08c147e9632c5a118e628509aadb38782b4cc69224c936e7e48439aed",
+      "bytes": 335924,
+      "w": 1024,
+      "h": 1024
+    },
+    {
+      "file": "04-faline.webp",
+      "name": "Faline",
+      "tags": [
+        "woodland",
+        "vintage",
+        "portrait"
+      ],
+      "sha256": "18a533faddd86c694217c71dd003d9333919ee7e7d398023230583e9cb77af6c",
+      "bytes": 229260,
+      "w": 1024,
+      "h": 1024
+    },
+    {
+      "file": "05-great-prince.webp",
+      "name": "Great Prince",
+      "tags": [
+        "woodland",
+        "vintage",
+        "portrait"
+      ],
+      "sha256": "b4fd53eeff9ce421833270adafef392e4c4c65bb453e8b4d4511ac1db7c927b5",
+      "bytes": 195068,
+      "w": 1024,
+      "h": 1024
+    },
+    {
+      "file": "06-friend-owl.webp",
+      "name": "Friend Owl",
+      "tags": [
+        "woodland",
+        "vintage",
+        "portrait"
+      ],
+      "sha256": "7a54467a859d42b446e6c1dc406837bd0a5a69bd15104f36c3bd9ce19ccbf469",
+      "bytes": 326158,
+      "w": 1024,
+      "h": 1024
+    },
+    {
+      "file": "07-bambis-mother.webp",
+      "name": "Bambi's Mother",
+      "tags": [
+        "woodland",
+        "vintage",
+        "portrait"
+      ],
+      "sha256": "c4689bbe961464a2eaf35408451ca33ce16265c3af4ce3ee8403651f622ea8e9",
+      "bytes": 187096,
+      "w": 1024,
+      "h": 1024
+    },
+    {
+      "file": "08-playful-bambi.webp",
+      "name": "Playful Bambi",
+      "tags": [
+        "woodland",
+        "vintage",
+        "portrait"
+      ],
+      "sha256": "96948e633cccaacf9c2370e77583af3409cf10c642d9e02092b33fb0d0febe7c",
+      "bytes": 235180,
+      "w": 1024,
+      "h": 1024
+    },
+    {
+      "file": "09-apricot-leaf-folder.webp",
+      "name": "Apricot Leaf Folder",
+      "tags": [
+        "woodland",
+        "nature",
+        "leaf"
+      ],
+      "sha256": "3dcb66af2b200977c9e9e1b12aa45d02d940eda0cbdf539ff8d10991753dd266",
+      "bytes": 26728,
+      "w": 1024,
+      "h": 1024
+    },
+    {
+      "file": "10-amber-leaf-folder.webp",
+      "name": "Amber Leaf Folder",
+      "tags": [
+        "woodland",
+        "nature",
+        "leaf"
+      ],
+      "sha256": "655068a6235f92048fc199a002123f84858e672123740e8dd7af7363392d5b36",
+      "bytes": 26968,
+      "w": 1024,
+      "h": 1024
+    },
+    {
+      "file": "11-terracotta-leaf-folder.webp",
+      "name": "Terracotta Leaf Folder",
+      "tags": [
+        "woodland",
+        "nature",
+        "leaf"
+      ],
+      "sha256": "f22417b5d3df303e4c913859a4ca774c52b01a998db4fd0d8c2991524365977c",
+      "bytes": 26232,
+      "w": 1024,
+      "h": 1024
+    },
+    {
+      "file": "12-meadow-leaf-folder.webp",
+      "name": "Meadow Leaf Folder",
+      "tags": [
+        "woodland",
+        "nature",
+        "leaf"
+      ],
+      "sha256": "16cf9d0338e5323851dae016838d131adac1562aafdd0eeb6ba43b91992df349",
+      "bytes": 26134,
+      "w": 1024,
+      "h": 1024
+    },
+    {
+      "file": "13-olive-leaf-folder.webp",
+      "name": "Olive Leaf Folder",
+      "tags": [
+        "woodland",
+        "nature",
+        "leaf"
+      ],
+      "sha256": "7a150c2144b1045c08e388fac57f80b7bf94c99a002722cc11552e428bf561f4",
+      "bytes": 26228,
+      "w": 1024,
+      "h": 1024
+    },
+    {
+      "file": "14-chestnut-leaf-folder.webp",
+      "name": "Chestnut Leaf Folder",
+      "tags": [
+        "woodland",
+        "nature",
+        "leaf"
+      ],
+      "sha256": "81992baf138af0de52c3db7a6db70ef826308b6c8ea307101950185f584539cf",
+      "bytes": 25724,
+      "w": 1024,
+      "h": 1024
+    },
+    {
+      "file": "15-sage-leaf-folder.webp",
+      "name": "Sage Leaf Folder",
+      "tags": [
+        "woodland",
+        "nature",
+        "leaf"
+      ],
+      "sha256": "922f3a4ac8ca92a42d9ffe14f624fcae1a2e883b17e5d4f67e7302859948521e",
+      "bytes": 25328,
+      "w": 1024,
+      "h": 1024
+    },
+    {
+      "file": "16-bark-leaf-folder.webp",
+      "name": "Bark Leaf Folder",
+      "tags": [
+        "woodland",
+        "nature",
+        "leaf"
+      ],
+      "sha256": "54efa1670913f2165a5340d33dffdf5587ec89f4def411390b2119a64c6700c3",
+      "bytes": 21950,
+      "w": 1024,
+      "h": 1024
+    },
+    {
+      "file": "17-apricot-scroll.webp",
+      "name": "Apricot Scroll",
+      "tags": [
+        "woodland",
+        "vintage",
+        "scroll"
+      ],
+      "sha256": "521805937287db2a2f9271e70d95e1fce4c2e51c633ad7ad33224ebfaf952db5",
+      "bytes": 52032,
+      "w": 1024,
+      "h": 1024
+    },
+    {
+      "file": "18-amber-scroll.webp",
+      "name": "Amber Scroll",
+      "tags": [
+        "woodland",
+        "vintage",
+        "scroll"
+      ],
+      "sha256": "bdaf523d3ad924d21b0e43884cb00bd34b5c467a691c9be832730a3d475b27df",
+      "bytes": 52018,
+      "w": 1024,
+      "h": 1024
+    },
+    {
+      "file": "19-terracotta-scroll.webp",
+      "name": "Terracotta Scroll",
+      "tags": [
+        "woodland",
+        "vintage",
+        "scroll"
+      ],
+      "sha256": "d1c6f83d2a2fa309077fbfe867897471555ea42713d446f65ca282730d974d23",
+      "bytes": 49806,
+      "w": 1024,
+      "h": 1024
+    },
+    {
+      "file": "20-meadow-scroll.webp",
+      "name": "Meadow Scroll",
+      "tags": [
+        "woodland",
+        "vintage",
+        "scroll"
+      ],
+      "sha256": "5a295465ebf8ebd406f70dd9472bf3e0df6376b041ce1ade8595abaecb71cc3b",
+      "bytes": 50728,
+      "w": 1024,
+      "h": 1024
+    },
+    {
+      "file": "21-olive-scroll.webp",
+      "name": "Olive Scroll",
+      "tags": [
+        "woodland",
+        "vintage",
+        "scroll"
+      ],
+      "sha256": "00bdc4b3d5c819c4e44521934ac3afc335f85d8ebbcfd0b885a5e6fa68d8f25c",
+      "bytes": 49556,
+      "w": 1024,
+      "h": 1024
+    },
+    {
+      "file": "22-chestnut-scroll.webp",
+      "name": "Chestnut Scroll",
+      "tags": [
+        "woodland",
+        "vintage",
+        "scroll"
+      ],
+      "sha256": "881457884d8d0c607e594396c0e20f3e981c88b6e5def854ccb410b0516f4c6c",
+      "bytes": 48124,
+      "w": 1024,
+      "h": 1024
+    },
+    {
+      "file": "23-sage-scroll.webp",
+      "name": "Sage Scroll",
+      "tags": [
+        "woodland",
+        "vintage",
+        "scroll"
+      ],
+      "sha256": "d809321dff6740dc11b5299a5d1f4c15f861a38170270b75da61df85dcfb9d35",
+      "bytes": 48886,
+      "w": 1024,
+      "h": 1024
+    },
+    {
+      "file": "24-bark-scroll.webp",
+      "name": "Bark Scroll",
+      "tags": [
+        "woodland",
+        "vintage",
+        "scroll"
+      ],
+      "sha256": "362381690cdbcb2aa5f8f3d1fbc3af239b95d3dedbb89c2a4bf9112c9e7d5db7",
+      "bytes": 39704,
+      "w": 1024,
+      "h": 1024
+    },
+    {
+      "file": "25-bambi-avatar.webp",
+      "name": "Bambi (Avatar)",
+      "tags": [
+        "woodland",
+        "vintage",
+        "avatar"
+      ],
+      "sha256": "ba5ae6643700a098345b33a343cbba04ed473441e9fd8bd5af3a3b879ad30d89",
+      "bytes": 453278,
+      "w": 1024,
+      "h": 1024
+    },
+    {
+      "file": "26-thumper-avatar.webp",
+      "name": "Thumper (Avatar)",
+      "tags": [
+        "woodland",
+        "vintage",
+        "avatar"
+      ],
+      "sha256": "a65bbfa8c04ad55995428a86501196856ba8e672af4f4387ad66bb7a5cbbcea5",
+      "bytes": 296508,
+      "w": 1024,
+      "h": 1024
+    },
+    {
+      "file": "27-flower-avatar.webp",
+      "name": "Flower (Avatar)",
+      "tags": [
+        "woodland",
+        "vintage",
+        "avatar"
+      ],
+      "sha256": "1983300856fe15cb4aba6f5eda6513d9724f72d1edf19bef697b3bbe31a82da4",
+      "bytes": 547108,
+      "w": 1024,
+      "h": 1024
+    },
+    {
+      "file": "28-faline-avatar.webp",
+      "name": "Faline (Avatar)",
+      "tags": [
+        "woodland",
+        "vintage",
+        "avatar"
+      ],
+      "sha256": "f14dd6f9679dda830f1bdf1b55db05fddf5ef689a3f675325060b3d1bc367229",
+      "bytes": 382154,
+      "w": 1024,
+      "h": 1024
+    },
+    {
+      "file": "29-great-prince-avatar.webp",
+      "name": "Great Prince (Avatar)",
+      "tags": [
+        "woodland",
+        "vintage",
+        "avatar"
+      ],
+      "sha256": "2879b7d4ce0491c6ac292cee19d32f624a49ac710b537d23fc221a3c1dd6b49a",
+      "bytes": 288322,
+      "w": 1024,
+      "h": 1024
+    },
+    {
+      "file": "30-friend-owl-avatar.webp",
+      "name": "Friend Owl (Avatar)",
+      "tags": [
+        "woodland",
+        "vintage",
+        "avatar"
+      ],
+      "sha256": "e320066478ba19551812129f51a286731c08b41ec787e8b9916165912e62dfb3",
+      "bytes": 651696,
+      "w": 1024,
+      "h": 1024
+    },
+    {
+      "file": "31-bambis-mother-avatar.webp",
+      "name": "Bambi's Mother (Avatar)",
+      "tags": [
+        "woodland",
+        "vintage",
+        "avatar"
+      ],
+      "sha256": "a9c0ef9d69b7c069cfabc009196ddb02426f6f021dead4d556a79c7ffc3019f3",
+      "bytes": 306826,
+      "w": 1024,
+      "h": 1024
+    },
+    {
+      "file": "32-playful-bambi-avatar.webp",
+      "name": "Playful Bambi (Avatar)",
+      "tags": [
+        "woodland",
+        "vintage",
+        "avatar"
+      ],
+      "sha256": "145f5f19ace4d9f97b9afabd934723f63c9d3312c65a19979a9a40a3c33e03f7",
+      "bytes": 406822,
+      "w": 1024,
+      "h": 1024
+    },
+    {
+      "file": "33-apricot-scroll-icon.webp",
+      "name": "Apricot Scroll (File)",
+      "tags": [
+        "woodland",
+        "vintage",
+        "scroll"
+      ],
+      "sha256": "2f941ba04d91c5530d38c0f18ad779163753b8193588dce2a16ffea0a48a234f",
+      "bytes": 62972,
+      "w": 1024,
+      "h": 1024
+    },
+    {
+      "file": "34-amber-scroll-icon.webp",
+      "name": "Amber Scroll (File)",
+      "tags": [
+        "woodland",
+        "vintage",
+        "scroll"
+      ],
+      "sha256": "8fef75a8ec0ff0b6a57bf7e3afd69c0f3fe9724b03d3b67cf2fd32d147aaee32",
+      "bytes": 60630,
+      "w": 1024,
+      "h": 1024
+    },
+    {
+      "file": "35-terracotta-scroll-icon.webp",
+      "name": "Terracotta Scroll (File)",
+      "tags": [
+        "woodland",
+        "vintage",
+        "scroll"
+      ],
+      "sha256": "cb3277634b9ba5f256a7c8533889187e5a4b208a1d352cf603036c9d764f011b",
+      "bytes": 57434,
+      "w": 1024,
+      "h": 1024
+    },
+    {
+      "file": "36-meadow-scroll-icon.webp",
+      "name": "Meadow Scroll (File)",
+      "tags": [
+        "woodland",
+        "vintage",
+        "scroll"
+      ],
+      "sha256": "72071dd0c7af096ae5fb4c4f84255f4d1e10f32ea6781289f3cccff313bcac9b",
+      "bytes": 61840,
+      "w": 1024,
+      "h": 1024
+    },
+    {
+      "file": "37-olive-scroll-icon.webp",
+      "name": "Olive Scroll (File)",
+      "tags": [
+        "woodland",
+        "vintage",
+        "scroll"
+      ],
+      "sha256": "ce8903a85db081ddaa5740a2ddbb8fbeb7988d9257cc358b930066598902e75e",
+      "bytes": 59646,
+      "w": 1024,
+      "h": 1024
+    },
+    {
+      "file": "38-chestnut-scroll-icon.webp",
+      "name": "Chestnut Scroll (File)",
+      "tags": [
+        "woodland",
+        "vintage",
+        "scroll"
+      ],
+      "sha256": "00ee176c5c2c13ec939e9ae178db37810825330542c1f0d63ac9db8b922a911f",
+      "bytes": 55874,
+      "w": 1024,
+      "h": 1024
+    },
+    {
+      "file": "39-sage-scroll-icon.webp",
+      "name": "Sage Scroll (File)",
+      "tags": [
+        "woodland",
+        "vintage",
+        "scroll"
+      ],
+      "sha256": "a8b76fbf548644a2da673fc108b65cdf3df45b291a38b4c42b5a4f460c0df50e",
+      "bytes": 59260,
+      "w": 1024,
+      "h": 1024
+    },
+    {
+      "file": "40-bark-scroll-icon.webp",
+      "name": "Bark Scroll (File)",
+      "tags": [
+        "woodland",
+        "vintage",
+        "scroll"
+      ],
+      "sha256": "b2d5865a1a67ee2485d71c7ae812f0df3e7134309910be2a6c8cbf4532fbc666",
+      "bytes": 43538,
+      "w": 1024,
+      "h": 1024
+    }
+  ]
+}
