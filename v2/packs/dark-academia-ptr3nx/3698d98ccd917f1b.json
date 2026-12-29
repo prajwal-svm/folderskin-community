@@ -1,0 +1,510 @@
+{
+  "version": 2,
+  "id": "dark-academia-ptr3nx",
+  "hash": "3698d98ccd917f1b",
+  "name": "Dark Academia",
+  "author": "prajwal-svm",
+  "license": "CC0-1.0",
+  "tags": [
+    "academia",
+    "dark",
+    "vintage",
+    "study"
+  ],
+  "skins": [
+    {
+      "file": "01-academia-journal-icon.webp",
+      "name": "Leather Journal (Icon)",
+      "tags": [
+        "academia",
+        "vintage",
+        "dark"
+      ],
+      "sha256": "6f6839d156f9b279c1ced19a0dfbe00093ca4ac8cbb828313b13966b7596c077",
+      "bytes": 27684,
+      "w": 1024,
+      "h": 1024
+    },
+    {
+      "file": "02-academia-inkwell-icon.webp",
+      "name": "Quill & Inkwell (Icon)",
+      "tags": [
+        "academia",
+        "vintage",
+        "dark"
+      ],
+      "sha256": "66d8d02b311cf13db93504f994d1b1e2a434ebd1c7ee431b04d89db68ed1455c",
+      "bytes": 27276,
+      "w": 1024,
+      "h": 1024
+    },
+    {
+      "file": "03-academia-bust-icon.webp",
+      "name": "Marble Bust (Icon)",
+      "tags": [
+        "academia",
+        "vintage",
+        "dark"
+      ],
+      "sha256": "fec58f8f47c241b0b206bbef61420bf9fa0374e6e1a45923f11ff2407976abac",
+      "bytes": 21762,
+      "w": 1024,
+      "h": 1024
+    },
+    {
+      "file": "04-academia-clock-icon.webp",
+      "name": "Grandfather Clock (Icon)",
+      "tags": [
+        "academia",
+        "vintage",
+        "dark"
+      ],
+      "sha256": "d31be1f0d78f6b8e20cffb93960a28c05528dab97708802e8a0c4a097dfdcf08",
+      "bytes": 20592,
+      "w": 1024,
+      "h": 1024
+    },
+    {
+      "file": "05-academia-frame-icon.webp",
+      "name": "Ornate Frame (Icon)",
+      "tags": [
+        "academia",
+        "vintage",
+        "dark"
+      ],
+      "sha256": "4805660cfa9e251e4f6bb9c02315921923ec5185597cd6ad2cc6b14cf04f8154",
+      "bytes": 8774,
+      "w": 1024,
+      "h": 1024
+    },
+    {
+      "file": "06-academia-feather-icon.webp",
+      "name": "Raven Feather (Icon)",
+      "tags": [
+        "academia",
+        "vintage",
+        "dark"
+      ],
+      "sha256": "52d2c2da6a87a24bfadead509f800aa01dfb206f847280e3cd660068c2f0ce06",
+      "bytes": 23584,
+      "w": 1024,
+      "h": 1024
+    },
+    {
+      "file": "07-academia-teacup-icon.webp",
+      "name": "Porcelain Teacup (Icon)",
+      "tags": [
+        "academia",
+        "vintage",
+        "dark"
+      ],
+      "sha256": "fc0b1d6da9197d551f818303c2d2530d2976101e36181fadce33f96be806f780",
+      "bytes": 47860,
+      "w": 1024,
+      "h": 1024
+    },
+    {
+      "file": "08-academia-envelope-icon.webp",
+      "name": "Wax-Sealed Letter (Icon)",
+      "tags": [
+        "academia",
+        "vintage",
+        "dark"
+      ],
+      "sha256": "5546d40ba2a823aac88b43233bb9a0c7578d701e4a5e742c384da61a2ee906e5",
+      "bytes": 12364,
+      "w": 1024,
+      "h": 1024
+    },
+    {
+      "file": "09-academia-mirror-icon.webp",
+      "name": "Antique Mirror (Icon)",
+      "tags": [
+        "academia",
+        "vintage",
+        "dark"
+      ],
+      "sha256": "bdba25df660d9eeac33039eb6e9627f39c2a3805e7d02dcbe7bf9cbb26010765",
+      "bytes": 40146,
+      "w": 1024,
+      "h": 1024
+    },
+    {
+      "file": "10-academia-candlestick-icon.webp",
+      "name": "Brass Candlestick (Icon)",
+      "tags": [
+        "academia",
+        "vintage",
+        "dark"
+      ],
+      "sha256": "87de200bdf93e5aaadca47fc79b62b0d867a954c1dfd553b05bb5f1a2d1c51c7",
+      "bytes": 18154,
+      "w": 1024,
+      "h": 1024
+    },
+    {
+      "file": "11-academia-cognac-open-folder.webp",
+      "name": "Cognac Leather Open Folder",
+      "tags": [
+        "academia",
+        "vintage",
+        "folder"
+      ],
+      "sha256": "73b01125fad1cbc21efcba219ae75dda897c2e2c5d3d909e11743ef24479a7a0",
+      "bytes": 16126,
+      "w": 1024,
+      "h": 1024
+    },
+    {
+      "file": "12-academia-parchment-open-folder.webp",
+      "name": "Warm Parchment Open Folder",
+      "tags": [
+        "academia",
+        "vintage",
+        "folder"
+      ],
+      "sha256": "7b2206750ba1a0b75f7a9c5028b25e29f7a60bd7604d7100807fa295ac89cd75",
+      "bytes": 17982,
+      "w": 1024,
+      "h": 1024
+    },
+    {
+      "file": "13-academia-charcoal-open-folder.webp",
+      "name": "Charcoal Tweed Open Folder",
+      "tags": [
+        "academia",
+        "vintage",
+        "folder"
+      ],
+      "sha256": "24c4c238f38b2ed4823b74c1b8ac767b279da1c7bc2b5a379f60312fdb7c9000",
+      "bytes": 12620,
+      "w": 1024,
+      "h": 1024
+    },
+    {
+      "file": "14-academia-burgundy-open-folder.webp",
+      "name": "Oxblood Velvet Open Folder",
+      "tags": [
+        "academia",
+        "vintage",
+        "folder"
+      ],
+      "sha256": "f8e310062adcfb9b680d4c259986e150de65efea7fb6416f8d155295b9ad15b3",
+      "bytes": 14070,
+      "w": 1024,
+      "h": 1024
+    },
+    {
+      "file": "15-academia-forest-open-folder.webp",
+      "name": "Library Emerald Open Folder",
+      "tags": [
+        "academia",
+        "vintage",
+        "folder"
+      ],
+      "sha256": "714e283d49a991f7a0e916d96169821b92165494ab81b670ffbf1587b7b41fd9",
+      "bytes": 13390,
+      "w": 1024,
+      "h": 1024
+    },
+    {
+      "file": "16-academia-chestnut-open-folder.webp",
+      "name": "Chestnut Suede Open Folder",
+      "tags": [
+        "academia",
+        "vintage",
+        "folder"
+      ],
+      "sha256": "d0587211e6dabf4e48ca048048754ddd79890b6f26e51c3bd51e5acf5262fc1f",
+      "bytes": 16016,
+      "w": 1024,
+      "h": 1024
+    },
+    {
+      "file": "17-academia-umber-open-folder.webp",
+      "name": "Umber Moss Open Folder",
+      "tags": [
+        "academia",
+        "vintage",
+        "folder"
+      ],
+      "sha256": "aa14adb9e981992ecf5117e4bb865b78e6feb55a8cc7c06bfaa85a7f79328bba",
+      "bytes": 13662,
+      "w": 1024,
+      "h": 1024
+    },
+    {
+      "file": "18-academia-midnight-open-folder.webp",
+      "name": "Midnight Ink Open Folder",
+      "tags": [
+        "academia",
+        "vintage",
+        "folder"
+      ],
+      "sha256": "cc2ab90148aa92d947e1bb566a9b3ac25b85239222ead661577f2ad11716ba53",
+      "bytes": 13094,
+      "w": 1024,
+      "h": 1024
+    },
+    {
+      "file": "19-academia-journal-folder.webp",
+      "name": "Leather Journal Folder",
+      "tags": [
+        "academia",
+        "vintage",
+        "folder"
+      ],
+      "sha256": "0104abfdb71b37da6c2cd92d27df60b055be3f7fcbb54fe9a9703c171cfdf5f3",
+      "bytes": 37152,
+      "w": 1024,
+      "h": 1024
+    },
+    {
+      "file": "20-academia-inkwell-folder.webp",
+      "name": "Quill & Inkwell Folder",
+      "tags": [
+        "academia",
+        "vintage",
+        "folder"
+      ],
+      "sha256": "461d900e01f9ae188c06087f203570938d4f02f2bd95bc1a01bdf55f9691803c",
+      "bytes": 31638,
+      "w": 1024,
+      "h": 1024
+    },
+    {
+      "file": "21-academia-bust-folder.webp",
+      "name": "Marble Bust Folder",
+      "tags": [
+        "academia",
+        "vintage",
+        "folder"
+      ],
+      "sha256": "83086591502d2d5229c44a8c7a2d1527560cbaf4134991c472c5c9cd850fdb75",
+      "bytes": 22058,
+      "w": 1024,
+      "h": 1024
+    },
+    {
+      "file": "22-academia-clock-folder.webp",
+      "name": "Grandfather Clock Folder",
+      "tags": [
+        "academia",
+        "vintage",
+        "folder"
+      ],
+      "sha256": "85ef7c8bc2a15b8f5b98b8109de30bdb46d177d2a8f3b78cf478c41b1e07c7ae",
+      "bytes": 21732,
+      "w": 1024,
+      "h": 1024
+    },
+    {
+      "file": "23-academia-frame-folder.webp",
+      "name": "Ornate Frame Folder",
+      "tags": [
+        "academia",
+        "vintage",
+        "folder"
+      ],
+      "sha256": "613edf6c9264466d32081c1cc6ff3d0fa6220f5c963eaf70d7a20eac92e63120",
+      "bytes": 12320,
+      "w": 1024,
+      "h": 1024
+    },
+    {
+      "file": "24-academia-feather-folder.webp",
+      "name": "Raven Feather Folder",
+      "tags": [
+        "academia",
+        "vintage",
+        "folder"
+      ],
+      "sha256": "d366aff8f27ebd455c4583b0d49926a5e6b219587409faaecdd3c8a846324b9a",
+      "bytes": 25778,
+      "w": 1024,
+      "h": 1024
+    },
+    {
+      "file": "25-academia-teacup-folder.webp",
+      "name": "Porcelain Teacup Folder",
+      "tags": [
+        "academia",
+        "vintage",
+        "folder"
+      ],
+      "sha256": "3b008125f989e360359d38a34603c6e4917c9c4605abbc95f88251e150ee1108",
+      "bytes": 33108,
+      "w": 1024,
+      "h": 1024
+    },
+    {
+      "file": "26-academia-envelope-folder.webp",
+      "name": "Wax-Sealed Letter Folder",
+      "tags": [
+        "academia",
+        "vintage",
+        "folder"
+      ],
+      "sha256": "9ee34e823ee505d28fe93c037388343e65f4260e84f5733e04f06ae13ae1a99e",
+      "bytes": 15410,
+      "w": 1024,
+      "h": 1024
+    },
+    {
+      "file": "27-academia-mirror-folder.webp",
+      "name": "Antique Mirror Folder",
+      "tags": [
+        "academia",
+        "vintage",
+        "folder"
+      ],
+      "sha256": "0adcf71bee6ee42dd3407c7c2286aabf39596796a80fc05cba0365bf4c80371c",
+      "bytes": 38088,
+      "w": 1024,
+      "h": 1024
+    },
+    {
+      "file": "28-academia-candlestick-folder.webp",
+      "name": "Brass Candlestick Folder",
+      "tags": [
+        "academia",
+        "vintage",
+        "folder"
+      ],
+      "sha256": "7e4eb7d26e52b2a4c95e84ef6ba74ef7b817a7eb88aacb64226ed9c023853850",
+      "bytes": 17760,
+      "w": 1024,
+      "h": 1024
+    },
+    {
+      "file": "29-academia-tw-cognac.webp",
+      "name": "Cognac Typewriter",
+      "tags": [
+        "academia",
+        "vintage",
+        "object"
+      ],
+      "sha256": "d4f2fa5f935a01fbdf6ad3f55f2cc9a72f1ba470ce2087dbf162d8b9d1f1e8a5",
+      "bytes": 15920,
+      "w": 1024,
+      "h": 1024
+    },
+    {
+      "file": "30-academia-sc-cognac.webp",
+      "name": "Cognac Scroll",
+      "tags": [
+        "academia",
+        "vintage",
+        "file"
+      ],
+      "sha256": "a08d1f5e25a742267c04067bd36685c420e78dcf7d182f642421fd71ead6cdba",
+      "bytes": 8158,
+      "w": 1024,
+      "h": 1024
+    },
+    {
+      "file": "31-academia-tw-navy.webp",
+      "name": "Midnight Typewriter",
+      "tags": [
+        "academia",
+        "vintage",
+        "object"
+      ],
+      "sha256": "4d70e6b4052dd0870aaf34a48bf05b1298e461c558abf3c50949cbfc8fda4f1b",
+      "bytes": 14262,
+      "w": 1024,
+      "h": 1024
+    },
+    {
+      "file": "32-academia-sc-parchment.webp",
+      "name": "Parchment Scroll",
+      "tags": [
+        "academia",
+        "vintage",
+        "file"
+      ],
+      "sha256": "250a12b0c379341ee00680597b64904554ba0b32e88f355692ec157251a05340",
+      "bytes": 8588,
+      "w": 1024,
+      "h": 1024
+    },
+    {
+      "file": "33-academia-tw-umber.webp",
+      "name": "Umber Typewriter",
+      "tags": [
+        "academia",
+        "vintage",
+        "object"
+      ],
+      "sha256": "db1d4d7ad12c18683118438f0a211959bbd725602d52d6a386792c3056725ff6",
+      "bytes": 14676,
+      "w": 1024,
+      "h": 1024
+    },
+    {
+      "file": "34-academia-sc-burgundy.webp",
+      "name": "Oxblood Scroll",
+      "tags": [
+        "academia",
+        "vintage",
+        "file"
+      ],
+      "sha256": "4900c9fc83b15404c325c7f460500483462e9a546e9f1c7ace994d2ae0e663f7",
+      "bytes": 6876,
+      "w": 1024,
+      "h": 1024
+    },
+    {
+      "file": "35-academia-tw-burgundy.webp",
+      "name": "Oxblood Typewriter",
+      "tags": [
+        "academia",
+        "vintage",
+        "object"
+      ],
+      "sha256": "23ad5329a7b5ece4ba7a5a69fe6c8af13e805430ade2db3e897ba97981bda013",
+      "bytes": 15064,
+      "w": 1024,
+      "h": 1024
+    },
+    {
+      "file": "36-academia-sc-emerald.webp",
+      "name": "Emerald Scroll",
+      "tags": [
+        "academia",
+        "vintage",
+        "file"
+      ],
+      "sha256": "845bd09a7a27ca03f01bf873ce93fb290e2795c7a7b7a839a2c1098f8bec27d9",
+      "bytes": 7284,
+      "w": 1024,
+      "h": 1024
+    },
+    {
+      "file": "37-academia-tw-mahogany.webp",
+      "name": "Mahogany Typewriter",
+      "tags": [
+        "academia",
+        "vintage",
+        "object"
+      ],
+      "sha256": "1e5b6070c485c6801a3ec44b98b95f6cbd210d7ad72eb57b53b2f97adfb556f1",
+      "bytes": 15090,
+      "w": 1024,
+      "h": 1024
+    },
+    {
+      "file": "38-academia-sc-midnight.webp",
+      "name": "Midnight Scroll",
+      "tags": [
+        "academia",
+        "vintage",
+        "file"
+      ],
+      "sha256": "82bbb218726b6cc5057653a59e9c0bba6d5b9cc9df0dd225942b5b1eb0b7263c",
+      "bytes": 7474,
+      "w": 1024,
+      "h": 1024
+    }
+  ]
+}

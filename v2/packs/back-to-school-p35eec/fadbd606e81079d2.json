@@ -1,0 +1,640 @@
+{
+  "version": 2,
+  "id": "back-to-school-p35eec",
+  "hash": "fadbd606e81079d2",
+  "name": "Back to School",
+  "author": "prajwal-svm",
+  "license": "CC0-1.0",
+  "tags": [
+    "school",
+    "study",
+    "cute",
+    "retro"
+  ],
+  "skins": [
+    {
+      "file": "01-school-globe-icon.webp",
+      "name": "World Globe (Icon)",
+      "tags": [
+        "school",
+        "study",
+        "icon"
+      ],
+      "sha256": "16619b25ac67d5c71dd15424a3adb16d339409f8971937bd00feb414bab0b2b8",
+      "bytes": 51784,
+      "w": 1024,
+      "h": 1024
+    },
+    {
+      "file": "02-school-lab-icon.webp",
+      "name": "Chemistry Flasks (Icon)",
+      "tags": [
+        "school",
+        "study",
+        "icon"
+      ],
+      "sha256": "535ad19f72748d01f354750308525401e67825e0fc4d442a6967f82dd070ce61",
+      "bytes": 25366,
+      "w": 1024,
+      "h": 1024
+    },
+    {
+      "file": "03-school-atom-icon.webp",
+      "name": "Atom Model (Icon)",
+      "tags": [
+        "school",
+        "study",
+        "icon"
+      ],
+      "sha256": "ae6b0754377e2551aa6c470bfe0e3451e87558bcbb94e792f5971cd37e677b9c",
+      "bytes": 53362,
+      "w": 1024,
+      "h": 1024
+    },
+    {
+      "file": "04-school-aplus-icon.webp",
+      "name": "A+ Graded Test (Icon)",
+      "tags": [
+        "school",
+        "study",
+        "icon"
+      ],
+      "sha256": "334030887a82b77556f6412d4c6b447a8d77c37afec7ff8c0869c22cd0aff4e7",
+      "bytes": 28680,
+      "w": 1024,
+      "h": 1024
+    },
+    {
+      "file": "05-school-lunch-icon.webp",
+      "name": "School Lunch (Icon)",
+      "tags": [
+        "school",
+        "study",
+        "icon"
+      ],
+      "sha256": "8a60adc1edb8d1d636ec2c32ff6e30850b39f7232c4911543d3e2c3b51e5e0fb",
+      "bytes": 25004,
+      "w": 1024,
+      "h": 1024
+    },
+    {
+      "file": "06-school-dna-icon.webp",
+      "name": "DNA Double Helix (Icon)",
+      "tags": [
+        "school",
+        "study",
+        "icon"
+      ],
+      "sha256": "c8a7d4403bc71f9336c1d8a11a36e868b112f75b384deb39f61b697f86f36558",
+      "bytes": 50578,
+      "w": 1024,
+      "h": 1024
+    },
+    {
+      "file": "07-school-textbook-icon.webp",
+      "name": "Open Textbook (Icon)",
+      "tags": [
+        "school",
+        "study",
+        "icon"
+      ],
+      "sha256": "4b01ef4d16f739c1956a48e3ff1ace7ee5601a147be5424e0321f7bfa8c8194f",
+      "bytes": 23842,
+      "w": 1024,
+      "h": 1024
+    },
+    {
+      "file": "08-school-sports-icon.webp",
+      "name": "Gym Sports Balls (Icon)",
+      "tags": [
+        "school",
+        "study",
+        "icon"
+      ],
+      "sha256": "3b9a73d9f25ad38cecaf116ca148fa9a4d8f2100fc1f32d5ed6a678f3d3aae59",
+      "bytes": 40222,
+      "w": 1024,
+      "h": 1024
+    },
+    {
+      "file": "09-school-geometry-icon.webp",
+      "name": "Geometry Set (Icon)",
+      "tags": [
+        "school",
+        "study",
+        "icon"
+      ],
+      "sha256": "140973786dde4c35b9bb523eef9f8237642028550a9208128143c5237d507160",
+      "bytes": 17204,
+      "w": 1024,
+      "h": 1024
+    },
+    {
+      "file": "10-school-highlighter-icon.webp",
+      "name": "Highlighter Marker (Icon)",
+      "tags": [
+        "school",
+        "study",
+        "icon"
+      ],
+      "sha256": "1ccdb236ec9533db1626f8f7529afd0a3554fd2fbd84fec26478f6391f7e9c3d",
+      "bytes": 14672,
+      "w": 1024,
+      "h": 1024
+    },
+    {
+      "file": "11-school-microscope-icon.webp",
+      "name": "Lab Microscope (Icon)",
+      "tags": [
+        "school",
+        "study",
+        "icon"
+      ],
+      "sha256": "cf30739013096e7ca036d009640cf5676eda019c4c667f98a3c617a0c163944e",
+      "bytes": 30308,
+      "w": 1024,
+      "h": 1024
+    },
+    {
+      "file": "12-school-pencil_sprout-icon.webp",
+      "name": "Sprouting Pencil (Icon)",
+      "tags": [
+        "school",
+        "study",
+        "icon"
+      ],
+      "sha256": "706ebfa0f128a7f9d1f01d27f374780bcf3f3c709a079be3d7a3abd70a20fe3c",
+      "bytes": 16930,
+      "w": 1024,
+      "h": 1024
+    },
+    {
+      "file": "13-school-cream-folder.webp",
+      "name": "Notebook Cream School Folder",
+      "tags": [
+        "school",
+        "study",
+        "folder"
+      ],
+      "sha256": "1eedc27986b333da925a6fec13e6313053eed4c029ec8082e20788adc88a5800",
+      "bytes": 7860,
+      "w": 1024,
+      "h": 1024
+    },
+    {
+      "file": "14-school-butter-folder.webp",
+      "name": "Highlighter Yellow School Folder",
+      "tags": [
+        "school",
+        "study",
+        "folder"
+      ],
+      "sha256": "a4dad302f71dcce5dbd81e3708da4f6e673fbf1647f0fded916bce32daa66e57",
+      "bytes": 8274,
+      "w": 1024,
+      "h": 1024
+    },
+    {
+      "file": "15-school-peach-folder.webp",
+      "name": "Apricot Chalk School Folder",
+      "tags": [
+        "school",
+        "study",
+        "folder"
+      ],
+      "sha256": "3c9f4ca44004843c2f74595766d161bc602bea758e0013dab4021edc678d7636",
+      "bytes": 8048,
+      "w": 1024,
+      "h": 1024
+    },
+    {
+      "file": "16-school-sage-folder.webp",
+      "name": "Chalkboard Sage School Folder",
+      "tags": [
+        "school",
+        "study",
+        "folder"
+      ],
+      "sha256": "cfc04c2739f8e618432d932734189647cf08e353f20e63e323aeb14c08422b34",
+      "bytes": 7926,
+      "w": 1024,
+      "h": 1024
+    },
+    {
+      "file": "17-school-olive-folder.webp",
+      "name": "Apple Green School Folder",
+      "tags": [
+        "school",
+        "study",
+        "folder"
+      ],
+      "sha256": "443815d30091680bea4c8deb3d2b0a83c42829ef1c58bdbed9640266d04d59a0",
+      "bytes": 8030,
+      "w": 1024,
+      "h": 1024
+    },
+    {
+      "file": "18-school-coral-folder.webp",
+      "name": "Locker Coral School Folder",
+      "tags": [
+        "school",
+        "study",
+        "folder"
+      ],
+      "sha256": "86114755640d033c76fe33ec64fe4850493f4d709af66b154d7e467ae487bf33",
+      "bytes": 7742,
+      "w": 1024,
+      "h": 1024
+    },
+    {
+      "file": "19-school-globe-folder.webp",
+      "name": "World Globe Folder",
+      "tags": [
+        "school",
+        "study",
+        "folder"
+      ],
+      "sha256": "1c1b835ffa544e259f8f203aaaf6505759d80626b408c03591e389f2f91bf5e3",
+      "bytes": 43594,
+      "w": 1024,
+      "h": 1024
+    },
+    {
+      "file": "20-school-lab-folder.webp",
+      "name": "Chemistry Flasks Folder",
+      "tags": [
+        "school",
+        "study",
+        "folder"
+      ],
+      "sha256": "47343c9ca1a7c02741ba556dc1dad81f820e3f26d38929467efe85e69ca76f5c",
+      "bytes": 26192,
+      "w": 1024,
+      "h": 1024
+    },
+    {
+      "file": "21-school-atom-folder.webp",
+      "name": "Atom Model Folder",
+      "tags": [
+        "school",
+        "study",
+        "folder"
+      ],
+      "sha256": "d6563adbfddebced84447485152fd68eaa2e49d1f84c4936294d319a50d83924",
+      "bytes": 52688,
+      "w": 1024,
+      "h": 1024
+    },
+    {
+      "file": "22-school-aplus-folder.webp",
+      "name": "A+ Graded Test Folder",
+      "tags": [
+        "school",
+        "study",
+        "folder"
+      ],
+      "sha256": "c3b888477441234fd3e5f5a31143ffbacd25774c738e451235eda21b05ba3f16",
+      "bytes": 28744,
+      "w": 1024,
+      "h": 1024
+    },
+    {
+      "file": "23-school-lunch-folder.webp",
+      "name": "School Lunch Folder",
+      "tags": [
+        "school",
+        "study",
+        "folder"
+      ],
+      "sha256": "4de14a38b089723b634bc0131ffb4b1bcdcb54c14c2bca9f6bc5411a77def0b7",
+      "bytes": 28778,
+      "w": 1024,
+      "h": 1024
+    },
+    {
+      "file": "24-school-dna-folder.webp",
+      "name": "DNA Double Helix Folder",
+      "tags": [
+        "school",
+        "study",
+        "folder"
+      ],
+      "sha256": "17e23feb8759172ba160c0121629d862962295ad3b79bd5d23456e2afb4b2fec",
+      "bytes": 42770,
+      "w": 1024,
+      "h": 1024
+    },
+    {
+      "file": "25-school-textbook-folder.webp",
+      "name": "Open Textbook Folder",
+      "tags": [
+        "school",
+        "study",
+        "folder"
+      ],
+      "sha256": "59f0f86a5457270d339bb63cd7d96dd0824b10430362007611d56303926a1bfd",
+      "bytes": 23742,
+      "w": 1024,
+      "h": 1024
+    },
+    {
+      "file": "26-school-sports-folder.webp",
+      "name": "Gym Sports Balls Folder",
+      "tags": [
+        "school",
+        "study",
+        "folder"
+      ],
+      "sha256": "16df5d364f99f566548695ced0d5eb922350cb2006a9f3c3af8398a0842cc459",
+      "bytes": 38106,
+      "w": 1024,
+      "h": 1024
+    },
+    {
+      "file": "27-school-geometry-folder.webp",
+      "name": "Geometry Set Folder",
+      "tags": [
+        "school",
+        "study",
+        "folder"
+      ],
+      "sha256": "f95ddd73cf23c7e494938b0e97e1f73cc144d0849850fba5d5bcfa563717de8e",
+      "bytes": 22546,
+      "w": 1024,
+      "h": 1024
+    },
+    {
+      "file": "28-school-highlighter-folder.webp",
+      "name": "Highlighter Marker Folder",
+      "tags": [
+        "school",
+        "study",
+        "folder"
+      ],
+      "sha256": "3b6ea782c571a9a7fa2224b9e9264be0f8ff9c05f45a132e4f7624c5a8db3990",
+      "bytes": 20910,
+      "w": 1024,
+      "h": 1024
+    },
+    {
+      "file": "29-school-microscope-folder.webp",
+      "name": "Lab Microscope Folder",
+      "tags": [
+        "school",
+        "study",
+        "folder"
+      ],
+      "sha256": "a806d3acfa665e84f791a1418c009b5a189c269bee278f2da28dc01ad4f3e4e7",
+      "bytes": 29336,
+      "w": 1024,
+      "h": 1024
+    },
+    {
+      "file": "30-school-pencil_sprout-folder.webp",
+      "name": "Sprouting Pencil Folder",
+      "tags": [
+        "school",
+        "study",
+        "folder"
+      ],
+      "sha256": "f256b22b4466d73782342aaaf152721cf18e70e00de072c88dafab088306987e",
+      "bytes": 22200,
+      "w": 1024,
+      "h": 1024
+    },
+    {
+      "file": "31-school-cream-note.webp",
+      "name": "Notebook Cream Lined Note",
+      "tags": [
+        "school",
+        "study",
+        "file"
+      ],
+      "sha256": "5237d0b44916ecb4a2db234bb608b8777d8838f142881351c8ad0e07170e40e9",
+      "bytes": 4612,
+      "w": 1024,
+      "h": 1024
+    },
+    {
+      "file": "32-school-butter-note.webp",
+      "name": "Highlighter Yellow Lined Note",
+      "tags": [
+        "school",
+        "study",
+        "file"
+      ],
+      "sha256": "3de39d08dd72ceb830ab9e16ae28446ce758f8ab4e5deb8ba3fb63a75f179832",
+      "bytes": 4666,
+      "w": 1024,
+      "h": 1024
+    },
+    {
+      "file": "33-school-peach-note.webp",
+      "name": "Apricot Chalk Lined Note",
+      "tags": [
+        "school",
+        "study",
+        "file"
+      ],
+      "sha256": "10dd25d85df7617b9019331c556dcf3fd342655042157245a203b7043e196022",
+      "bytes": 4562,
+      "w": 1024,
+      "h": 1024
+    },
+    {
+      "file": "34-school-sage-note.webp",
+      "name": "Chalkboard Sage Lined Note",
+      "tags": [
+        "school",
+        "study",
+        "file"
+      ],
+      "sha256": "93da5d0495b170138991da1d4ecb61f9a75ca65e21ccfa916e646e26b3f8d190",
+      "bytes": 4630,
+      "w": 1024,
+      "h": 1024
+    },
+    {
+      "file": "35-school-olive-note.webp",
+      "name": "Apple Green Lined Note",
+      "tags": [
+        "school",
+        "study",
+        "file"
+      ],
+      "sha256": "11e08905978fee149e12fc537e01e4bd0dd05f4a9d58ac113782f30eb0b1a9e0",
+      "bytes": 4622,
+      "w": 1024,
+      "h": 1024
+    },
+    {
+      "file": "36-school-coral-note.webp",
+      "name": "Locker Coral Lined Note",
+      "tags": [
+        "school",
+        "study",
+        "file"
+      ],
+      "sha256": "8239ee33518d0d84a7c76ed32008906dde6ffbe600db9f3a6dc22142ff3e59a2",
+      "bytes": 4568,
+      "w": 1024,
+      "h": 1024
+    },
+    {
+      "file": "37-school-sage-olive-peach-binders.webp",
+      "name": "Sage & Olive Binders",
+      "tags": [
+        "school",
+        "study",
+        "binders"
+      ],
+      "sha256": "8d2680ca9e5a57b3822cd85fa7c99367840782a5a95798721d66ef27969b99fc",
+      "bytes": 41786,
+      "w": 1024,
+      "h": 1024
+    },
+    {
+      "file": "38-school-peach-coral-butter-binders.webp",
+      "name": "Peach & Coral Binders",
+      "tags": [
+        "school",
+        "study",
+        "binders"
+      ],
+      "sha256": "72524cbdd47990a12576ed7cb72d28abb5a7b5a6c2ea1874a3a064ced346b301",
+      "bytes": 43682,
+      "w": 1024,
+      "h": 1024
+    },
+    {
+      "file": "39-school-olive-coral-cream-binders.webp",
+      "name": "Olive & Coral Binders",
+      "tags": [
+        "school",
+        "study",
+        "binders"
+      ],
+      "sha256": "f397dc6eb7d61cb468aa0017ae313a4ff151b1da4305b988d73da7b5ea2ad3a3",
+      "bytes": 43296,
+      "w": 1024,
+      "h": 1024
+    },
+    {
+      "file": "40-school-cream-butter-peach-binders.webp",
+      "name": "Cream & Butter Binders",
+      "tags": [
+        "school",
+        "study",
+        "binders"
+      ],
+      "sha256": "2697062bf2cd50dca5f84a98d10310f874c28fb7443febccb15ed927139571ee",
+      "bytes": 42892,
+      "w": 1024,
+      "h": 1024
+    },
+    {
+      "file": "41-school-sage-olive-coral-binders.webp",
+      "name": "Sage & Coral Binders",
+      "tags": [
+        "school",
+        "study",
+        "binders"
+      ],
+      "sha256": "eb34bc643fb90ed8001b2b21fc7ec47a862d7a6df0b7c66ac8cb24459360e4f2",
+      "bytes": 41328,
+      "w": 1024,
+      "h": 1024
+    },
+    {
+      "file": "42-school-coral-sage-butter-binders.webp",
+      "name": "Coral & Butter Binders",
+      "tags": [
+        "school",
+        "study",
+        "binders"
+      ],
+      "sha256": "847d79513a9cd5cd6d9f943b02683c7f35a00c1b0f95fe9fb5a34cb1184c60cd",
+      "bytes": 43726,
+      "w": 1024,
+      "h": 1024
+    },
+    {
+      "file": "43-school-cream-plane.webp",
+      "name": "Notebook Cream Paper Plane",
+      "tags": [
+        "school",
+        "study",
+        "icon"
+      ],
+      "sha256": "aae240ec65dd50f4b30fdd7ad1e4b4a39ad9c69befd47ef9b4fe615df04856ca",
+      "bytes": 26546,
+      "w": 1024,
+      "h": 1024
+    },
+    {
+      "file": "44-school-butter-plane.webp",
+      "name": "Highlighter Yellow Paper Plane",
+      "tags": [
+        "school",
+        "study",
+        "icon"
+      ],
+      "sha256": "43441160102755885c54ea1e94578d4a522a81af881cc239e055f35a767926b6",
+      "bytes": 26976,
+      "w": 1024,
+      "h": 1024
+    },
+    {
+      "file": "45-school-peach-plane.webp",
+      "name": "Apricot Chalk Paper Plane",
+      "tags": [
+        "school",
+        "study",
+        "icon"
+      ],
+      "sha256": "9824b3802e9e3c580ad035397c3012624da11201384d9ab8f4d250f56a280064",
+      "bytes": 26254,
+      "w": 1024,
+      "h": 1024
+    },
+    {
+      "file": "46-school-sage-plane.webp",
+      "name": "Chalkboard Sage Paper Plane",
+      "tags": [
+        "school",
+        "study",
+        "icon"
+      ],
+      "sha256": "e90206fd907effa4966ca80721e203e39c641f6c48cf5f97d8672b1bd3254d57",
+      "bytes": 25762,
+      "w": 1024,
+      "h": 1024
+    },
+    {
+      "file": "47-school-olive-plane.webp",
+      "name": "Apple Green Paper Plane",
+      "tags": [
+        "school",
+        "study",
+        "icon"
+      ],
+      "sha256": "d7f310a28f5fa759e465f6fcf98a699ec110d974738de164cbd16808b3d7819a",
+      "bytes": 25690,
+      "w": 1024,
+      "h": 1024
+    },
+    {
+      "file": "48-school-coral-plane.webp",
+      "name": "Locker Coral Paper Plane",
+      "tags": [
+        "school",
+        "study",
+        "icon"
+      ],
+      "sha256": "5397f3818ea8514e302f5b5a55cd8e84e35096113d36bb3c6dfec896275b788e",
+      "bytes": 24608,
+      "w": 1024,
+      "h": 1024
+    }
+  ]
+}

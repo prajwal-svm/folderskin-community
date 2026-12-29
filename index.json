@@ -74,6 +74,26 @@
       "official": true
     },
     {
+      "id": "back-to-school-p35eec",
+      "name": "Back to School",
+      "author": "prajwal-svm",
+      "license": "CC0-1.0",
+      "tags": [
+        "school",
+        "study",
+        "cute",
+        "retro",
+        "icon",
+        "folder",
+        "file",
+        "binders"
+      ],
+      "count": 48,
+      "hash": "fadbd606e81079d2",
+      "added": 1798507711,
+      "official": true
+    },
+    {
       "id": "bambi-fslnog",
       "name": "Bambi",
       "author": "prajwal-svm",
@@ -759,6 +779,28 @@
       "official": true
     },
     {
+      "id": "cottagecore-26v3x3",
+      "name": "Cottagecore",
+      "author": "prajwal-svm",
+      "license": "CC0-1.0",
+      "tags": [
+        "cottagecore",
+        "floral",
+        "cozy",
+        "nature",
+        "botanical",
+        "badge",
+        "pastel",
+        "folder",
+        "letter",
+        "file"
+      ],
+      "count": 40,
+      "hash": "162695a83822cd14",
+      "added": 1798507711,
+      "official": true
+    },
+    {
       "id": "countries-in-paper-lhadao",
       "name": "Countries in Paper",
       "author": "prajwal-svm",
@@ -1084,6 +1126,25 @@
       "count": 24,
       "hash": "61ba49d1408e4d53",
       "added": 1798503610,
+      "official": true
+    },
+    {
+      "id": "dark-academia-ptr3nx",
+      "name": "Dark Academia",
+      "author": "prajwal-svm",
+      "license": "CC0-1.0",
+      "tags": [
+        "academia",
+        "dark",
+        "vintage",
+        "study",
+        "folder",
+        "object",
+        "file"
+      ],
+      "count": 38,
+      "hash": "3698d98ccd917f1b",
+      "added": 1798507711,
       "official": true
     },
     {
@@ -1736,6 +1797,25 @@
       "official": true
     },
     {
+      "id": "hello-kitty-b2tocv",
+      "name": "Hello Kitty",
+      "author": "prajwal-svm",
+      "license": "CC0-1.0",
+      "tags": [
+        "kawaii",
+        "pink",
+        "cute",
+        "pastel",
+        "folder",
+        "bow",
+        "file"
+      ],
+      "count": 32,
+      "hash": "2c1a9829d52c240e",
+      "added": 1798507711,
+      "official": true
+    },
+    {
       "id": "honey-wi4yen",
       "name": "Honey",
       "author": "prajwal-svm",
@@ -1939,11 +2019,32 @@
         "lavender",
         "emblem",
         "seal",
-        "inumaki"
+        "inumaki",
+        "avatar",
+        "jjk"
       ],
-      "count": 24,
-      "hash": "834b5a37b7f17e95",
+      "count": 40,
+      "hash": "1da21ebaf1f0bd84",
       "added": 1798354721,
+      "official": true
+    },
+    {
+      "id": "kawaii-n2ecwy",
+      "name": "Kawaii",
+      "author": "prajwal-svm",
+      "license": "CC0-1.0",
+      "tags": [
+        "kawaii",
+        "pastel",
+        "cute",
+        "colorful",
+        "badge",
+        "folder",
+        "file"
+      ],
+      "count": 40,
+      "hash": "fbb70394a32395aa",
+      "added": 1798507711,
       "official": true
     },
     {
@@ -1996,6 +2097,24 @@
       "count": 11,
       "hash": "f5bb8cfbe7e618d8",
       "added": 1798399228,
+      "official": true
+    },
+    {
+      "id": "light-academia-3kkjoo",
+      "name": "Light Academia",
+      "author": "prajwal-svm",
+      "license": "CC0-1.0",
+      "tags": [
+        "academia",
+        "light",
+        "vintage",
+        "aesthetic",
+        "folder",
+        "scroll"
+      ],
+      "count": 40,
+      "hash": "2434f5a4908e024e",
+      "added": 1798507711,
       "official": true
     },
     {

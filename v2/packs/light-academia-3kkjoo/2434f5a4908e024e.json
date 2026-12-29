@@ -1,0 +1,536 @@
+{
+  "version": 2,
+  "id": "light-academia-3kkjoo",
+  "hash": "2434f5a4908e024e",
+  "name": "Light Academia",
+  "author": "prajwal-svm",
+  "license": "CC0-1.0",
+  "tags": [
+    "academia",
+    "light",
+    "vintage",
+    "aesthetic"
+  ],
+  "skins": [
+    {
+      "file": "01-light-academia-key-icon.webp",
+      "name": "Antique Brass Key (Icon)",
+      "tags": [
+        "academia",
+        "light",
+        "vintage"
+      ],
+      "sha256": "783ec57ed212d322f6642b0952bb49b24fe28fa192a1192d63691a44c4e21764",
+      "bytes": 17634,
+      "w": 1024,
+      "h": 1024
+    },
+    {
+      "file": "02-light-academia-globe-icon.webp",
+      "name": "Vintage Globe (Icon)",
+      "tags": [
+        "academia",
+        "light",
+        "vintage"
+      ],
+      "sha256": "f114930e20945eaa5743ff92627fafef432d03f617734c7c789fc7b583f7d706",
+      "bytes": 42478,
+      "w": 1024,
+      "h": 1024
+    },
+    {
+      "file": "03-light-academia-pocketwatch-icon.webp",
+      "name": "Pocket Watch (Icon)",
+      "tags": [
+        "academia",
+        "light",
+        "vintage"
+      ],
+      "sha256": "fb8d21efefb80c98ae1167d9a203629bdef342038202b1e936e7040be852a8b1",
+      "bytes": 43700,
+      "w": 1024,
+      "h": 1024
+    },
+    {
+      "file": "04-light-academia-teaset-icon.webp",
+      "name": "Botanical Tea Set (Icon)",
+      "tags": [
+        "academia",
+        "light",
+        "vintage"
+      ],
+      "sha256": "d06b62a1bf02d1d5ad5d1df3fdaf8b0f9fd014f0ea1f3a741e6b3e81802e6630",
+      "bytes": 33268,
+      "w": 1024,
+      "h": 1024
+    },
+    {
+      "file": "05-light-academia-quillscroll-icon.webp",
+      "name": "Quill & Manuscript (Icon)",
+      "tags": [
+        "academia",
+        "light",
+        "vintage"
+      ],
+      "sha256": "a881c7c244a0c6b1bb0ce96a7526ce701acb5256fb5e9de41a004b6a7878a8bf",
+      "bytes": 16554,
+      "w": 1024,
+      "h": 1024
+    },
+    {
+      "file": "06-light-academia-crown-icon.webp",
+      "name": "Gilded Crown (Icon)",
+      "tags": [
+        "academia",
+        "light",
+        "vintage"
+      ],
+      "sha256": "67496880a43a9c3b92d3c26e4c68534cb58c60bf5be35281bffe733f1f0fe884",
+      "bytes": 20894,
+      "w": 1024,
+      "h": 1024
+    },
+    {
+      "file": "07-light-academia-torso-icon.webp",
+      "name": "Classical Statue (Icon)",
+      "tags": [
+        "academia",
+        "light",
+        "vintage"
+      ],
+      "sha256": "8b492a2e7e115db86bc4ff082957d205f7b6c2c26f110be80a94937614c6c0fc",
+      "bytes": 18612,
+      "w": 1024,
+      "h": 1024
+    },
+    {
+      "file": "08-light-academia-rose-icon.webp",
+      "name": "Pressed Rose (Icon)",
+      "tags": [
+        "academia",
+        "light",
+        "vintage"
+      ],
+      "sha256": "24d1e0819f1b5e3e5fdcc4a9086ab0dadddf0ca90aa25ab90f878ed846d0dac8",
+      "bytes": 41754,
+      "w": 1024,
+      "h": 1024
+    },
+    {
+      "file": "09-light-academia-letter-icon.webp",
+      "name": "Open Letter (Icon)",
+      "tags": [
+        "academia",
+        "light",
+        "vintage"
+      ],
+      "sha256": "b6c95bc97980d8f4c36f932af48f7a77bf66831cde29e1c7b7bbda7908f27ece",
+      "bytes": 30674,
+      "w": 1024,
+      "h": 1024
+    },
+    {
+      "file": "10-light-academia-candle-icon.webp",
+      "name": "Study Candle (Icon)",
+      "tags": [
+        "academia",
+        "light",
+        "vintage"
+      ],
+      "sha256": "310b1f19e5eba6b760a2d10a702d436e163fa4c2e093a18c1a6bb4901299d5f3",
+      "bytes": 17118,
+      "w": 1024,
+      "h": 1024
+    },
+    {
+      "file": "11-light-academia-ivory-open-folder.webp",
+      "name": "Ivory Linen Open Folder",
+      "tags": [
+        "academia",
+        "light",
+        "folder"
+      ],
+      "sha256": "221e7968c86b30151d42b463124d1e0fc8ab84ab4dace0c756b23f8b33406ebf",
+      "bytes": 17990,
+      "w": 1024,
+      "h": 1024
+    },
+    {
+      "file": "12-light-academia-parchment-open-folder.webp",
+      "name": "Warm Parchment Open Folder",
+      "tags": [
+        "academia",
+        "light",
+        "folder"
+      ],
+      "sha256": "78f0eefd7a4182df14d6c6d84e24f4397186d3a5184df0ea116082e3b072d69f",
+      "bytes": 17584,
+      "w": 1024,
+      "h": 1024
+    },
+    {
+      "file": "13-light-academia-sand-open-folder.webp",
+      "name": "Sandstone Open Folder",
+      "tags": [
+        "academia",
+        "light",
+        "folder"
+      ],
+      "sha256": "8c2d1f2f3f89a7eba7598f125e4a5f45fbb767ddd3e82325147ff6e3cad0e68f",
+      "bytes": 17236,
+      "w": 1024,
+      "h": 1024
+    },
+    {
+      "file": "14-light-academia-caramel-open-folder.webp",
+      "name": "Caramel Tea Open Folder",
+      "tags": [
+        "academia",
+        "light",
+        "folder"
+      ],
+      "sha256": "deab931886bc537330a083aabec09f6bf28b5ca49b7596f6bce263e9d0e076ce",
+      "bytes": 17098,
+      "w": 1024,
+      "h": 1024
+    },
+    {
+      "file": "15-light-academia-chestnut-open-folder.webp",
+      "name": "Chestnut Bind Open Folder",
+      "tags": [
+        "academia",
+        "light",
+        "folder"
+      ],
+      "sha256": "edead99383fc1f26f2335b5917319892c97ea704e7ee064e1c44b557344e615b",
+      "bytes": 15836,
+      "w": 1024,
+      "h": 1024
+    },
+    {
+      "file": "16-light-academia-taupe-open-folder.webp",
+      "name": "Oatmeal Taupe Open Folder",
+      "tags": [
+        "academia",
+        "light",
+        "folder"
+      ],
+      "sha256": "cc2455877208cebef61a00a33d1a01ed0c41b4716599ddf420700b46ecc8756b",
+      "bytes": 16692,
+      "w": 1024,
+      "h": 1024
+    },
+    {
+      "file": "17-light-academia-stone-open-folder.webp",
+      "name": "Library Stone Open Folder",
+      "tags": [
+        "academia",
+        "light",
+        "folder"
+      ],
+      "sha256": "40829ccdaaf5dbbfff6a75fdfa4e6ea3ad38020910a2bb0da357efa57ea4555d",
+      "bytes": 16174,
+      "w": 1024,
+      "h": 1024
+    },
+    {
+      "file": "18-light-academia-mist-open-folder.webp",
+      "name": "Morning Mist Open Folder",
+      "tags": [
+        "academia",
+        "light",
+        "folder"
+      ],
+      "sha256": "4b7bf8b4bbce830d032030c6652584642391b029890b8a5f59ca02e3e4ab2479",
+      "bytes": 18312,
+      "w": 1024,
+      "h": 1024
+    },
+    {
+      "file": "19-light-academia-sage-open-folder.webp",
+      "name": "Eucalyptus Sage Open Folder",
+      "tags": [
+        "academia",
+        "light",
+        "folder"
+      ],
+      "sha256": "6d6487aad9f28d0b2b75353e2f8f349b50b448b59946e0fce103d40d318aeced",
+      "bytes": 17520,
+      "w": 1024,
+      "h": 1024
+    },
+    {
+      "file": "20-light-academia-slate-open-folder.webp",
+      "name": "Slate Botanical Open Folder",
+      "tags": [
+        "academia",
+        "light",
+        "folder"
+      ],
+      "sha256": "efbc1fe1e46300f8ed72570820ddf9b0ee823bea78d03b826ac435046306aeaf",
+      "bytes": 16892,
+      "w": 1024,
+      "h": 1024
+    },
+    {
+      "file": "21-light-academia-key-folder.webp",
+      "name": "Antique Brass Key Folder",
+      "tags": [
+        "academia",
+        "light",
+        "folder"
+      ],
+      "sha256": "d67a8e5baebc3799ae0a59ce69f6de9303ccfd81b907c15cc9ecfea7b68297b4",
+      "bytes": 24372,
+      "w": 1024,
+      "h": 1024
+    },
+    {
+      "file": "22-light-academia-globe-folder.webp",
+      "name": "Vintage Globe Folder",
+      "tags": [
+        "academia",
+        "light",
+        "folder"
+      ],
+      "sha256": "8104d3e8354346c0fa8a86ccfc3a0dd7b9519ecc4e6968863e87cacd2cbcd359",
+      "bytes": 37378,
+      "w": 1024,
+      "h": 1024
+    },
+    {
+      "file": "23-light-academia-pocketwatch-folder.webp",
+      "name": "Pocket Watch Folder",
+      "tags": [
+        "academia",
+        "light",
+        "folder"
+      ],
+      "sha256": "1a50b12b55dd8b54500fe896272395e6639489899333e401b08bc2cf8d55b6d3",
+      "bytes": 37572,
+      "w": 1024,
+      "h": 1024
+    },
+    {
+      "file": "24-light-academia-teaset-folder.webp",
+      "name": "Botanical Tea Set Folder",
+      "tags": [
+        "academia",
+        "light",
+        "folder"
+      ],
+      "sha256": "2b79e9523d28b1d3ec500de22e94eec7135aeaafadeee80662f50c25e71f230f",
+      "bytes": 30790,
+      "w": 1024,
+      "h": 1024
+    },
+    {
+      "file": "25-light-academia-quillscroll-folder.webp",
+      "name": "Quill & Manuscript Folder",
+      "tags": [
+        "academia",
+        "light",
+        "folder"
+      ],
+      "sha256": "2a3c59c7c0af7ab0fd068dfae1288ab7ccfa97fc38dca530f35c404c7fdbfc43",
+      "bytes": 19410,
+      "w": 1024,
+      "h": 1024
+    },
+    {
+      "file": "26-light-academia-crown-folder.webp",
+      "name": "Gilded Crown Folder",
+      "tags": [
+        "academia",
+        "light",
+        "folder"
+      ],
+      "sha256": "fc1d73b3237a770b75ab3b24f958d255eb582d95cf9198cfae0594eaced2a858",
+      "bytes": 22916,
+      "w": 1024,
+      "h": 1024
+    },
+    {
+      "file": "27-light-academia-torso-folder.webp",
+      "name": "Classical Statue Folder",
+      "tags": [
+        "academia",
+        "light",
+        "folder"
+      ],
+      "sha256": "9e8b2ffe0b64e0a72506c898a1bea2591b1b6b9f958e4341c8007178cff472c0",
+      "bytes": 21814,
+      "w": 1024,
+      "h": 1024
+    },
+    {
+      "file": "28-light-academia-rose-folder.webp",
+      "name": "Pressed Rose Folder",
+      "tags": [
+        "academia",
+        "light",
+        "folder"
+      ],
+      "sha256": "952d658791523a6883062ef893923f12a91784c9a4a26cb8ee1b06da6fa7a150",
+      "bytes": 40474,
+      "w": 1024,
+      "h": 1024
+    },
+    {
+      "file": "29-light-academia-letter-folder.webp",
+      "name": "Open Letter Folder",
+      "tags": [
+        "academia",
+        "light",
+        "folder"
+      ],
+      "sha256": "c2b3df52193fd9fa48327ae724cc61ec7ca5e013388a842e2a5f54181ea56e98",
+      "bytes": 31064,
+      "w": 1024,
+      "h": 1024
+    },
+    {
+      "file": "30-light-academia-candle-folder.webp",
+      "name": "Study Candle Folder",
+      "tags": [
+        "academia",
+        "light",
+        "folder"
+      ],
+      "sha256": "153575251080cfa0c0615eb0a21ced81db27fda5eb894faa25283612ce0e5aa6",
+      "bytes": 21114,
+      "w": 1024,
+      "h": 1024
+    },
+    {
+      "file": "31-light-academia-ivory-scroll.webp",
+      "name": "Ivory Linen Scroll",
+      "tags": [
+        "academia",
+        "light",
+        "scroll"
+      ],
+      "sha256": "ef2b87cf11abe369bdb20ca995b3ae7b15951e74a4e1789f94b66a166df69edd",
+      "bytes": 9058,
+      "w": 1024,
+      "h": 1024
+    },
+    {
+      "file": "32-light-academia-parchment-scroll.webp",
+      "name": "Warm Parchment Scroll",
+      "tags": [
+        "academia",
+        "light",
+        "scroll"
+      ],
+      "sha256": "2a9f7a114514cd513c9341fc95b8339e0d5605507bf78707e25e861346e14045",
+      "bytes": 8642,
+      "w": 1024,
+      "h": 1024
+    },
+    {
+      "file": "33-light-academia-sand-scroll.webp",
+      "name": "Sandstone Scroll",
+      "tags": [
+        "academia",
+        "light",
+        "scroll"
+      ],
+      "sha256": "c8fdae4a8f8ca2c67c516485886c3d37dca447a94f9de60cb68a494c51185448",
+      "bytes": 8696,
+      "w": 1024,
+      "h": 1024
+    },
+    {
+      "file": "34-light-academia-caramel-scroll.webp",
+      "name": "Caramel Tea Scroll",
+      "tags": [
+        "academia",
+        "light",
+        "scroll"
+      ],
+      "sha256": "d03233ad080d36d577882312218e5f8f373b03a431094bb7d558909a99fe6097",
+      "bytes": 8378,
+      "w": 1024,
+      "h": 1024
+    },
+    {
+      "file": "35-light-academia-chestnut-scroll.webp",
+      "name": "Chestnut Bind Scroll",
+      "tags": [
+        "academia",
+        "light",
+        "scroll"
+      ],
+      "sha256": "504bd30f853b9d16b49c19a458c4eea920ffcbfd9abd799f42fd848e7a4611b5",
+      "bytes": 7790,
+      "w": 1024,
+      "h": 1024
+    },
+    {
+      "file": "36-light-academia-taupe-scroll.webp",
+      "name": "Oatmeal Taupe Scroll",
+      "tags": [
+        "academia",
+        "light",
+        "scroll"
+      ],
+      "sha256": "198cfc7eae614e6bd44a8d1eb357548c5fa9beb944c7555aba2cea03b77964c2",
+      "bytes": 8516,
+      "w": 1024,
+      "h": 1024
+    },
+    {
+      "file": "37-light-academia-stone-scroll.webp",
+      "name": "Library Stone Scroll",
+      "tags": [
+        "academia",
+        "light",
+        "scroll"
+      ],
+      "sha256": "99f97d854d3db34726e74c9f91d5a4285c9800ffd1f7da13c09e3c70fd8c13dc",
+      "bytes": 8182,
+      "w": 1024,
+      "h": 1024
+    },
+    {
+      "file": "38-light-academia-mist-scroll.webp",
+      "name": "Morning Mist Scroll",
+      "tags": [
+        "academia",
+        "light",
+        "scroll"
+      ],
+      "sha256": "348bee535fddde78648371813538fca57c9915d33f7f2874f6613eb5ccef9112",
+      "bytes": 9180,
+      "w": 1024,
+      "h": 1024
+    },
+    {
+      "file": "39-light-academia-sage-scroll.webp",
+      "name": "Eucalyptus Sage Scroll",
+      "tags": [
+        "academia",
+        "light",
+        "scroll"
+      ],
+      "sha256": "66dcbf308db9d297557016fc4bd7bfc4fbbf8e668cb0a1b1bc510ad7e240e919",
+      "bytes": 8632,
+      "w": 1024,
+      "h": 1024
+    },
+    {
+      "file": "40-light-academia-slate-scroll.webp",
+      "name": "Slate Botanical Scroll",
+      "tags": [
+        "academia",
+        "light",
+        "scroll"
+      ],
+      "sha256": "ef89662d79b12be024cc5c7089d3a6561327285094d557300b50144d1b26a93c",
+      "bytes": 8390,
+      "w": 1024,
+      "h": 1024
+    }
+  ]
+}

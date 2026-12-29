@@ -1,0 +1,432 @@
+{
+  "version": 2,
+  "id": "hello-kitty-b2tocv",
+  "hash": "2c1a9829d52c240e",
+  "name": "Hello Kitty",
+  "author": "prajwal-svm",
+  "license": "CC0-1.0",
+  "tags": [
+    "kawaii",
+    "pink",
+    "cute",
+    "pastel"
+  ],
+  "skins": [
+    {
+      "file": "01-kitty-sakura-face-folder.webp",
+      "name": "Sakura Blush Hello Kitty Folder",
+      "tags": [
+        "kawaii",
+        "pink",
+        "folder"
+      ],
+      "sha256": "fe904615e91f90d20689df791fcf8bb191bafa8b448f5e9826bdf622d07abd88",
+      "bytes": 46886,
+      "w": 1024,
+      "h": 1024
+    },
+    {
+      "file": "02-kitty-rose-face-folder.webp",
+      "name": "Rose Petal Hello Kitty Folder",
+      "tags": [
+        "kawaii",
+        "pink",
+        "folder"
+      ],
+      "sha256": "cfd6fb173fd36fbe892850b0a431adaa2ecd7eb707465b3ac9692b2b1c13d372",
+      "bytes": 44480,
+      "w": 1024,
+      "h": 1024
+    },
+    {
+      "file": "03-kitty-cotton-face-folder.webp",
+      "name": "Cotton Pink Hello Kitty Folder",
+      "tags": [
+        "kawaii",
+        "pink",
+        "folder"
+      ],
+      "sha256": "24bedf96abd1190856f054dc1733a69a16477eb5c358b5b2f414989c0b3389ca",
+      "bytes": 46550,
+      "w": 1024,
+      "h": 1024
+    },
+    {
+      "file": "04-kitty-strawberry-face-folder.webp",
+      "name": "Strawberry Milk Hello Kitty Folder",
+      "tags": [
+        "kawaii",
+        "pink",
+        "folder"
+      ],
+      "sha256": "95bcccf604f5e29a29614fae9c3264a7690dafd9fb8b40dd633d34de332a3e4c",
+      "bytes": 45378,
+      "w": 1024,
+      "h": 1024
+    },
+    {
+      "file": "05-kitty-bubblegum-face-folder.webp",
+      "name": "Bubblegum Pink Hello Kitty Folder",
+      "tags": [
+        "kawaii",
+        "pink",
+        "folder"
+      ],
+      "sha256": "95244d3fd085f03f45c36578c11a2020df3b1d3823a41b129984db55bb649d1b",
+      "bytes": 45930,
+      "w": 1024,
+      "h": 1024
+    },
+    {
+      "file": "06-kitty-porcelain-face-folder.webp",
+      "name": "Porcelain Pink Hello Kitty Folder",
+      "tags": [
+        "kawaii",
+        "pink",
+        "folder"
+      ],
+      "sha256": "e0cbbe18b84a6817fa1c222a8b660aae8c730af98c8be6767611e80366263889",
+      "bytes": 46394,
+      "w": 1024,
+      "h": 1024
+    },
+    {
+      "file": "07-kitty-peony-face-folder.webp",
+      "name": "Peony Blush Hello Kitty Folder",
+      "tags": [
+        "kawaii",
+        "pink",
+        "folder"
+      ],
+      "sha256": "75e1e8e5083e60d1f4f92b22152911136017032a4e42cceb02ba8584279ecc2c",
+      "bytes": 45910,
+      "w": 1024,
+      "h": 1024
+    },
+    {
+      "file": "08-kitty-pastel-face-folder.webp",
+      "name": "Pastel Rose Hello Kitty Folder",
+      "tags": [
+        "kawaii",
+        "pink",
+        "folder"
+      ],
+      "sha256": "e56bccb421aad226cd85bf37db104029bacfd2684e94b5d780a327754e4b92a6",
+      "bytes": 45184,
+      "w": 1024,
+      "h": 1024
+    },
+    {
+      "file": "09-kitty-sakura-bow-badge.webp",
+      "name": "Sakura Blush Red Bow (Badge)",
+      "tags": [
+        "kawaii",
+        "pink",
+        "bow"
+      ],
+      "sha256": "9bd87b7c1a8eb628e458d6221927ecb695f06b8cd9dbd292958ba27cf1f52cde",
+      "bytes": 70692,
+      "w": 1024,
+      "h": 1024
+    },
+    {
+      "file": "10-kitty-rose-bow-badge.webp",
+      "name": "Rose Petal Red Bow (Badge)",
+      "tags": [
+        "kawaii",
+        "pink",
+        "bow"
+      ],
+      "sha256": "f27abe72f20dd54a550868b79252c104d52955a5ae9a03c6defed789e96f0d03",
+      "bytes": 68928,
+      "w": 1024,
+      "h": 1024
+    },
+    {
+      "file": "11-kitty-cotton-bow-badge.webp",
+      "name": "Cotton Pink Red Bow (Badge)",
+      "tags": [
+        "kawaii",
+        "pink",
+        "bow"
+      ],
+      "sha256": "858b1d6628be7f670b41af13f5d61473b4f87063c4d5816afb1f13680c7cbc2e",
+      "bytes": 71286,
+      "w": 1024,
+      "h": 1024
+    },
+    {
+      "file": "12-kitty-strawberry-bow-badge.webp",
+      "name": "Strawberry Milk Red Bow (Badge)",
+      "tags": [
+        "kawaii",
+        "pink",
+        "bow"
+      ],
+      "sha256": "24346f3296e8b348b206c47f8e6a14c684545e59f041b579647d74ff7912d0ba",
+      "bytes": 71188,
+      "w": 1024,
+      "h": 1024
+    },
+    {
+      "file": "13-kitty-bubblegum-bow-badge.webp",
+      "name": "Bubblegum Pink Red Bow (Badge)",
+      "tags": [
+        "kawaii",
+        "pink",
+        "bow"
+      ],
+      "sha256": "0040e39c833e823621e4ef173e912959b6fe242b1822cf07d6bb67cd735e12a0",
+      "bytes": 71414,
+      "w": 1024,
+      "h": 1024
+    },
+    {
+      "file": "14-kitty-porcelain-bow-badge.webp",
+      "name": "Porcelain Pink Red Bow (Badge)",
+      "tags": [
+        "kawaii",
+        "pink",
+        "bow"
+      ],
+      "sha256": "066601fc87a78249010019353fe22673ed3b51ec05ff0026cc75cfbfc7bba75e",
+      "bytes": 69728,
+      "w": 1024,
+      "h": 1024
+    },
+    {
+      "file": "15-kitty-peony-bow-badge.webp",
+      "name": "Peony Blush Red Bow (Badge)",
+      "tags": [
+        "kawaii",
+        "pink",
+        "bow"
+      ],
+      "sha256": "390d4fa59d4c254f40e9ecb8297f7e0869ebbedd25f5a21e4a09ac042b3afa75",
+      "bytes": 70786,
+      "w": 1024,
+      "h": 1024
+    },
+    {
+      "file": "16-kitty-pastel-bow-badge.webp",
+      "name": "Pastel Rose Red Bow (Badge)",
+      "tags": [
+        "kawaii",
+        "pink",
+        "bow"
+      ],
+      "sha256": "954342f59da4fd36512533d5e9676d305e99042cadb59783eca6dd107c1e057e",
+      "bytes": 70490,
+      "w": 1024,
+      "h": 1024
+    },
+    {
+      "file": "17-kitty-sakura-bow-folder.webp",
+      "name": "Sakura Blush Red Bow Folder",
+      "tags": [
+        "kawaii",
+        "pink",
+        "folder"
+      ],
+      "sha256": "d06b21928617f692aab063939e4f4d4e1ff9b539fdefb665bccbc1cfdc0ac8ee",
+      "bytes": 32640,
+      "w": 1024,
+      "h": 1024
+    },
+    {
+      "file": "18-kitty-rose-bow-folder.webp",
+      "name": "Rose Petal Red Bow Folder",
+      "tags": [
+        "kawaii",
+        "pink",
+        "folder"
+      ],
+      "sha256": "3c9383158ae446379f5135bcdb319b9943a78b2f49f730c875af98c0cfe20471",
+      "bytes": 31014,
+      "w": 1024,
+      "h": 1024
+    },
+    {
+      "file": "19-kitty-cotton-bow-folder.webp",
+      "name": "Cotton Pink Red Bow Folder",
+      "tags": [
+        "kawaii",
+        "pink",
+        "folder"
+      ],
+      "sha256": "97619f62e5a2124cbf3b1da29e2eade7c8a0049a82e610b1bfa6e102004cbbc0",
+      "bytes": 32468,
+      "w": 1024,
+      "h": 1024
+    },
+    {
+      "file": "20-kitty-strawberry-bow-folder.webp",
+      "name": "Strawberry Milk Red Bow Folder",
+      "tags": [
+        "kawaii",
+        "pink",
+        "folder"
+      ],
+      "sha256": "9e28fd0b67c0728ba189bdc93ec06d04c441c93f576c1a8321b242c3fd787ee7",
+      "bytes": 30966,
+      "w": 1024,
+      "h": 1024
+    },
+    {
+      "file": "21-kitty-bubblegum-bow-folder.webp",
+      "name": "Bubblegum Pink Red Bow Folder",
+      "tags": [
+        "kawaii",
+        "pink",
+        "folder"
+      ],
+      "sha256": "5e839db604f6736c65d827d4a99d908716a35913e9c55c1f7b3bb8f65e37f585",
+      "bytes": 31846,
+      "w": 1024,
+      "h": 1024
+    },
+    {
+      "file": "22-kitty-porcelain-bow-folder.webp",
+      "name": "Porcelain Pink Red Bow Folder",
+      "tags": [
+        "kawaii",
+        "pink",
+        "folder"
+      ],
+      "sha256": "609da3ce7d810b62be450817fa329f210fd59f8d35507441c4394704fa48e530",
+      "bytes": 32710,
+      "w": 1024,
+      "h": 1024
+    },
+    {
+      "file": "23-kitty-peony-bow-folder.webp",
+      "name": "Peony Blush Red Bow Folder",
+      "tags": [
+        "kawaii",
+        "pink",
+        "folder"
+      ],
+      "sha256": "a5a112acb69acdf2e0a58b8eb1a7a01b0562d0c4211ea3c8bc6d7bd5107c9b63",
+      "bytes": 31540,
+      "w": 1024,
+      "h": 1024
+    },
+    {
+      "file": "24-kitty-pastel-bow-folder.webp",
+      "name": "Pastel Rose Red Bow Folder",
+      "tags": [
+        "kawaii",
+        "pink",
+        "folder"
+      ],
+      "sha256": "c8e57f33f46f9466767611dac864d3c6385bfbd97486a64d89df884cc47922be",
+      "bytes": 31190,
+      "w": 1024,
+      "h": 1024
+    },
+    {
+      "file": "25-kitty-sakura-file.webp",
+      "name": "Sakura Blush Hello Kitty File",
+      "tags": [
+        "kawaii",
+        "pink",
+        "file"
+      ],
+      "sha256": "764f9b11c6ffa9aa1217052f5ed921f395be062b03401e456851532ffefa1d22",
+      "bytes": 54444,
+      "w": 1024,
+      "h": 1024
+    },
+    {
+      "file": "26-kitty-rose-file.webp",
+      "name": "Rose Petal Hello Kitty File",
+      "tags": [
+        "kawaii",
+        "pink",
+        "file"
+      ],
+      "sha256": "ad5d7d2aed4424a9cac6fef1f63237bc0582060059b7e8fae1fec99761fdd138",
+      "bytes": 52954,
+      "w": 1024,
+      "h": 1024
+    },
+    {
+      "file": "27-kitty-cotton-file.webp",
+      "name": "Cotton Pink Hello Kitty File",
+      "tags": [
+        "kawaii",
+        "pink",
+        "file"
+      ],
+      "sha256": "da2583c63e77dd53f2c15eade880a2b62efde396ffd2e8c32b5ef39af2141400",
+      "bytes": 54214,
+      "w": 1024,
+      "h": 1024
+    },
+    {
+      "file": "28-kitty-strawberry-file.webp",
+      "name": "Strawberry Milk Hello Kitty File",
+      "tags": [
+        "kawaii",
+        "pink",
+        "file"
+      ],
+      "sha256": "78be2e2bd989491e2b37da919ffafeb7ee1bed25268eea818848fd5792a35351",
+      "bytes": 54196,
+      "w": 1024,
+      "h": 1024
+    },
+    {
+      "file": "29-kitty-bubblegum-file.webp",
+      "name": "Bubblegum Pink Hello Kitty File",
+      "tags": [
+        "kawaii",
+        "pink",
+        "file"
+      ],
+      "sha256": "ee4889f84d18cb5ef9cae385c8885720e05f9b8dcfae7abbb2555025f1d3adfc",
+      "bytes": 54376,
+      "w": 1024,
+      "h": 1024
+    },
+    {
+      "file": "30-kitty-porcelain-file.webp",
+      "name": "Porcelain Pink Hello Kitty File",
+      "tags": [
+        "kawaii",
+        "pink",
+        "file"
+      ],
+      "sha256": "493dbfce433dc2102ef700bdd83ffcea43ecb0dbffe60286bfa07bdc269fca46",
+      "bytes": 53372,
+      "w": 1024,
+      "h": 1024
+    },
+    {
+      "file": "31-kitty-peony-file.webp",
+      "name": "Peony Blush Hello Kitty File",
+      "tags": [
+        "kawaii",
+        "pink",
+        "file"
+      ],
+      "sha256": "d5365812cefc908752ebcfa657876cbbb2571cf44beea10c859bdb7ca36f5eb3",
+      "bytes": 54058,
+      "w": 1024,
+      "h": 1024
+    },
+    {
+      "file": "32-kitty-pastel-file.webp",
+      "name": "Pastel Rose Hello Kitty File",
+      "tags": [
+        "kawaii",
+        "pink",
+        "file"
+      ],
+      "sha256": "22d6f7ba3e684cbea3ecfcf48543607867e39ac4b9dd7b59f8ac8442ca58d2fe",
+      "bytes": 53394,
+      "w": 1024,
+      "h": 1024
+    }
+  ]
+}

@@ -1,0 +1,536 @@
+{
+  "version": 2,
+  "id": "cottagecore-26v3x3",
+  "hash": "162695a83822cd14",
+  "name": "Cottagecore",
+  "author": "prajwal-svm",
+  "license": "CC0-1.0",
+  "tags": [
+    "cottagecore",
+    "floral",
+    "cozy",
+    "nature"
+  ],
+  "skins": [
+    {
+      "file": "01-cottage-teapot-badge.webp",
+      "name": "Sage Teapot (Badge)",
+      "tags": [
+        "cottagecore",
+        "botanical",
+        "badge"
+      ],
+      "sha256": "3f77e469a4911a87ecadad4a84ed8771f48abf0c85e120d44c4b8ef7c7508d95",
+      "bytes": 42318,
+      "w": 1024,
+      "h": 1024
+    },
+    {
+      "file": "02-cottage-teacup-badge.webp",
+      "name": "Herbal Teacup (Badge)",
+      "tags": [
+        "cottagecore",
+        "botanical",
+        "badge"
+      ],
+      "sha256": "3c21c9e8c3cdad985e39b206f6be45e60ff254e046e9d9f45e75c2c86c4f9c65",
+      "bytes": 51802,
+      "w": 1024,
+      "h": 1024
+    },
+    {
+      "file": "03-cottage-duck-badge.webp",
+      "name": "Pond Duck (Badge)",
+      "tags": [
+        "cottagecore",
+        "botanical",
+        "badge"
+      ],
+      "sha256": "8dbd0f9a5bcd3a40ec954bba3e08bf5160045b8aaf8d345433394d76c3f65899",
+      "bytes": 46552,
+      "w": 1024,
+      "h": 1024
+    },
+    {
+      "file": "04-cottage-sunflower-badge.webp",
+      "name": "Potted Sunflower (Badge)",
+      "tags": [
+        "cottagecore",
+        "botanical",
+        "badge"
+      ],
+      "sha256": "58ce2a2dd77de8710625a5938e017d2daf0408548c2448609b30d8c62a2ed53b",
+      "bytes": 48060,
+      "w": 1024,
+      "h": 1024
+    },
+    {
+      "file": "05-cottage-wateringcan-badge.webp",
+      "name": "Floral Watering Can (Badge)",
+      "tags": [
+        "cottagecore",
+        "botanical",
+        "badge"
+      ],
+      "sha256": "f856c6d686d220f63d9ab5bfd523c3d917151f73836c30b1d77f7620906a92cc",
+      "bytes": 38226,
+      "w": 1024,
+      "h": 1024
+    },
+    {
+      "file": "06-cottage-daisy-badge.webp",
+      "name": "Meadow Daisy (Badge)",
+      "tags": [
+        "cottagecore",
+        "botanical",
+        "badge"
+      ],
+      "sha256": "8bb3d4dc44412320d164b25b651373df7eef0b10cec8ca1d1aca112da53596ff",
+      "bytes": 77528,
+      "w": 1024,
+      "h": 1024
+    },
+    {
+      "file": "07-cottage-leafsprig-badge.webp",
+      "name": "Botanical Sprig (Badge)",
+      "tags": [
+        "cottagecore",
+        "botanical",
+        "badge"
+      ],
+      "sha256": "8808e0868569d03ec5278712ff12d5f64769423a5420d0c49003a3effa50327e",
+      "bytes": 36168,
+      "w": 1024,
+      "h": 1024
+    },
+    {
+      "file": "08-cottage-butterflies-badge.webp",
+      "name": "Garden Butterflies (Badge)",
+      "tags": [
+        "cottagecore",
+        "botanical",
+        "badge"
+      ],
+      "sha256": "a4e49604c602a1fbba93556e596437c6cb11a829d6f3001f33bd3e22319f971a",
+      "bytes": 39672,
+      "w": 1024,
+      "h": 1024
+    },
+    {
+      "file": "09-cottage-mushrooms-badge.webp",
+      "name": "Chanterelle Mushrooms (Badge)",
+      "tags": [
+        "cottagecore",
+        "botanical",
+        "badge"
+      ],
+      "sha256": "16003b96a4ce0a46fa3d93ed59d7ec5ec55b6642ad3d09b0cbf60f730a900576",
+      "bytes": 45798,
+      "w": 1024,
+      "h": 1024
+    },
+    {
+      "file": "10-cottage-bee-badge.webp",
+      "name": "Cottage Bumblebee (Badge)",
+      "tags": [
+        "cottagecore",
+        "botanical",
+        "badge"
+      ],
+      "sha256": "016bfd9355e1a0a8f528d1d21c64d728f019becba1c137cf6bd71b331e24e058",
+      "bytes": 38630,
+      "w": 1024,
+      "h": 1024
+    },
+    {
+      "file": "11-cottage-dusty-rose-solid-folder.webp",
+      "name": "Dusty Rose Folder",
+      "tags": [
+        "cottagecore",
+        "pastel",
+        "folder"
+      ],
+      "sha256": "e4cb4ae6fd915871d772732ef0fa21d68e33b38fac44a3553c66134acd64d549",
+      "bytes": 6772,
+      "w": 1024,
+      "h": 1024
+    },
+    {
+      "file": "12-cottage-dusty-rose-floral-folder.webp",
+      "name": "Dusty Rose Wildflower Folder",
+      "tags": [
+        "cottagecore",
+        "floral",
+        "folder"
+      ],
+      "sha256": "f6b576dded130135e02c257934f7805234bdf7be4aa08cc1e32e8bf5e99469c1",
+      "bytes": 28426,
+      "w": 1024,
+      "h": 1024
+    },
+    {
+      "file": "13-cottage-cocoa-mauve-solid-folder.webp",
+      "name": "Cocoa Mauve Folder",
+      "tags": [
+        "cottagecore",
+        "pastel",
+        "folder"
+      ],
+      "sha256": "ad6ad0b57cc8d2159812c5de9f47ebffcc5f2c8c62165666159fd8d9700c03e1",
+      "bytes": 5842,
+      "w": 1024,
+      "h": 1024
+    },
+    {
+      "file": "14-cottage-cocoa-mauve-floral-folder.webp",
+      "name": "Cocoa Mauve Wildflower Folder",
+      "tags": [
+        "cottagecore",
+        "floral",
+        "folder"
+      ],
+      "sha256": "bbd410b2e07219d08a09a7d9bc1985d5954c083229491fc86fd8d6ed74af6f97",
+      "bytes": 25510,
+      "w": 1024,
+      "h": 1024
+    },
+    {
+      "file": "15-cottage-terracotta-solid-folder.webp",
+      "name": "Terracotta Clay Folder",
+      "tags": [
+        "cottagecore",
+        "pastel",
+        "folder"
+      ],
+      "sha256": "68d5abe89764fc8023788d24f804fa5ff9a27686c3e0bfad84d34a4c0c15d2eb",
+      "bytes": 6256,
+      "w": 1024,
+      "h": 1024
+    },
+    {
+      "file": "16-cottage-terracotta-floral-folder.webp",
+      "name": "Terracotta Clay Wildflower Folder",
+      "tags": [
+        "cottagecore",
+        "floral",
+        "folder"
+      ],
+      "sha256": "b5890d325bbc41856ee9cd32b68bef6a92f9a40c3d5859c48320167deef9a30b",
+      "bytes": 26240,
+      "w": 1024,
+      "h": 1024
+    },
+    {
+      "file": "17-cottage-sage-slate-solid-folder.webp",
+      "name": "Sage Slate Folder",
+      "tags": [
+        "cottagecore",
+        "pastel",
+        "folder"
+      ],
+      "sha256": "9dd2f6e70c34a171d3fd97744824b524228c115138e7d09452d675741754db34",
+      "bytes": 6846,
+      "w": 1024,
+      "h": 1024
+    },
+    {
+      "file": "18-cottage-sage-slate-floral-folder.webp",
+      "name": "Sage Slate Wildflower Folder",
+      "tags": [
+        "cottagecore",
+        "floral",
+        "folder"
+      ],
+      "sha256": "c06fab96a42d68eb6ea28a53f70793936613204fd537a8fe88f6648e4e32aa07",
+      "bytes": 28256,
+      "w": 1024,
+      "h": 1024
+    },
+    {
+      "file": "19-cottage-meadow-olive-solid-folder.webp",
+      "name": "Meadow Olive Folder",
+      "tags": [
+        "cottagecore",
+        "pastel",
+        "folder"
+      ],
+      "sha256": "b1dc6c6d4c4b2b0f3c1a25faa774595f5215e562ec029e1c996ba789b3ac3103",
+      "bytes": 6902,
+      "w": 1024,
+      "h": 1024
+    },
+    {
+      "file": "20-cottage-meadow-olive-floral-folder.webp",
+      "name": "Meadow Olive Wildflower Folder",
+      "tags": [
+        "cottagecore",
+        "floral",
+        "folder"
+      ],
+      "sha256": "b4b4f3c67a1b36b28dc2557dc3cd1e6b785f9741b7134a6f7db34f4d18e63833",
+      "bytes": 28456,
+      "w": 1024,
+      "h": 1024
+    },
+    {
+      "file": "21-cottage-teapot-folder.webp",
+      "name": "Sage Teapot Folder",
+      "tags": [
+        "cottagecore",
+        "botanical",
+        "folder"
+      ],
+      "sha256": "47ec6cf23c3808ebe06c6e2e604eae376610d6df289555664cbec1dc24618781",
+      "bytes": 28042,
+      "w": 1024,
+      "h": 1024
+    },
+    {
+      "file": "22-cottage-teacup-folder.webp",
+      "name": "Herbal Teacup Folder",
+      "tags": [
+        "cottagecore",
+        "botanical",
+        "folder"
+      ],
+      "sha256": "58b72a2249077cd20fb6e3e54c8a21d64fe2f0a194b57b6fbd74feadb8761a5a",
+      "bytes": 31366,
+      "w": 1024,
+      "h": 1024
+    },
+    {
+      "file": "23-cottage-duck-folder.webp",
+      "name": "Pond Duck Folder",
+      "tags": [
+        "cottagecore",
+        "botanical",
+        "folder"
+      ],
+      "sha256": "62b36fd8a7a187a96caabecc060061723b95501de0b628dbc9b22a4f8782df33",
+      "bytes": 31224,
+      "w": 1024,
+      "h": 1024
+    },
+    {
+      "file": "24-cottage-sunflower-folder.webp",
+      "name": "Potted Sunflower Folder",
+      "tags": [
+        "cottagecore",
+        "botanical",
+        "folder"
+      ],
+      "sha256": "abab3bd5812cda5ff6ca8ec2b1b85dd3c0817dce92700a4877469cd8bcea90c9",
+      "bytes": 34236,
+      "w": 1024,
+      "h": 1024
+    },
+    {
+      "file": "25-cottage-wateringcan-folder.webp",
+      "name": "Floral Watering Can Folder",
+      "tags": [
+        "cottagecore",
+        "botanical",
+        "folder"
+      ],
+      "sha256": "b1305bff4aeca2e40160abf3f2aa670f95e99b80cb3ea78a80cd2839ad93b52c",
+      "bytes": 24490,
+      "w": 1024,
+      "h": 1024
+    },
+    {
+      "file": "26-cottage-daisy-folder.webp",
+      "name": "Meadow Daisy Folder",
+      "tags": [
+        "cottagecore",
+        "botanical",
+        "folder"
+      ],
+      "sha256": "efb08908a63fb84f6be6ad0a3d572e7714b1f54a20cb16f73f0c530aabf83384",
+      "bytes": 52196,
+      "w": 1024,
+      "h": 1024
+    },
+    {
+      "file": "27-cottage-leafsprig-folder.webp",
+      "name": "Botanical Sprig Folder",
+      "tags": [
+        "cottagecore",
+        "botanical",
+        "folder"
+      ],
+      "sha256": "30aca67dbb922d04df78c2a4bc2ecf3c4d170b5d2f77962f49bc7c46360d4b76",
+      "bytes": 24178,
+      "w": 1024,
+      "h": 1024
+    },
+    {
+      "file": "28-cottage-butterflies-folder.webp",
+      "name": "Garden Butterflies Folder",
+      "tags": [
+        "cottagecore",
+        "botanical",
+        "folder"
+      ],
+      "sha256": "2cdf77565da54418d479493af680d88eb5150967d0a52a8e61118a0a266b7410",
+      "bytes": 27174,
+      "w": 1024,
+      "h": 1024
+    },
+    {
+      "file": "29-cottage-mushrooms-folder.webp",
+      "name": "Chanterelle Mushrooms Folder",
+      "tags": [
+        "cottagecore",
+        "botanical",
+        "folder"
+      ],
+      "sha256": "3ddf3058125a234df99cd3ff9120d613e354f2252b4283967f230fe0ba664c1f",
+      "bytes": 27842,
+      "w": 1024,
+      "h": 1024
+    },
+    {
+      "file": "30-cottage-bee-folder.webp",
+      "name": "Cottage Bumblebee Folder",
+      "tags": [
+        "cottagecore",
+        "botanical",
+        "folder"
+      ],
+      "sha256": "8101c9430df8665d0c70ba16e20c8414e10ac4b04774677478e3c936ec446d17",
+      "bytes": 24860,
+      "w": 1024,
+      "h": 1024
+    },
+    {
+      "file": "31-cottage-dusty-rose-envelope.webp",
+      "name": "Dusty Rose Envelope",
+      "tags": [
+        "cottagecore",
+        "letter",
+        "file"
+      ],
+      "sha256": "485bc08b120e4dab5b403d3d6d4078203666ff374fb8a438acacbe68c1606d40",
+      "bytes": 12860,
+      "w": 1024,
+      "h": 1024
+    },
+    {
+      "file": "32-cottage-dusty-rose-floral-file.webp",
+      "name": "Dusty Rose Floral File",
+      "tags": [
+        "cottagecore",
+        "floral",
+        "file"
+      ],
+      "sha256": "3c14b65f3466ee40ad87d5c805a6b8c32afda1be5aada246dc5700f90400e2da",
+      "bytes": 28754,
+      "w": 1024,
+      "h": 1024
+    },
+    {
+      "file": "33-cottage-cocoa-mauve-envelope.webp",
+      "name": "Cocoa Mauve Envelope",
+      "tags": [
+        "cottagecore",
+        "letter",
+        "file"
+      ],
+      "sha256": "267a40e7d6dbd6f79f9f3baf3d14f707ebaec315af574ecf7967eb56166f16f8",
+      "bytes": 11576,
+      "w": 1024,
+      "h": 1024
+    },
+    {
+      "file": "34-cottage-cocoa-mauve-floral-file.webp",
+      "name": "Cocoa Mauve Floral File",
+      "tags": [
+        "cottagecore",
+        "floral",
+        "file"
+      ],
+      "sha256": "9416e99b4465a7ff932814315a7d8eed3309a83ea5c33af9325e879a08c955c5",
+      "bytes": 26108,
+      "w": 1024,
+      "h": 1024
+    },
+    {
+      "file": "35-cottage-terracotta-envelope.webp",
+      "name": "Terracotta Clay Envelope",
+      "tags": [
+        "cottagecore",
+        "letter",
+        "file"
+      ],
+      "sha256": "a6f492b2e02e719c42c6118ed447ca05d1fe349aa87a9345821c28e45b8cf9fc",
+      "bytes": 11958,
+      "w": 1024,
+      "h": 1024
+    },
+    {
+      "file": "36-cottage-terracotta-floral-file.webp",
+      "name": "Terracotta Clay Floral File",
+      "tags": [
+        "cottagecore",
+        "floral",
+        "file"
+      ],
+      "sha256": "df385c0a6da500fbb23fc437c9e17da3f2d479b4c5f90f6ec29b1f08d7e84e81",
+      "bytes": 26870,
+      "w": 1024,
+      "h": 1024
+    },
+    {
+      "file": "37-cottage-sage-slate-envelope.webp",
+      "name": "Sage Slate Envelope",
+      "tags": [
+        "cottagecore",
+        "letter",
+        "file"
+      ],
+      "sha256": "a8ef7e56ff081a65e5984ff99d00a345318ca786568d0ba5834b2a27ab68c046",
+      "bytes": 12874,
+      "w": 1024,
+      "h": 1024
+    },
+    {
+      "file": "38-cottage-sage-slate-floral-file.webp",
+      "name": "Sage Slate Floral File",
+      "tags": [
+        "cottagecore",
+        "floral",
+        "file"
+      ],
+      "sha256": "27bffadad3909a81985cfe76c71b548c09fb986cb372960d63f81420f04b15c7",
+      "bytes": 28788,
+      "w": 1024,
+      "h": 1024
+    },
+    {
+      "file": "39-cottage-meadow-olive-envelope.webp",
+      "name": "Meadow Olive Envelope",
+      "tags": [
+        "cottagecore",
+        "letter",
+        "file"
+      ],
+      "sha256": "ca6ba807af6efbd408455a5473484fb9181fb2bbb4859bb7b560b96b804ee0c5",
+      "bytes": 12942,
+      "w": 1024,
+      "h": 1024
+    },
+    {
+      "file": "40-cottage-meadow-olive-floral-file.webp",
+      "name": "Meadow Olive Floral File",
+      "tags": [
+        "cottagecore",
+        "floral",
+        "file"
+      ],
+      "sha256": "1c2ec61427215ba8a1a7d4f2494ae1a73398abe811fe080e3b8e632a51d0ad1f",
+      "bytes": 28866,
+      "w": 1024,
+      "h": 1024
+    }
+  ]
+}

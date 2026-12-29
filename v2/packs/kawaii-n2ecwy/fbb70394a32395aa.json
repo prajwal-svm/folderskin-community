@@ -1,0 +1,536 @@
+{
+  "version": 2,
+  "id": "kawaii-n2ecwy",
+  "hash": "fbb70394a32395aa",
+  "name": "Kawaii",
+  "author": "prajwal-svm",
+  "license": "CC0-1.0",
+  "tags": [
+    "kawaii",
+    "pastel",
+    "cute",
+    "colorful"
+  ],
+  "skins": [
+    {
+      "file": "01-kawaii-sushi-badge.webp",
+      "name": "Nigiri Sushi (Badge)",
+      "tags": [
+        "kawaii",
+        "cute",
+        "badge"
+      ],
+      "sha256": "a1377b6fd3d2f0e5cf2e7518ae22d60b858712052d1491ec8805d6f3bc18e016",
+      "bytes": 56796,
+      "w": 1024,
+      "h": 1024
+    },
+    {
+      "file": "02-kawaii-sun-badge.webp",
+      "name": "Smiling Sun (Badge)",
+      "tags": [
+        "kawaii",
+        "cute",
+        "badge"
+      ],
+      "sha256": "3bb3ada638e785682a086f0314c8897dcbe091cf5b2859c05df417cd357cf068",
+      "bytes": 57560,
+      "w": 1024,
+      "h": 1024
+    },
+    {
+      "file": "03-kawaii-icecream-badge.webp",
+      "name": "Soft Serve Cone (Badge)",
+      "tags": [
+        "kawaii",
+        "cute",
+        "badge"
+      ],
+      "sha256": "3920c6844a01f7a76e02faff295b3dd9321e45b8eeb7c664cd7bd02dc0c738a7",
+      "bytes": 52888,
+      "w": 1024,
+      "h": 1024
+    },
+    {
+      "file": "04-kawaii-pineapple-badge.webp",
+      "name": "Happy Pineapple (Badge)",
+      "tags": [
+        "kawaii",
+        "cute",
+        "badge"
+      ],
+      "sha256": "ae320e28a396efb1717e7bcc07d2c4e1b18f26e93955b665811a5fb7146572a5",
+      "bytes": 51258,
+      "w": 1024,
+      "h": 1024
+    },
+    {
+      "file": "05-kawaii-cherries-badge.webp",
+      "name": "Sweet Cherries (Badge)",
+      "tags": [
+        "kawaii",
+        "cute",
+        "badge"
+      ],
+      "sha256": "06f63d03cfc1af728b2adf2ef4bc56c34a0f924acb83e17e94e140822aa870e5",
+      "bytes": 58902,
+      "w": 1024,
+      "h": 1024
+    },
+    {
+      "file": "06-kawaii-hearts-badge.webp",
+      "name": "Twin Hearts (Badge)",
+      "tags": [
+        "kawaii",
+        "cute",
+        "badge"
+      ],
+      "sha256": "0728a6d370e27f21802f7423af77833ad625307f2bb2dfec2047da0ccf6aad27",
+      "bytes": 55062,
+      "w": 1024,
+      "h": 1024
+    },
+    {
+      "file": "07-kawaii-egg-badge.webp",
+      "name": "Sunny Egg (Badge)",
+      "tags": [
+        "kawaii",
+        "cute",
+        "badge"
+      ],
+      "sha256": "4f9f764224edd40304d653076942cdf2bb04f0844faa470ff628cb9a1e529423",
+      "bytes": 64832,
+      "w": 1024,
+      "h": 1024
+    },
+    {
+      "file": "08-kawaii-bear-badge.webp",
+      "name": "Gummy Bear (Badge)",
+      "tags": [
+        "kawaii",
+        "cute",
+        "badge"
+      ],
+      "sha256": "307d60dac85aca592bfad26cd8f7e51fedc047c34bfbbcf644212a4044bb1ccf",
+      "bytes": 61790,
+      "w": 1024,
+      "h": 1024
+    },
+    {
+      "file": "09-kawaii-butter-folder.webp",
+      "name": "Butter Yellow Kawaii Folder",
+      "tags": [
+        "kawaii",
+        "pastel",
+        "folder"
+      ],
+      "sha256": "86c0c8ed984099c1e42c9d44f0c6af82cd4c3fe84514451e462c2876694a2c95",
+      "bytes": 9166,
+      "w": 1024,
+      "h": 1024
+    },
+    {
+      "file": "10-kawaii-mint-folder.webp",
+      "name": "Pastel Mint Kawaii Folder",
+      "tags": [
+        "kawaii",
+        "pastel",
+        "folder"
+      ],
+      "sha256": "81c5babeb8e841566077967607dc425c5cd966365ab9c48b7ee4b1d3ff32a1d4",
+      "bytes": 8950,
+      "w": 1024,
+      "h": 1024
+    },
+    {
+      "file": "11-kawaii-lavender-folder.webp",
+      "name": "Soft Lavender Kawaii Folder",
+      "tags": [
+        "kawaii",
+        "pastel",
+        "folder"
+      ],
+      "sha256": "94a61fc206c38d25d49086efa6cb9202d4e941da9855b8612262ce22a44dc29a",
+      "bytes": 9274,
+      "w": 1024,
+      "h": 1024
+    },
+    {
+      "file": "12-kawaii-bubblegum-folder.webp",
+      "name": "Bubblegum Pink Kawaii Folder",
+      "tags": [
+        "kawaii",
+        "pastel",
+        "folder"
+      ],
+      "sha256": "16f913a9b0f64823dfee92c90a44b70d87c7212a5dddce577229b0d3e22e07ec",
+      "bytes": 8532,
+      "w": 1024,
+      "h": 1024
+    },
+    {
+      "file": "13-kawaii-lime-folder.webp",
+      "name": "Matcha Lime Kawaii Folder",
+      "tags": [
+        "kawaii",
+        "pastel",
+        "folder"
+      ],
+      "sha256": "98f14725a0e46b97939d074625a9cb47ec021b981bea0fcc1acc45527819fb58",
+      "bytes": 8832,
+      "w": 1024,
+      "h": 1024
+    },
+    {
+      "file": "14-kawaii-coral-folder.webp",
+      "name": "Peach Coral Kawaii Folder",
+      "tags": [
+        "kawaii",
+        "pastel",
+        "folder"
+      ],
+      "sha256": "bb7637e95c78ec1f66890d23a94752dc016fe241c6af3e97afbbf1484042e562",
+      "bytes": 7770,
+      "w": 1024,
+      "h": 1024
+    },
+    {
+      "file": "15-kawaii-sky-folder.webp",
+      "name": "Baby Blue Kawaii Folder",
+      "tags": [
+        "kawaii",
+        "pastel",
+        "folder"
+      ],
+      "sha256": "f34c492c5a2105c41bfb0e6622c4d69565098c86f2739792c8801023b6979991",
+      "bytes": 9484,
+      "w": 1024,
+      "h": 1024
+    },
+    {
+      "file": "16-kawaii-cotton-candy-folder.webp",
+      "name": "Cotton Candy Kawaii Folder",
+      "tags": [
+        "kawaii",
+        "pastel",
+        "folder"
+      ],
+      "sha256": "997b68cab8d665f059640785f8d6c8f336c4cd2e7789f2bcfc148e6cf77bdcea",
+      "bytes": 8930,
+      "w": 1024,
+      "h": 1024
+    },
+    {
+      "file": "17-kawaii-butter-open-folder.webp",
+      "name": "Butter Yellow Standing Folder",
+      "tags": [
+        "kawaii",
+        "pastel",
+        "folder"
+      ],
+      "sha256": "a7f4d55a197960389159921e64d26226a2af8b39797905ccdfeb9a522f8be3ec",
+      "bytes": 10074,
+      "w": 1024,
+      "h": 1024
+    },
+    {
+      "file": "18-kawaii-mint-open-folder.webp",
+      "name": "Pastel Mint Standing Folder",
+      "tags": [
+        "kawaii",
+        "pastel",
+        "folder"
+      ],
+      "sha256": "1acc73499e62fbcd0ddcc3dfed696bec4888aaf28aa4f65b2e13cf7e64dc9019",
+      "bytes": 9872,
+      "w": 1024,
+      "h": 1024
+    },
+    {
+      "file": "19-kawaii-lavender-open-folder.webp",
+      "name": "Soft Lavender Standing Folder",
+      "tags": [
+        "kawaii",
+        "pastel",
+        "folder"
+      ],
+      "sha256": "c838dd2d9c065f9e1a7d51a2369a38c4dfdacc6bc874eab7705254f9aba128a4",
+      "bytes": 10098,
+      "w": 1024,
+      "h": 1024
+    },
+    {
+      "file": "20-kawaii-bubblegum-open-folder.webp",
+      "name": "Bubblegum Pink Standing Folder",
+      "tags": [
+        "kawaii",
+        "pastel",
+        "folder"
+      ],
+      "sha256": "0424d50d48e3f3927cc891470fd0de7099dae888bb447b577d970068bcc9b89b",
+      "bytes": 9348,
+      "w": 1024,
+      "h": 1024
+    },
+    {
+      "file": "21-kawaii-lime-open-folder.webp",
+      "name": "Matcha Lime Standing Folder",
+      "tags": [
+        "kawaii",
+        "pastel",
+        "folder"
+      ],
+      "sha256": "edd16a5a3306f126be3c55bdaf07a5931eddf5365113799e1051b8c387d4581a",
+      "bytes": 9298,
+      "w": 1024,
+      "h": 1024
+    },
+    {
+      "file": "22-kawaii-coral-open-folder.webp",
+      "name": "Peach Coral Standing Folder",
+      "tags": [
+        "kawaii",
+        "pastel",
+        "folder"
+      ],
+      "sha256": "ca5e5e7b884fec305f76c8c47b590a12298a6cc3a449ef44fde4624b3bfc8623",
+      "bytes": 8414,
+      "w": 1024,
+      "h": 1024
+    },
+    {
+      "file": "23-kawaii-sky-open-folder.webp",
+      "name": "Baby Blue Standing Folder",
+      "tags": [
+        "kawaii",
+        "pastel",
+        "folder"
+      ],
+      "sha256": "9ca5a475e4eb7b86e03dfbf174a1e34b140efa6d223ff8fad525fc4b93be599b",
+      "bytes": 10420,
+      "w": 1024,
+      "h": 1024
+    },
+    {
+      "file": "24-kawaii-cotton-candy-open-folder.webp",
+      "name": "Cotton Candy Standing Folder",
+      "tags": [
+        "kawaii",
+        "pastel",
+        "folder"
+      ],
+      "sha256": "68ef4390556082b718bf993a4f6d1f457ed83e97215663c2a28f55155a827b09",
+      "bytes": 9792,
+      "w": 1024,
+      "h": 1024
+    },
+    {
+      "file": "25-kawaii-sushi-folder.webp",
+      "name": "Nigiri Sushi Folder",
+      "tags": [
+        "kawaii",
+        "cute",
+        "folder"
+      ],
+      "sha256": "13e27b4c39f28562c7255c51576ed74f8be53fe0cb6aee3b293dd69cef0af724",
+      "bytes": 26820,
+      "w": 1024,
+      "h": 1024
+    },
+    {
+      "file": "26-kawaii-sun-folder.webp",
+      "name": "Smiling Sun Folder",
+      "tags": [
+        "kawaii",
+        "cute",
+        "folder"
+      ],
+      "sha256": "a97aef05f5efb505b61ad44da20786b0a52e72cb0668fa9252e4eadea2efe0de",
+      "bytes": 30680,
+      "w": 1024,
+      "h": 1024
+    },
+    {
+      "file": "27-kawaii-icecream-folder.webp",
+      "name": "Soft Serve Cone Folder",
+      "tags": [
+        "kawaii",
+        "cute",
+        "folder"
+      ],
+      "sha256": "8d36dac0de4ae3d29c5530ed96ba37f003fdc0b4f2a787b0843e4630973cd39a",
+      "bytes": 23722,
+      "w": 1024,
+      "h": 1024
+    },
+    {
+      "file": "28-kawaii-pineapple-folder.webp",
+      "name": "Happy Pineapple Folder",
+      "tags": [
+        "kawaii",
+        "cute",
+        "folder"
+      ],
+      "sha256": "67b1db7425f082cb55c1bb399e2525e2446806d980be474ce19f71dea9b3a61a",
+      "bytes": 25478,
+      "w": 1024,
+      "h": 1024
+    },
+    {
+      "file": "29-kawaii-cherries-folder.webp",
+      "name": "Sweet Cherries Folder",
+      "tags": [
+        "kawaii",
+        "cute",
+        "folder"
+      ],
+      "sha256": "2fff64a165fdb6bf96c7d42c33a1539e843457505fdf84fcc4414889390f1e83",
+      "bytes": 30556,
+      "w": 1024,
+      "h": 1024
+    },
+    {
+      "file": "30-kawaii-hearts-folder.webp",
+      "name": "Twin Hearts Folder",
+      "tags": [
+        "kawaii",
+        "cute",
+        "folder"
+      ],
+      "sha256": "154ec6a6ae867a1fbc208f0146400174dac5a089420d74028004dec9ce6d76c2",
+      "bytes": 28422,
+      "w": 1024,
+      "h": 1024
+    },
+    {
+      "file": "31-kawaii-egg-folder.webp",
+      "name": "Sunny Egg Folder",
+      "tags": [
+        "kawaii",
+        "cute",
+        "folder"
+      ],
+      "sha256": "503778bfec769ff6dfaeb1ab185e77682487e64e4123431b3cf922d102c9a9c5",
+      "bytes": 36474,
+      "w": 1024,
+      "h": 1024
+    },
+    {
+      "file": "32-kawaii-bear-folder.webp",
+      "name": "Gummy Bear Folder",
+      "tags": [
+        "kawaii",
+        "cute",
+        "folder"
+      ],
+      "sha256": "2eed465eb46404f65f5525a3ee8ebc05534ae46be4666d9f9a4a105553aa4792",
+      "bytes": 32722,
+      "w": 1024,
+      "h": 1024
+    },
+    {
+      "file": "33-kawaii-butter-file.webp",
+      "name": "Butter Yellow Cute File",
+      "tags": [
+        "kawaii",
+        "pastel",
+        "file"
+      ],
+      "sha256": "cfc020a9faba78494fc520cb71a1ee7f82e0e9cc4ee45a9369ca866c5f0dbed4",
+      "bytes": 7758,
+      "w": 1024,
+      "h": 1024
+    },
+    {
+      "file": "34-kawaii-mint-file.webp",
+      "name": "Pastel Mint Cute File",
+      "tags": [
+        "kawaii",
+        "pastel",
+        "file"
+      ],
+      "sha256": "04ab27c7ec4969548984119ad4f2bb6510df0012271253703af8b1f06adf6ea9",
+      "bytes": 7220,
+      "w": 1024,
+      "h": 1024
+    },
+    {
+      "file": "35-kawaii-lavender-file.webp",
+      "name": "Soft Lavender Cute File",
+      "tags": [
+        "kawaii",
+        "pastel",
+        "file"
+      ],
+      "sha256": "b03967b5dffa8c21e362aa15b26bc4327d4a3aa3bf398f0334199a67832d1d1d",
+      "bytes": 7996,
+      "w": 1024,
+      "h": 1024
+    },
+    {
+      "file": "36-kawaii-bubblegum-file.webp",
+      "name": "Bubblegum Pink Cute File",
+      "tags": [
+        "kawaii",
+        "pastel",
+        "file"
+      ],
+      "sha256": "a9bea17325fc079ea27683da8a45694ca23fff9135f5293b48f6c60499c2a016",
+      "bytes": 7190,
+      "w": 1024,
+      "h": 1024
+    },
+    {
+      "file": "37-kawaii-lime-file.webp",
+      "name": "Matcha Lime Cute File",
+      "tags": [
+        "kawaii",
+        "pastel",
+        "file"
+      ],
+      "sha256": "19466b6c6dad208c9a6c911a6bef4d8a9d79d6738d4eeb4b7f4467488f3e3077",
+      "bytes": 7504,
+      "w": 1024,
+      "h": 1024
+    },
+    {
+      "file": "38-kawaii-coral-file.webp",
+      "name": "Peach Coral Cute File",
+      "tags": [
+        "kawaii",
+        "pastel",
+        "file"
+      ],
+      "sha256": "ea89bab94e8576a648bc746519518b07d1c44451ec1753f7673b860d6cdd2879",
+      "bytes": 6918,
+      "w": 1024,
+      "h": 1024
+    },
+    {
+      "file": "39-kawaii-sky-file.webp",
+      "name": "Baby Blue Cute File",
+      "tags": [
+        "kawaii",
+        "pastel",
+        "file"
+      ],
+      "sha256": "ac5fa7d20bf65951c43599a7f05a3528014583edd3b402e2d48bc6501c2ae71c",
+      "bytes": 7552,
+      "w": 1024,
+      "h": 1024
+    },
+    {
+      "file": "40-kawaii-cotton-candy-file.webp",
+      "name": "Cotton Candy Cute File",
+      "tags": [
+        "kawaii",
+        "pastel",
+        "file"
+      ],
+      "sha256": "dc050416135f5a0057859ac721f0ebdbcf9f1edd74809f2ec8c134bd6ed206af",
+      "bytes": 7322,
+      "w": 1024,
+      "h": 1024
+    }
+  ]
+}
