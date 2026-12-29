@@ -1,0 +1,432 @@
+{
+  "version": 2,
+  "id": "cinnamoroll-ec2jut",
+  "hash": "d146e9dc79ad4ee1",
+  "name": "Cinnamoroll",
+  "author": "prajwal-svm",
+  "license": "CC0-1.0",
+  "tags": [
+    "kawaii",
+    "cute",
+    "pastel",
+    "cinnamoroll"
+  ],
+  "skins": [
+    {
+      "file": "01-cinnamoroll-hearts-badge.webp",
+      "name": "Cinnamoroll Hearts (Badge)",
+      "tags": [
+        "kawaii",
+        "cinnamoroll",
+        "badge"
+      ],
+      "sha256": "8b4b13d02ce427175dd42448273d2f80a9178640e572388adee5c3c781074fae",
+      "bytes": 83106,
+      "w": 1024,
+      "h": 1024
+    },
+    {
+      "file": "02-cinnamoroll-waving-badge.webp",
+      "name": "Cinnamoroll Waving (Badge)",
+      "tags": [
+        "kawaii",
+        "cinnamoroll",
+        "badge"
+      ],
+      "sha256": "cbe86d739ce971e5fcde38591da4bf9fd8bd258c97ba848ef3e7df8e6c6f0a19",
+      "bytes": 59512,
+      "w": 1024,
+      "h": 1024
+    },
+    {
+      "file": "03-cinnamoroll-wink-badge.webp",
+      "name": "Cinnamoroll Wink (Badge)",
+      "tags": [
+        "kawaii",
+        "cinnamoroll",
+        "badge"
+      ],
+      "sha256": "04cce35881d3ac2a3128834d1370663ec0e795f7ab0268b265bf5f083dddf519",
+      "bytes": 58542,
+      "w": 1024,
+      "h": 1024
+    },
+    {
+      "file": "04-cinnamoroll-berry-badge.webp",
+      "name": "Cinnamoroll Berry (Badge)",
+      "tags": [
+        "kawaii",
+        "cinnamoroll",
+        "badge"
+      ],
+      "sha256": "da54dd6f223e74c3ace79ab6ac1b6be7d9ee4e57a702f06fe73c5b406f634206",
+      "bytes": 59342,
+      "w": 1024,
+      "h": 1024
+    },
+    {
+      "file": "05-cinnamoroll-sleeping-badge.webp",
+      "name": "Cinnamoroll Sleeping (Badge)",
+      "tags": [
+        "kawaii",
+        "cinnamoroll",
+        "badge"
+      ],
+      "sha256": "98188e7987595f0eb16537098279654d759e29b892a5d25754d3ba51b96ffa6b",
+      "bytes": 55564,
+      "w": 1024,
+      "h": 1024
+    },
+    {
+      "file": "06-cinnamoroll-happy-badge.webp",
+      "name": "Cinnamoroll Happy (Badge)",
+      "tags": [
+        "kawaii",
+        "cinnamoroll",
+        "badge"
+      ],
+      "sha256": "0f23248aa77f7b6174524ffb70120abde3d16a76ba1a2e6280fbc3c25898d388",
+      "bytes": 75716,
+      "w": 1024,
+      "h": 1024
+    },
+    {
+      "file": "07-cinnamoroll-shy-badge.webp",
+      "name": "Cinnamoroll Shy (Badge)",
+      "tags": [
+        "kawaii",
+        "cinnamoroll",
+        "badge"
+      ],
+      "sha256": "35ed0873668e22ae1d0abd2786c8f76d0525701dce5dc634dd0890becbf58f7c",
+      "bytes": 59944,
+      "w": 1024,
+      "h": 1024
+    },
+    {
+      "file": "08-cinnamoroll-sitting-badge.webp",
+      "name": "Cinnamoroll Sitting (Badge)",
+      "tags": [
+        "kawaii",
+        "cinnamoroll",
+        "badge"
+      ],
+      "sha256": "212824219b284902f03905f71af2df035ea7795567596a67632080dfe56846b8",
+      "bytes": 59164,
+      "w": 1024,
+      "h": 1024
+    },
+    {
+      "file": "09-periwinkle-solid-folder.webp",
+      "name": "Periwinkle Solid Folder",
+      "tags": [
+        "kawaii",
+        "pastel",
+        "folder"
+      ],
+      "sha256": "b8f4eb05a25e464509d52749b06fe4d5d3b6d5611bc2e253164bb65958e4d433",
+      "bytes": 14386,
+      "w": 1024,
+      "h": 1024
+    },
+    {
+      "file": "10-periwinkle-polka-folder.webp",
+      "name": "Periwinkle Polka Folder",
+      "tags": [
+        "kawaii",
+        "pastel",
+        "folder"
+      ],
+      "sha256": "4cd2630178d3f5e171104015be425e78b65e73a6168a51b93e5fad680960a4ea",
+      "bytes": 35558,
+      "w": 1024,
+      "h": 1024
+    },
+    {
+      "file": "11-sky-gingham-folder.webp",
+      "name": "Sky Gingham Folder",
+      "tags": [
+        "kawaii",
+        "pastel",
+        "folder"
+      ],
+      "sha256": "71e76c0008e9a6e8b7705ea27988ea054a0c970536046503d000a50e7e111ef2",
+      "bytes": 24582,
+      "w": 1024,
+      "h": 1024
+    },
+    {
+      "file": "12-baby-blue-solid-folder.webp",
+      "name": "Baby Blue Solid Folder",
+      "tags": [
+        "kawaii",
+        "pastel",
+        "folder"
+      ],
+      "sha256": "8b6a6f53edfae17ad6a86020bcc9129daf4a7eafd78b758f092a46e3727a5368",
+      "bytes": 16162,
+      "w": 1024,
+      "h": 1024
+    },
+    {
+      "file": "13-baby-blue-polka-folder.webp",
+      "name": "Baby Blue Polka Folder",
+      "tags": [
+        "kawaii",
+        "pastel",
+        "folder"
+      ],
+      "sha256": "02939946af77e021436fe3539475e86ac32fd7469dc28a3e9db847cd0f3fedc9",
+      "bytes": 39308,
+      "w": 1024,
+      "h": 1024
+    },
+    {
+      "file": "14-periwinkle-gingham-folder.webp",
+      "name": "Periwinkle Gingham Folder",
+      "tags": [
+        "kawaii",
+        "pastel",
+        "folder"
+      ],
+      "sha256": "fd42ab9551884f09f2886a927dcd749ba20cbcaf3e1795235cf2a9f66d60aebc",
+      "bytes": 23968,
+      "w": 1024,
+      "h": 1024
+    },
+    {
+      "file": "15-cornflower-solid-folder.webp",
+      "name": "Cornflower Solid Folder",
+      "tags": [
+        "kawaii",
+        "pastel",
+        "folder"
+      ],
+      "sha256": "f404311138df38d921532e91defcb5b3cb4fa1f510603d29eda42e4ae037c570",
+      "bytes": 15088,
+      "w": 1024,
+      "h": 1024
+    },
+    {
+      "file": "16-cornflower-polka-folder.webp",
+      "name": "Cornflower Polka Folder",
+      "tags": [
+        "kawaii",
+        "pastel",
+        "folder"
+      ],
+      "sha256": "8672266d3dab0b5aca5e7c438de309bb47a09e3526a4a0b5b9193615cf8bb5b3",
+      "bytes": 24458,
+      "w": 1024,
+      "h": 1024
+    },
+    {
+      "file": "17-cinnamoroll-hearts-folder.webp",
+      "name": "Cinnamoroll Hearts Folder",
+      "tags": [
+        "kawaii",
+        "cinnamoroll",
+        "folder"
+      ],
+      "sha256": "6a73f0c23b713b8d94959bc67329df2140fa67dd2a6649fe57916eed71717b86",
+      "bytes": 52974,
+      "w": 1024,
+      "h": 1024
+    },
+    {
+      "file": "18-cinnamoroll-waving-folder.webp",
+      "name": "Cinnamoroll Waving Folder",
+      "tags": [
+        "kawaii",
+        "cinnamoroll",
+        "folder"
+      ],
+      "sha256": "dc5829efca801f8c0bab6510a1c28a8fa8811a5ad4ab157de718d120d3d83c40",
+      "bytes": 42886,
+      "w": 1024,
+      "h": 1024
+    },
+    {
+      "file": "19-cinnamoroll-wink-folder.webp",
+      "name": "Cinnamoroll Wink Folder",
+      "tags": [
+        "kawaii",
+        "cinnamoroll",
+        "folder"
+      ],
+      "sha256": "20c4fb6dfc21a948f430609583e44b009d6f7fdbf527cc5d65689836984fcf66",
+      "bytes": 40716,
+      "w": 1024,
+      "h": 1024
+    },
+    {
+      "file": "20-cinnamoroll-berry-folder.webp",
+      "name": "Cinnamoroll Berry Folder",
+      "tags": [
+        "kawaii",
+        "cinnamoroll",
+        "folder"
+      ],
+      "sha256": "950cc59e702a4542749922ec6cae53e830610e13613482cf6f060ce93bcb5516",
+      "bytes": 42556,
+      "w": 1024,
+      "h": 1024
+    },
+    {
+      "file": "21-cinnamoroll-sleeping-folder.webp",
+      "name": "Cinnamoroll Sleeping Folder",
+      "tags": [
+        "kawaii",
+        "cinnamoroll",
+        "folder"
+      ],
+      "sha256": "ff26fec2a0d734d79ddc246bb7ccc0e93d44cf82ea335c085a8077bb92a6d4cc",
+      "bytes": 38020,
+      "w": 1024,
+      "h": 1024
+    },
+    {
+      "file": "22-cinnamoroll-happy-folder.webp",
+      "name": "Cinnamoroll Happy Folder",
+      "tags": [
+        "kawaii",
+        "cinnamoroll",
+        "folder"
+      ],
+      "sha256": "c1cd9a0522b3566969815ea094e138f515b329660a0bafd001f7ccfbbb69abb1",
+      "bytes": 46924,
+      "w": 1024,
+      "h": 1024
+    },
+    {
+      "file": "23-cinnamoroll-shy-folder.webp",
+      "name": "Cinnamoroll Shy Folder",
+      "tags": [
+        "kawaii",
+        "cinnamoroll",
+        "folder"
+      ],
+      "sha256": "2ada1bed144174b720e9bf5c2ddfae7805882c768e2938da8dc0e8986d5e817d",
+      "bytes": 41372,
+      "w": 1024,
+      "h": 1024
+    },
+    {
+      "file": "24-cinnamoroll-sitting-folder.webp",
+      "name": "Cinnamoroll Sitting Folder",
+      "tags": [
+        "kawaii",
+        "cinnamoroll",
+        "folder"
+      ],
+      "sha256": "6b52c2d08cc0f3e958877747141de724af0d726844362701d9c8a9d4c4dba124",
+      "bytes": 45024,
+      "w": 1024,
+      "h": 1024
+    },
+    {
+      "file": "25-periwinkle-solid-file.webp",
+      "name": "Periwinkle Solid File",
+      "tags": [
+        "kawaii",
+        "pastel",
+        "file"
+      ],
+      "sha256": "695ffe91c3ccf48b09b9be1207cfa7d11fa756606edcfb1552f8ea56014d18cc",
+      "bytes": 6158,
+      "w": 1024,
+      "h": 1024
+    },
+    {
+      "file": "26-periwinkle-polka-file.webp",
+      "name": "Periwinkle Polka File",
+      "tags": [
+        "kawaii",
+        "pastel",
+        "file"
+      ],
+      "sha256": "a0aa13082f0713cb05ea5254e8125789eb55f015eb9b40b90d13ba9a5d362912",
+      "bytes": 13032,
+      "w": 1024,
+      "h": 1024
+    },
+    {
+      "file": "27-sky-gingham-file.webp",
+      "name": "Sky Gingham File",
+      "tags": [
+        "kawaii",
+        "pastel",
+        "file"
+      ],
+      "sha256": "3bcfae026de72ad063c84a73368be973b032934ccd02746d5538d70134dc1341",
+      "bytes": 11800,
+      "w": 1024,
+      "h": 1024
+    },
+    {
+      "file": "28-baby-blue-solid-file.webp",
+      "name": "Baby Blue Solid File",
+      "tags": [
+        "kawaii",
+        "pastel",
+        "file"
+      ],
+      "sha256": "f96d8c5ff3c739ef4979e88fdb2aba2ece01a3fcd445760192673672426aa131",
+      "bytes": 6708,
+      "w": 1024,
+      "h": 1024
+    },
+    {
+      "file": "29-baby-blue-polka-file.webp",
+      "name": "Baby Blue Polka File",
+      "tags": [
+        "kawaii",
+        "pastel",
+        "file"
+      ],
+      "sha256": "ea37424f2d228ae47e2e97c8cba58ada0f349d07901d5eed16af9a8d7e1dc679",
+      "bytes": 36332,
+      "w": 1024,
+      "h": 1024
+    },
+    {
+      "file": "30-periwinkle-gingham-file.webp",
+      "name": "Periwinkle Gingham File",
+      "tags": [
+        "kawaii",
+        "pastel",
+        "file"
+      ],
+      "sha256": "1c434b701bd8c04b3fd2699016f03bcaf32d9ae234fb7336645f960976137155",
+      "bytes": 11648,
+      "w": 1024,
+      "h": 1024
+    },
+    {
+      "file": "31-cornflower-solid-file.webp",
+      "name": "Cornflower Solid File",
+      "tags": [
+        "kawaii",
+        "pastel",
+        "file"
+      ],
+      "sha256": "c496c90ed36dd4508f1a45d5ad22527248e222b08282de6f666d2761033075d3",
+      "bytes": 6340,
+      "w": 1024,
+      "h": 1024
+    },
+    {
+      "file": "32-cornflower-polka-file.webp",
+      "name": "Cornflower Polka File",
+      "tags": [
+        "kawaii",
+        "pastel",
+        "file"
+      ],
+      "sha256": "c3f3f46eeab3aa4c8aac5b2b6a89d9d98366249fcd7ee779cdf1d02761f37fdb",
+      "bytes": 12800,
+      "w": 1024,
+      "h": 1024
+    }
+  ]
+}

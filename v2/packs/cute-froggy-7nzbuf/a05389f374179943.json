@@ -1,0 +1,432 @@
+{
+  "version": 2,
+  "id": "cute-froggy-7nzbuf",
+  "hash": "a05389f374179943",
+  "name": "Cute Froggy",
+  "author": "prajwal-svm",
+  "license": "CC0-1.0",
+  "tags": [
+    "froggy",
+    "cute",
+    "kawaii",
+    "nature"
+  ],
+  "skins": [
+    {
+      "file": "01-froggy-frog-icon.webp",
+      "name": "Smiling Frog (Icon)",
+      "tags": [
+        "froggy",
+        "cute",
+        "icon"
+      ],
+      "sha256": "760b475f7f71817bd5419481b949e017edea25b185be3e2f9ca4201d0a95cc9b",
+      "bytes": 43796,
+      "w": 1024,
+      "h": 1024
+    },
+    {
+      "file": "02-froggy-raincloud-icon.webp",
+      "name": "Happy Raincloud (Icon)",
+      "tags": [
+        "froggy",
+        "cute",
+        "icon"
+      ],
+      "sha256": "f5832e693b2ddbfa6822dc8d71b26681a13b52b5526acc6e41be59511d0e062c",
+      "bytes": 28822,
+      "w": 1024,
+      "h": 1024
+    },
+    {
+      "file": "03-froggy-duck-icon.webp",
+      "name": "Rubber Duck (Icon)",
+      "tags": [
+        "froggy",
+        "cute",
+        "icon"
+      ],
+      "sha256": "86e19af459d6abc311de8b88e58a9376361ef53a5f440ab5b273d5c7d6ef7574",
+      "bytes": 43162,
+      "w": 1024,
+      "h": 1024
+    },
+    {
+      "file": "04-froggy-lotus-icon.webp",
+      "name": "Pond Lotus (Icon)",
+      "tags": [
+        "froggy",
+        "cute",
+        "icon"
+      ],
+      "sha256": "be0441ab030db900bc89516793adf512ea626f2bd2b7fd2d8866bd03fa186b03",
+      "bytes": 50412,
+      "w": 1024,
+      "h": 1024
+    },
+    {
+      "file": "05-froggy-cattails-icon.webp",
+      "name": "Pond Cattails (Icon)",
+      "tags": [
+        "froggy",
+        "cute",
+        "icon"
+      ],
+      "sha256": "085f271bda6977b4081374d10c1fc38ccb3cd9efc358cbf981c65c089c8fd40d",
+      "bytes": 32498,
+      "w": 1024,
+      "h": 1024
+    },
+    {
+      "file": "06-froggy-stump-icon.webp",
+      "name": "Sprouting Stump (Icon)",
+      "tags": [
+        "froggy",
+        "cute",
+        "icon"
+      ],
+      "sha256": "96da047cafa19867d76655dad10a42e8228c5af754daa096357fb33140849c7e",
+      "bytes": 33440,
+      "w": 1024,
+      "h": 1024
+    },
+    {
+      "file": "07-froggy-footprint-icon.webp",
+      "name": "Frog Footprint (Icon)",
+      "tags": [
+        "froggy",
+        "cute",
+        "icon"
+      ],
+      "sha256": "93917db5928863430fe91eed394417d0bbe4efe928809db9266ef29832178401",
+      "bytes": 31042,
+      "w": 1024,
+      "h": 1024
+    },
+    {
+      "file": "08-froggy-lilypad-icon.webp",
+      "name": "Lily Pad (Icon)",
+      "tags": [
+        "froggy",
+        "cute",
+        "icon"
+      ],
+      "sha256": "bc055f989a57fae36fa9da63ea9b7e63cc571f333d6c80187d3397911f0b8714",
+      "bytes": 25822,
+      "w": 1024,
+      "h": 1024
+    },
+    {
+      "file": "09-froggy-forest-folder.webp",
+      "name": "Forest Moss Mud Folder",
+      "tags": [
+        "froggy",
+        "cute",
+        "folder"
+      ],
+      "sha256": "aa4afc121f76f4181aae88be472bfa2319f06bc2b490921bf15c155fda3874e8",
+      "bytes": 14390,
+      "w": 1024,
+      "h": 1024
+    },
+    {
+      "file": "10-froggy-leaf-folder.webp",
+      "name": "Leaf Green Mud Folder",
+      "tags": [
+        "froggy",
+        "cute",
+        "folder"
+      ],
+      "sha256": "f4547eefe0a8af9a9f3fae15bac7927d6edac188c8fe1910e852cac0181406dd",
+      "bytes": 15498,
+      "w": 1024,
+      "h": 1024
+    },
+    {
+      "file": "11-froggy-lime-folder.webp",
+      "name": "Meadow Lime Mud Folder",
+      "tags": [
+        "froggy",
+        "cute",
+        "folder"
+      ],
+      "sha256": "b850c3fe4649c5c658f35fc300a6a7fab7fd0acdc6fc9615a312c7ffaf556927",
+      "bytes": 19424,
+      "w": 1024,
+      "h": 1024
+    },
+    {
+      "file": "12-froggy-pastel-lime-folder.webp",
+      "name": "Spring Green Mud Folder",
+      "tags": [
+        "froggy",
+        "cute",
+        "folder"
+      ],
+      "sha256": "b49bc46fa76aa4c8c2d1fd962e500e4e75ade27d9241db27ea933538ac9c254b",
+      "bytes": 19804,
+      "w": 1024,
+      "h": 1024
+    },
+    {
+      "file": "13-froggy-mint-cream-folder.webp",
+      "name": "Pistachio Cream Mud Folder",
+      "tags": [
+        "froggy",
+        "cute",
+        "folder"
+      ],
+      "sha256": "470febb6a09fef2a2faf9d2da18fa7970a1b1792901f13789b94fcc7d68f2ea2",
+      "bytes": 19748,
+      "w": 1024,
+      "h": 1024
+    },
+    {
+      "file": "14-froggy-blush-folder.webp",
+      "name": "Lily Blossom Mud Folder",
+      "tags": [
+        "froggy",
+        "cute",
+        "folder"
+      ],
+      "sha256": "832409d5b2453fb1bd1a0f448030a4aa4e20dd4f8437ea52954561d058ee7d9c",
+      "bytes": 18412,
+      "w": 1024,
+      "h": 1024
+    },
+    {
+      "file": "15-froggy-cocoa-folder.webp",
+      "name": "Pond Mud Mud Folder",
+      "tags": [
+        "froggy",
+        "cute",
+        "folder"
+      ],
+      "sha256": "854e4a4b48ea41a361aa56623ec4e6358283453f223f7ca7163a03e81fdb1e9b",
+      "bytes": 15250,
+      "w": 1024,
+      "h": 1024
+    },
+    {
+      "file": "16-froggy-aqua-folder.webp",
+      "name": "Pond Aqua Mud Folder",
+      "tags": [
+        "froggy",
+        "cute",
+        "folder"
+      ],
+      "sha256": "060c67e1571ce1a03b82dbdd484789648e7c53f87ccfa7f624a5a5e2f6ea9fcb",
+      "bytes": 19044,
+      "w": 1024,
+      "h": 1024
+    },
+    {
+      "file": "17-froggy-frog-folder.webp",
+      "name": "Smiling Frog Folder",
+      "tags": [
+        "froggy",
+        "cute",
+        "folder"
+      ],
+      "sha256": "1ddba5d90e18af193320a0d38d4b8b6163f648d1ca9d2b24527aabf1b87935a6",
+      "bytes": 48010,
+      "w": 1024,
+      "h": 1024
+    },
+    {
+      "file": "18-froggy-raincloud-folder.webp",
+      "name": "Happy Raincloud Folder",
+      "tags": [
+        "froggy",
+        "cute",
+        "folder"
+      ],
+      "sha256": "9e3fd565b46979d1af30a50769744b9b00656d2d75bf7f034b046651603c686c",
+      "bytes": 41296,
+      "w": 1024,
+      "h": 1024
+    },
+    {
+      "file": "19-froggy-duck-folder.webp",
+      "name": "Rubber Duck Folder",
+      "tags": [
+        "froggy",
+        "cute",
+        "folder"
+      ],
+      "sha256": "b5a7b5db2fcb13d87a60a502ab8c27affaba97b7b6fcec26f9c0b783af9c8a50",
+      "bytes": 42452,
+      "w": 1024,
+      "h": 1024
+    },
+    {
+      "file": "20-froggy-lotus-folder.webp",
+      "name": "Pond Lotus Folder",
+      "tags": [
+        "froggy",
+        "cute",
+        "folder"
+      ],
+      "sha256": "a899808713deefd542c78f4dfaacafcb042a9f5e49cc2ecf73d706cac45a00a0",
+      "bytes": 45574,
+      "w": 1024,
+      "h": 1024
+    },
+    {
+      "file": "21-froggy-cattails-folder.webp",
+      "name": "Pond Cattails Folder",
+      "tags": [
+        "froggy",
+        "cute",
+        "folder"
+      ],
+      "sha256": "f40956992749f7a1af8dcda654fd7e0e2bb0444e9cfca9d9a155d0147719d1a0",
+      "bytes": 32470,
+      "w": 1024,
+      "h": 1024
+    },
+    {
+      "file": "22-froggy-stump-folder.webp",
+      "name": "Sprouting Stump Folder",
+      "tags": [
+        "froggy",
+        "cute",
+        "folder"
+      ],
+      "sha256": "b81e308c168c2d0e2d51deee7feb226fee2b4f4ffaa7cdb36445eaa650aad399",
+      "bytes": 32514,
+      "w": 1024,
+      "h": 1024
+    },
+    {
+      "file": "23-froggy-footprint-folder.webp",
+      "name": "Frog Footprint Folder",
+      "tags": [
+        "froggy",
+        "cute",
+        "folder"
+      ],
+      "sha256": "ee3790039591c7d12ef1938a640c58da788166eba5a9cd55fd5779d121dd26a7",
+      "bytes": 35318,
+      "w": 1024,
+      "h": 1024
+    },
+    {
+      "file": "24-froggy-lilypad-folder.webp",
+      "name": "Lily Pad Folder",
+      "tags": [
+        "froggy",
+        "cute",
+        "folder"
+      ],
+      "sha256": "cc3b4123c62cf36cede9312aaa2eb8a61d88a2593f77f132fd654959253d2bfa",
+      "bytes": 27012,
+      "w": 1024,
+      "h": 1024
+    },
+    {
+      "file": "25-froggy-forest-note.webp",
+      "name": "Forest Moss Frog Note",
+      "tags": [
+        "froggy",
+        "cute",
+        "file"
+      ],
+      "sha256": "e504962c8ac2680da78ea538673bf2a4931517068f974a87e88dc9e2bef5c138",
+      "bytes": 10470,
+      "w": 1024,
+      "h": 1024
+    },
+    {
+      "file": "26-froggy-leaf-note.webp",
+      "name": "Leaf Green Frog Note",
+      "tags": [
+        "froggy",
+        "cute",
+        "file"
+      ],
+      "sha256": "24fdbf468cf66fed7c77502c7593f920e017168c2d8fc784b859e538988d9f69",
+      "bytes": 11120,
+      "w": 1024,
+      "h": 1024
+    },
+    {
+      "file": "27-froggy-lime-note.webp",
+      "name": "Meadow Lime Frog Note",
+      "tags": [
+        "froggy",
+        "cute",
+        "file"
+      ],
+      "sha256": "5a4a0a7382149dbd3f407acf3d61395922b7ed1595b32656f907491dd1038b04",
+      "bytes": 13274,
+      "w": 1024,
+      "h": 1024
+    },
+    {
+      "file": "28-froggy-pastel-lime-note.webp",
+      "name": "Spring Green Frog Note",
+      "tags": [
+        "froggy",
+        "cute",
+        "file"
+      ],
+      "sha256": "8a7de1bb206944dc35f219148ff94973ad743289d911307a457861d6d365db68",
+      "bytes": 13614,
+      "w": 1024,
+      "h": 1024
+    },
+    {
+      "file": "29-froggy-mint-cream-note.webp",
+      "name": "Pistachio Cream Frog Note",
+      "tags": [
+        "froggy",
+        "cute",
+        "file"
+      ],
+      "sha256": "a223c0e9d6ef9ac56f068de7aab140b61587ec3508f1087d16bf325076a0d172",
+      "bytes": 13794,
+      "w": 1024,
+      "h": 1024
+    },
+    {
+      "file": "30-froggy-blush-note.webp",
+      "name": "Lily Blossom Frog Note",
+      "tags": [
+        "froggy",
+        "cute",
+        "file"
+      ],
+      "sha256": "dec1496dbd11de58e045ee6a940df5449bd1fb53973c4333b640a48bb8545da9",
+      "bytes": 13202,
+      "w": 1024,
+      "h": 1024
+    },
+    {
+      "file": "31-froggy-cocoa-note.webp",
+      "name": "Pond Mud Frog Note",
+      "tags": [
+        "froggy",
+        "cute",
+        "file"
+      ],
+      "sha256": "4b322a02c5545c8f80d8a957dbf63c9853e2c35e0f2bf4e0b25dab297ba7d458",
+      "bytes": 11436,
+      "w": 1024,
+      "h": 1024
+    },
+    {
+      "file": "32-froggy-aqua-note.webp",
+      "name": "Pond Aqua Frog Note",
+      "tags": [
+        "froggy",
+        "cute",
+        "file"
+      ],
+      "sha256": "f6315abfbaf9ae04ce7f4154cc324f9f7be42e2692efbf834ca16ad60cc17cfc",
+      "bytes": 13634,
+      "w": 1024,
+      "h": 1024
+    }
+  ]
+}

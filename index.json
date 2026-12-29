@@ -465,6 +465,25 @@
       "added": 1790273003
     },
     {
+      "id": "cinnamoroll-ec2jut",
+      "name": "Cinnamoroll",
+      "author": "prajwal-svm",
+      "license": "CC0-1.0",
+      "tags": [
+        "kawaii",
+        "cute",
+        "pastel",
+        "cinnamoroll",
+        "badge",
+        "folder",
+        "file"
+      ],
+      "count": 32,
+      "hash": "d146e9dc79ad4ee1",
+      "added": 1798506404,
+      "official": true
+    },
+    {
       "id": "classic-art-5rxas2",
       "name": "Classic Art",
       "author": "prajwal-svm",
@@ -970,6 +989,43 @@
       "official": true
     },
     {
+      "id": "cute-froggy-7nzbuf",
+      "name": "Cute Froggy",
+      "author": "prajwal-svm",
+      "license": "CC0-1.0",
+      "tags": [
+        "froggy",
+        "cute",
+        "kawaii",
+        "nature",
+        "icon",
+        "folder",
+        "file"
+      ],
+      "count": 32,
+      "hash": "a05389f374179943",
+      "added": 1798506404,
+      "official": true
+    },
+    {
+      "id": "cute-unicorn-7n76j2",
+      "name": "Cute Unicorn",
+      "author": "prajwal-svm",
+      "license": "CC0-1.0",
+      "tags": [
+        "unicorn",
+        "pastel",
+        "kawaii",
+        "magic",
+        "folder",
+        "file"
+      ],
+      "count": 32,
+      "hash": "3c8da064350c1816",
+      "added": 1798506404,
+      "official": true
+    },
+    {
       "id": "cutesy-pink-gqp6ts",
       "name": "Cutesy Pink",
       "author": "prajwal-svm",
@@ -1089,6 +1145,24 @@
       "count": 19,
       "hash": "6810cd30b973c83b",
       "added": 1790296298
+    },
+    {
+      "id": "dark-tarot-byfzgv",
+      "name": "Dark Tarot",
+      "author": "prajwal-svm",
+      "license": "CC0-1.0",
+      "tags": [
+        "tarot",
+        "dark",
+        "gold",
+        "mystic",
+        "folder",
+        "file"
+      ],
+      "count": 32,
+      "hash": "8771d5b761faf137",
+      "added": 1798506404,
+      "official": true
     },
     {
       "id": "data-structures-in-bricks-phibx3",
@@ -1659,6 +1733,25 @@
       "count": 24,
       "hash": "a2d8c22c1ecb6067",
       "added": 1798503610,
+      "official": true
+    },
+    {
+      "id": "honey-wi4yen",
+      "name": "Honey",
+      "author": "prajwal-svm",
+      "license": "CC0-1.0",
+      "tags": [
+        "honey",
+        "warm",
+        "aesthetic",
+        "nature",
+        "emblem",
+        "folder",
+        "file"
+      ],
+      "count": 32,
+      "hash": "d1b3ca34d111ac2c",
+      "added": 1798506404,
       "official": true
     },
     {
@@ -3465,6 +3558,25 @@
       "count": 30,
       "hash": "a5930f1858534e47",
       "added": 1790296298,
+      "official": true
+    },
+    {
+      "id": "witchcore-cadxva",
+      "name": "Witchcore",
+      "author": "prajwal-svm",
+      "license": "CC0-1.0",
+      "tags": [
+        "witchcore",
+        "goth",
+        "dark",
+        "magic",
+        "icon",
+        "folder",
+        "file"
+      ],
+      "count": 32,
+      "hash": "1f8c3817b6eda4f3",
+      "added": 1798506404,
       "official": true
     },
     {

@@ -1,0 +1,432 @@
+{
+  "version": 2,
+  "id": "dark-tarot-byfzgv",
+  "hash": "8771d5b761faf137",
+  "name": "Dark Tarot",
+  "author": "prajwal-svm",
+  "license": "CC0-1.0",
+  "tags": [
+    "tarot",
+    "dark",
+    "gold",
+    "mystic"
+  ],
+  "skins": [
+    {
+      "file": "01-tarot-sunmoon-badge.webp",
+      "name": "Sun & Crescent Moon (Medallion)",
+      "tags": [
+        "tarot",
+        "dark",
+        "gold"
+      ],
+      "sha256": "932f01c9e98fac4b91d4b354b583265596e04222ebaf20dff507269bf0b966a4",
+      "bytes": 72260,
+      "w": 1024,
+      "h": 1024
+    },
+    {
+      "file": "02-tarot-moth-badge.webp",
+      "name": "Celestial Moth (Medallion)",
+      "tags": [
+        "tarot",
+        "dark",
+        "gold"
+      ],
+      "sha256": "ee60136e6b812399fb81f26b931d031fbc6f54efb6f9f6cd4c3c8c4ef66cd885",
+      "bytes": 73790,
+      "w": 1024,
+      "h": 1024
+    },
+    {
+      "file": "03-tarot-cards-badge.webp",
+      "name": "Tarot Arcana Cards (Medallion)",
+      "tags": [
+        "tarot",
+        "dark",
+        "gold"
+      ],
+      "sha256": "ecc9df684c782934fda79b9825caf5d6c1f259912c610d46635009ede1a0e2a9",
+      "bytes": 75548,
+      "w": 1024,
+      "h": 1024
+    },
+    {
+      "file": "04-tarot-candle-badge.webp",
+      "name": "Ritual Candle (Medallion)",
+      "tags": [
+        "tarot",
+        "dark",
+        "gold"
+      ],
+      "sha256": "de632c57bd22c1a93d1b468c191b13b8c1deda6e54ef7723b0c7132d8b7d1a18",
+      "bytes": 49896,
+      "w": 1024,
+      "h": 1024
+    },
+    {
+      "file": "05-tarot-serpent-badge.webp",
+      "name": "Mystic Serpent (Medallion)",
+      "tags": [
+        "tarot",
+        "dark",
+        "gold"
+      ],
+      "sha256": "138b73ee9cc14308b2320b3111959c369594e4bd8b9803cfb0028c1792dc8699",
+      "bytes": 55674,
+      "w": 1024,
+      "h": 1024
+    },
+    {
+      "file": "06-tarot-dagger-badge.webp",
+      "name": "Athame Dagger (Medallion)",
+      "tags": [
+        "tarot",
+        "dark",
+        "gold"
+      ],
+      "sha256": "c8a9d33436348e5e6ebbb51e9859b6647b15ada3c8b6dc2e7fd27c18f3e2d0a1",
+      "bytes": 54036,
+      "w": 1024,
+      "h": 1024
+    },
+    {
+      "file": "07-tarot-dreamcatcher-badge.webp",
+      "name": "Dreamcatcher (Medallion)",
+      "tags": [
+        "tarot",
+        "dark",
+        "gold"
+      ],
+      "sha256": "f307dce3a72be14f5f26fd908b1caabecb77057b735dea46fc2b70aef4a19896",
+      "bytes": 66702,
+      "w": 1024,
+      "h": 1024
+    },
+    {
+      "file": "08-tarot-feather-badge.webp",
+      "name": "Oracle Feather (Medallion)",
+      "tags": [
+        "tarot",
+        "dark",
+        "gold"
+      ],
+      "sha256": "d59eb8955c489107b3b64195fb2fddf0e52172339702dc2ebaf268418467f900",
+      "bytes": 62650,
+      "w": 1024,
+      "h": 1024
+    },
+    {
+      "file": "09-tarot-obsidian-eye-folder.webp",
+      "name": "Obsidian All-Seeing Folder",
+      "tags": [
+        "tarot",
+        "dark",
+        "folder"
+      ],
+      "sha256": "71840adf8f448348e8f328437217a5f41fe074f19721cb64bdaa68aaaff5397a",
+      "bytes": 28262,
+      "w": 1024,
+      "h": 1024
+    },
+    {
+      "file": "10-tarot-midnight-eye-folder.webp",
+      "name": "Midnight All-Seeing Folder",
+      "tags": [
+        "tarot",
+        "dark",
+        "folder"
+      ],
+      "sha256": "0f1dbc3664734a721404105a7a42ebbc0988c94ea2dfdd321d6f4f1fcef75fae",
+      "bytes": 27288,
+      "w": 1024,
+      "h": 1024
+    },
+    {
+      "file": "11-tarot-void-eye-folder.webp",
+      "name": "Void Black All-Seeing Folder",
+      "tags": [
+        "tarot",
+        "dark",
+        "folder"
+      ],
+      "sha256": "7176282ef5b5b8b96f43719fd5ceb70b1a42437c216bc5c229335e628340539a",
+      "bytes": 28082,
+      "w": 1024,
+      "h": 1024
+    },
+    {
+      "file": "12-tarot-charcoal-eye-folder.webp",
+      "name": "Charcoal All-Seeing Folder",
+      "tags": [
+        "tarot",
+        "dark",
+        "folder"
+      ],
+      "sha256": "bb290a32b5acdeb561f32c91d6de8a292c95ae7bb3a581fdd6eead8c0768763b",
+      "bytes": 26944,
+      "w": 1024,
+      "h": 1024
+    },
+    {
+      "file": "13-tarot-slate-eye-folder.webp",
+      "name": "Dark Slate All-Seeing Folder",
+      "tags": [
+        "tarot",
+        "dark",
+        "folder"
+      ],
+      "sha256": "3972bde33289e28974e8340f47a36f0b2d4e4cd43a967228f935f136fde2271e",
+      "bytes": 28200,
+      "w": 1024,
+      "h": 1024
+    },
+    {
+      "file": "14-tarot-onyx-eye-folder.webp",
+      "name": "Onyx All-Seeing Folder",
+      "tags": [
+        "tarot",
+        "dark",
+        "folder"
+      ],
+      "sha256": "f7c838897d87e2e449dd4357c1f750fdb752b52812c20d3f9039b64d1a67bf6e",
+      "bytes": 27230,
+      "w": 1024,
+      "h": 1024
+    },
+    {
+      "file": "15-tarot-ash-eye-folder.webp",
+      "name": "Smoky Ash All-Seeing Folder",
+      "tags": [
+        "tarot",
+        "dark",
+        "folder"
+      ],
+      "sha256": "dd53bdcd8544becae2fba0b4f34ff16f0759802f3a97adf438d9998c791b19f8",
+      "bytes": 26910,
+      "w": 1024,
+      "h": 1024
+    },
+    {
+      "file": "16-tarot-eclipse-eye-folder.webp",
+      "name": "Eclipse All-Seeing Folder",
+      "tags": [
+        "tarot",
+        "dark",
+        "folder"
+      ],
+      "sha256": "da3395ce4fb0133469faf581583a1e1ee62052e40b6ed60920fc23edf62d7109",
+      "bytes": 27578,
+      "w": 1024,
+      "h": 1024
+    },
+    {
+      "file": "17-tarot-sunmoon-folder.webp",
+      "name": "Sun & Crescent Moon Folder",
+      "tags": [
+        "tarot",
+        "dark",
+        "folder"
+      ],
+      "sha256": "2ae7e5e92b86a42839041fdf4299bbacd0f6a04f5d7074a046eff0a95581e497",
+      "bytes": 41856,
+      "w": 1024,
+      "h": 1024
+    },
+    {
+      "file": "18-tarot-moth-folder.webp",
+      "name": "Celestial Moth Folder",
+      "tags": [
+        "tarot",
+        "dark",
+        "folder"
+      ],
+      "sha256": "108b6bb2f05963bf069e5e49c2ed4f4e3f24e84dbba31adeb377b446ef8c7305",
+      "bytes": 44604,
+      "w": 1024,
+      "h": 1024
+    },
+    {
+      "file": "19-tarot-cards-folder.webp",
+      "name": "Tarot Arcana Cards Folder",
+      "tags": [
+        "tarot",
+        "dark",
+        "folder"
+      ],
+      "sha256": "1e3d7fda7d193ae88b439e89003da9244505240ee09ffc9b1c58ca1b036887d2",
+      "bytes": 44668,
+      "w": 1024,
+      "h": 1024
+    },
+    {
+      "file": "20-tarot-candle-folder.webp",
+      "name": "Ritual Candle Folder",
+      "tags": [
+        "tarot",
+        "dark",
+        "folder"
+      ],
+      "sha256": "0d19a508e43c507b08c9c8deb14faf7c4a018ce64fbe879010cabad3369fb7cf",
+      "bytes": 20788,
+      "w": 1024,
+      "h": 1024
+    },
+    {
+      "file": "21-tarot-serpent-folder.webp",
+      "name": "Mystic Serpent Folder",
+      "tags": [
+        "tarot",
+        "dark",
+        "folder"
+      ],
+      "sha256": "9f88442fbcb8b38646167f24a8242f3364919d694112cf9a81a563a05393056a",
+      "bytes": 26938,
+      "w": 1024,
+      "h": 1024
+    },
+    {
+      "file": "22-tarot-dagger-folder.webp",
+      "name": "Athame Dagger Folder",
+      "tags": [
+        "tarot",
+        "dark",
+        "folder"
+      ],
+      "sha256": "5172bee44070a195459ee83b99073780e2b18fdf219328a1597b4c6af5bdf6ce",
+      "bytes": 24866,
+      "w": 1024,
+      "h": 1024
+    },
+    {
+      "file": "23-tarot-dreamcatcher-folder.webp",
+      "name": "Dreamcatcher Folder",
+      "tags": [
+        "tarot",
+        "dark",
+        "folder"
+      ],
+      "sha256": "0097d346f1cc7cd87971fc87f76132d3423a47872cab799c904734276551b37b",
+      "bytes": 37012,
+      "w": 1024,
+      "h": 1024
+    },
+    {
+      "file": "24-tarot-feather-folder.webp",
+      "name": "Oracle Feather Folder",
+      "tags": [
+        "tarot",
+        "dark",
+        "folder"
+      ],
+      "sha256": "ddea1ecbd66a367b45be08492fe7c59fe8df6a2f1b61ab353bc5f990f2ba8164",
+      "bytes": 33562,
+      "w": 1024,
+      "h": 1024
+    },
+    {
+      "file": "25-tarot-obsidian-file.webp",
+      "name": "Obsidian Grimoire File",
+      "tags": [
+        "tarot",
+        "dark",
+        "file"
+      ],
+      "sha256": "97e58feb871386140eae4e5c5d28a104d1edca9c69317d3f3d80ee4d608794f6",
+      "bytes": 7382,
+      "w": 1024,
+      "h": 1024
+    },
+    {
+      "file": "26-tarot-midnight-file.webp",
+      "name": "Midnight Grimoire File",
+      "tags": [
+        "tarot",
+        "dark",
+        "file"
+      ],
+      "sha256": "0caf4f9d1838a0681a75490b84969b9aaf74bd816c8c36d3cbdf149196af4cac",
+      "bytes": 7386,
+      "w": 1024,
+      "h": 1024
+    },
+    {
+      "file": "27-tarot-void-file.webp",
+      "name": "Void Black Grimoire File",
+      "tags": [
+        "tarot",
+        "dark",
+        "file"
+      ],
+      "sha256": "3fceb005997bfbfa4a9724751c9d826fc5a0d0158b58d02ddf4b8d06b8d4437e",
+      "bytes": 7558,
+      "w": 1024,
+      "h": 1024
+    },
+    {
+      "file": "28-tarot-charcoal-file.webp",
+      "name": "Charcoal Grimoire File",
+      "tags": [
+        "tarot",
+        "dark",
+        "file"
+      ],
+      "sha256": "c2f364ad62c35b359d54a403e4e99f9986c5693a1087ebb7cfca878b5a5c4597",
+      "bytes": 7388,
+      "w": 1024,
+      "h": 1024
+    },
+    {
+      "file": "29-tarot-slate-file.webp",
+      "name": "Dark Slate Grimoire File",
+      "tags": [
+        "tarot",
+        "dark",
+        "file"
+      ],
+      "sha256": "c2a45af02364cc1d49ac2e04852af60e648827027e616a1f3e555b934643d86c",
+      "bytes": 7342,
+      "w": 1024,
+      "h": 1024
+    },
+    {
+      "file": "30-tarot-onyx-file.webp",
+      "name": "Onyx Grimoire File",
+      "tags": [
+        "tarot",
+        "dark",
+        "file"
+      ],
+      "sha256": "23618d9978342346e74b38925bfab7049c2008fc818a904dd39274502d413407",
+      "bytes": 7480,
+      "w": 1024,
+      "h": 1024
+    },
+    {
+      "file": "31-tarot-ash-file.webp",
+      "name": "Smoky Ash Grimoire File",
+      "tags": [
+        "tarot",
+        "dark",
+        "file"
+      ],
+      "sha256": "ed7c6bb645f4a8b6316d4fbe803427e41303f211f6b97cb210c5a4e032c55edc",
+      "bytes": 7450,
+      "w": 1024,
+      "h": 1024
+    },
+    {
+      "file": "32-tarot-eclipse-file.webp",
+      "name": "Eclipse Grimoire File",
+      "tags": [
+        "tarot",
+        "dark",
+        "file"
+      ],
+      "sha256": "cf5fdc930878c3496afdef4562ff94f21c865307fecaa993faac29fd53c443ab",
+      "bytes": 7448,
+      "w": 1024,
+      "h": 1024
+    }
+  ]
+}

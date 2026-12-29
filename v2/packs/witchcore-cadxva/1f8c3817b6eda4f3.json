@@ -1,0 +1,432 @@
+{
+  "version": 2,
+  "id": "witchcore-cadxva",
+  "hash": "1f8c3817b6eda4f3",
+  "name": "Witchcore",
+  "author": "prajwal-svm",
+  "license": "CC0-1.0",
+  "tags": [
+    "witchcore",
+    "goth",
+    "dark",
+    "magic"
+  ],
+  "skins": [
+    {
+      "file": "01-witchcore-hat-icon.webp",
+      "name": "Witch Hat (Icon)",
+      "tags": [
+        "witchcore",
+        "goth",
+        "icon"
+      ],
+      "sha256": "d2012ad7f21cb300e09161b18cc513e65b9d0a2535cd36f8e2a52c2a97b760de",
+      "bytes": 41988,
+      "w": 1024,
+      "h": 1024
+    },
+    {
+      "file": "02-witchcore-crystals-icon.webp",
+      "name": "Amethyst Crystals (Icon)",
+      "tags": [
+        "witchcore",
+        "goth",
+        "icon"
+      ],
+      "sha256": "370834637f61771d2515af2672468e4a1a3a37b127ab03e036b3b736f079dd61",
+      "bytes": 28782,
+      "w": 1024,
+      "h": 1024
+    },
+    {
+      "file": "03-witchcore-moon-icon.webp",
+      "name": "Crescent Moon (Icon)",
+      "tags": [
+        "witchcore",
+        "goth",
+        "icon"
+      ],
+      "sha256": "d1989ae992ffc1c3ca7bc4e8b43eb07ff2a3ef03a735c25f64f1c31a596845ad",
+      "bytes": 45908,
+      "w": 1024,
+      "h": 1024
+    },
+    {
+      "file": "04-witchcore-skullcandles-icon.webp",
+      "name": "Skull & Candles (Icon)",
+      "tags": [
+        "witchcore",
+        "goth",
+        "icon"
+      ],
+      "sha256": "a1a988448dd07517e2174f6ab3bf07fefd577f8fbf3b47f689b47fcb8508a6a4",
+      "bytes": 24836,
+      "w": 1024,
+      "h": 1024
+    },
+    {
+      "file": "05-witchcore-mushroom-icon.webp",
+      "name": "Amanita Mushroom (Icon)",
+      "tags": [
+        "witchcore",
+        "goth",
+        "icon"
+      ],
+      "sha256": "d667ec3ef4e3403ae1774cd4e94d49e5334afbd8c0826406d02a27b7bb59c8da",
+      "bytes": 36654,
+      "w": 1024,
+      "h": 1024
+    },
+    {
+      "file": "06-witchcore-tarot-icon.webp",
+      "name": "Arcana Tarot Cards (Icon)",
+      "tags": [
+        "witchcore",
+        "goth",
+        "icon"
+      ],
+      "sha256": "5b49778b09bb30eac8b078f3e8530feaf835055dc92b5e95154a0991a9563ed9",
+      "bytes": 59532,
+      "w": 1024,
+      "h": 1024
+    },
+    {
+      "file": "07-witchcore-grimoire-icon.webp",
+      "name": "Floating Grimoire (Icon)",
+      "tags": [
+        "witchcore",
+        "goth",
+        "icon"
+      ],
+      "sha256": "44738d8acefed8e863e727da93ff5f65bdb6d014678fd9d6af0e0a7f98ae05d6",
+      "bytes": 37832,
+      "w": 1024,
+      "h": 1024
+    },
+    {
+      "file": "08-witchcore-dagger-icon.webp",
+      "name": "Ruby Ritual Dagger (Icon)",
+      "tags": [
+        "witchcore",
+        "goth",
+        "icon"
+      ],
+      "sha256": "00198881d9ef32f5df5271a50656dee91cb5c796b1d29c7f691e5b86eebb7ca6",
+      "bytes": 11558,
+      "w": 1024,
+      "h": 1024
+    },
+    {
+      "file": "09-witchcore-plum-web-folder.webp",
+      "name": "Dusk Plum Spiderweb Folder",
+      "tags": [
+        "witchcore",
+        "goth",
+        "folder"
+      ],
+      "sha256": "fc11b65859a81c76abd571242beeb1f62b9c6cf3db8fc048566f3d976d8de874",
+      "bytes": 26632,
+      "w": 1024,
+      "h": 1024
+    },
+    {
+      "file": "10-witchcore-obsidian-web-folder.webp",
+      "name": "Obsidian Night Spiderweb Folder",
+      "tags": [
+        "witchcore",
+        "goth",
+        "folder"
+      ],
+      "sha256": "7437a7b7935eecdc7dd998cb81d4946b5f78a17e1312b754e652d2cceec5184b",
+      "bytes": 21556,
+      "w": 1024,
+      "h": 1024
+    },
+    {
+      "file": "11-witchcore-rust-web-folder.webp",
+      "name": "Cauldron Rust Spiderweb Folder",
+      "tags": [
+        "witchcore",
+        "goth",
+        "folder"
+      ],
+      "sha256": "e2df5930b1733a8238da0dadb0765b7a5ed2ffdfe7f2d4d3f7677107348bba42",
+      "bytes": 30924,
+      "w": 1024,
+      "h": 1024
+    },
+    {
+      "file": "12-witchcore-pumpkin-web-folder.webp",
+      "name": "Pumpkin Ember Spiderweb Folder",
+      "tags": [
+        "witchcore",
+        "goth",
+        "folder"
+      ],
+      "sha256": "d0935c71e422d7bfb153c1df036234eae5d661175d0d7618fb4a25d41996a729",
+      "bytes": 35352,
+      "w": 1024,
+      "h": 1024
+    },
+    {
+      "file": "13-witchcore-crimson-web-folder.webp",
+      "name": "Blood Moon Spiderweb Folder",
+      "tags": [
+        "witchcore",
+        "goth",
+        "folder"
+      ],
+      "sha256": "b9475c08b997e3aba5653627b0d46774a21ef722fc1bb8570cfbd15eb1e898b3",
+      "bytes": 29442,
+      "w": 1024,
+      "h": 1024
+    },
+    {
+      "file": "14-witchcore-magenta-web-folder.webp",
+      "name": "Hex Magenta Spiderweb Folder",
+      "tags": [
+        "witchcore",
+        "goth",
+        "folder"
+      ],
+      "sha256": "e017c2e4168bf21c5bedc01c46d85aa33e52bc491bd1031c617d943050388676",
+      "bytes": 38244,
+      "w": 1024,
+      "h": 1024
+    },
+    {
+      "file": "15-witchcore-mauve-web-folder.webp",
+      "name": "Potion Mauve Spiderweb Folder",
+      "tags": [
+        "witchcore",
+        "goth",
+        "folder"
+      ],
+      "sha256": "81dfd68b1fe515229176251a4f15a7d28cb011c8e2f0a92f0d2e547509c8f3bc",
+      "bytes": 35522,
+      "w": 1024,
+      "h": 1024
+    },
+    {
+      "file": "16-witchcore-indigo-web-folder.webp",
+      "name": "Midnight Indigo Spiderweb Folder",
+      "tags": [
+        "witchcore",
+        "goth",
+        "folder"
+      ],
+      "sha256": "c521a3cd4fdd656b9bae0b7b14250e9427185b427be9a5601ebd8e14728b783f",
+      "bytes": 23500,
+      "w": 1024,
+      "h": 1024
+    },
+    {
+      "file": "17-witchcore-hat-folder.webp",
+      "name": "Witch Hat Folder",
+      "tags": [
+        "witchcore",
+        "goth",
+        "folder"
+      ],
+      "sha256": "cabf874ff8eca0b7b54de4e0eb657c651577c0221d7dc87d03aea624fb1014db",
+      "bytes": 32182,
+      "w": 1024,
+      "h": 1024
+    },
+    {
+      "file": "18-witchcore-crystals-folder.webp",
+      "name": "Amethyst Crystals Folder",
+      "tags": [
+        "witchcore",
+        "goth",
+        "folder"
+      ],
+      "sha256": "90b6fa87c7b843efdaafc4ef4bbe33fa632b3e13c3caba00be9905323816f890",
+      "bytes": 37244,
+      "w": 1024,
+      "h": 1024
+    },
+    {
+      "file": "19-witchcore-moon-folder.webp",
+      "name": "Crescent Moon Folder",
+      "tags": [
+        "witchcore",
+        "goth",
+        "folder"
+      ],
+      "sha256": "890fcbaf036212d9c10f6ec45ed97ced594cad0b0156f47494c4f1ceddc1dd19",
+      "bytes": 35230,
+      "w": 1024,
+      "h": 1024
+    },
+    {
+      "file": "20-witchcore-skullcandles-folder.webp",
+      "name": "Skull & Candles Folder",
+      "tags": [
+        "witchcore",
+        "goth",
+        "folder"
+      ],
+      "sha256": "d03766ece325c656ef2a195fe626e2ae2c8dc213e9df340eee6035915be39ffa",
+      "bytes": 28252,
+      "w": 1024,
+      "h": 1024
+    },
+    {
+      "file": "21-witchcore-mushroom-folder.webp",
+      "name": "Amanita Mushroom Folder",
+      "tags": [
+        "witchcore",
+        "goth",
+        "folder"
+      ],
+      "sha256": "3af125c44d4c6f24139b447652614b4d3daa990da1c5512afe62348e41495586",
+      "bytes": 31582,
+      "w": 1024,
+      "h": 1024
+    },
+    {
+      "file": "22-witchcore-tarot-folder.webp",
+      "name": "Arcana Tarot Cards Folder",
+      "tags": [
+        "witchcore",
+        "goth",
+        "folder"
+      ],
+      "sha256": "92365fc61ea689503abd1e0a468fa65d362bdaf5aa475bfa61ae4c0cb5c019fd",
+      "bytes": 47904,
+      "w": 1024,
+      "h": 1024
+    },
+    {
+      "file": "23-witchcore-grimoire-folder.webp",
+      "name": "Floating Grimoire Folder",
+      "tags": [
+        "witchcore",
+        "goth",
+        "folder"
+      ],
+      "sha256": "83f49db0621c31e456f9cb359d0d62623146ebaab3be2ff3affe7155ff15af08",
+      "bytes": 44498,
+      "w": 1024,
+      "h": 1024
+    },
+    {
+      "file": "24-witchcore-dagger-folder.webp",
+      "name": "Ruby Ritual Dagger Folder",
+      "tags": [
+        "witchcore",
+        "goth",
+        "folder"
+      ],
+      "sha256": "b6ab5cc227afeb7e4e1e74b6bc8e94e6e04f8f7b0dd1a82fd734596c996b8eea",
+      "bytes": 14190,
+      "w": 1024,
+      "h": 1024
+    },
+    {
+      "file": "25-witchcore-plum-spider-file.webp",
+      "name": "Dusk Plum Spider File",
+      "tags": [
+        "witchcore",
+        "goth",
+        "file"
+      ],
+      "sha256": "fd1c516908aabfcf5b2cc5caac2384f8d72c453aa256610f39f29de24923456f",
+      "bytes": 16042,
+      "w": 1024,
+      "h": 1024
+    },
+    {
+      "file": "26-witchcore-obsidian-spider-file.webp",
+      "name": "Obsidian Night Spider File",
+      "tags": [
+        "witchcore",
+        "goth",
+        "file"
+      ],
+      "sha256": "3ed7c7d8318d86d7e4f88501e2c3a02857bcfd287dba0394050c28eb2a212fd2",
+      "bytes": 14034,
+      "w": 1024,
+      "h": 1024
+    },
+    {
+      "file": "27-witchcore-rust-spider-file.webp",
+      "name": "Cauldron Rust Spider File",
+      "tags": [
+        "witchcore",
+        "goth",
+        "file"
+      ],
+      "sha256": "802bd48bc29ac3a2c07ac9fc38a80c78e05f634b2981deb60cf06dd52f0c5fbe",
+      "bytes": 18066,
+      "w": 1024,
+      "h": 1024
+    },
+    {
+      "file": "28-witchcore-pumpkin-spider-file.webp",
+      "name": "Pumpkin Ember Spider File",
+      "tags": [
+        "witchcore",
+        "goth",
+        "file"
+      ],
+      "sha256": "dd300b5c772a0143ae80563cacb8b8dfab2dc8b663425a9da0db3e1255690794",
+      "bytes": 20360,
+      "w": 1024,
+      "h": 1024
+    },
+    {
+      "file": "29-witchcore-crimson-spider-file.webp",
+      "name": "Blood Moon Spider File",
+      "tags": [
+        "witchcore",
+        "goth",
+        "file"
+      ],
+      "sha256": "30a42a0f5c98dd2e579195f21c83ed4b8f60d6e5689ec765b788bec3fd44d96a",
+      "bytes": 17644,
+      "w": 1024,
+      "h": 1024
+    },
+    {
+      "file": "30-witchcore-magenta-spider-file.webp",
+      "name": "Hex Magenta Spider File",
+      "tags": [
+        "witchcore",
+        "goth",
+        "file"
+      ],
+      "sha256": "90a2593ecf88e6ad171b7771699b040f791b18398b596053a0c661dd2bff87d5",
+      "bytes": 21480,
+      "w": 1024,
+      "h": 1024
+    },
+    {
+      "file": "31-witchcore-mauve-spider-file.webp",
+      "name": "Potion Mauve Spider File",
+      "tags": [
+        "witchcore",
+        "goth",
+        "file"
+      ],
+      "sha256": "6aa266b10a40834b636374ce8cc15d8d714a1e3040c96600740f5947cc6afc62",
+      "bytes": 20400,
+      "w": 1024,
+      "h": 1024
+    },
+    {
+      "file": "32-witchcore-indigo-spider-file.webp",
+      "name": "Midnight Indigo Spider File",
+      "tags": [
+        "witchcore",
+        "goth",
+        "file"
+      ],
+      "sha256": "72b4ffcc356555ef82df708ae1e8a596125f481635eca9374a1a4a85eea36fc4",
+      "bytes": 15038,
+      "w": 1024,
+      "h": 1024
+    }
+  ]
+}

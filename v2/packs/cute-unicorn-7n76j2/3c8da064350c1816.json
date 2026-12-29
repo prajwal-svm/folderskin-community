@@ -1,0 +1,432 @@
+{
+  "version": 2,
+  "id": "cute-unicorn-7n76j2",
+  "hash": "3c8da064350c1816",
+  "name": "Cute Unicorn",
+  "author": "prajwal-svm",
+  "license": "CC0-1.0",
+  "tags": [
+    "unicorn",
+    "pastel",
+    "kawaii",
+    "magic"
+  ],
+  "skins": [
+    {
+      "file": "01-unicorn-horn-icon.webp",
+      "name": "Rainbow Horn (Icon)",
+      "tags": [
+        "unicorn",
+        "pastel",
+        "magic"
+      ],
+      "sha256": "63c75a4286c2c604e9f3d01f798acd7b44ed2423d42f423a34c627657079521a",
+      "bytes": 31858,
+      "w": 1024,
+      "h": 1024
+    },
+    {
+      "file": "02-unicorn-crystalball-icon.webp",
+      "name": "Crystal Ball (Icon)",
+      "tags": [
+        "unicorn",
+        "pastel",
+        "magic"
+      ],
+      "sha256": "abfb66d3c9ee4594bdc1193427a9f53d7802263297d0f8a6324fdea268ab76fe",
+      "bytes": 42570,
+      "w": 1024,
+      "h": 1024
+    },
+    {
+      "file": "03-unicorn-wand-icon.webp",
+      "name": "Star Magic Wand (Icon)",
+      "tags": [
+        "unicorn",
+        "pastel",
+        "magic"
+      ],
+      "sha256": "6eca4313380ba47f3220ad358e9db24c17f74e0e373ef851e22583e953f247ae",
+      "bytes": 15892,
+      "w": 1024,
+      "h": 1024
+    },
+    {
+      "file": "04-unicorn-spellbook-icon.webp",
+      "name": "Magic Spellbook (Icon)",
+      "tags": [
+        "unicorn",
+        "pastel",
+        "magic"
+      ],
+      "sha256": "c31571250c6fdaaf48f0763eddf08ba01100d297d06141450de1f9eea9c168f8",
+      "bytes": 35230,
+      "w": 1024,
+      "h": 1024
+    },
+    {
+      "file": "05-unicorn-diamond-icon.webp",
+      "name": "Pink Diamond (Icon)",
+      "tags": [
+        "unicorn",
+        "pastel",
+        "magic"
+      ],
+      "sha256": "f62c686165e90ef1e6f9c60d894a10a26554782b87d8294401caa8196ae91c73",
+      "bytes": 17554,
+      "w": 1024,
+      "h": 1024
+    },
+    {
+      "file": "06-unicorn-quartz-icon.webp",
+      "name": "Quartz Crystal (Icon)",
+      "tags": [
+        "unicorn",
+        "pastel",
+        "magic"
+      ],
+      "sha256": "e688ae1768ae128a43c60608d6a73f4e24ba89f556587168a812621da8e1126c",
+      "bytes": 9388,
+      "w": 1024,
+      "h": 1024
+    },
+    {
+      "file": "07-unicorn-twingems-icon.webp",
+      "name": "Twin Magic Gems (Icon)",
+      "tags": [
+        "unicorn",
+        "pastel",
+        "magic"
+      ],
+      "sha256": "7ac55a71909252d1d841fb16af8fab570613c3092cd9a2342916c4d709ae3fa9",
+      "bytes": 40766,
+      "w": 1024,
+      "h": 1024
+    },
+    {
+      "file": "08-unicorn-emerald-icon.webp",
+      "name": "Mint Gem (Icon)",
+      "tags": [
+        "unicorn",
+        "pastel",
+        "magic"
+      ],
+      "sha256": "4bd4d0a13ca7423ce096c79582556861a95ef536d879881ade903e659cc33fb5",
+      "bytes": 9444,
+      "w": 1024,
+      "h": 1024
+    },
+    {
+      "file": "09-unicorn-cream-folder.webp",
+      "name": "Peach Cream Unicorn Folder",
+      "tags": [
+        "unicorn",
+        "kawaii",
+        "folder"
+      ],
+      "sha256": "34747ef338851f88354873f9d498799b0720d06b57fcd8710c26a95a1273e540",
+      "bytes": 31512,
+      "w": 1024,
+      "h": 1024
+    },
+    {
+      "file": "10-unicorn-pink-folder.webp",
+      "name": "Bubblegum Pink Unicorn Folder",
+      "tags": [
+        "unicorn",
+        "kawaii",
+        "folder"
+      ],
+      "sha256": "8450874b2a44f9c7765551d58c60efe97e23155e02eecef6c730913c95fb4e75",
+      "bytes": 29210,
+      "w": 1024,
+      "h": 1024
+    },
+    {
+      "file": "11-unicorn-sky-folder.webp",
+      "name": "Pastel Sky Unicorn Folder",
+      "tags": [
+        "unicorn",
+        "kawaii",
+        "folder"
+      ],
+      "sha256": "3f061d77134cc26e27f33b277e6fc839337a67eed5525d628e125618bb950fed",
+      "bytes": 31806,
+      "w": 1024,
+      "h": 1024
+    },
+    {
+      "file": "12-unicorn-mint-folder.webp",
+      "name": "Pastel Mint Unicorn Folder",
+      "tags": [
+        "unicorn",
+        "kawaii",
+        "folder"
+      ],
+      "sha256": "a87e2a7829b9a220b20933107dee10f11c8285ed57ea376aa286a15774973304",
+      "bytes": 31550,
+      "w": 1024,
+      "h": 1024
+    },
+    {
+      "file": "13-unicorn-lavender-folder.webp",
+      "name": "Soft Lilac Unicorn Folder",
+      "tags": [
+        "unicorn",
+        "kawaii",
+        "folder"
+      ],
+      "sha256": "1e37cf936a4cadc64a8bb6b723997291c2f4a42523c9935c64bd570aa9af360d",
+      "bytes": 30234,
+      "w": 1024,
+      "h": 1024
+    },
+    {
+      "file": "14-unicorn-butter-folder.webp",
+      "name": "Lemon Sparkle Unicorn Folder",
+      "tags": [
+        "unicorn",
+        "kawaii",
+        "folder"
+      ],
+      "sha256": "6ee19b28b81dee742284f47af8106b7f46693ea9d0a6eb5ab6470143450edcf7",
+      "bytes": 31100,
+      "w": 1024,
+      "h": 1024
+    },
+    {
+      "file": "15-unicorn-blush-folder.webp",
+      "name": "Sakura Blush Unicorn Folder",
+      "tags": [
+        "unicorn",
+        "kawaii",
+        "folder"
+      ],
+      "sha256": "c5a196f7d6faeebda682842d8d66f0334d682c42eb9d3b7882011399692109d9",
+      "bytes": 31154,
+      "w": 1024,
+      "h": 1024
+    },
+    {
+      "file": "16-unicorn-aqua-folder.webp",
+      "name": "Unicorn Aqua Unicorn Folder",
+      "tags": [
+        "unicorn",
+        "kawaii",
+        "folder"
+      ],
+      "sha256": "e401769a0c32a34f05ec1c97ae9a546e3ba8d9113ee7072f5e2825a8cf0f78e2",
+      "bytes": 31968,
+      "w": 1024,
+      "h": 1024
+    },
+    {
+      "file": "17-unicorn-horn-folder.webp",
+      "name": "Rainbow Horn Folder",
+      "tags": [
+        "unicorn",
+        "pastel",
+        "folder"
+      ],
+      "sha256": "ee7f28645dc6c08fa7dea7f6cdbaa1f52dcbb9287ee6b301cae5e3b99f9fc4e2",
+      "bytes": 32864,
+      "w": 1024,
+      "h": 1024
+    },
+    {
+      "file": "18-unicorn-crystalball-folder.webp",
+      "name": "Crystal Ball Folder",
+      "tags": [
+        "unicorn",
+        "pastel",
+        "folder"
+      ],
+      "sha256": "edfba4648cc6a3962e7bc23ffb457ae771ec787709ef83815ec7fe0c4394f491",
+      "bytes": 39124,
+      "w": 1024,
+      "h": 1024
+    },
+    {
+      "file": "19-unicorn-wand-folder.webp",
+      "name": "Star Magic Wand Folder",
+      "tags": [
+        "unicorn",
+        "pastel",
+        "folder"
+      ],
+      "sha256": "0f2b852b4218ca51c0e1f352c0ea915fa5e50111bcb0353821988b4a3b816f65",
+      "bytes": 24724,
+      "w": 1024,
+      "h": 1024
+    },
+    {
+      "file": "20-unicorn-spellbook-folder.webp",
+      "name": "Magic Spellbook Folder",
+      "tags": [
+        "unicorn",
+        "pastel",
+        "folder"
+      ],
+      "sha256": "b0b20ef622fa739d7d796da8468f3869d0a9b804cd362c22ba41599547c280b7",
+      "bytes": 41932,
+      "w": 1024,
+      "h": 1024
+    },
+    {
+      "file": "21-unicorn-diamond-folder.webp",
+      "name": "Pink Diamond Folder",
+      "tags": [
+        "unicorn",
+        "pastel",
+        "folder"
+      ],
+      "sha256": "c772d40bba428d34d348d072119502d00921e3e923d6e70cefb259e59bad1b20",
+      "bytes": 26616,
+      "w": 1024,
+      "h": 1024
+    },
+    {
+      "file": "22-unicorn-quartz-folder.webp",
+      "name": "Quartz Crystal Folder",
+      "tags": [
+        "unicorn",
+        "pastel",
+        "folder"
+      ],
+      "sha256": "1d830646233b1df691f80667949de172a6e6055de07149389a486f09ff313ce0",
+      "bytes": 19142,
+      "w": 1024,
+      "h": 1024
+    },
+    {
+      "file": "23-unicorn-twingems-folder.webp",
+      "name": "Twin Magic Gems Folder",
+      "tags": [
+        "unicorn",
+        "pastel",
+        "folder"
+      ],
+      "sha256": "ff3ab214d4e65a2b4e220fa3cec4f58b09a1b286f4a7eefa6028626440a46d92",
+      "bytes": 46370,
+      "w": 1024,
+      "h": 1024
+    },
+    {
+      "file": "24-unicorn-emerald-folder.webp",
+      "name": "Mint Gem Folder",
+      "tags": [
+        "unicorn",
+        "pastel",
+        "folder"
+      ],
+      "sha256": "11a91d38399f4e1f32f1fbb780ea839b0a47644f32f9bfbac7d52f4495d3ea52",
+      "bytes": 19630,
+      "w": 1024,
+      "h": 1024
+    },
+    {
+      "file": "25-unicorn-cream-file.webp",
+      "name": "Peach Cream Sparkle File",
+      "tags": [
+        "unicorn",
+        "pastel",
+        "file"
+      ],
+      "sha256": "74466a40e4b7cca36b22e5241ea9f3e2440586fedc23f3e7c19450eae5cac8a9",
+      "bytes": 15646,
+      "w": 1024,
+      "h": 1024
+    },
+    {
+      "file": "26-unicorn-pink-file.webp",
+      "name": "Bubblegum Pink Sparkle File",
+      "tags": [
+        "unicorn",
+        "pastel",
+        "file"
+      ],
+      "sha256": "8448124bb9eb601e4ba06e832eeb7b27f279faaeea2d5b0b3038acd1b1242f54",
+      "bytes": 14044,
+      "w": 1024,
+      "h": 1024
+    },
+    {
+      "file": "27-unicorn-sky-file.webp",
+      "name": "Pastel Sky Sparkle File",
+      "tags": [
+        "unicorn",
+        "pastel",
+        "file"
+      ],
+      "sha256": "26e4f4227f88620b0de18f9ac0eb3af8259e69ffd4baad8698bbb7eb063b8246",
+      "bytes": 15724,
+      "w": 1024,
+      "h": 1024
+    },
+    {
+      "file": "28-unicorn-mint-file.webp",
+      "name": "Pastel Mint Sparkle File",
+      "tags": [
+        "unicorn",
+        "pastel",
+        "file"
+      ],
+      "sha256": "c10dea45eb1f63a8a49edfcee362763da0437f3953bb9f252665f1da150d5362",
+      "bytes": 15290,
+      "w": 1024,
+      "h": 1024
+    },
+    {
+      "file": "29-unicorn-lavender-file.webp",
+      "name": "Soft Lilac Sparkle File",
+      "tags": [
+        "unicorn",
+        "pastel",
+        "file"
+      ],
+      "sha256": "2743a4c34f32d5a21077fc861a937e970d179ed13c675b7e8d5459e5c7d5bf4b",
+      "bytes": 14412,
+      "w": 1024,
+      "h": 1024
+    },
+    {
+      "file": "30-unicorn-butter-file.webp",
+      "name": "Lemon Sparkle Sparkle File",
+      "tags": [
+        "unicorn",
+        "pastel",
+        "file"
+      ],
+      "sha256": "d06e9e0cb98ca47f806adef62bf6ffd2078e30a6c3343254d0eb460a5f7580dc",
+      "bytes": 14840,
+      "w": 1024,
+      "h": 1024
+    },
+    {
+      "file": "31-unicorn-blush-file.webp",
+      "name": "Sakura Blush Sparkle File",
+      "tags": [
+        "unicorn",
+        "pastel",
+        "file"
+      ],
+      "sha256": "70b8a60c04671f13070987c093f3087bdf280c9445ec35592822d424bd0ff88c",
+      "bytes": 15338,
+      "w": 1024,
+      "h": 1024
+    },
+    {
+      "file": "32-unicorn-aqua-file.webp",
+      "name": "Unicorn Aqua Sparkle File",
+      "tags": [
+        "unicorn",
+        "pastel",
+        "file"
+      ],
+      "sha256": "5043fdc1eb861728ed30f33e32bdd1948b7196bbedc5baa982cb495f5380572a",
+      "bytes": 15416,
+      "w": 1024,
+      "h": 1024
+    }
+  ]
+}

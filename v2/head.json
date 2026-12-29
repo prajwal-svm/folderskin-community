@@ -1,12 +1,12 @@
 {
   "version": 2,
-  "generation": "5f860b4e0fcbcc36",
-  "packs": 78,
-  "skins": 1532,
+  "generation": "c43b8373b1c80403",
+  "packs": 84,
+  "skins": 1724,
   "catalog": {
-    "url": "catalog/5f860b4e0fcbcc36.sqlite.gz",
-    "sha256": "7632b7e415053019b385c9437c632a09f52a1feeae2c4799e3d4812999d78550",
-    "bytes": 293894
+    "url": "catalog/c43b8373b1c80403.sqlite.gz",
+    "sha256": "550053e9c6fecf273b0917e9c0f75ec2d6d357e7f8409efd73d3835d770202c4",
+    "bytes": 305582
   },
   "featured": [
     "illustrated-premium-q5ra4y",
@@ -52,13 +52,20 @@
     "bambi-fslnog",
     "cute-bunny-6s7mhv",
     "daisy-flower-og3ahi",
-    "trippy-wwcah4"
+    "trippy-wwcah4",
+    "cinnamoroll-ec2jut",
+    "honey-wi4yen",
+    "dark-tarot-byfzgv",
+    "cute-froggy-7nzbuf",
+    "cute-unicorn-7n76j2",
+    "witchcore-cadxva"
   ],
   "official": [
     "adventure-time-2wzifa",
     "attack-on-titan-yc6hph",
     "bambi-fslnog",
     "black-clover-fp2rff",
+    "cinnamoroll-ec2jut",
     "classic-art-5rxas2",
     "coquette-colorful-rcl5mq",
     "coquette-pink-unejqc",
@@ -67,8 +74,11 @@
     "cozy-christmas-pjtzvn",
     "crystal-acrylic-22d2nr",
     "cute-bunny-6s7mhv",
+    "cute-froggy-7nzbuf",
+    "cute-unicorn-7n76j2",
     "cutesy-pink-gqp6ts",
     "daisy-flower-og3ahi",
+    "dark-tarot-byfzgv",
     "death-note-qyvdl4",
     "demon-slayer-7gpflq",
     "dr-stone-hoxqij",
@@ -77,6 +87,7 @@
     "greek-art-djsofb",
     "groovy-peace-tms2pj",
     "haikyu-s6nao7",
+    "honey-wi4yen",
     "howl-s-moving-castle-lpso3z",
     "illustrated-premium-q5ra4y",
     "japanese-aesthetic-7hxohe",
@@ -103,6 +114,7 @@
     "trippy-wwcah4",
     "us-national-parks-c6setq",
     "watercolour-world-rt2klu",
+    "witchcore-cadxva",
     "y2k-chrome-oqpxgw",
     "zom-100-q6f5l5"
   ],

@@ -1,0 +1,432 @@
+{
+  "version": 2,
+  "id": "honey-wi4yen",
+  "hash": "d1b3ca34d111ac2c",
+  "name": "Honey",
+  "author": "prajwal-svm",
+  "license": "CC0-1.0",
+  "tags": [
+    "honey",
+    "warm",
+    "aesthetic",
+    "nature"
+  ],
+  "skins": [
+    {
+      "file": "01-honey-bee-hex.webp",
+      "name": "Honeybee (Hexagon)",
+      "tags": [
+        "honey",
+        "nature",
+        "emblem"
+      ],
+      "sha256": "f8749e6410f8936a030cd18fd72a86f0d399c7e0ffd0f4c4772b199f71036692",
+      "bytes": 32510,
+      "w": 1024,
+      "h": 1024
+    },
+    {
+      "file": "02-honey-honeycomb-hex.webp",
+      "name": "Honeycomb (Hexagon)",
+      "tags": [
+        "honey",
+        "nature",
+        "emblem"
+      ],
+      "sha256": "fdff8b6fc0d7d3c2fda84bf04730e7251187b63a212c81928dbfebfff25699f7",
+      "bytes": 21174,
+      "w": 1024,
+      "h": 1024
+    },
+    {
+      "file": "03-honey-skep-hex.webp",
+      "name": "Beehive Skep (Hexagon)",
+      "tags": [
+        "honey",
+        "nature",
+        "emblem"
+      ],
+      "sha256": "c01603bec3bb77259454151256db75750f5199bb1038939e3b9957167d1e6019",
+      "bytes": 28750,
+      "w": 1024,
+      "h": 1024
+    },
+    {
+      "file": "04-honey-dippers-hex.webp",
+      "name": "Honey Dippers (Hexagon)",
+      "tags": [
+        "honey",
+        "nature",
+        "emblem"
+      ],
+      "sha256": "4ffb4d58ddb124d2ded700ae4c45f519cd6985cf769b2fd28cf9e44f015c30a4",
+      "bytes": 36074,
+      "w": 1024,
+      "h": 1024
+    },
+    {
+      "file": "05-honey-daisy-hex.webp",
+      "name": "Golden Daisy (Hexagon)",
+      "tags": [
+        "honey",
+        "nature",
+        "emblem"
+      ],
+      "sha256": "e568e9b70cea220e9b4a1e1d759d251953edbb0661c52861254e07b27290178a",
+      "bytes": 46248,
+      "w": 1024,
+      "h": 1024
+    },
+    {
+      "file": "06-honey-beebox-hex.webp",
+      "name": "Apiary Hive Box (Hexagon)",
+      "tags": [
+        "honey",
+        "nature",
+        "emblem"
+      ],
+      "sha256": "0dab00ebce0f9175eb6fb4a9865cba84542908f16bec9bf241127622d925f517",
+      "bytes": 21358,
+      "w": 1024,
+      "h": 1024
+    },
+    {
+      "file": "07-honey-barrel-hex.webp",
+      "name": "Honey Barrel (Hexagon)",
+      "tags": [
+        "honey",
+        "nature",
+        "emblem"
+      ],
+      "sha256": "c9f520ed9ca7983756780bf1d88e5893dd600d4a798ca392f6a26bbf8b426c9d",
+      "bytes": 22256,
+      "w": 1024,
+      "h": 1024
+    },
+    {
+      "file": "08-honey-bluebell-hex.webp",
+      "name": "Meadow Bellflower (Hexagon)",
+      "tags": [
+        "honey",
+        "nature",
+        "emblem"
+      ],
+      "sha256": "26034db2a3c5dce16212d0906438be906c73761e3ebd7a382abda712a70ad5fa",
+      "bytes": 26586,
+      "w": 1024,
+      "h": 1024
+    },
+    {
+      "file": "09-sunflower-vertical-folder.webp",
+      "name": "Sunflower Honey Open Folder",
+      "tags": [
+        "honey",
+        "warm",
+        "folder"
+      ],
+      "sha256": "61cd91fbaac38d550a6c5a6b7b65538794f1e92ec94337d89890fb24ffa9d904",
+      "bytes": 7790,
+      "w": 1024,
+      "h": 1024
+    },
+    {
+      "file": "10-marigold-vertical-folder.webp",
+      "name": "Marigold Honey Open Folder",
+      "tags": [
+        "honey",
+        "warm",
+        "folder"
+      ],
+      "sha256": "bf093bba098e45f9719ca705ffbb8c4a1496ad5187bbcfc51f01ebc0936c9b32",
+      "bytes": 7508,
+      "w": 1024,
+      "h": 1024
+    },
+    {
+      "file": "11-cream-vertical-folder.webp",
+      "name": "Cream Nectar Open Folder",
+      "tags": [
+        "honey",
+        "warm",
+        "folder"
+      ],
+      "sha256": "69bc00670dd72d38dc27ebfb243f20f45c8f5c248eb7be54edc46d6c38fd00b6",
+      "bytes": 8388,
+      "w": 1024,
+      "h": 1024
+    },
+    {
+      "file": "12-amber-vertical-folder.webp",
+      "name": "Amber Syrup Open Folder",
+      "tags": [
+        "honey",
+        "warm",
+        "folder"
+      ],
+      "sha256": "58e55d6a2e30e90da982121c961de9a0f7eedc0769f8111215f8afae98cbd192",
+      "bytes": 6928,
+      "w": 1024,
+      "h": 1024
+    },
+    {
+      "file": "13-apricot-vertical-folder.webp",
+      "name": "Apricot Honey Open Folder",
+      "tags": [
+        "honey",
+        "warm",
+        "folder"
+      ],
+      "sha256": "2a9d086aa9c14c89a64ad6509e8dce1da66c1f7d6bb98452983ea832fa311bed",
+      "bytes": 7386,
+      "w": 1024,
+      "h": 1024
+    },
+    {
+      "file": "14-butter-vertical-folder.webp",
+      "name": "Butter Blossom Open Folder",
+      "tags": [
+        "honey",
+        "warm",
+        "folder"
+      ],
+      "sha256": "5e9564e7ae29fd5b0d2a7e01208ff4975699e0a34e6f87209046d10bd90f640f",
+      "bytes": 8422,
+      "w": 1024,
+      "h": 1024
+    },
+    {
+      "file": "15-caramel-vertical-folder.webp",
+      "name": "Caramel Gold Open Folder",
+      "tags": [
+        "honey",
+        "warm",
+        "folder"
+      ],
+      "sha256": "22ddd8cdf0d2f6226ad61cfc089d8ce254de81944536f2c51f6c5abee2d33d35",
+      "bytes": 7018,
+      "w": 1024,
+      "h": 1024
+    },
+    {
+      "file": "16-chestnut-vertical-folder.webp",
+      "name": "Chestnut Hive Open Folder",
+      "tags": [
+        "honey",
+        "warm",
+        "folder"
+      ],
+      "sha256": "0eed17d673773d95509683ce795c12981186d8ec9deb9243f4c5922fb1e6b5cf",
+      "bytes": 5870,
+      "w": 1024,
+      "h": 1024
+    },
+    {
+      "file": "17-honey-bee-folder.webp",
+      "name": "Honeybee Folder",
+      "tags": [
+        "honey",
+        "nature",
+        "folder"
+      ],
+      "sha256": "a1bd462f529afa44d0ac12e71fc2d9ef78fc3f0ac62e95ec3f4d963d6236f4a9",
+      "bytes": 30812,
+      "w": 1024,
+      "h": 1024
+    },
+    {
+      "file": "18-honey-honeycomb-folder.webp",
+      "name": "Honeycomb Folder",
+      "tags": [
+        "honey",
+        "nature",
+        "folder"
+      ],
+      "sha256": "f5f53bc7ae938333a211e8e506320005bf545d7ed2ae91e643b62d4632fcaa42",
+      "bytes": 17340,
+      "w": 1024,
+      "h": 1024
+    },
+    {
+      "file": "19-honey-skep-folder.webp",
+      "name": "Beehive Skep Folder",
+      "tags": [
+        "honey",
+        "nature",
+        "folder"
+      ],
+      "sha256": "cd8df231f6c028bccface60ce5e69886f343362b171714ea42d389e7c76021da",
+      "bytes": 25880,
+      "w": 1024,
+      "h": 1024
+    },
+    {
+      "file": "20-honey-dippers-folder.webp",
+      "name": "Honey Dippers Folder",
+      "tags": [
+        "honey",
+        "nature",
+        "folder"
+      ],
+      "sha256": "cff6e23c615402cdab10c79c7cf6f0b07455e499be1e2bba7cb364e68e7d887c",
+      "bytes": 32398,
+      "w": 1024,
+      "h": 1024
+    },
+    {
+      "file": "21-honey-daisy-folder.webp",
+      "name": "Golden Daisy Folder",
+      "tags": [
+        "honey",
+        "nature",
+        "folder"
+      ],
+      "sha256": "c07d04e90bca4247b6ef3dc08c793684f18f4527271443e4b7969b9d46011ec2",
+      "bytes": 51442,
+      "w": 1024,
+      "h": 1024
+    },
+    {
+      "file": "22-honey-beebox-folder.webp",
+      "name": "Apiary Hive Box Folder",
+      "tags": [
+        "honey",
+        "nature",
+        "folder"
+      ],
+      "sha256": "7403b37549b6c1a4545657d69d911035b063a5d5d909c150091ea15186f13c74",
+      "bytes": 16280,
+      "w": 1024,
+      "h": 1024
+    },
+    {
+      "file": "23-honey-barrel-folder.webp",
+      "name": "Honey Barrel Folder",
+      "tags": [
+        "honey",
+        "nature",
+        "folder"
+      ],
+      "sha256": "70e1335d7879b073fa412ca907b0b667f6b7cb3ea6e149b4b266b0aebba7635d",
+      "bytes": 19034,
+      "w": 1024,
+      "h": 1024
+    },
+    {
+      "file": "24-honey-bluebell-folder.webp",
+      "name": "Meadow Bellflower Folder",
+      "tags": [
+        "honey",
+        "nature",
+        "folder"
+      ],
+      "sha256": "85a1b69f5b8e310e8cb20ae6581230ffa358737815b8984e712b64e0aa9aae81",
+      "bytes": 23396,
+      "w": 1024,
+      "h": 1024
+    },
+    {
+      "file": "25-sunflower-note-file.webp",
+      "name": "Sunflower Honey Note",
+      "tags": [
+        "honey",
+        "warm",
+        "file"
+      ],
+      "sha256": "3795784463d68fa27c4d5bc247ab7a9277d62ca76ad6f579d39ef06007aa88e2",
+      "bytes": 7414,
+      "w": 1024,
+      "h": 1024
+    },
+    {
+      "file": "26-marigold-note-file.webp",
+      "name": "Marigold Honey Note",
+      "tags": [
+        "honey",
+        "warm",
+        "file"
+      ],
+      "sha256": "e32e1c84a4e0b2175f141ad8211d3f4712d941ac0189008a35cb7348b1b00dff",
+      "bytes": 7184,
+      "w": 1024,
+      "h": 1024
+    },
+    {
+      "file": "27-cream-note-file.webp",
+      "name": "Cream Nectar Note",
+      "tags": [
+        "honey",
+        "warm",
+        "file"
+      ],
+      "sha256": "5d57d140c537157e18bcf01ba28fa2d9397b35a93514c6321155ec463e43ea77",
+      "bytes": 7544,
+      "w": 1024,
+      "h": 1024
+    },
+    {
+      "file": "28-amber-note-file.webp",
+      "name": "Amber Syrup Note",
+      "tags": [
+        "honey",
+        "warm",
+        "file"
+      ],
+      "sha256": "41d8e0723e28561c355c44a22379b648bfb45ac57e9b844328abd53c394de657",
+      "bytes": 6890,
+      "w": 1024,
+      "h": 1024
+    },
+    {
+      "file": "29-apricot-note-file.webp",
+      "name": "Apricot Honey Note",
+      "tags": [
+        "honey",
+        "warm",
+        "file"
+      ],
+      "sha256": "b68045c72f94ee77fff4d77250331f4c32fb7db7146300755c9252ac302492c8",
+      "bytes": 7208,
+      "w": 1024,
+      "h": 1024
+    },
+    {
+      "file": "30-butter-note-file.webp",
+      "name": "Butter Blossom Note",
+      "tags": [
+        "honey",
+        "warm",
+        "file"
+      ],
+      "sha256": "bdd86f79e40fd4a9cefd97e2fb54b1d89f92995556106dc38f23ca74d4b17ab6",
+      "bytes": 7748,
+      "w": 1024,
+      "h": 1024
+    },
+    {
+      "file": "31-caramel-note-file.webp",
+      "name": "Caramel Gold Note",
+      "tags": [
+        "honey",
+        "warm",
+        "file"
+      ],
+      "sha256": "a6cce2c973ca7c068e07266f414afd8b698360b1af22a4f64fa8660370bb8eb4",
+      "bytes": 6910,
+      "w": 1024,
+      "h": 1024
+    },
+    {
+      "file": "32-chestnut-note-file.webp",
+      "name": "Chestnut Hive Note",
+      "tags": [
+        "honey",
+        "warm",
+        "file"
+      ],
+      "sha256": "b907c3e186cdbd6b891e4989e1ca54e4d56b457ca73bb88178f7eb58800bbd78",
+      "bytes": 6186,
+      "w": 1024,
+      "h": 1024
+    }
+  ]
+}
