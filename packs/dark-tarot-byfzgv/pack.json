@@ -1,0 +1,302 @@
+{
+  "version": 1,
+  "name": "Dark Tarot",
+  "author": "prajwal-svm",
+  "license": "CC0-1.0",
+  "tags": [
+    "tarot",
+    "dark",
+    "gold",
+    "mystic"
+  ],
+  "skins": [
+    {
+      "file": "01-tarot-sunmoon-badge.webp",
+      "name": "Sun & Crescent Moon (Medallion)",
+      "tags": [
+        "tarot",
+        "dark",
+        "gold"
+      ]
+    },
+    {
+      "file": "02-tarot-moth-badge.webp",
+      "name": "Celestial Moth (Medallion)",
+      "tags": [
+        "tarot",
+        "dark",
+        "gold"
+      ]
+    },
+    {
+      "file": "03-tarot-cards-badge.webp",
+      "name": "Tarot Arcana Cards (Medallion)",
+      "tags": [
+        "tarot",
+        "dark",
+        "gold"
+      ]
+    },
+    {
+      "file": "04-tarot-candle-badge.webp",
+      "name": "Ritual Candle (Medallion)",
+      "tags": [
+        "tarot",
+        "dark",
+        "gold"
+      ]
+    },
+    {
+      "file": "05-tarot-serpent-badge.webp",
+      "name": "Mystic Serpent (Medallion)",
+      "tags": [
+        "tarot",
+        "dark",
+        "gold"
+      ]
+    },
+    {
+      "file": "06-tarot-dagger-badge.webp",
+      "name": "Athame Dagger (Medallion)",
+      "tags": [
+        "tarot",
+        "dark",
+        "gold"
+      ]
+    },
+    {
+      "file": "07-tarot-dreamcatcher-badge.webp",
+      "name": "Dreamcatcher (Medallion)",
+      "tags": [
+        "tarot",
+        "dark",
+        "gold"
+      ]
+    },
+    {
+      "file": "08-tarot-feather-badge.webp",
+      "name": "Oracle Feather (Medallion)",
+      "tags": [
+        "tarot",
+        "dark",
+        "gold"
+      ]
+    },
+    {
+      "file": "09-tarot-obsidian-eye-folder.webp",
+      "name": "Obsidian All-Seeing Folder",
+      "tags": [
+        "tarot",
+        "dark",
+        "folder"
+      ]
+    },
+    {
+      "file": "10-tarot-midnight-eye-folder.webp",
+      "name": "Midnight All-Seeing Folder",
+      "tags": [
+        "tarot",
+        "dark",
+        "folder"
+      ]
+    },
+    {
+      "file": "11-tarot-void-eye-folder.webp",
+      "name": "Void Black All-Seeing Folder",
+      "tags": [
+        "tarot",
+        "dark",
+        "folder"
+      ]
+    },
+    {
+      "file": "12-tarot-charcoal-eye-folder.webp",
+      "name": "Charcoal All-Seeing Folder",
+      "tags": [
+        "tarot",
+        "dark",
+        "folder"
+      ]
+    },
+    {
+      "file": "13-tarot-slate-eye-folder.webp",
+      "name": "Dark Slate All-Seeing Folder",
+      "tags": [
+        "tarot",
+        "dark",
+        "folder"
+      ]
+    },
+    {
+      "file": "14-tarot-onyx-eye-folder.webp",
+      "name": "Onyx All-Seeing Folder",
+      "tags": [
+        "tarot",
+        "dark",
+        "folder"
+      ]
+    },
+    {
+      "file": "15-tarot-ash-eye-folder.webp",
+      "name": "Smoky Ash All-Seeing Folder",
+      "tags": [
+        "tarot",
+        "dark",
+        "folder"
+      ]
+    },
+    {
+      "file": "16-tarot-eclipse-eye-folder.webp",
+      "name": "Eclipse All-Seeing Folder",
+      "tags": [
+        "tarot",
+        "dark",
+        "folder"
+      ]
+    },
+    {
+      "file": "17-tarot-sunmoon-folder.webp",
+      "name": "Sun & Crescent Moon Folder",
+      "tags": [
+        "tarot",
+        "dark",
+        "folder"
+      ]
+    },
+    {
+      "file": "18-tarot-moth-folder.webp",
+      "name": "Celestial Moth Folder",
+      "tags": [
+        "tarot",
+        "dark",
+        "folder"
+      ]
+    },
+    {
+      "file": "19-tarot-cards-folder.webp",
+      "name": "Tarot Arcana Cards Folder",
+      "tags": [
+        "tarot",
+        "dark",
+        "folder"
+      ]
+    },
+    {
+      "file": "20-tarot-candle-folder.webp",
+      "name": "Ritual Candle Folder",
+      "tags": [
+        "tarot",
+        "dark",
+        "folder"
+      ]
+    },
+    {
+      "file": "21-tarot-serpent-folder.webp",
+      "name": "Mystic Serpent Folder",
+      "tags": [
+        "tarot",
+        "dark",
+        "folder"
+      ]
+    },
+    {
+      "file": "22-tarot-dagger-folder.webp",
+      "name": "Athame Dagger Folder",
+      "tags": [
+        "tarot",
+        "dark",
+        "folder"
+      ]
+    },
+    {
+      "file": "23-tarot-dreamcatcher-folder.webp",
+      "name": "Dreamcatcher Folder",
+      "tags": [
+        "tarot",
+        "dark",
+        "folder"
+      ]
+    },
+    {
+      "file": "24-tarot-feather-folder.webp",
+      "name": "Oracle Feather Folder",
+      "tags": [
+        "tarot",
+        "dark",
+        "folder"
+      ]
+    },
+    {
+      "file": "25-tarot-obsidian-file.webp",
+      "name": "Obsidian Grimoire File",
+      "tags": [
+        "tarot",
+        "dark",
+        "file"
+      ]
+    },
+    {
+      "file": "26-tarot-midnight-file.webp",
+      "name": "Midnight Grimoire File",
+      "tags": [
+        "tarot",
+        "dark",
+        "file"
+      ]
+    },
+    {
+      "file": "27-tarot-void-file.webp",
+      "name": "Void Black Grimoire File",
+      "tags": [
+        "tarot",
+        "dark",
+        "file"
+      ]
+    },
+    {
+      "file": "28-tarot-charcoal-file.webp",
+      "name": "Charcoal Grimoire File",
+      "tags": [
+        "tarot",
+        "dark",
+        "file"
+      ]
+    },
+    {
+      "file": "29-tarot-slate-file.webp",
+      "name": "Dark Slate Grimoire File",
+      "tags": [
+        "tarot",
+        "dark",
+        "file"
+      ]
+    },
+    {
+      "file": "30-tarot-onyx-file.webp",
+      "name": "Onyx Grimoire File",
+      "tags": [
+        "tarot",
+        "dark",
+        "file"
+      ]
+    },
+    {
+      "file": "31-tarot-ash-file.webp",
+      "name": "Smoky Ash Grimoire File",
+      "tags": [
+        "tarot",
+        "dark",
+        "file"
+      ]
+    },
+    {
+      "file": "32-tarot-eclipse-file.webp",
+      "name": "Eclipse Grimoire File",
+      "tags": [
+        "tarot",
+        "dark",
+        "file"
+      ]
+    }
+  ]
+}

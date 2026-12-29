@@ -1,0 +1,302 @@
+{
+  "version": 1,
+  "name": "Cute Froggy",
+  "author": "prajwal-svm",
+  "license": "CC0-1.0",
+  "tags": [
+    "froggy",
+    "cute",
+    "kawaii",
+    "nature"
+  ],
+  "skins": [
+    {
+      "file": "01-froggy-frog-icon.webp",
+      "name": "Smiling Frog (Icon)",
+      "tags": [
+        "froggy",
+        "cute",
+        "icon"
+      ]
+    },
+    {
+      "file": "02-froggy-raincloud-icon.webp",
+      "name": "Happy Raincloud (Icon)",
+      "tags": [
+        "froggy",
+        "cute",
+        "icon"
+      ]
+    },
+    {
+      "file": "03-froggy-duck-icon.webp",
+      "name": "Rubber Duck (Icon)",
+      "tags": [
+        "froggy",
+        "cute",
+        "icon"
+      ]
+    },
+    {
+      "file": "04-froggy-lotus-icon.webp",
+      "name": "Pond Lotus (Icon)",
+      "tags": [
+        "froggy",
+        "cute",
+        "icon"
+      ]
+    },
+    {
+      "file": "05-froggy-cattails-icon.webp",
+      "name": "Pond Cattails (Icon)",
+      "tags": [
+        "froggy",
+        "cute",
+        "icon"
+      ]
+    },
+    {
+      "file": "06-froggy-stump-icon.webp",
+      "name": "Sprouting Stump (Icon)",
+      "tags": [
+        "froggy",
+        "cute",
+        "icon"
+      ]
+    },
+    {
+      "file": "07-froggy-footprint-icon.webp",
+      "name": "Frog Footprint (Icon)",
+      "tags": [
+        "froggy",
+        "cute",
+        "icon"
+      ]
+    },
+    {
+      "file": "08-froggy-lilypad-icon.webp",
+      "name": "Lily Pad (Icon)",
+      "tags": [
+        "froggy",
+        "cute",
+        "icon"
+      ]
+    },
+    {
+      "file": "09-froggy-forest-folder.webp",
+      "name": "Forest Moss Mud Folder",
+      "tags": [
+        "froggy",
+        "cute",
+        "folder"
+      ]
+    },
+    {
+      "file": "10-froggy-leaf-folder.webp",
+      "name": "Leaf Green Mud Folder",
+      "tags": [
+        "froggy",
+        "cute",
+        "folder"
+      ]
+    },
+    {
+      "file": "11-froggy-lime-folder.webp",
+      "name": "Meadow Lime Mud Folder",
+      "tags": [
+        "froggy",
+        "cute",
+        "folder"
+      ]
+    },
+    {
+      "file": "12-froggy-pastel-lime-folder.webp",
+      "name": "Spring Green Mud Folder",
+      "tags": [
+        "froggy",
+        "cute",
+        "folder"
+      ]
+    },
+    {
+      "file": "13-froggy-mint-cream-folder.webp",
+      "name": "Pistachio Cream Mud Folder",
+      "tags": [
+        "froggy",
+        "cute",
+        "folder"
+      ]
+    },
+    {
+      "file": "14-froggy-blush-folder.webp",
+      "name": "Lily Blossom Mud Folder",
+      "tags": [
+        "froggy",
+        "cute",
+        "folder"
+      ]
+    },
+    {
+      "file": "15-froggy-cocoa-folder.webp",
+      "name": "Pond Mud Mud Folder",
+      "tags": [
+        "froggy",
+        "cute",
+        "folder"
+      ]
+    },
+    {
+      "file": "16-froggy-aqua-folder.webp",
+      "name": "Pond Aqua Mud Folder",
+      "tags": [
+        "froggy",
+        "cute",
+        "folder"
+      ]
+    },
+    {
+      "file": "17-froggy-frog-folder.webp",
+      "name": "Smiling Frog Folder",
+      "tags": [
+        "froggy",
+        "cute",
+        "folder"
+      ]
+    },
+    {
+      "file": "18-froggy-raincloud-folder.webp",
+      "name": "Happy Raincloud Folder",
+      "tags": [
+        "froggy",
+        "cute",
+        "folder"
+      ]
+    },
+    {
+      "file": "19-froggy-duck-folder.webp",
+      "name": "Rubber Duck Folder",
+      "tags": [
+        "froggy",
+        "cute",
+        "folder"
+      ]
+    },
+    {
+      "file": "20-froggy-lotus-folder.webp",
+      "name": "Pond Lotus Folder",
+      "tags": [
+        "froggy",
+        "cute",
+        "folder"
+      ]
+    },
+    {
+      "file": "21-froggy-cattails-folder.webp",
+      "name": "Pond Cattails Folder",
+      "tags": [
+        "froggy",
+        "cute",
+        "folder"
+      ]
+    },
+    {
+      "file": "22-froggy-stump-folder.webp",
+      "name": "Sprouting Stump Folder",
+      "tags": [
+        "froggy",
+        "cute",
+        "folder"
+      ]
+    },
+    {
+      "file": "23-froggy-footprint-folder.webp",
+      "name": "Frog Footprint Folder",
+      "tags": [
+        "froggy",
+        "cute",
+        "folder"
+      ]
+    },
+    {
+      "file": "24-froggy-lilypad-folder.webp",
+      "name": "Lily Pad Folder",
+      "tags": [
+        "froggy",
+        "cute",
+        "folder"
+      ]
+    },
+    {
+      "file": "25-froggy-forest-note.webp",
+      "name": "Forest Moss Frog Note",
+      "tags": [
+        "froggy",
+        "cute",
+        "file"
+      ]
+    },
+    {
+      "file": "26-froggy-leaf-note.webp",
+      "name": "Leaf Green Frog Note",
+      "tags": [
+        "froggy",
+        "cute",
+        "file"
+      ]
+    },
+    {
+      "file": "27-froggy-lime-note.webp",
+      "name": "Meadow Lime Frog Note",
+      "tags": [
+        "froggy",
+        "cute",
+        "file"
+      ]
+    },
+    {
+      "file": "28-froggy-pastel-lime-note.webp",
+      "name": "Spring Green Frog Note",
+      "tags": [
+        "froggy",
+        "cute",
+        "file"
+      ]
+    },
+    {
+      "file": "29-froggy-mint-cream-note.webp",
+      "name": "Pistachio Cream Frog Note",
+      "tags": [
+        "froggy",
+        "cute",
+        "file"
+      ]
+    },
+    {
+      "file": "30-froggy-blush-note.webp",
+      "name": "Lily Blossom Frog Note",
+      "tags": [
+        "froggy",
+        "cute",
+        "file"
+      ]
+    },
+    {
+      "file": "31-froggy-cocoa-note.webp",
+      "name": "Pond Mud Frog Note",
+      "tags": [
+        "froggy",
+        "cute",
+        "file"
+      ]
+    },
+    {
+      "file": "32-froggy-aqua-note.webp",
+      "name": "Pond Aqua Frog Note",
+      "tags": [
+        "froggy",
+        "cute",
+        "file"
+      ]
+    }
+  ]
+}

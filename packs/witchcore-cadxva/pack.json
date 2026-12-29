@@ -1,0 +1,302 @@
+{
+  "version": 1,
+  "name": "Witchcore",
+  "author": "prajwal-svm",
+  "license": "CC0-1.0",
+  "tags": [
+    "witchcore",
+    "goth",
+    "dark",
+    "magic"
+  ],
+  "skins": [
+    {
+      "file": "01-witchcore-hat-icon.webp",
+      "name": "Witch Hat (Icon)",
+      "tags": [
+        "witchcore",
+        "goth",
+        "icon"
+      ]
+    },
+    {
+      "file": "02-witchcore-crystals-icon.webp",
+      "name": "Amethyst Crystals (Icon)",
+      "tags": [
+        "witchcore",
+        "goth",
+        "icon"
+      ]
+    },
+    {
+      "file": "03-witchcore-moon-icon.webp",
+      "name": "Crescent Moon (Icon)",
+      "tags": [
+        "witchcore",
+        "goth",
+        "icon"
+      ]
+    },
+    {
+      "file": "04-witchcore-skullcandles-icon.webp",
+      "name": "Skull & Candles (Icon)",
+      "tags": [
+        "witchcore",
+        "goth",
+        "icon"
+      ]
+    },
+    {
+      "file": "05-witchcore-mushroom-icon.webp",
+      "name": "Amanita Mushroom (Icon)",
+      "tags": [
+        "witchcore",
+        "goth",
+        "icon"
+      ]
+    },
+    {
+      "file": "06-witchcore-tarot-icon.webp",
+      "name": "Arcana Tarot Cards (Icon)",
+      "tags": [
+        "witchcore",
+        "goth",
+        "icon"
+      ]
+    },
+    {
+      "file": "07-witchcore-grimoire-icon.webp",
+      "name": "Floating Grimoire (Icon)",
+      "tags": [
+        "witchcore",
+        "goth",
+        "icon"
+      ]
+    },
+    {
+      "file": "08-witchcore-dagger-icon.webp",
+      "name": "Ruby Ritual Dagger (Icon)",
+      "tags": [
+        "witchcore",
+        "goth",
+        "icon"
+      ]
+    },
+    {
+      "file": "09-witchcore-plum-web-folder.webp",
+      "name": "Dusk Plum Spiderweb Folder",
+      "tags": [
+        "witchcore",
+        "goth",
+        "folder"
+      ]
+    },
+    {
+      "file": "10-witchcore-obsidian-web-folder.webp",
+      "name": "Obsidian Night Spiderweb Folder",
+      "tags": [
+        "witchcore",
+        "goth",
+        "folder"
+      ]
+    },
+    {
+      "file": "11-witchcore-rust-web-folder.webp",
+      "name": "Cauldron Rust Spiderweb Folder",
+      "tags": [
+        "witchcore",
+        "goth",
+        "folder"
+      ]
+    },
+    {
+      "file": "12-witchcore-pumpkin-web-folder.webp",
+      "name": "Pumpkin Ember Spiderweb Folder",
+      "tags": [
+        "witchcore",
+        "goth",
+        "folder"
+      ]
+    },
+    {
+      "file": "13-witchcore-crimson-web-folder.webp",
+      "name": "Blood Moon Spiderweb Folder",
+      "tags": [
+        "witchcore",
+        "goth",
+        "folder"
+      ]
+    },
+    {
+      "file": "14-witchcore-magenta-web-folder.webp",
+      "name": "Hex Magenta Spiderweb Folder",
+      "tags": [
+        "witchcore",
+        "goth",
+        "folder"
+      ]
+    },
+    {
+      "file": "15-witchcore-mauve-web-folder.webp",
+      "name": "Potion Mauve Spiderweb Folder",
+      "tags": [
+        "witchcore",
+        "goth",
+        "folder"
+      ]
+    },
+    {
+      "file": "16-witchcore-indigo-web-folder.webp",
+      "name": "Midnight Indigo Spiderweb Folder",
+      "tags": [
+        "witchcore",
+        "goth",
+        "folder"
+      ]
+    },
+    {
+      "file": "17-witchcore-hat-folder.webp",
+      "name": "Witch Hat Folder",
+      "tags": [
+        "witchcore",
+        "goth",
+        "folder"
+      ]
+    },
+    {
+      "file": "18-witchcore-crystals-folder.webp",
+      "name": "Amethyst Crystals Folder",
+      "tags": [
+        "witchcore",
+        "goth",
+        "folder"
+      ]
+    },
+    {
+      "file": "19-witchcore-moon-folder.webp",
+      "name": "Crescent Moon Folder",
+      "tags": [
+        "witchcore",
+        "goth",
+        "folder"
+      ]
+    },
+    {
+      "file": "20-witchcore-skullcandles-folder.webp",
+      "name": "Skull & Candles Folder",
+      "tags": [
+        "witchcore",
+        "goth",
+        "folder"
+      ]
+    },
+    {
+      "file": "21-witchcore-mushroom-folder.webp",
+      "name": "Amanita Mushroom Folder",
+      "tags": [
+        "witchcore",
+        "goth",
+        "folder"
+      ]
+    },
+    {
+      "file": "22-witchcore-tarot-folder.webp",
+      "name": "Arcana Tarot Cards Folder",
+      "tags": [
+        "witchcore",
+        "goth",
+        "folder"
+      ]
+    },
+    {
+      "file": "23-witchcore-grimoire-folder.webp",
+      "name": "Floating Grimoire Folder",
+      "tags": [
+        "witchcore",
+        "goth",
+        "folder"
+      ]
+    },
+    {
+      "file": "24-witchcore-dagger-folder.webp",
+      "name": "Ruby Ritual Dagger Folder",
+      "tags": [
+        "witchcore",
+        "goth",
+        "folder"
+      ]
+    },
+    {
+      "file": "25-witchcore-plum-spider-file.webp",
+      "name": "Dusk Plum Spider File",
+      "tags": [
+        "witchcore",
+        "goth",
+        "file"
+      ]
+    },
+    {
+      "file": "26-witchcore-obsidian-spider-file.webp",
+      "name": "Obsidian Night Spider File",
+      "tags": [
+        "witchcore",
+        "goth",
+        "file"
+      ]
+    },
+    {
+      "file": "27-witchcore-rust-spider-file.webp",
+      "name": "Cauldron Rust Spider File",
+      "tags": [
+        "witchcore",
+        "goth",
+        "file"
+      ]
+    },
+    {
+      "file": "28-witchcore-pumpkin-spider-file.webp",
+      "name": "Pumpkin Ember Spider File",
+      "tags": [
+        "witchcore",
+        "goth",
+        "file"
+      ]
+    },
+    {
+      "file": "29-witchcore-crimson-spider-file.webp",
+      "name": "Blood Moon Spider File",
+      "tags": [
+        "witchcore",
+        "goth",
+        "file"
+      ]
+    },
+    {
+      "file": "30-witchcore-magenta-spider-file.webp",
+      "name": "Hex Magenta Spider File",
+      "tags": [
+        "witchcore",
+        "goth",
+        "file"
+      ]
+    },
+    {
+      "file": "31-witchcore-mauve-spider-file.webp",
+      "name": "Potion Mauve Spider File",
+      "tags": [
+        "witchcore",
+        "goth",
+        "file"
+      ]
+    },
+    {
+      "file": "32-witchcore-indigo-spider-file.webp",
+      "name": "Midnight Indigo Spider File",
+      "tags": [
+        "witchcore",
+        "goth",
+        "file"
+      ]
+    }
+  ]
+}

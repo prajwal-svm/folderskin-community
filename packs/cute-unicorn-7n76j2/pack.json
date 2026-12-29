@@ -1,0 +1,302 @@
+{
+  "version": 1,
+  "name": "Cute Unicorn",
+  "author": "prajwal-svm",
+  "license": "CC0-1.0",
+  "tags": [
+    "unicorn",
+    "pastel",
+    "kawaii",
+    "magic"
+  ],
+  "skins": [
+    {
+      "file": "01-unicorn-horn-icon.webp",
+      "name": "Rainbow Horn (Icon)",
+      "tags": [
+        "unicorn",
+        "pastel",
+        "magic"
+      ]
+    },
+    {
+      "file": "02-unicorn-crystalball-icon.webp",
+      "name": "Crystal Ball (Icon)",
+      "tags": [
+        "unicorn",
+        "pastel",
+        "magic"
+      ]
+    },
+    {
+      "file": "03-unicorn-wand-icon.webp",
+      "name": "Star Magic Wand (Icon)",
+      "tags": [
+        "unicorn",
+        "pastel",
+        "magic"
+      ]
+    },
+    {
+      "file": "04-unicorn-spellbook-icon.webp",
+      "name": "Magic Spellbook (Icon)",
+      "tags": [
+        "unicorn",
+        "pastel",
+        "magic"
+      ]
+    },
+    {
+      "file": "05-unicorn-diamond-icon.webp",
+      "name": "Pink Diamond (Icon)",
+      "tags": [
+        "unicorn",
+        "pastel",
+        "magic"
+      ]
+    },
+    {
+      "file": "06-unicorn-quartz-icon.webp",
+      "name": "Quartz Crystal (Icon)",
+      "tags": [
+        "unicorn",
+        "pastel",
+        "magic"
+      ]
+    },
+    {
+      "file": "07-unicorn-twingems-icon.webp",
+      "name": "Twin Magic Gems (Icon)",
+      "tags": [
+        "unicorn",
+        "pastel",
+        "magic"
+      ]
+    },
+    {
+      "file": "08-unicorn-emerald-icon.webp",
+      "name": "Mint Gem (Icon)",
+      "tags": [
+        "unicorn",
+        "pastel",
+        "magic"
+      ]
+    },
+    {
+      "file": "09-unicorn-cream-folder.webp",
+      "name": "Peach Cream Unicorn Folder",
+      "tags": [
+        "unicorn",
+        "kawaii",
+        "folder"
+      ]
+    },
+    {
+      "file": "10-unicorn-pink-folder.webp",
+      "name": "Bubblegum Pink Unicorn Folder",
+      "tags": [
+        "unicorn",
+        "kawaii",
+        "folder"
+      ]
+    },
+    {
+      "file": "11-unicorn-sky-folder.webp",
+      "name": "Pastel Sky Unicorn Folder",
+      "tags": [
+        "unicorn",
+        "kawaii",
+        "folder"
+      ]
+    },
+    {
+      "file": "12-unicorn-mint-folder.webp",
+      "name": "Pastel Mint Unicorn Folder",
+      "tags": [
+        "unicorn",
+        "kawaii",
+        "folder"
+      ]
+    },
+    {
+      "file": "13-unicorn-lavender-folder.webp",
+      "name": "Soft Lilac Unicorn Folder",
+      "tags": [
+        "unicorn",
+        "kawaii",
+        "folder"
+      ]
+    },
+    {
+      "file": "14-unicorn-butter-folder.webp",
+      "name": "Lemon Sparkle Unicorn Folder",
+      "tags": [
+        "unicorn",
+        "kawaii",
+        "folder"
+      ]
+    },
+    {
+      "file": "15-unicorn-blush-folder.webp",
+      "name": "Sakura Blush Unicorn Folder",
+      "tags": [
+        "unicorn",
+        "kawaii",
+        "folder"
+      ]
+    },
+    {
+      "file": "16-unicorn-aqua-folder.webp",
+      "name": "Unicorn Aqua Unicorn Folder",
+      "tags": [
+        "unicorn",
+        "kawaii",
+        "folder"
+      ]
+    },
+    {
+      "file": "17-unicorn-horn-folder.webp",
+      "name": "Rainbow Horn Folder",
+      "tags": [
+        "unicorn",
+        "pastel",
+        "folder"
+      ]
+    },
+    {
+      "file": "18-unicorn-crystalball-folder.webp",
+      "name": "Crystal Ball Folder",
+      "tags": [
+        "unicorn",
+        "pastel",
+        "folder"
+      ]
+    },
+    {
+      "file": "19-unicorn-wand-folder.webp",
+      "name": "Star Magic Wand Folder",
+      "tags": [
+        "unicorn",
+        "pastel",
+        "folder"
+      ]
+    },
+    {
+      "file": "20-unicorn-spellbook-folder.webp",
+      "name": "Magic Spellbook Folder",
+      "tags": [
+        "unicorn",
+        "pastel",
+        "folder"
+      ]
+    },
+    {
+      "file": "21-unicorn-diamond-folder.webp",
+      "name": "Pink Diamond Folder",
+      "tags": [
+        "unicorn",
+        "pastel",
+        "folder"
+      ]
+    },
+    {
+      "file": "22-unicorn-quartz-folder.webp",
+      "name": "Quartz Crystal Folder",
+      "tags": [
+        "unicorn",
+        "pastel",
+        "folder"
+      ]
+    },
+    {
+      "file": "23-unicorn-twingems-folder.webp",
+      "name": "Twin Magic Gems Folder",
+      "tags": [
+        "unicorn",
+        "pastel",
+        "folder"
+      ]
+    },
+    {
+      "file": "24-unicorn-emerald-folder.webp",
+      "name": "Mint Gem Folder",
+      "tags": [
+        "unicorn",
+        "pastel",
+        "folder"
+      ]
+    },
+    {
+      "file": "25-unicorn-cream-file.webp",
+      "name": "Peach Cream Sparkle File",
+      "tags": [
+        "unicorn",
+        "pastel",
+        "file"
+      ]
+    },
+    {
+      "file": "26-unicorn-pink-file.webp",
+      "name": "Bubblegum Pink Sparkle File",
+      "tags": [
+        "unicorn",
+        "pastel",
+        "file"
+      ]
+    },
+    {
+      "file": "27-unicorn-sky-file.webp",
+      "name": "Pastel Sky Sparkle File",
+      "tags": [
+        "unicorn",
+        "pastel",
+        "file"
+      ]
+    },
+    {
+      "file": "28-unicorn-mint-file.webp",
+      "name": "Pastel Mint Sparkle File",
+      "tags": [
+        "unicorn",
+        "pastel",
+        "file"
+      ]
+    },
+    {
+      "file": "29-unicorn-lavender-file.webp",
+      "name": "Soft Lilac Sparkle File",
+      "tags": [
+        "unicorn",
+        "pastel",
+        "file"
+      ]
+    },
+    {
+      "file": "30-unicorn-butter-file.webp",
+      "name": "Lemon Sparkle Sparkle File",
+      "tags": [
+        "unicorn",
+        "pastel",
+        "file"
+      ]
+    },
+    {
+      "file": "31-unicorn-blush-file.webp",
+      "name": "Sakura Blush Sparkle File",
+      "tags": [
+        "unicorn",
+        "pastel",
+        "file"
+      ]
+    },
+    {
+      "file": "32-unicorn-aqua-file.webp",
+      "name": "Unicorn Aqua Sparkle File",
+      "tags": [
+        "unicorn",
+        "pastel",
+        "file"
+      ]
+    }
+  ]
+}

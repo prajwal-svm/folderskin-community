@@ -1,0 +1,302 @@
+{
+  "version": 1,
+  "name": "Honey",
+  "author": "prajwal-svm",
+  "license": "CC0-1.0",
+  "tags": [
+    "honey",
+    "warm",
+    "aesthetic",
+    "nature"
+  ],
+  "skins": [
+    {
+      "file": "01-honey-bee-hex.webp",
+      "name": "Honeybee (Hexagon)",
+      "tags": [
+        "honey",
+        "nature",
+        "emblem"
+      ]
+    },
+    {
+      "file": "02-honey-honeycomb-hex.webp",
+      "name": "Honeycomb (Hexagon)",
+      "tags": [
+        "honey",
+        "nature",
+        "emblem"
+      ]
+    },
+    {
+      "file": "03-honey-skep-hex.webp",
+      "name": "Beehive Skep (Hexagon)",
+      "tags": [
+        "honey",
+        "nature",
+        "emblem"
+      ]
+    },
+    {
+      "file": "04-honey-dippers-hex.webp",
+      "name": "Honey Dippers (Hexagon)",
+      "tags": [
+        "honey",
+        "nature",
+        "emblem"
+      ]
+    },
+    {
+      "file": "05-honey-daisy-hex.webp",
+      "name": "Golden Daisy (Hexagon)",
+      "tags": [
+        "honey",
+        "nature",
+        "emblem"
+      ]
+    },
+    {
+      "file": "06-honey-beebox-hex.webp",
+      "name": "Apiary Hive Box (Hexagon)",
+      "tags": [
+        "honey",
+        "nature",
+        "emblem"
+      ]
+    },
+    {
+      "file": "07-honey-barrel-hex.webp",
+      "name": "Honey Barrel (Hexagon)",
+      "tags": [
+        "honey",
+        "nature",
+        "emblem"
+      ]
+    },
+    {
+      "file": "08-honey-bluebell-hex.webp",
+      "name": "Meadow Bellflower (Hexagon)",
+      "tags": [
+        "honey",
+        "nature",
+        "emblem"
+      ]
+    },
+    {
+      "file": "09-sunflower-vertical-folder.webp",
+      "name": "Sunflower Honey Open Folder",
+      "tags": [
+        "honey",
+        "warm",
+        "folder"
+      ]
+    },
+    {
+      "file": "10-marigold-vertical-folder.webp",
+      "name": "Marigold Honey Open Folder",
+      "tags": [
+        "honey",
+        "warm",
+        "folder"
+      ]
+    },
+    {
+      "file": "11-cream-vertical-folder.webp",
+      "name": "Cream Nectar Open Folder",
+      "tags": [
+        "honey",
+        "warm",
+        "folder"
+      ]
+    },
+    {
+      "file": "12-amber-vertical-folder.webp",
+      "name": "Amber Syrup Open Folder",
+      "tags": [
+        "honey",
+        "warm",
+        "folder"
+      ]
+    },
+    {
+      "file": "13-apricot-vertical-folder.webp",
+      "name": "Apricot Honey Open Folder",
+      "tags": [
+        "honey",
+        "warm",
+        "folder"
+      ]
+    },
+    {
+      "file": "14-butter-vertical-folder.webp",
+      "name": "Butter Blossom Open Folder",
+      "tags": [
+        "honey",
+        "warm",
+        "folder"
+      ]
+    },
+    {
+      "file": "15-caramel-vertical-folder.webp",
+      "name": "Caramel Gold Open Folder",
+      "tags": [
+        "honey",
+        "warm",
+        "folder"
+      ]
+    },
+    {
+      "file": "16-chestnut-vertical-folder.webp",
+      "name": "Chestnut Hive Open Folder",
+      "tags": [
+        "honey",
+        "warm",
+        "folder"
+      ]
+    },
+    {
+      "file": "17-honey-bee-folder.webp",
+      "name": "Honeybee Folder",
+      "tags": [
+        "honey",
+        "nature",
+        "folder"
+      ]
+    },
+    {
+      "file": "18-honey-honeycomb-folder.webp",
+      "name": "Honeycomb Folder",
+      "tags": [
+        "honey",
+        "nature",
+        "folder"
+      ]
+    },
+    {
+      "file": "19-honey-skep-folder.webp",
+      "name": "Beehive Skep Folder",
+      "tags": [
+        "honey",
+        "nature",
+        "folder"
+      ]
+    },
+    {
+      "file": "20-honey-dippers-folder.webp",
+      "name": "Honey Dippers Folder",
+      "tags": [
+        "honey",
+        "nature",
+        "folder"
+      ]
+    },
+    {
+      "file": "21-honey-daisy-folder.webp",
+      "name": "Golden Daisy Folder",
+      "tags": [
+        "honey",
+        "nature",
+        "folder"
+      ]
+    },
+    {
+      "file": "22-honey-beebox-folder.webp",
+      "name": "Apiary Hive Box Folder",
+      "tags": [
+        "honey",
+        "nature",
+        "folder"
+      ]
+    },
+    {
+      "file": "23-honey-barrel-folder.webp",
+      "name": "Honey Barrel Folder",
+      "tags": [
+        "honey",
+        "nature",
+        "folder"
+      ]
+    },
+    {
+      "file": "24-honey-bluebell-folder.webp",
+      "name": "Meadow Bellflower Folder",
+      "tags": [
+        "honey",
+        "nature",
+        "folder"
+      ]
+    },
+    {
+      "file": "25-sunflower-note-file.webp",
+      "name": "Sunflower Honey Note",
+      "tags": [
+        "honey",
+        "warm",
+        "file"
+      ]
+    },
+    {
+      "file": "26-marigold-note-file.webp",
+      "name": "Marigold Honey Note",
+      "tags": [
+        "honey",
+        "warm",
+        "file"
+      ]
+    },
+    {
+      "file": "27-cream-note-file.webp",
+      "name": "Cream Nectar Note",
+      "tags": [
+        "honey",
+        "warm",
+        "file"
+      ]
+    },
+    {
+      "file": "28-amber-note-file.webp",
+      "name": "Amber Syrup Note",
+      "tags": [
+        "honey",
+        "warm",
+        "file"
+      ]
+    },
+    {
+      "file": "29-apricot-note-file.webp",
+      "name": "Apricot Honey Note",
+      "tags": [
+        "honey",
+        "warm",
+        "file"
+      ]
+    },
+    {
+      "file": "30-butter-note-file.webp",
+      "name": "Butter Blossom Note",
+      "tags": [
+        "honey",
+        "warm",
+        "file"
+      ]
+    },
+    {
+      "file": "31-caramel-note-file.webp",
+      "name": "Caramel Gold Note",
+      "tags": [
+        "honey",
+        "warm",
+        "file"
+      ]
+    },
+    {
+      "file": "32-chestnut-note-file.webp",
+      "name": "Chestnut Hive Note",
+      "tags": [
+        "honey",
+        "warm",
+        "file"
+      ]
+    }
+  ]
+}

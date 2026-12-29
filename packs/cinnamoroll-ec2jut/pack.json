@@ -1,0 +1,302 @@
+{
+  "version": 1,
+  "name": "Cinnamoroll",
+  "author": "prajwal-svm",
+  "license": "CC0-1.0",
+  "tags": [
+    "kawaii",
+    "cute",
+    "pastel",
+    "cinnamoroll"
+  ],
+  "skins": [
+    {
+      "file": "01-cinnamoroll-hearts-badge.webp",
+      "name": "Cinnamoroll Hearts (Badge)",
+      "tags": [
+        "kawaii",
+        "cinnamoroll",
+        "badge"
+      ]
+    },
+    {
+      "file": "02-cinnamoroll-waving-badge.webp",
+      "name": "Cinnamoroll Waving (Badge)",
+      "tags": [
+        "kawaii",
+        "cinnamoroll",
+        "badge"
+      ]
+    },
+    {
+      "file": "03-cinnamoroll-wink-badge.webp",
+      "name": "Cinnamoroll Wink (Badge)",
+      "tags": [
+        "kawaii",
+        "cinnamoroll",
+        "badge"
+      ]
+    },
+    {
+      "file": "04-cinnamoroll-berry-badge.webp",
+      "name": "Cinnamoroll Berry (Badge)",
+      "tags": [
+        "kawaii",
+        "cinnamoroll",
+        "badge"
+      ]
+    },
+    {
+      "file": "05-cinnamoroll-sleeping-badge.webp",
+      "name": "Cinnamoroll Sleeping (Badge)",
+      "tags": [
+        "kawaii",
+        "cinnamoroll",
+        "badge"
+      ]
+    },
+    {
+      "file": "06-cinnamoroll-happy-badge.webp",
+      "name": "Cinnamoroll Happy (Badge)",
+      "tags": [
+        "kawaii",
+        "cinnamoroll",
+        "badge"
+      ]
+    },
+    {
+      "file": "07-cinnamoroll-shy-badge.webp",
+      "name": "Cinnamoroll Shy (Badge)",
+      "tags": [
+        "kawaii",
+        "cinnamoroll",
+        "badge"
+      ]
+    },
+    {
+      "file": "08-cinnamoroll-sitting-badge.webp",
+      "name": "Cinnamoroll Sitting (Badge)",
+      "tags": [
+        "kawaii",
+        "cinnamoroll",
+        "badge"
+      ]
+    },
+    {
+      "file": "09-periwinkle-solid-folder.webp",
+      "name": "Periwinkle Solid Folder",
+      "tags": [
+        "kawaii",
+        "pastel",
+        "folder"
+      ]
+    },
+    {
+      "file": "10-periwinkle-polka-folder.webp",
+      "name": "Periwinkle Polka Folder",
+      "tags": [
+        "kawaii",
+        "pastel",
+        "folder"
+      ]
+    },
+    {
+      "file": "11-sky-gingham-folder.webp",
+      "name": "Sky Gingham Folder",
+      "tags": [
+        "kawaii",
+        "pastel",
+        "folder"
+      ]
+    },
+    {
+      "file": "12-baby-blue-solid-folder.webp",
+      "name": "Baby Blue Solid Folder",
+      "tags": [
+        "kawaii",
+        "pastel",
+        "folder"
+      ]
+    },
+    {
+      "file": "13-baby-blue-polka-folder.webp",
+      "name": "Baby Blue Polka Folder",
+      "tags": [
+        "kawaii",
+        "pastel",
+        "folder"
+      ]
+    },
+    {
+      "file": "14-periwinkle-gingham-folder.webp",
+      "name": "Periwinkle Gingham Folder",
+      "tags": [
+        "kawaii",
+        "pastel",
+        "folder"
+      ]
+    },
+    {
+      "file": "15-cornflower-solid-folder.webp",
+      "name": "Cornflower Solid Folder",
+      "tags": [
+        "kawaii",
+        "pastel",
+        "folder"
+      ]
+    },
+    {
+      "file": "16-cornflower-polka-folder.webp",
+      "name": "Cornflower Polka Folder",
+      "tags": [
+        "kawaii",
+        "pastel",
+        "folder"
+      ]
+    },
+    {
+      "file": "17-cinnamoroll-hearts-folder.webp",
+      "name": "Cinnamoroll Hearts Folder",
+      "tags": [
+        "kawaii",
+        "cinnamoroll",
+        "folder"
+      ]
+    },
+    {
+      "file": "18-cinnamoroll-waving-folder.webp",
+      "name": "Cinnamoroll Waving Folder",
+      "tags": [
+        "kawaii",
+        "cinnamoroll",
+        "folder"
+      ]
+    },
+    {
+      "file": "19-cinnamoroll-wink-folder.webp",
+      "name": "Cinnamoroll Wink Folder",
+      "tags": [
+        "kawaii",
+        "cinnamoroll",
+        "folder"
+      ]
+    },
+    {
+      "file": "20-cinnamoroll-berry-folder.webp",
+      "name": "Cinnamoroll Berry Folder",
+      "tags": [
+        "kawaii",
+        "cinnamoroll",
+        "folder"
+      ]
+    },
+    {
+      "file": "21-cinnamoroll-sleeping-folder.webp",
+      "name": "Cinnamoroll Sleeping Folder",
+      "tags": [
+        "kawaii",
+        "cinnamoroll",
+        "folder"
+      ]
+    },
+    {
+      "file": "22-cinnamoroll-happy-folder.webp",
+      "name": "Cinnamoroll Happy Folder",
+      "tags": [
+        "kawaii",
+        "cinnamoroll",
+        "folder"
+      ]
+    },
+    {
+      "file": "23-cinnamoroll-shy-folder.webp",
+      "name": "Cinnamoroll Shy Folder",
+      "tags": [
+        "kawaii",
+        "cinnamoroll",
+        "folder"
+      ]
+    },
+    {
+      "file": "24-cinnamoroll-sitting-folder.webp",
+      "name": "Cinnamoroll Sitting Folder",
+      "tags": [
+        "kawaii",
+        "cinnamoroll",
+        "folder"
+      ]
+    },
+    {
+      "file": "25-periwinkle-solid-file.webp",
+      "name": "Periwinkle Solid File",
+      "tags": [
+        "kawaii",
+        "pastel",
+        "file"
+      ]
+    },
+    {
+      "file": "26-periwinkle-polka-file.webp",
+      "name": "Periwinkle Polka File",
+      "tags": [
+        "kawaii",
+        "pastel",
+        "file"
+      ]
+    },
+    {
+      "file": "27-sky-gingham-file.webp",
+      "name": "Sky Gingham File",
+      "tags": [
+        "kawaii",
+        "pastel",
+        "file"
+      ]
+    },
+    {
+      "file": "28-baby-blue-solid-file.webp",
+      "name": "Baby Blue Solid File",
+      "tags": [
+        "kawaii",
+        "pastel",
+        "file"
+      ]
+    },
+    {
+      "file": "29-baby-blue-polka-file.webp",
+      "name": "Baby Blue Polka File",
+      "tags": [
+        "kawaii",
+        "pastel",
+        "file"
+      ]
+    },
+    {
+      "file": "30-periwinkle-gingham-file.webp",
+      "name": "Periwinkle Gingham File",
+      "tags": [
+        "kawaii",
+        "pastel",
+        "file"
+      ]
+    },
+    {
+      "file": "31-cornflower-solid-file.webp",
+      "name": "Cornflower Solid File",
+      "tags": [
+        "kawaii",
+        "pastel",
+        "file"
+      ]
+    },
+    {
+      "file": "32-cornflower-polka-file.webp",
+      "name": "Cornflower Polka File",
+      "tags": [
+        "kawaii",
+        "pastel",
+        "file"
+      ]
+    }
+  ]
+}
