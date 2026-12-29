@@ -1,0 +1,302 @@
+{
+  "version": 1,
+  "name": "Hello Kitty",
+  "author": "prajwal-svm",
+  "license": "CC0-1.0",
+  "tags": [
+    "kawaii",
+    "pink",
+    "cute",
+    "pastel"
+  ],
+  "skins": [
+    {
+      "file": "01-kitty-sakura-face-folder.webp",
+      "name": "Sakura Blush Hello Kitty Folder",
+      "tags": [
+        "kawaii",
+        "pink",
+        "folder"
+      ]
+    },
+    {
+      "file": "02-kitty-rose-face-folder.webp",
+      "name": "Rose Petal Hello Kitty Folder",
+      "tags": [
+        "kawaii",
+        "pink",
+        "folder"
+      ]
+    },
+    {
+      "file": "03-kitty-cotton-face-folder.webp",
+      "name": "Cotton Pink Hello Kitty Folder",
+      "tags": [
+        "kawaii",
+        "pink",
+        "folder"
+      ]
+    },
+    {
+      "file": "04-kitty-strawberry-face-folder.webp",
+      "name": "Strawberry Milk Hello Kitty Folder",
+      "tags": [
+        "kawaii",
+        "pink",
+        "folder"
+      ]
+    },
+    {
+      "file": "05-kitty-bubblegum-face-folder.webp",
+      "name": "Bubblegum Pink Hello Kitty Folder",
+      "tags": [
+        "kawaii",
+        "pink",
+        "folder"
+      ]
+    },
+    {
+      "file": "06-kitty-porcelain-face-folder.webp",
+      "name": "Porcelain Pink Hello Kitty Folder",
+      "tags": [
+        "kawaii",
+        "pink",
+        "folder"
+      ]
+    },
+    {
+      "file": "07-kitty-peony-face-folder.webp",
+      "name": "Peony Blush Hello Kitty Folder",
+      "tags": [
+        "kawaii",
+        "pink",
+        "folder"
+      ]
+    },
+    {
+      "file": "08-kitty-pastel-face-folder.webp",
+      "name": "Pastel Rose Hello Kitty Folder",
+      "tags": [
+        "kawaii",
+        "pink",
+        "folder"
+      ]
+    },
+    {
+      "file": "09-kitty-sakura-bow-badge.webp",
+      "name": "Sakura Blush Red Bow (Badge)",
+      "tags": [
+        "kawaii",
+        "pink",
+        "bow"
+      ]
+    },
+    {
+      "file": "10-kitty-rose-bow-badge.webp",
+      "name": "Rose Petal Red Bow (Badge)",
+      "tags": [
+        "kawaii",
+        "pink",
+        "bow"
+      ]
+    },
+    {
+      "file": "11-kitty-cotton-bow-badge.webp",
+      "name": "Cotton Pink Red Bow (Badge)",
+      "tags": [
+        "kawaii",
+        "pink",
+        "bow"
+      ]
+    },
+    {
+      "file": "12-kitty-strawberry-bow-badge.webp",
+      "name": "Strawberry Milk Red Bow (Badge)",
+      "tags": [
+        "kawaii",
+        "pink",
+        "bow"
+      ]
+    },
+    {
+      "file": "13-kitty-bubblegum-bow-badge.webp",
+      "name": "Bubblegum Pink Red Bow (Badge)",
+      "tags": [
+        "kawaii",
+        "pink",
+        "bow"
+      ]
+    },
+    {
+      "file": "14-kitty-porcelain-bow-badge.webp",
+      "name": "Porcelain Pink Red Bow (Badge)",
+      "tags": [
+        "kawaii",
+        "pink",
+        "bow"
+      ]
+    },
+    {
+      "file": "15-kitty-peony-bow-badge.webp",
+      "name": "Peony Blush Red Bow (Badge)",
+      "tags": [
+        "kawaii",
+        "pink",
+        "bow"
+      ]
+    },
+    {
+      "file": "16-kitty-pastel-bow-badge.webp",
+      "name": "Pastel Rose Red Bow (Badge)",
+      "tags": [
+        "kawaii",
+        "pink",
+        "bow"
+      ]
+    },
+    {
+      "file": "17-kitty-sakura-bow-folder.webp",
+      "name": "Sakura Blush Red Bow Folder",
+      "tags": [
+        "kawaii",
+        "pink",
+        "folder"
+      ]
+    },
+    {
+      "file": "18-kitty-rose-bow-folder.webp",
+      "name": "Rose Petal Red Bow Folder",
+      "tags": [
+        "kawaii",
+        "pink",
+        "folder"
+      ]
+    },
+    {
+      "file": "19-kitty-cotton-bow-folder.webp",
+      "name": "Cotton Pink Red Bow Folder",
+      "tags": [
+        "kawaii",
+        "pink",
+        "folder"
+      ]
+    },
+    {
+      "file": "20-kitty-strawberry-bow-folder.webp",
+      "name": "Strawberry Milk Red Bow Folder",
+      "tags": [
+        "kawaii",
+        "pink",
+        "folder"
+      ]
+    },
+    {
+      "file": "21-kitty-bubblegum-bow-folder.webp",
+      "name": "Bubblegum Pink Red Bow Folder",
+      "tags": [
+        "kawaii",
+        "pink",
+        "folder"
+      ]
+    },
+    {
+      "file": "22-kitty-porcelain-bow-folder.webp",
+      "name": "Porcelain Pink Red Bow Folder",
+      "tags": [
+        "kawaii",
+        "pink",
+        "folder"
+      ]
+    },
+    {
+      "file": "23-kitty-peony-bow-folder.webp",
+      "name": "Peony Blush Red Bow Folder",
+      "tags": [
+        "kawaii",
+        "pink",
+        "folder"
+      ]
+    },
+    {
+      "file": "24-kitty-pastel-bow-folder.webp",
+      "name": "Pastel Rose Red Bow Folder",
+      "tags": [
+        "kawaii",
+        "pink",
+        "folder"
+      ]
+    },
+    {
+      "file": "25-kitty-sakura-file.webp",
+      "name": "Sakura Blush Hello Kitty File",
+      "tags": [
+        "kawaii",
+        "pink",
+        "file"
+      ]
+    },
+    {
+      "file": "26-kitty-rose-file.webp",
+      "name": "Rose Petal Hello Kitty File",
+      "tags": [
+        "kawaii",
+        "pink",
+        "file"
+      ]
+    },
+    {
+      "file": "27-kitty-cotton-file.webp",
+      "name": "Cotton Pink Hello Kitty File",
+      "tags": [
+        "kawaii",
+        "pink",
+        "file"
+      ]
+    },
+    {
+      "file": "28-kitty-strawberry-file.webp",
+      "name": "Strawberry Milk Hello Kitty File",
+      "tags": [
+        "kawaii",
+        "pink",
+        "file"
+      ]
+    },
+    {
+      "file": "29-kitty-bubblegum-file.webp",
+      "name": "Bubblegum Pink Hello Kitty File",
+      "tags": [
+        "kawaii",
+        "pink",
+        "file"
+      ]
+    },
+    {
+      "file": "30-kitty-porcelain-file.webp",
+      "name": "Porcelain Pink Hello Kitty File",
+      "tags": [
+        "kawaii",
+        "pink",
+        "file"
+      ]
+    },
+    {
+      "file": "31-kitty-peony-file.webp",
+      "name": "Peony Blush Hello Kitty File",
+      "tags": [
+        "kawaii",
+        "pink",
+        "file"
+      ]
+    },
+    {
+      "file": "32-kitty-pastel-file.webp",
+      "name": "Pastel Rose Hello Kitty File",
+      "tags": [
+        "kawaii",
+        "pink",
+        "file"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,356 @@
+{
+  "version": 1,
+  "name": "Dark Academia",
+  "author": "prajwal-svm",
+  "license": "CC0-1.0",
+  "tags": [
+    "academia",
+    "dark",
+    "vintage",
+    "study"
+  ],
+  "skins": [
+    {
+      "file": "01-academia-journal-icon.webp",
+      "name": "Leather Journal (Icon)",
+      "tags": [
+        "academia",
+        "vintage",
+        "dark"
+      ]
+    },
+    {
+      "file": "02-academia-inkwell-icon.webp",
+      "name": "Quill & Inkwell (Icon)",
+      "tags": [
+        "academia",
+        "vintage",
+        "dark"
+      ]
+    },
+    {
+      "file": "03-academia-bust-icon.webp",
+      "name": "Marble Bust (Icon)",
+      "tags": [
+        "academia",
+        "vintage",
+        "dark"
+      ]
+    },
+    {
+      "file": "04-academia-clock-icon.webp",
+      "name": "Grandfather Clock (Icon)",
+      "tags": [
+        "academia",
+        "vintage",
+        "dark"
+      ]
+    },
+    {
+      "file": "05-academia-frame-icon.webp",
+      "name": "Ornate Frame (Icon)",
+      "tags": [
+        "academia",
+        "vintage",
+        "dark"
+      ]
+    },
+    {
+      "file": "06-academia-feather-icon.webp",
+      "name": "Raven Feather (Icon)",
+      "tags": [
+        "academia",
+        "vintage",
+        "dark"
+      ]
+    },
+    {
+      "file": "07-academia-teacup-icon.webp",
+      "name": "Porcelain Teacup (Icon)",
+      "tags": [
+        "academia",
+        "vintage",
+        "dark"
+      ]
+    },
+    {
+      "file": "08-academia-envelope-icon.webp",
+      "name": "Wax-Sealed Letter (Icon)",
+      "tags": [
+        "academia",
+        "vintage",
+        "dark"
+      ]
+    },
+    {
+      "file": "09-academia-mirror-icon.webp",
+      "name": "Antique Mirror (Icon)",
+      "tags": [
+        "academia",
+        "vintage",
+        "dark"
+      ]
+    },
+    {
+      "file": "10-academia-candlestick-icon.webp",
+      "name": "Brass Candlestick (Icon)",
+      "tags": [
+        "academia",
+        "vintage",
+        "dark"
+      ]
+    },
+    {
+      "file": "11-academia-cognac-open-folder.webp",
+      "name": "Cognac Leather Open Folder",
+      "tags": [
+        "academia",
+        "vintage",
+        "folder"
+      ]
+    },
+    {
+      "file": "12-academia-parchment-open-folder.webp",
+      "name": "Warm Parchment Open Folder",
+      "tags": [
+        "academia",
+        "vintage",
+        "folder"
+      ]
+    },
+    {
+      "file": "13-academia-charcoal-open-folder.webp",
+      "name": "Charcoal Tweed Open Folder",
+      "tags": [
+        "academia",
+        "vintage",
+        "folder"
+      ]
+    },
+    {
+      "file": "14-academia-burgundy-open-folder.webp",
+      "name": "Oxblood Velvet Open Folder",
+      "tags": [
+        "academia",
+        "vintage",
+        "folder"
+      ]
+    },
+    {
+      "file": "15-academia-forest-open-folder.webp",
+      "name": "Library Emerald Open Folder",
+      "tags": [
+        "academia",
+        "vintage",
+        "folder"
+      ]
+    },
+    {
+      "file": "16-academia-chestnut-open-folder.webp",
+      "name": "Chestnut Suede Open Folder",
+      "tags": [
+        "academia",
+        "vintage",
+        "folder"
+      ]
+    },
+    {
+      "file": "17-academia-umber-open-folder.webp",
+      "name": "Umber Moss Open Folder",
+      "tags": [
+        "academia",
+        "vintage",
+        "folder"
+      ]
+    },
+    {
+      "file": "18-academia-midnight-open-folder.webp",
+      "name": "Midnight Ink Open Folder",
+      "tags": [
+        "academia",
+        "vintage",
+        "folder"
+      ]
+    },
+    {
+      "file": "19-academia-journal-folder.webp",
+      "name": "Leather Journal Folder",
+      "tags": [
+        "academia",
+        "vintage",
+        "folder"
+      ]
+    },
+    {
+      "file": "20-academia-inkwell-folder.webp",
+      "name": "Quill & Inkwell Folder",
+      "tags": [
+        "academia",
+        "vintage",
+        "folder"
+      ]
+    },
+    {
+      "file": "21-academia-bust-folder.webp",
+      "name": "Marble Bust Folder",
+      "tags": [
+        "academia",
+        "vintage",
+        "folder"
+      ]
+    },
+    {
+      "file": "22-academia-clock-folder.webp",
+      "name": "Grandfather Clock Folder",
+      "tags": [
+        "academia",
+        "vintage",
+        "folder"
+      ]
+    },
+    {
+      "file": "23-academia-frame-folder.webp",
+      "name": "Ornate Frame Folder",
+      "tags": [
+        "academia",
+        "vintage",
+        "folder"
+      ]
+    },
+    {
+      "file": "24-academia-feather-folder.webp",
+      "name": "Raven Feather Folder",
+      "tags": [
+        "academia",
+        "vintage",
+        "folder"
+      ]
+    },
+    {
+      "file": "25-academia-teacup-folder.webp",
+      "name": "Porcelain Teacup Folder",
+      "tags": [
+        "academia",
+        "vintage",
+        "folder"
+      ]
+    },
+    {
+      "file": "26-academia-envelope-folder.webp",
+      "name": "Wax-Sealed Letter Folder",
+      "tags": [
+        "academia",
+        "vintage",
+        "folder"
+      ]
+    },
+    {
+      "file": "27-academia-mirror-folder.webp",
+      "name": "Antique Mirror Folder",
+      "tags": [
+        "academia",
+        "vintage",
+        "folder"
+      ]
+    },
+    {
+      "file": "28-academia-candlestick-folder.webp",
+      "name": "Brass Candlestick Folder",
+      "tags": [
+        "academia",
+        "vintage",
+        "folder"
+      ]
+    },
+    {
+      "file": "29-academia-tw-cognac.webp",
+      "name": "Cognac Typewriter",
+      "tags": [
+        "academia",
+        "vintage",
+        "object"
+      ]
+    },
+    {
+      "file": "30-academia-sc-cognac.webp",
+      "name": "Cognac Scroll",
+      "tags": [
+        "academia",
+        "vintage",
+        "file"
+      ]
+    },
+    {
+      "file": "31-academia-tw-navy.webp",
+      "name": "Midnight Typewriter",
+      "tags": [
+        "academia",
+        "vintage",
+        "object"
+      ]
+    },
+    {
+      "file": "32-academia-sc-parchment.webp",
+      "name": "Parchment Scroll",
+      "tags": [
+        "academia",
+        "vintage",
+        "file"
+      ]
+    },
+    {
+      "file": "33-academia-tw-umber.webp",
+      "name": "Umber Typewriter",
+      "tags": [
+        "academia",
+        "vintage",
+        "object"
+      ]
+    },
+    {
+      "file": "34-academia-sc-burgundy.webp",
+      "name": "Oxblood Scroll",
+      "tags": [
+        "academia",
+        "vintage",
+        "file"
+      ]
+    },
+    {
+      "file": "35-academia-tw-burgundy.webp",
+      "name": "Oxblood Typewriter",
+      "tags": [
+        "academia",
+        "vintage",
+        "object"
+      ]
+    },
+    {
+      "file": "36-academia-sc-emerald.webp",
+      "name": "Emerald Scroll",
+      "tags": [
+        "academia",
+        "vintage",
+        "file"
+      ]
+    },
+    {
+      "file": "37-academia-tw-mahogany.webp",
+      "name": "Mahogany Typewriter",
+      "tags": [
+        "academia",
+        "vintage",
+        "object"
+      ]
+    },
+    {
+      "file": "38-academia-sc-midnight.webp",
+      "name": "Midnight Scroll",
+      "tags": [
+        "academia",
+        "vintage",
+        "file"
+      ]
+    }
+  ]
+}

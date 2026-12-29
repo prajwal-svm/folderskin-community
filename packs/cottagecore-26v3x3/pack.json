@@ -1,0 +1,374 @@
+{
+  "version": 1,
+  "name": "Cottagecore",
+  "author": "prajwal-svm",
+  "license": "CC0-1.0",
+  "tags": [
+    "cottagecore",
+    "floral",
+    "cozy",
+    "nature"
+  ],
+  "skins": [
+    {
+      "file": "01-cottage-teapot-badge.webp",
+      "name": "Sage Teapot (Badge)",
+      "tags": [
+        "cottagecore",
+        "botanical",
+        "badge"
+      ]
+    },
+    {
+      "file": "02-cottage-teacup-badge.webp",
+      "name": "Herbal Teacup (Badge)",
+      "tags": [
+        "cottagecore",
+        "botanical",
+        "badge"
+      ]
+    },
+    {
+      "file": "03-cottage-duck-badge.webp",
+      "name": "Pond Duck (Badge)",
+      "tags": [
+        "cottagecore",
+        "botanical",
+        "badge"
+      ]
+    },
+    {
+      "file": "04-cottage-sunflower-badge.webp",
+      "name": "Potted Sunflower (Badge)",
+      "tags": [
+        "cottagecore",
+        "botanical",
+        "badge"
+      ]
+    },
+    {
+      "file": "05-cottage-wateringcan-badge.webp",
+      "name": "Floral Watering Can (Badge)",
+      "tags": [
+        "cottagecore",
+        "botanical",
+        "badge"
+      ]
+    },
+    {
+      "file": "06-cottage-daisy-badge.webp",
+      "name": "Meadow Daisy (Badge)",
+      "tags": [
+        "cottagecore",
+        "botanical",
+        "badge"
+      ]
+    },
+    {
+      "file": "07-cottage-leafsprig-badge.webp",
+      "name": "Botanical Sprig (Badge)",
+      "tags": [
+        "cottagecore",
+        "botanical",
+        "badge"
+      ]
+    },
+    {
+      "file": "08-cottage-butterflies-badge.webp",
+      "name": "Garden Butterflies (Badge)",
+      "tags": [
+        "cottagecore",
+        "botanical",
+        "badge"
+      ]
+    },
+    {
+      "file": "09-cottage-mushrooms-badge.webp",
+      "name": "Chanterelle Mushrooms (Badge)",
+      "tags": [
+        "cottagecore",
+        "botanical",
+        "badge"
+      ]
+    },
+    {
+      "file": "10-cottage-bee-badge.webp",
+      "name": "Cottage Bumblebee (Badge)",
+      "tags": [
+        "cottagecore",
+        "botanical",
+        "badge"
+      ]
+    },
+    {
+      "file": "11-cottage-dusty-rose-solid-folder.webp",
+      "name": "Dusty Rose Folder",
+      "tags": [
+        "cottagecore",
+        "pastel",
+        "folder"
+      ]
+    },
+    {
+      "file": "12-cottage-dusty-rose-floral-folder.webp",
+      "name": "Dusty Rose Wildflower Folder",
+      "tags": [
+        "cottagecore",
+        "floral",
+        "folder"
+      ]
+    },
+    {
+      "file": "13-cottage-cocoa-mauve-solid-folder.webp",
+      "name": "Cocoa Mauve Folder",
+      "tags": [
+        "cottagecore",
+        "pastel",
+        "folder"
+      ]
+    },
+    {
+      "file": "14-cottage-cocoa-mauve-floral-folder.webp",
+      "name": "Cocoa Mauve Wildflower Folder",
+      "tags": [
+        "cottagecore",
+        "floral",
+        "folder"
+      ]
+    },
+    {
+      "file": "15-cottage-terracotta-solid-folder.webp",
+      "name": "Terracotta Clay Folder",
+      "tags": [
+        "cottagecore",
+        "pastel",
+        "folder"
+      ]
+    },
+    {
+      "file": "16-cottage-terracotta-floral-folder.webp",
+      "name": "Terracotta Clay Wildflower Folder",
+      "tags": [
+        "cottagecore",
+        "floral",
+        "folder"
+      ]
+    },
+    {
+      "file": "17-cottage-sage-slate-solid-folder.webp",
+      "name": "Sage Slate Folder",
+      "tags": [
+        "cottagecore",
+        "pastel",
+        "folder"
+      ]
+    },
+    {
+      "file": "18-cottage-sage-slate-floral-folder.webp",
+      "name": "Sage Slate Wildflower Folder",
+      "tags": [
+        "cottagecore",
+        "floral",
+        "folder"
+      ]
+    },
+    {
+      "file": "19-cottage-meadow-olive-solid-folder.webp",
+      "name": "Meadow Olive Folder",
+      "tags": [
+        "cottagecore",
+        "pastel",
+        "folder"
+      ]
+    },
+    {
+      "file": "20-cottage-meadow-olive-floral-folder.webp",
+      "name": "Meadow Olive Wildflower Folder",
+      "tags": [
+        "cottagecore",
+        "floral",
+        "folder"
+      ]
+    },
+    {
+      "file": "21-cottage-teapot-folder.webp",
+      "name": "Sage Teapot Folder",
+      "tags": [
+        "cottagecore",
+        "botanical",
+        "folder"
+      ]
+    },
+    {
+      "file": "22-cottage-teacup-folder.webp",
+      "name": "Herbal Teacup Folder",
+      "tags": [
+        "cottagecore",
+        "botanical",
+        "folder"
+      ]
+    },
+    {
+      "file": "23-cottage-duck-folder.webp",
+      "name": "Pond Duck Folder",
+      "tags": [
+        "cottagecore",
+        "botanical",
+        "folder"
+      ]
+    },
+    {
+      "file": "24-cottage-sunflower-folder.webp",
+      "name": "Potted Sunflower Folder",
+      "tags": [
+        "cottagecore",
+        "botanical",
+        "folder"
+      ]
+    },
+    {
+      "file": "25-cottage-wateringcan-folder.webp",
+      "name": "Floral Watering Can Folder",
+      "tags": [
+        "cottagecore",
+        "botanical",
+        "folder"
+      ]
+    },
+    {
+      "file": "26-cottage-daisy-folder.webp",
+      "name": "Meadow Daisy Folder",
+      "tags": [
+        "cottagecore",
+        "botanical",
+        "folder"
+      ]
+    },
+    {
+      "file": "27-cottage-leafsprig-folder.webp",
+      "name": "Botanical Sprig Folder",
+      "tags": [
+        "cottagecore",
+        "botanical",
+        "folder"
+      ]
+    },
+    {
+      "file": "28-cottage-butterflies-folder.webp",
+      "name": "Garden Butterflies Folder",
+      "tags": [
+        "cottagecore",
+        "botanical",
+        "folder"
+      ]
+    },
+    {
+      "file": "29-cottage-mushrooms-folder.webp",
+      "name": "Chanterelle Mushrooms Folder",
+      "tags": [
+        "cottagecore",
+        "botanical",
+        "folder"
+      ]
+    },
+    {
+      "file": "30-cottage-bee-folder.webp",
+      "name": "Cottage Bumblebee Folder",
+      "tags": [
+        "cottagecore",
+        "botanical",
+        "folder"
+      ]
+    },
+    {
+      "file": "31-cottage-dusty-rose-envelope.webp",
+      "name": "Dusty Rose Envelope",
+      "tags": [
+        "cottagecore",
+        "letter",
+        "file"
+      ]
+    },
+    {
+      "file": "32-cottage-dusty-rose-floral-file.webp",
+      "name": "Dusty Rose Floral File",
+      "tags": [
+        "cottagecore",
+        "floral",
+        "file"
+      ]
+    },
+    {
+      "file": "33-cottage-cocoa-mauve-envelope.webp",
+      "name": "Cocoa Mauve Envelope",
+      "tags": [
+        "cottagecore",
+        "letter",
+        "file"
+      ]
+    },
+    {
+      "file": "34-cottage-cocoa-mauve-floral-file.webp",
+      "name": "Cocoa Mauve Floral File",
+      "tags": [
+        "cottagecore",
+        "floral",
+        "file"
+      ]
+    },
+    {
+      "file": "35-cottage-terracotta-envelope.webp",
+      "name": "Terracotta Clay Envelope",
+      "tags": [
+        "cottagecore",
+        "letter",
+        "file"
+      ]
+    },
+    {
+      "file": "36-cottage-terracotta-floral-file.webp",
+      "name": "Terracotta Clay Floral File",
+      "tags": [
+        "cottagecore",
+        "floral",
+        "file"
+      ]
+    },
+    {
+      "file": "37-cottage-sage-slate-envelope.webp",
+      "name": "Sage Slate Envelope",
+      "tags": [
+        "cottagecore",
+        "letter",
+        "file"
+      ]
+    },
+    {
+      "file": "38-cottage-sage-slate-floral-file.webp",
+      "name": "Sage Slate Floral File",
+      "tags": [
+        "cottagecore",
+        "floral",
+        "file"
+      ]
+    },
+    {
+      "file": "39-cottage-meadow-olive-envelope.webp",
+      "name": "Meadow Olive Envelope",
+      "tags": [
+        "cottagecore",
+        "letter",
+        "file"
+      ]
+    },
+    {
+      "file": "40-cottage-meadow-olive-floral-file.webp",
+      "name": "Meadow Olive Floral File",
+      "tags": [
+        "cottagecore",
+        "floral",
+        "file"
+      ]
+    }
+  ]
+}

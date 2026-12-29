@@ -1,0 +1,374 @@
+{
+  "version": 1,
+  "name": "Kawaii",
+  "author": "prajwal-svm",
+  "license": "CC0-1.0",
+  "tags": [
+    "kawaii",
+    "pastel",
+    "cute",
+    "colorful"
+  ],
+  "skins": [
+    {
+      "file": "01-kawaii-sushi-badge.webp",
+      "name": "Nigiri Sushi (Badge)",
+      "tags": [
+        "kawaii",
+        "cute",
+        "badge"
+      ]
+    },
+    {
+      "file": "02-kawaii-sun-badge.webp",
+      "name": "Smiling Sun (Badge)",
+      "tags": [
+        "kawaii",
+        "cute",
+        "badge"
+      ]
+    },
+    {
+      "file": "03-kawaii-icecream-badge.webp",
+      "name": "Soft Serve Cone (Badge)",
+      "tags": [
+        "kawaii",
+        "cute",
+        "badge"
+      ]
+    },
+    {
+      "file": "04-kawaii-pineapple-badge.webp",
+      "name": "Happy Pineapple (Badge)",
+      "tags": [
+        "kawaii",
+        "cute",
+        "badge"
+      ]
+    },
+    {
+      "file": "05-kawaii-cherries-badge.webp",
+      "name": "Sweet Cherries (Badge)",
+      "tags": [
+        "kawaii",
+        "cute",
+        "badge"
+      ]
+    },
+    {
+      "file": "06-kawaii-hearts-badge.webp",
+      "name": "Twin Hearts (Badge)",
+      "tags": [
+        "kawaii",
+        "cute",
+        "badge"
+      ]
+    },
+    {
+      "file": "07-kawaii-egg-badge.webp",
+      "name": "Sunny Egg (Badge)",
+      "tags": [
+        "kawaii",
+        "cute",
+        "badge"
+      ]
+    },
+    {
+      "file": "08-kawaii-bear-badge.webp",
+      "name": "Gummy Bear (Badge)",
+      "tags": [
+        "kawaii",
+        "cute",
+        "badge"
+      ]
+    },
+    {
+      "file": "09-kawaii-butter-folder.webp",
+      "name": "Butter Yellow Kawaii Folder",
+      "tags": [
+        "kawaii",
+        "pastel",
+        "folder"
+      ]
+    },
+    {
+      "file": "10-kawaii-mint-folder.webp",
+      "name": "Pastel Mint Kawaii Folder",
+      "tags": [
+        "kawaii",
+        "pastel",
+        "folder"
+      ]
+    },
+    {
+      "file": "11-kawaii-lavender-folder.webp",
+      "name": "Soft Lavender Kawaii Folder",
+      "tags": [
+        "kawaii",
+        "pastel",
+        "folder"
+      ]
+    },
+    {
+      "file": "12-kawaii-bubblegum-folder.webp",
+      "name": "Bubblegum Pink Kawaii Folder",
+      "tags": [
+        "kawaii",
+        "pastel",
+        "folder"
+      ]
+    },
+    {
+      "file": "13-kawaii-lime-folder.webp",
+      "name": "Matcha Lime Kawaii Folder",
+      "tags": [
+        "kawaii",
+        "pastel",
+        "folder"
+      ]
+    },
+    {
+      "file": "14-kawaii-coral-folder.webp",
+      "name": "Peach Coral Kawaii Folder",
+      "tags": [
+        "kawaii",
+        "pastel",
+        "folder"
+      ]
+    },
+    {
+      "file": "15-kawaii-sky-folder.webp",
+      "name": "Baby Blue Kawaii Folder",
+      "tags": [
+        "kawaii",
+        "pastel",
+        "folder"
+      ]
+    },
+    {
+      "file": "16-kawaii-cotton-candy-folder.webp",
+      "name": "Cotton Candy Kawaii Folder",
+      "tags": [
+        "kawaii",
+        "pastel",
+        "folder"
+      ]
+    },
+    {
+      "file": "17-kawaii-butter-open-folder.webp",
+      "name": "Butter Yellow Standing Folder",
+      "tags": [
+        "kawaii",
+        "pastel",
+        "folder"
+      ]
+    },
+    {
+      "file": "18-kawaii-mint-open-folder.webp",
+      "name": "Pastel Mint Standing Folder",
+      "tags": [
+        "kawaii",
+        "pastel",
+        "folder"
+      ]
+    },
+    {
+      "file": "19-kawaii-lavender-open-folder.webp",
+      "name": "Soft Lavender Standing Folder",
+      "tags": [
+        "kawaii",
+        "pastel",
+        "folder"
+      ]
+    },
+    {
+      "file": "20-kawaii-bubblegum-open-folder.webp",
+      "name": "Bubblegum Pink Standing Folder",
+      "tags": [
+        "kawaii",
+        "pastel",
+        "folder"
+      ]
+    },
+    {
+      "file": "21-kawaii-lime-open-folder.webp",
+      "name": "Matcha Lime Standing Folder",
+      "tags": [
+        "kawaii",
+        "pastel",
+        "folder"
+      ]
+    },
+    {
+      "file": "22-kawaii-coral-open-folder.webp",
+      "name": "Peach Coral Standing Folder",
+      "tags": [
+        "kawaii",
+        "pastel",
+        "folder"
+      ]
+    },
+    {
+      "file": "23-kawaii-sky-open-folder.webp",
+      "name": "Baby Blue Standing Folder",
+      "tags": [
+        "kawaii",
+        "pastel",
+        "folder"
+      ]
+    },
+    {
+      "file": "24-kawaii-cotton-candy-open-folder.webp",
+      "name": "Cotton Candy Standing Folder",
+      "tags": [
+        "kawaii",
+        "pastel",
+        "folder"
+      ]
+    },
+    {
+      "file": "25-kawaii-sushi-folder.webp",
+      "name": "Nigiri Sushi Folder",
+      "tags": [
+        "kawaii",
+        "cute",
+        "folder"
+      ]
+    },
+    {
+      "file": "26-kawaii-sun-folder.webp",
+      "name": "Smiling Sun Folder",
+      "tags": [
+        "kawaii",
+        "cute",
+        "folder"
+      ]
+    },
+    {
+      "file": "27-kawaii-icecream-folder.webp",
+      "name": "Soft Serve Cone Folder",
+      "tags": [
+        "kawaii",
+        "cute",
+        "folder"
+      ]
+    },
+    {
+      "file": "28-kawaii-pineapple-folder.webp",
+      "name": "Happy Pineapple Folder",
+      "tags": [
+        "kawaii",
+        "cute",
+        "folder"
+      ]
+    },
+    {
+      "file": "29-kawaii-cherries-folder.webp",
+      "name": "Sweet Cherries Folder",
+      "tags": [
+        "kawaii",
+        "cute",
+        "folder"
+      ]
+    },
+    {
+      "file": "30-kawaii-hearts-folder.webp",
+      "name": "Twin Hearts Folder",
+      "tags": [
+        "kawaii",
+        "cute",
+        "folder"
+      ]
+    },
+    {
+      "file": "31-kawaii-egg-folder.webp",
+      "name": "Sunny Egg Folder",
+      "tags": [
+        "kawaii",
+        "cute",
+        "folder"
+      ]
+    },
+    {
+      "file": "32-kawaii-bear-folder.webp",
+      "name": "Gummy Bear Folder",
+      "tags": [
+        "kawaii",
+        "cute",
+        "folder"
+      ]
+    },
+    {
+      "file": "33-kawaii-butter-file.webp",
+      "name": "Butter Yellow Cute File",
+      "tags": [
+        "kawaii",
+        "pastel",
+        "file"
+      ]
+    },
+    {
+      "file": "34-kawaii-mint-file.webp",
+      "name": "Pastel Mint Cute File",
+      "tags": [
+        "kawaii",
+        "pastel",
+        "file"
+      ]
+    },
+    {
+      "file": "35-kawaii-lavender-file.webp",
+      "name": "Soft Lavender Cute File",
+      "tags": [
+        "kawaii",
+        "pastel",
+        "file"
+      ]
+    },
+    {
+      "file": "36-kawaii-bubblegum-file.webp",
+      "name": "Bubblegum Pink Cute File",
+      "tags": [
+        "kawaii",
+        "pastel",
+        "file"
+      ]
+    },
+    {
+      "file": "37-kawaii-lime-file.webp",
+      "name": "Matcha Lime Cute File",
+      "tags": [
+        "kawaii",
+        "pastel",
+        "file"
+      ]
+    },
+    {
+      "file": "38-kawaii-coral-file.webp",
+      "name": "Peach Coral Cute File",
+      "tags": [
+        "kawaii",
+        "pastel",
+        "file"
+      ]
+    },
+    {
+      "file": "39-kawaii-sky-file.webp",
+      "name": "Baby Blue Cute File",
+      "tags": [
+        "kawaii",
+        "pastel",
+        "file"
+      ]
+    },
+    {
+      "file": "40-kawaii-cotton-candy-file.webp",
+      "name": "Cotton Candy Cute File",
+      "tags": [
+        "kawaii",
+        "pastel",
+        "file"
+      ]
+    }
+  ]
+}

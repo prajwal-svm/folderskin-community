@@ -1,0 +1,446 @@
+{
+  "version": 1,
+  "name": "Back to School",
+  "author": "prajwal-svm",
+  "license": "CC0-1.0",
+  "tags": [
+    "school",
+    "study",
+    "cute",
+    "retro"
+  ],
+  "skins": [
+    {
+      "file": "01-school-globe-icon.webp",
+      "name": "World Globe (Icon)",
+      "tags": [
+        "school",
+        "study",
+        "icon"
+      ]
+    },
+    {
+      "file": "02-school-lab-icon.webp",
+      "name": "Chemistry Flasks (Icon)",
+      "tags": [
+        "school",
+        "study",
+        "icon"
+      ]
+    },
+    {
+      "file": "03-school-atom-icon.webp",
+      "name": "Atom Model (Icon)",
+      "tags": [
+        "school",
+        "study",
+        "icon"
+      ]
+    },
+    {
+      "file": "04-school-aplus-icon.webp",
+      "name": "A+ Graded Test (Icon)",
+      "tags": [
+        "school",
+        "study",
+        "icon"
+      ]
+    },
+    {
+      "file": "05-school-lunch-icon.webp",
+      "name": "School Lunch (Icon)",
+      "tags": [
+        "school",
+        "study",
+        "icon"
+      ]
+    },
+    {
+      "file": "06-school-dna-icon.webp",
+      "name": "DNA Double Helix (Icon)",
+      "tags": [
+        "school",
+        "study",
+        "icon"
+      ]
+    },
+    {
+      "file": "07-school-textbook-icon.webp",
+      "name": "Open Textbook (Icon)",
+      "tags": [
+        "school",
+        "study",
+        "icon"
+      ]
+    },
+    {
+      "file": "08-school-sports-icon.webp",
+      "name": "Gym Sports Balls (Icon)",
+      "tags": [
+        "school",
+        "study",
+        "icon"
+      ]
+    },
+    {
+      "file": "09-school-geometry-icon.webp",
+      "name": "Geometry Set (Icon)",
+      "tags": [
+        "school",
+        "study",
+        "icon"
+      ]
+    },
+    {
+      "file": "10-school-highlighter-icon.webp",
+      "name": "Highlighter Marker (Icon)",
+      "tags": [
+        "school",
+        "study",
+        "icon"
+      ]
+    },
+    {
+      "file": "11-school-microscope-icon.webp",
+      "name": "Lab Microscope (Icon)",
+      "tags": [
+        "school",
+        "study",
+        "icon"
+      ]
+    },
+    {
+      "file": "12-school-pencil_sprout-icon.webp",
+      "name": "Sprouting Pencil (Icon)",
+      "tags": [
+        "school",
+        "study",
+        "icon"
+      ]
+    },
+    {
+      "file": "13-school-cream-folder.webp",
+      "name": "Notebook Cream School Folder",
+      "tags": [
+        "school",
+        "study",
+        "folder"
+      ]
+    },
+    {
+      "file": "14-school-butter-folder.webp",
+      "name": "Highlighter Yellow School Folder",
+      "tags": [
+        "school",
+        "study",
+        "folder"
+      ]
+    },
+    {
+      "file": "15-school-peach-folder.webp",
+      "name": "Apricot Chalk School Folder",
+      "tags": [
+        "school",
+        "study",
+        "folder"
+      ]
+    },
+    {
+      "file": "16-school-sage-folder.webp",
+      "name": "Chalkboard Sage School Folder",
+      "tags": [
+        "school",
+        "study",
+        "folder"
+      ]
+    },
+    {
+      "file": "17-school-olive-folder.webp",
+      "name": "Apple Green School Folder",
+      "tags": [
+        "school",
+        "study",
+        "folder"
+      ]
+    },
+    {
+      "file": "18-school-coral-folder.webp",
+      "name": "Locker Coral School Folder",
+      "tags": [
+        "school",
+        "study",
+        "folder"
+      ]
+    },
+    {
+      "file": "19-school-globe-folder.webp",
+      "name": "World Globe Folder",
+      "tags": [
+        "school",
+        "study",
+        "folder"
+      ]
+    },
+    {
+      "file": "20-school-lab-folder.webp",
+      "name": "Chemistry Flasks Folder",
+      "tags": [
+        "school",
+        "study",
+        "folder"
+      ]
+    },
+    {
+      "file": "21-school-atom-folder.webp",
+      "name": "Atom Model Folder",
+      "tags": [
+        "school",
+        "study",
+        "folder"
+      ]
+    },
+    {
+      "file": "22-school-aplus-folder.webp",
+      "name": "A+ Graded Test Folder",
+      "tags": [
+        "school",
+        "study",
+        "folder"
+      ]
+    },
+    {
+      "file": "23-school-lunch-folder.webp",
+      "name": "School Lunch Folder",
+      "tags": [
+        "school",
+        "study",
+        "folder"
+      ]
+    },
+    {
+      "file": "24-school-dna-folder.webp",
+      "name": "DNA Double Helix Folder",
+      "tags": [
+        "school",
+        "study",
+        "folder"
+      ]
+    },
+    {
+      "file": "25-school-textbook-folder.webp",
+      "name": "Open Textbook Folder",
+      "tags": [
+        "school",
+        "study",
+        "folder"
+      ]
+    },
+    {
+      "file": "26-school-sports-folder.webp",
+      "name": "Gym Sports Balls Folder",
+      "tags": [
+        "school",
+        "study",
+        "folder"
+      ]
+    },
+    {
+      "file": "27-school-geometry-folder.webp",
+      "name": "Geometry Set Folder",
+      "tags": [
+        "school",
+        "study",
+        "folder"
+      ]
+    },
+    {
+      "file": "28-school-highlighter-folder.webp",
+      "name": "Highlighter Marker Folder",
+      "tags": [
+        "school",
+        "study",
+        "folder"
+      ]
+    },
+    {
+      "file": "29-school-microscope-folder.webp",
+      "name": "Lab Microscope Folder",
+      "tags": [
+        "school",
+        "study",
+        "folder"
+      ]
+    },
+    {
+      "file": "30-school-pencil_sprout-folder.webp",
+      "name": "Sprouting Pencil Folder",
+      "tags": [
+        "school",
+        "study",
+        "folder"
+      ]
+    },
+    {
+      "file": "31-school-cream-note.webp",
+      "name": "Notebook Cream Lined Note",
+      "tags": [
+        "school",
+        "study",
+        "file"
+      ]
+    },
+    {
+      "file": "32-school-butter-note.webp",
+      "name": "Highlighter Yellow Lined Note",
+      "tags": [
+        "school",
+        "study",
+        "file"
+      ]
+    },
+    {
+      "file": "33-school-peach-note.webp",
+      "name": "Apricot Chalk Lined Note",
+      "tags": [
+        "school",
+        "study",
+        "file"
+      ]
+    },
+    {
+      "file": "34-school-sage-note.webp",
+      "name": "Chalkboard Sage Lined Note",
+      "tags": [
+        "school",
+        "study",
+        "file"
+      ]
+    },
+    {
+      "file": "35-school-olive-note.webp",
+      "name": "Apple Green Lined Note",
+      "tags": [
+        "school",
+        "study",
+        "file"
+      ]
+    },
+    {
+      "file": "36-school-coral-note.webp",
+      "name": "Locker Coral Lined Note",
+      "tags": [
+        "school",
+        "study",
+        "file"
+      ]
+    },
+    {
+      "file": "37-school-sage-olive-peach-binders.webp",
+      "name": "Sage & Olive Binders",
+      "tags": [
+        "school",
+        "study",
+        "binders"
+      ]
+    },
+    {
+      "file": "38-school-peach-coral-butter-binders.webp",
+      "name": "Peach & Coral Binders",
+      "tags": [
+        "school",
+        "study",
+        "binders"
+      ]
+    },
+    {
+      "file": "39-school-olive-coral-cream-binders.webp",
+      "name": "Olive & Coral Binders",
+      "tags": [
+        "school",
+        "study",
+        "binders"
+      ]
+    },
+    {
+      "file": "40-school-cream-butter-peach-binders.webp",
+      "name": "Cream & Butter Binders",
+      "tags": [
+        "school",
+        "study",
+        "binders"
+      ]
+    },
+    {
+      "file": "41-school-sage-olive-coral-binders.webp",
+      "name": "Sage & Coral Binders",
+      "tags": [
+        "school",
+        "study",
+        "binders"
+      ]
+    },
+    {
+      "file": "42-school-coral-sage-butter-binders.webp",
+      "name": "Coral & Butter Binders",
+      "tags": [
+        "school",
+        "study",
+        "binders"
+      ]
+    },
+    {
+      "file": "43-school-cream-plane.webp",
+      "name": "Notebook Cream Paper Plane",
+      "tags": [
+        "school",
+        "study",
+        "icon"
+      ]
+    },
+    {
+      "file": "44-school-butter-plane.webp",
+      "name": "Highlighter Yellow Paper Plane",
+      "tags": [
+        "school",
+        "study",
+        "icon"
+      ]
+    },
+    {
+      "file": "45-school-peach-plane.webp",
+      "name": "Apricot Chalk Paper Plane",
+      "tags": [
+        "school",
+        "study",
+        "icon"
+      ]
+    },
+    {
+      "file": "46-school-sage-plane.webp",
+      "name": "Chalkboard Sage Paper Plane",
+      "tags": [
+        "school",
+        "study",
+        "icon"
+      ]
+    },
+    {
+      "file": "47-school-olive-plane.webp",
+      "name": "Apple Green Paper Plane",
+      "tags": [
+        "school",
+        "study",
+        "icon"
+      ]
+    },
+    {
+      "file": "48-school-coral-plane.webp",
+      "name": "Locker Coral Paper Plane",
+      "tags": [
+        "school",
+        "study",
+        "icon"
+      ]
+    }
+  ]
+}

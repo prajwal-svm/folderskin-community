@@ -1,0 +1,374 @@
+{
+  "version": 1,
+  "name": "Light Academia",
+  "author": "prajwal-svm",
+  "license": "CC0-1.0",
+  "tags": [
+    "academia",
+    "light",
+    "vintage",
+    "aesthetic"
+  ],
+  "skins": [
+    {
+      "file": "01-light-academia-key-icon.webp",
+      "name": "Antique Brass Key (Icon)",
+      "tags": [
+        "academia",
+        "light",
+        "vintage"
+      ]
+    },
+    {
+      "file": "02-light-academia-globe-icon.webp",
+      "name": "Vintage Globe (Icon)",
+      "tags": [
+        "academia",
+        "light",
+        "vintage"
+      ]
+    },
+    {
+      "file": "03-light-academia-pocketwatch-icon.webp",
+      "name": "Pocket Watch (Icon)",
+      "tags": [
+        "academia",
+        "light",
+        "vintage"
+      ]
+    },
+    {
+      "file": "04-light-academia-teaset-icon.webp",
+      "name": "Botanical Tea Set (Icon)",
+      "tags": [
+        "academia",
+        "light",
+        "vintage"
+      ]
+    },
+    {
+      "file": "05-light-academia-quillscroll-icon.webp",
+      "name": "Quill & Manuscript (Icon)",
+      "tags": [
+        "academia",
+        "light",
+        "vintage"
+      ]
+    },
+    {
+      "file": "06-light-academia-crown-icon.webp",
+      "name": "Gilded Crown (Icon)",
+      "tags": [
+        "academia",
+        "light",
+        "vintage"
+      ]
+    },
+    {
+      "file": "07-light-academia-torso-icon.webp",
+      "name": "Classical Statue (Icon)",
+      "tags": [
+        "academia",
+        "light",
+        "vintage"
+      ]
+    },
+    {
+      "file": "08-light-academia-rose-icon.webp",
+      "name": "Pressed Rose (Icon)",
+      "tags": [
+        "academia",
+        "light",
+        "vintage"
+      ]
+    },
+    {
+      "file": "09-light-academia-letter-icon.webp",
+      "name": "Open Letter (Icon)",
+      "tags": [
+        "academia",
+        "light",
+        "vintage"
+      ]
+    },
+    {
+      "file": "10-light-academia-candle-icon.webp",
+      "name": "Study Candle (Icon)",
+      "tags": [
+        "academia",
+        "light",
+        "vintage"
+      ]
+    },
+    {
+      "file": "11-light-academia-ivory-open-folder.webp",
+      "name": "Ivory Linen Open Folder",
+      "tags": [
+        "academia",
+        "light",
+        "folder"
+      ]
+    },
+    {
+      "file": "12-light-academia-parchment-open-folder.webp",
+      "name": "Warm Parchment Open Folder",
+      "tags": [
+        "academia",
+        "light",
+        "folder"
+      ]
+    },
+    {
+      "file": "13-light-academia-sand-open-folder.webp",
+      "name": "Sandstone Open Folder",
+      "tags": [
+        "academia",
+        "light",
+        "folder"
+      ]
+    },
+    {
+      "file": "14-light-academia-caramel-open-folder.webp",
+      "name": "Caramel Tea Open Folder",
+      "tags": [
+        "academia",
+        "light",
+        "folder"
+      ]
+    },
+    {
+      "file": "15-light-academia-chestnut-open-folder.webp",
+      "name": "Chestnut Bind Open Folder",
+      "tags": [
+        "academia",
+        "light",
+        "folder"
+      ]
+    },
+    {
+      "file": "16-light-academia-taupe-open-folder.webp",
+      "name": "Oatmeal Taupe Open Folder",
+      "tags": [
+        "academia",
+        "light",
+        "folder"
+      ]
+    },
+    {
+      "file": "17-light-academia-stone-open-folder.webp",
+      "name": "Library Stone Open Folder",
+      "tags": [
+        "academia",
+        "light",
+        "folder"
+      ]
+    },
+    {
+      "file": "18-light-academia-mist-open-folder.webp",
+      "name": "Morning Mist Open Folder",
+      "tags": [
+        "academia",
+        "light",
+        "folder"
+      ]
+    },
+    {
+      "file": "19-light-academia-sage-open-folder.webp",
+      "name": "Eucalyptus Sage Open Folder",
+      "tags": [
+        "academia",
+        "light",
+        "folder"
+      ]
+    },
+    {
+      "file": "20-light-academia-slate-open-folder.webp",
+      "name": "Slate Botanical Open Folder",
+      "tags": [
+        "academia",
+        "light",
+        "folder"
+      ]
+    },
+    {
+      "file": "21-light-academia-key-folder.webp",
+      "name": "Antique Brass Key Folder",
+      "tags": [
+        "academia",
+        "light",
+        "folder"
+      ]
+    },
+    {
+      "file": "22-light-academia-globe-folder.webp",
+      "name": "Vintage Globe Folder",
+      "tags": [
+        "academia",
+        "light",
+        "folder"
+      ]
+    },
+    {
+      "file": "23-light-academia-pocketwatch-folder.webp",
+      "name": "Pocket Watch Folder",
+      "tags": [
+        "academia",
+        "light",
+        "folder"
+      ]
+    },
+    {
+      "file": "24-light-academia-teaset-folder.webp",
+      "name": "Botanical Tea Set Folder",
+      "tags": [
+        "academia",
+        "light",
+        "folder"
+      ]
+    },
+    {
+      "file": "25-light-academia-quillscroll-folder.webp",
+      "name": "Quill & Manuscript Folder",
+      "tags": [
+        "academia",
+        "light",
+        "folder"
+      ]
+    },
+    {
+      "file": "26-light-academia-crown-folder.webp",
+      "name": "Gilded Crown Folder",
+      "tags": [
+        "academia",
+        "light",
+        "folder"
+      ]
+    },
+    {
+      "file": "27-light-academia-torso-folder.webp",
+      "name": "Classical Statue Folder",
+      "tags": [
+        "academia",
+        "light",
+        "folder"
+      ]
+    },
+    {
+      "file": "28-light-academia-rose-folder.webp",
+      "name": "Pressed Rose Folder",
+      "tags": [
+        "academia",
+        "light",
+        "folder"
+      ]
+    },
+    {
+      "file": "29-light-academia-letter-folder.webp",
+      "name": "Open Letter Folder",
+      "tags": [
+        "academia",
+        "light",
+        "folder"
+      ]
+    },
+    {
+      "file": "30-light-academia-candle-folder.webp",
+      "name": "Study Candle Folder",
+      "tags": [
+        "academia",
+        "light",
+        "folder"
+      ]
+    },
+    {
+      "file": "31-light-academia-ivory-scroll.webp",
+      "name": "Ivory Linen Scroll",
+      "tags": [
+        "academia",
+        "light",
+        "scroll"
+      ]
+    },
+    {
+      "file": "32-light-academia-parchment-scroll.webp",
+      "name": "Warm Parchment Scroll",
+      "tags": [
+        "academia",
+        "light",
+        "scroll"
+      ]
+    },
+    {
+      "file": "33-light-academia-sand-scroll.webp",
+      "name": "Sandstone Scroll",
+      "tags": [
+        "academia",
+        "light",
+        "scroll"
+      ]
+    },
+    {
+      "file": "34-light-academia-caramel-scroll.webp",
+      "name": "Caramel Tea Scroll",
+      "tags": [
+        "academia",
+        "light",
+        "scroll"
+      ]
+    },
+    {
+      "file": "35-light-academia-chestnut-scroll.webp",
+      "name": "Chestnut Bind Scroll",
+      "tags": [
+        "academia",
+        "light",
+        "scroll"
+      ]
+    },
+    {
+      "file": "36-light-academia-taupe-scroll.webp",
+      "name": "Oatmeal Taupe Scroll",
+      "tags": [
+        "academia",
+        "light",
+        "scroll"
+      ]
+    },
+    {
+      "file": "37-light-academia-stone-scroll.webp",
+      "name": "Library Stone Scroll",
+      "tags": [
+        "academia",
+        "light",
+        "scroll"
+      ]
+    },
+    {
+      "file": "38-light-academia-mist-scroll.webp",
+      "name": "Morning Mist Scroll",
+      "tags": [
+        "academia",
+        "light",
+        "scroll"
+      ]
+    },
+    {
+      "file": "39-light-academia-sage-scroll.webp",
+      "name": "Eucalyptus Sage Scroll",
+      "tags": [
+        "academia",
+        "light",
+        "scroll"
+      ]
+    },
+    {
+      "file": "40-light-academia-slate-scroll.webp",
+      "name": "Slate Botanical Scroll",
+      "tags": [
+        "academia",
+        "light",
+        "scroll"
+      ]
+    }
+  ]
+}
