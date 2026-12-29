@@ -1,0 +1,230 @@
+{
+  "version": 1,
+  "name": "Ponyo",
+  "author": "prajwal-svm",
+  "license": "CC0-1.0",
+  "tags": [
+    "anime",
+    "ghibli",
+    "ocean",
+    "cute"
+  ],
+  "skins": [
+    {
+      "file": "01-ponyo-smiling.webp",
+      "name": "Ponyo Smiling",
+      "tags": [
+        "anime",
+        "ghibli",
+        "ocean"
+      ]
+    },
+    {
+      "file": "02-sosuke.webp",
+      "name": "Sosuke",
+      "tags": [
+        "anime",
+        "ghibli",
+        "ocean"
+      ]
+    },
+    {
+      "file": "03-ponyo-bucket.webp",
+      "name": "Ponyo with Bucket",
+      "tags": [
+        "anime",
+        "ghibli",
+        "ocean"
+      ]
+    },
+    {
+      "file": "04-toy-boat.webp",
+      "name": "Toy Boat",
+      "tags": [
+        "anime",
+        "ghibli",
+        "ocean"
+      ]
+    },
+    {
+      "file": "05-pink-jellyfish.webp",
+      "name": "Pink Jellyfish",
+      "tags": [
+        "anime",
+        "ghibli",
+        "ocean"
+      ]
+    },
+    {
+      "file": "06-ancient-fish.webp",
+      "name": "Ancient Fish",
+      "tags": [
+        "anime",
+        "ghibli",
+        "ocean"
+      ]
+    },
+    {
+      "file": "07-captain-cap.webp",
+      "name": "Captain's Cap",
+      "tags": [
+        "anime",
+        "ghibli",
+        "ocean"
+      ]
+    },
+    {
+      "file": "08-ponyo-swimming.webp",
+      "name": "Ponyo Swimming",
+      "tags": [
+        "anime",
+        "ghibli",
+        "ocean"
+      ]
+    },
+    {
+      "file": "09-slate-conch-shell.webp",
+      "name": "Slate Conch Shell",
+      "tags": [
+        "anime",
+        "ocean",
+        "seashell"
+      ]
+    },
+    {
+      "file": "10-powder-scallop-shell.webp",
+      "name": "Powder Scallop Shell",
+      "tags": [
+        "anime",
+        "ocean",
+        "seashell"
+      ]
+    },
+    {
+      "file": "11-amber-conch-shell.webp",
+      "name": "Amber Conch Shell",
+      "tags": [
+        "anime",
+        "ocean",
+        "seashell"
+      ]
+    },
+    {
+      "file": "12-coral-scallop-shell.webp",
+      "name": "Coral Scallop Shell",
+      "tags": [
+        "anime",
+        "ocean",
+        "seashell"
+      ]
+    },
+    {
+      "file": "13-periwinkle-conch-shell.webp",
+      "name": "Periwinkle Conch Shell",
+      "tags": [
+        "anime",
+        "ocean",
+        "seashell"
+      ]
+    },
+    {
+      "file": "14-gold-scallop-shell.webp",
+      "name": "Gold Scallop Shell",
+      "tags": [
+        "anime",
+        "ocean",
+        "seashell"
+      ]
+    },
+    {
+      "file": "15-coral-conch-shell.webp",
+      "name": "Coral Conch Shell",
+      "tags": [
+        "anime",
+        "ocean",
+        "seashell"
+      ]
+    },
+    {
+      "file": "16-slate-scallop-shell.webp",
+      "name": "Slate Scallop Shell",
+      "tags": [
+        "anime",
+        "ocean",
+        "seashell"
+      ]
+    },
+    {
+      "file": "17-starfish-gold-pink-letter.webp",
+      "name": "Starfish Gold Pink Letter",
+      "tags": [
+        "anime",
+        "ocean",
+        "letter"
+      ]
+    },
+    {
+      "file": "18-shrimp-indigo-letter.webp",
+      "name": "Shrimp Indigo Letter",
+      "tags": [
+        "anime",
+        "ocean",
+        "letter"
+      ]
+    },
+    {
+      "file": "19-starfish-coral-blue-letter.webp",
+      "name": "Starfish Coral Blue Letter",
+      "tags": [
+        "anime",
+        "ocean",
+        "letter"
+      ]
+    },
+    {
+      "file": "20-shrimp-coral-letter.webp",
+      "name": "Shrimp Coral Letter",
+      "tags": [
+        "anime",
+        "ocean",
+        "letter"
+      ]
+    },
+    {
+      "file": "21-starfish-silver-gold-letter.webp",
+      "name": "Starfish Silver Gold Letter",
+      "tags": [
+        "anime",
+        "ocean",
+        "letter"
+      ]
+    },
+    {
+      "file": "22-shrimp-slate-letter.webp",
+      "name": "Shrimp Slate Letter",
+      "tags": [
+        "anime",
+        "ocean",
+        "letter"
+      ]
+    },
+    {
+      "file": "23-starfish-pink-ice-letter.webp",
+      "name": "Starfish Pink Ice Letter",
+      "tags": [
+        "anime",
+        "ocean",
+        "letter"
+      ]
+    },
+    {
+      "file": "24-shrimp-gold-letter.webp",
+      "name": "Shrimp Gold Letter",
+      "tags": [
+        "anime",
+        "ocean",
+        "letter"
+      ]
+    }
+  ]
+}

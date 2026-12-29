@@ -1,0 +1,230 @@
+{
+  "version": 1,
+  "name": "Bambi",
+  "author": "prajwal-svm",
+  "license": "CC0-1.0",
+  "tags": [
+    "woodland",
+    "vintage",
+    "cute",
+    "nature"
+  ],
+  "skins": [
+    {
+      "file": "01-bambi.webp",
+      "name": "Bambi",
+      "tags": [
+        "woodland",
+        "vintage",
+        "portrait"
+      ]
+    },
+    {
+      "file": "02-thumper.webp",
+      "name": "Thumper",
+      "tags": [
+        "woodland",
+        "vintage",
+        "portrait"
+      ]
+    },
+    {
+      "file": "03-flower.webp",
+      "name": "Flower",
+      "tags": [
+        "woodland",
+        "vintage",
+        "portrait"
+      ]
+    },
+    {
+      "file": "04-faline.webp",
+      "name": "Faline",
+      "tags": [
+        "woodland",
+        "vintage",
+        "portrait"
+      ]
+    },
+    {
+      "file": "05-great-prince.webp",
+      "name": "Great Prince",
+      "tags": [
+        "woodland",
+        "vintage",
+        "portrait"
+      ]
+    },
+    {
+      "file": "06-friend-owl.webp",
+      "name": "Friend Owl",
+      "tags": [
+        "woodland",
+        "vintage",
+        "portrait"
+      ]
+    },
+    {
+      "file": "07-bambis-mother.webp",
+      "name": "Bambi's Mother",
+      "tags": [
+        "woodland",
+        "vintage",
+        "portrait"
+      ]
+    },
+    {
+      "file": "08-playful-bambi.webp",
+      "name": "Playful Bambi",
+      "tags": [
+        "woodland",
+        "vintage",
+        "portrait"
+      ]
+    },
+    {
+      "file": "09-apricot-leaf-folder.webp",
+      "name": "Apricot Leaf Folder",
+      "tags": [
+        "woodland",
+        "nature",
+        "leaf"
+      ]
+    },
+    {
+      "file": "10-amber-leaf-folder.webp",
+      "name": "Amber Leaf Folder",
+      "tags": [
+        "woodland",
+        "nature",
+        "leaf"
+      ]
+    },
+    {
+      "file": "11-terracotta-leaf-folder.webp",
+      "name": "Terracotta Leaf Folder",
+      "tags": [
+        "woodland",
+        "nature",
+        "leaf"
+      ]
+    },
+    {
+      "file": "12-meadow-leaf-folder.webp",
+      "name": "Meadow Leaf Folder",
+      "tags": [
+        "woodland",
+        "nature",
+        "leaf"
+      ]
+    },
+    {
+      "file": "13-olive-leaf-folder.webp",
+      "name": "Olive Leaf Folder",
+      "tags": [
+        "woodland",
+        "nature",
+        "leaf"
+      ]
+    },
+    {
+      "file": "14-chestnut-leaf-folder.webp",
+      "name": "Chestnut Leaf Folder",
+      "tags": [
+        "woodland",
+        "nature",
+        "leaf"
+      ]
+    },
+    {
+      "file": "15-sage-leaf-folder.webp",
+      "name": "Sage Leaf Folder",
+      "tags": [
+        "woodland",
+        "nature",
+        "leaf"
+      ]
+    },
+    {
+      "file": "16-bark-leaf-folder.webp",
+      "name": "Bark Leaf Folder",
+      "tags": [
+        "woodland",
+        "nature",
+        "leaf"
+      ]
+    },
+    {
+      "file": "17-apricot-scroll.webp",
+      "name": "Apricot Scroll",
+      "tags": [
+        "woodland",
+        "vintage",
+        "scroll"
+      ]
+    },
+    {
+      "file": "18-amber-scroll.webp",
+      "name": "Amber Scroll",
+      "tags": [
+        "woodland",
+        "vintage",
+        "scroll"
+      ]
+    },
+    {
+      "file": "19-terracotta-scroll.webp",
+      "name": "Terracotta Scroll",
+      "tags": [
+        "woodland",
+        "vintage",
+        "scroll"
+      ]
+    },
+    {
+      "file": "20-meadow-scroll.webp",
+      "name": "Meadow Scroll",
+      "tags": [
+        "woodland",
+        "vintage",
+        "scroll"
+      ]
+    },
+    {
+      "file": "21-olive-scroll.webp",
+      "name": "Olive Scroll",
+      "tags": [
+        "woodland",
+        "vintage",
+        "scroll"
+      ]
+    },
+    {
+      "file": "22-chestnut-scroll.webp",
+      "name": "Chestnut Scroll",
+      "tags": [
+        "woodland",
+        "vintage",
+        "scroll"
+      ]
+    },
+    {
+      "file": "23-sage-scroll.webp",
+      "name": "Sage Scroll",
+      "tags": [
+        "woodland",
+        "vintage",
+        "scroll"
+      ]
+    },
+    {
+      "file": "24-bark-scroll.webp",
+      "name": "Bark Scroll",
+      "tags": [
+        "woodland",
+        "vintage",
+        "scroll"
+      ]
+    }
+  ]
+}

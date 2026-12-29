@@ -1,0 +1,230 @@
+{
+  "version": 1,
+  "name": "One-Punch Man",
+  "author": "prajwal-svm",
+  "license": "CC0-1.0",
+  "tags": [
+    "anime",
+    "hero",
+    "illustrated",
+    "manga"
+  ],
+  "skins": [
+    {
+      "file": "01-saitama.webp",
+      "name": "Saitama",
+      "tags": [
+        "anime",
+        "hero",
+        "portrait"
+      ]
+    },
+    {
+      "file": "02-genos.webp",
+      "name": "Genos",
+      "tags": [
+        "anime",
+        "hero",
+        "portrait"
+      ]
+    },
+    {
+      "file": "03-tatsumaki.webp",
+      "name": "Tatsumaki",
+      "tags": [
+        "anime",
+        "hero",
+        "portrait"
+      ]
+    },
+    {
+      "file": "04-garou.webp",
+      "name": "Garou",
+      "tags": [
+        "anime",
+        "hero",
+        "portrait"
+      ]
+    },
+    {
+      "file": "05-fubuki.webp",
+      "name": "Fubuki",
+      "tags": [
+        "anime",
+        "hero",
+        "portrait"
+      ]
+    },
+    {
+      "file": "06-sonic.webp",
+      "name": "Speed-o'-Sound Sonic",
+      "tags": [
+        "anime",
+        "hero",
+        "portrait"
+      ]
+    },
+    {
+      "file": "07-metal-bat.webp",
+      "name": "Metal Bat",
+      "tags": [
+        "anime",
+        "hero",
+        "portrait"
+      ]
+    },
+    {
+      "file": "08-mumen-rider.webp",
+      "name": "Mumen Rider",
+      "tags": [
+        "anime",
+        "hero",
+        "portrait"
+      ]
+    },
+    {
+      "file": "09-saitama-white-folder.webp",
+      "name": "Saitama White Folder",
+      "tags": [
+        "anime",
+        "saitama",
+        "minimal"
+      ]
+    },
+    {
+      "file": "10-saitama-silver-folder.webp",
+      "name": "Saitama Silver Folder",
+      "tags": [
+        "anime",
+        "saitama",
+        "minimal"
+      ]
+    },
+    {
+      "file": "11-saitama-yellow-folder.webp",
+      "name": "Saitama Yellow Folder",
+      "tags": [
+        "anime",
+        "saitama",
+        "minimal"
+      ]
+    },
+    {
+      "file": "12-saitama-ochre-folder.webp",
+      "name": "Saitama Ochre Folder",
+      "tags": [
+        "anime",
+        "saitama",
+        "minimal"
+      ]
+    },
+    {
+      "file": "13-saitama-vermilion-folder.webp",
+      "name": "Saitama Vermilion Folder",
+      "tags": [
+        "anime",
+        "saitama",
+        "minimal"
+      ]
+    },
+    {
+      "file": "14-saitama-crimson-folder.webp",
+      "name": "Saitama Crimson Folder",
+      "tags": [
+        "anime",
+        "saitama",
+        "minimal"
+      ]
+    },
+    {
+      "file": "15-saitama-peach-folder.webp",
+      "name": "Saitama Peach Folder",
+      "tags": [
+        "anime",
+        "saitama",
+        "minimal"
+      ]
+    },
+    {
+      "file": "16-saitama-tan-folder.webp",
+      "name": "Saitama Tan Folder",
+      "tags": [
+        "anime",
+        "saitama",
+        "minimal"
+      ]
+    },
+    {
+      "file": "17-saitama-tan-doc.webp",
+      "name": "Saitama Tan Doc",
+      "tags": [
+        "anime",
+        "saitama",
+        "document"
+      ]
+    },
+    {
+      "file": "18-saitama-peach-doc.webp",
+      "name": "Saitama Peach Doc",
+      "tags": [
+        "anime",
+        "saitama",
+        "document"
+      ]
+    },
+    {
+      "file": "19-saitama-crimson-doc.webp",
+      "name": "Saitama Crimson Doc",
+      "tags": [
+        "anime",
+        "saitama",
+        "document"
+      ]
+    },
+    {
+      "file": "20-saitama-vermilion-doc.webp",
+      "name": "Saitama Vermilion Doc",
+      "tags": [
+        "anime",
+        "saitama",
+        "document"
+      ]
+    },
+    {
+      "file": "21-saitama-ochre-doc.webp",
+      "name": "Saitama Ochre Doc",
+      "tags": [
+        "anime",
+        "saitama",
+        "document"
+      ]
+    },
+    {
+      "file": "22-saitama-yellow-doc.webp",
+      "name": "Saitama Yellow Doc",
+      "tags": [
+        "anime",
+        "saitama",
+        "document"
+      ]
+    },
+    {
+      "file": "23-saitama-silver-doc.webp",
+      "name": "Saitama Silver Doc",
+      "tags": [
+        "anime",
+        "saitama",
+        "document"
+      ]
+    },
+    {
+      "file": "24-saitama-white-doc.webp",
+      "name": "Saitama White Doc",
+      "tags": [
+        "anime",
+        "saitama",
+        "document"
+      ]
+    }
+  ]
+}

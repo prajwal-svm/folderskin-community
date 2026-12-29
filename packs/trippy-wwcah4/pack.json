@@ -1,0 +1,230 @@
+{
+  "version": 1,
+  "name": "Trippy",
+  "author": "prajwal-svm",
+  "license": "CC0-1.0",
+  "tags": [
+    "psychedelic",
+    "neon",
+    "retro",
+    "colorful"
+  ],
+  "skins": [
+    {
+      "file": "01-all-seeing-eye.webp",
+      "name": "All-Seeing Eye",
+      "tags": [
+        "psychedelic",
+        "neon",
+        "retro"
+      ]
+    },
+    {
+      "file": "02-neon-rainbow.webp",
+      "name": "Neon Rainbow",
+      "tags": [
+        "psychedelic",
+        "neon",
+        "retro"
+      ]
+    },
+    {
+      "file": "03-eyeball-lips.webp",
+      "name": "Eyeball Lips",
+      "tags": [
+        "psychedelic",
+        "neon",
+        "retro"
+      ]
+    },
+    {
+      "file": "04-mint-skull.webp",
+      "name": "Mint Skull",
+      "tags": [
+        "psychedelic",
+        "neon",
+        "retro"
+      ]
+    },
+    {
+      "file": "05-psychedelic-leaf.webp",
+      "name": "Psychedelic Leaf",
+      "tags": [
+        "psychedelic",
+        "neon",
+        "retro"
+      ]
+    },
+    {
+      "file": "06-spotted-mushrooms.webp",
+      "name": "Spotted Mushrooms",
+      "tags": [
+        "psychedelic",
+        "neon",
+        "retro"
+      ]
+    },
+    {
+      "file": "07-cosmic-planet.webp",
+      "name": "Cosmic Planet",
+      "tags": [
+        "psychedelic",
+        "neon",
+        "retro"
+      ]
+    },
+    {
+      "file": "08-fanged-lips.webp",
+      "name": "Fanged Lips",
+      "tags": [
+        "psychedelic",
+        "neon",
+        "retro"
+      ]
+    },
+    {
+      "file": "09-mint-cyan-swirl.webp",
+      "name": "Mint Cyan Swirl",
+      "tags": [
+        "psychedelic",
+        "swirl",
+        "colorful"
+      ]
+    },
+    {
+      "file": "10-pastel-acid-swirl.webp",
+      "name": "Pastel Acid Swirl",
+      "tags": [
+        "psychedelic",
+        "swirl",
+        "colorful"
+      ]
+    },
+    {
+      "file": "11-lime-violet-swirl.webp",
+      "name": "Lime Violet Swirl",
+      "tags": [
+        "psychedelic",
+        "swirl",
+        "colorful"
+      ]
+    },
+    {
+      "file": "12-magenta-cyan-swirl.webp",
+      "name": "Magenta Cyan Swirl",
+      "tags": [
+        "psychedelic",
+        "swirl",
+        "colorful"
+      ]
+    },
+    {
+      "file": "13-magenta-teal-swirl.webp",
+      "name": "Magenta Teal Swirl",
+      "tags": [
+        "psychedelic",
+        "swirl",
+        "colorful"
+      ]
+    },
+    {
+      "file": "14-indigo-amber-swirl.webp",
+      "name": "Indigo Amber Swirl",
+      "tags": [
+        "psychedelic",
+        "swirl",
+        "colorful"
+      ]
+    },
+    {
+      "file": "15-crimson-lime-swirl.webp",
+      "name": "Crimson Lime Swirl",
+      "tags": [
+        "psychedelic",
+        "swirl",
+        "colorful"
+      ]
+    },
+    {
+      "file": "16-neon-prism-swirl.webp",
+      "name": "Neon Prism Swirl",
+      "tags": [
+        "psychedelic",
+        "swirl",
+        "colorful"
+      ]
+    },
+    {
+      "file": "17-neon-spring-doc.webp",
+      "name": "Neon Spring Doc",
+      "tags": [
+        "psychedelic",
+        "neon",
+        "document"
+      ]
+    },
+    {
+      "file": "18-neon-cyan-doc.webp",
+      "name": "Neon Cyan Doc",
+      "tags": [
+        "psychedelic",
+        "neon",
+        "document"
+      ]
+    },
+    {
+      "file": "19-neon-cobalt-doc.webp",
+      "name": "Neon Cobalt Doc",
+      "tags": [
+        "psychedelic",
+        "neon",
+        "document"
+      ]
+    },
+    {
+      "file": "20-neon-hotpink-doc.webp",
+      "name": "Neon Hotpink Doc",
+      "tags": [
+        "psychedelic",
+        "neon",
+        "document"
+      ]
+    },
+    {
+      "file": "21-neon-yellow-doc.webp",
+      "name": "Neon Yellow Doc",
+      "tags": [
+        "psychedelic",
+        "neon",
+        "document"
+      ]
+    },
+    {
+      "file": "22-neon-lime-doc.webp",
+      "name": "Neon Lime Doc",
+      "tags": [
+        "psychedelic",
+        "neon",
+        "document"
+      ]
+    },
+    {
+      "file": "23-neon-orange-doc.webp",
+      "name": "Neon Orange Doc",
+      "tags": [
+        "psychedelic",
+        "neon",
+        "document"
+      ]
+    },
+    {
+      "file": "24-neon-magenta-doc.webp",
+      "name": "Neon Magenta Doc",
+      "tags": [
+        "psychedelic",
+        "neon",
+        "document"
+      ]
+    }
+  ]
+}

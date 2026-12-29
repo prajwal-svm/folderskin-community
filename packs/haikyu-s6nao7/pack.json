@@ -1,0 +1,230 @@
+{
+  "version": 1,
+  "name": "Haikyu!!",
+  "author": "prajwal-svm",
+  "license": "CC0-1.0",
+  "tags": [
+    "anime",
+    "sports",
+    "manga",
+    "illustrated"
+  ],
+  "skins": [
+    {
+      "file": "01-shoyo-hinata.webp",
+      "name": "Shoyo Hinata",
+      "tags": [
+        "anime",
+        "sports",
+        "portrait"
+      ]
+    },
+    {
+      "file": "02-tobio-kageyama.webp",
+      "name": "Tobio Kageyama",
+      "tags": [
+        "anime",
+        "sports",
+        "portrait"
+      ]
+    },
+    {
+      "file": "03-kei-tsukishima.webp",
+      "name": "Kei Tsukishima",
+      "tags": [
+        "anime",
+        "sports",
+        "portrait"
+      ]
+    },
+    {
+      "file": "04-kenma-kozume.webp",
+      "name": "Kenma Kozume",
+      "tags": [
+        "anime",
+        "sports",
+        "portrait"
+      ]
+    },
+    {
+      "file": "05-koshi-sugawara.webp",
+      "name": "Koshi Sugawara",
+      "tags": [
+        "anime",
+        "sports",
+        "portrait"
+      ]
+    },
+    {
+      "file": "06-yu-nishinoya.webp",
+      "name": "Yu Nishinoya",
+      "tags": [
+        "anime",
+        "sports",
+        "portrait"
+      ]
+    },
+    {
+      "file": "07-tetsuro-kuroo.webp",
+      "name": "Tetsuro Kuroo",
+      "tags": [
+        "anime",
+        "sports",
+        "portrait"
+      ]
+    },
+    {
+      "file": "08-kotaro-bokuto.webp",
+      "name": "Kotaro Bokuto",
+      "tags": [
+        "anime",
+        "sports",
+        "portrait"
+      ]
+    },
+    {
+      "file": "09-hinata-milk-carton.webp",
+      "name": "Hinata Milk Carton",
+      "tags": [
+        "anime",
+        "cute",
+        "milk"
+      ]
+    },
+    {
+      "file": "10-kageyama-milk-carton.webp",
+      "name": "Kageyama Milk Carton",
+      "tags": [
+        "anime",
+        "cute",
+        "milk"
+      ]
+    },
+    {
+      "file": "11-tsukishima-milk-carton.webp",
+      "name": "Tsukishima Milk Carton",
+      "tags": [
+        "anime",
+        "cute",
+        "milk"
+      ]
+    },
+    {
+      "file": "12-tendou-milk-carton.webp",
+      "name": "Tendou Milk Carton",
+      "tags": [
+        "anime",
+        "cute",
+        "milk"
+      ]
+    },
+    {
+      "file": "13-nishinoya-milk-carton.webp",
+      "name": "Nishinoya Milk Carton",
+      "tags": [
+        "anime",
+        "cute",
+        "milk"
+      ]
+    },
+    {
+      "file": "14-kuroo-milk-carton.webp",
+      "name": "Kuroo Milk Carton",
+      "tags": [
+        "anime",
+        "cute",
+        "milk"
+      ]
+    },
+    {
+      "file": "15-kenma-milk-carton.webp",
+      "name": "Kenma Milk Carton",
+      "tags": [
+        "anime",
+        "cute",
+        "milk"
+      ]
+    },
+    {
+      "file": "16-bokuto-milk-carton.webp",
+      "name": "Bokuto Milk Carton",
+      "tags": [
+        "anime",
+        "cute",
+        "milk"
+      ]
+    },
+    {
+      "file": "17-hinata-excited-manga.webp",
+      "name": "Hinata Excited Manga",
+      "tags": [
+        "anime",
+        "manga",
+        "sports"
+      ]
+    },
+    {
+      "file": "18-hinata-kageyama-duo-manga.webp",
+      "name": "Hinata & Kageyama Manga",
+      "tags": [
+        "anime",
+        "manga",
+        "sports"
+      ]
+    },
+    {
+      "file": "19-court-rally-manga.webp",
+      "name": "Court Rally Manga",
+      "tags": [
+        "anime",
+        "manga",
+        "sports"
+      ]
+    },
+    {
+      "file": "20-nishinoya-shout-manga.webp",
+      "name": "Nishinoya Shout Manga",
+      "tags": [
+        "anime",
+        "manga",
+        "sports"
+      ]
+    },
+    {
+      "file": "21-kageyama-focus-manga.webp",
+      "name": "Kageyama Focus Manga",
+      "tags": [
+        "anime",
+        "manga",
+        "sports"
+      ]
+    },
+    {
+      "file": "22-tsukishima-11-manga.webp",
+      "name": "Tsukishima #11 Manga",
+      "tags": [
+        "anime",
+        "manga",
+        "sports"
+      ]
+    },
+    {
+      "file": "23-kenma-gaze-manga.webp",
+      "name": "Kenma Gaze Manga",
+      "tags": [
+        "anime",
+        "manga",
+        "sports"
+      ]
+    },
+    {
+      "file": "24-bokuto-cheer-manga.webp",
+      "name": "Bokuto Cheer Manga",
+      "tags": [
+        "anime",
+        "manga",
+        "sports"
+      ]
+    }
+  ]
+}

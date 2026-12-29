@@ -1,0 +1,230 @@
+{
+  "version": 1,
+  "name": "Cute Bunny",
+  "author": "prajwal-svm",
+  "license": "CC0-1.0",
+  "tags": [
+    "kawaii",
+    "bunny",
+    "cute",
+    "pastel"
+  ],
+  "skins": [
+    {
+      "file": "01-bunny-and-chick.webp",
+      "name": "Bunny & Chick",
+      "tags": [
+        "kawaii",
+        "bunny",
+        "cute"
+      ]
+    },
+    {
+      "file": "02-peach-bunny.webp",
+      "name": "Peach Bunny",
+      "tags": [
+        "kawaii",
+        "bunny",
+        "cute"
+      ]
+    },
+    {
+      "file": "03-charcoal-bunny.webp",
+      "name": "Charcoal Bunny",
+      "tags": [
+        "kawaii",
+        "bunny",
+        "cute"
+      ]
+    },
+    {
+      "file": "04-clover-bunny.webp",
+      "name": "Clover Bunny",
+      "tags": [
+        "kawaii",
+        "bunny",
+        "cute"
+      ]
+    },
+    {
+      "file": "05-chestnut-bunny.webp",
+      "name": "Chestnut Bunny",
+      "tags": [
+        "kawaii",
+        "bunny",
+        "cute"
+      ]
+    },
+    {
+      "file": "06-carrot-bunny.webp",
+      "name": "Carrot Bunny",
+      "tags": [
+        "kawaii",
+        "bunny",
+        "cute"
+      ]
+    },
+    {
+      "file": "07-rolling-bunny.webp",
+      "name": "Rolling Bunny",
+      "tags": [
+        "kawaii",
+        "bunny",
+        "cute"
+      ]
+    },
+    {
+      "file": "08-white-bunny.webp",
+      "name": "White Bunny",
+      "tags": [
+        "kawaii",
+        "bunny",
+        "cute"
+      ]
+    },
+    {
+      "file": "09-golden-peek-folder.webp",
+      "name": "Golden Peek Folder",
+      "tags": [
+        "kawaii",
+        "bunny",
+        "minimal"
+      ]
+    },
+    {
+      "file": "10-spotted-cream-peek-folder.webp",
+      "name": "Spotted Cream Peek Folder",
+      "tags": [
+        "kawaii",
+        "bunny",
+        "minimal"
+      ]
+    },
+    {
+      "file": "11-cocoa-peek-folder.webp",
+      "name": "Cocoa Peek Folder",
+      "tags": [
+        "kawaii",
+        "bunny",
+        "minimal"
+      ]
+    },
+    {
+      "file": "12-peach-peek-folder.webp",
+      "name": "Peach Peek Folder",
+      "tags": [
+        "kawaii",
+        "bunny",
+        "minimal"
+      ]
+    },
+    {
+      "file": "13-snow-peek-folder.webp",
+      "name": "Snow Peek Folder",
+      "tags": [
+        "kawaii",
+        "bunny",
+        "minimal"
+      ]
+    },
+    {
+      "file": "14-charcoal-peek-folder.webp",
+      "name": "Charcoal Peek Folder",
+      "tags": [
+        "kawaii",
+        "bunny",
+        "minimal"
+      ]
+    },
+    {
+      "file": "15-caramel-peek-folder.webp",
+      "name": "Caramel Peek Folder",
+      "tags": [
+        "kawaii",
+        "bunny",
+        "minimal"
+      ]
+    },
+    {
+      "file": "16-panda-peek-folder.webp",
+      "name": "Panda Peek Folder",
+      "tags": [
+        "kawaii",
+        "bunny",
+        "minimal"
+      ]
+    },
+    {
+      "file": "17-golden-bunny-doc.webp",
+      "name": "Golden Bunny Doc",
+      "tags": [
+        "kawaii",
+        "bunny",
+        "document"
+      ]
+    },
+    {
+      "file": "18-spotted-cream-bunny-doc.webp",
+      "name": "Spotted Cream Bunny Doc",
+      "tags": [
+        "kawaii",
+        "bunny",
+        "document"
+      ]
+    },
+    {
+      "file": "19-cocoa-bunny-doc.webp",
+      "name": "Cocoa Bunny Doc",
+      "tags": [
+        "kawaii",
+        "bunny",
+        "document"
+      ]
+    },
+    {
+      "file": "20-peach-bunny-doc.webp",
+      "name": "Peach Bunny Doc",
+      "tags": [
+        "kawaii",
+        "bunny",
+        "document"
+      ]
+    },
+    {
+      "file": "21-snow-bunny-doc.webp",
+      "name": "Snow Bunny Doc",
+      "tags": [
+        "kawaii",
+        "bunny",
+        "document"
+      ]
+    },
+    {
+      "file": "22-charcoal-bunny-doc.webp",
+      "name": "Charcoal Bunny Doc",
+      "tags": [
+        "kawaii",
+        "bunny",
+        "document"
+      ]
+    },
+    {
+      "file": "23-caramel-bunny-doc.webp",
+      "name": "Caramel Bunny Doc",
+      "tags": [
+        "kawaii",
+        "bunny",
+        "document"
+      ]
+    },
+    {
+      "file": "24-espresso-bunny-doc.webp",
+      "name": "Espresso Bunny Doc",
+      "tags": [
+        "kawaii",
+        "bunny",
+        "document"
+      ]
+    }
+  ]
+}

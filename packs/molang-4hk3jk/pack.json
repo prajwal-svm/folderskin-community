@@ -1,0 +1,257 @@
+{
+  "version": 1,
+  "name": "Molang",
+  "author": "prajwal-svm",
+  "license": "CC0-1.0",
+  "tags": [
+    "kawaii",
+    "cute",
+    "bunny",
+    "pastel"
+  ],
+  "skins": [
+    {
+      "file": "01-molang-blanket.webp",
+      "name": "Molang Blanket",
+      "tags": [
+        "kawaii",
+        "bunny",
+        "cute"
+      ]
+    },
+    {
+      "file": "02-molang-ice-cream.webp",
+      "name": "Molang Ice Cream",
+      "tags": [
+        "kawaii",
+        "bunny",
+        "cute"
+      ]
+    },
+    {
+      "file": "03-molang-clover.webp",
+      "name": "Molang Clover",
+      "tags": [
+        "kawaii",
+        "bunny",
+        "cute"
+      ]
+    },
+    {
+      "file": "04-molang-side-pose.webp",
+      "name": "Molang Side Pose",
+      "tags": [
+        "kawaii",
+        "bunny",
+        "cute"
+      ]
+    },
+    {
+      "file": "05-molang-ballerina.webp",
+      "name": "Molang Ballerina",
+      "tags": [
+        "kawaii",
+        "bunny",
+        "cute"
+      ]
+    },
+    {
+      "file": "06-molang-ukulele.webp",
+      "name": "Molang Ukulele",
+      "tags": [
+        "kawaii",
+        "bunny",
+        "cute"
+      ]
+    },
+    {
+      "file": "07-molang-happy.webp",
+      "name": "Molang Happy",
+      "tags": [
+        "kawaii",
+        "bunny",
+        "cute"
+      ]
+    },
+    {
+      "file": "08-molang-cactus.webp",
+      "name": "Molang Cactus",
+      "tags": [
+        "kawaii",
+        "bunny",
+        "cute"
+      ]
+    },
+    {
+      "file": "09-molang-piupiu.webp",
+      "name": "Molang & Piu Piu",
+      "tags": [
+        "kawaii",
+        "bunny",
+        "cute"
+      ]
+    },
+    {
+      "file": "10-pure-white-folder.webp",
+      "name": "Pure White Folder",
+      "tags": [
+        "kawaii",
+        "pastel",
+        "minimal"
+      ]
+    },
+    {
+      "file": "11-warm-grey-folder.webp",
+      "name": "Warm Grey Folder",
+      "tags": [
+        "kawaii",
+        "pastel",
+        "minimal"
+      ]
+    },
+    {
+      "file": "12-soft-cream-folder.webp",
+      "name": "Soft Cream Folder",
+      "tags": [
+        "kawaii",
+        "pastel",
+        "minimal"
+      ]
+    },
+    {
+      "file": "13-caramel-tan-folder.webp",
+      "name": "Caramel Tan Folder",
+      "tags": [
+        "kawaii",
+        "pastel",
+        "minimal"
+      ]
+    },
+    {
+      "file": "14-grey-spotted-folder.webp",
+      "name": "Grey Spotted Folder",
+      "tags": [
+        "kawaii",
+        "pastel",
+        "minimal"
+      ]
+    },
+    {
+      "file": "15-caramel-spotted-folder.webp",
+      "name": "Caramel Spotted Folder",
+      "tags": [
+        "kawaii",
+        "pastel",
+        "minimal"
+      ]
+    },
+    {
+      "file": "16-cream-patch-folder.webp",
+      "name": "Cream Patch Folder",
+      "tags": [
+        "kawaii",
+        "pastel",
+        "minimal"
+      ]
+    },
+    {
+      "file": "17-caramel-cream-folder.webp",
+      "name": "Caramel Cream Folder",
+      "tags": [
+        "kawaii",
+        "pastel",
+        "minimal"
+      ]
+    },
+    {
+      "file": "18-grey-cream-folder.webp",
+      "name": "Grey Cream Folder",
+      "tags": [
+        "kawaii",
+        "pastel",
+        "minimal"
+      ]
+    },
+    {
+      "file": "19-pure-white-doc.webp",
+      "name": "Pure White Doc",
+      "tags": [
+        "kawaii",
+        "pastel",
+        "document"
+      ]
+    },
+    {
+      "file": "20-warm-grey-doc.webp",
+      "name": "Warm Grey Doc",
+      "tags": [
+        "kawaii",
+        "pastel",
+        "document"
+      ]
+    },
+    {
+      "file": "21-soft-cream-doc.webp",
+      "name": "Soft Cream Doc",
+      "tags": [
+        "kawaii",
+        "pastel",
+        "document"
+      ]
+    },
+    {
+      "file": "22-caramel-tan-doc.webp",
+      "name": "Caramel Tan Doc",
+      "tags": [
+        "kawaii",
+        "pastel",
+        "document"
+      ]
+    },
+    {
+      "file": "23-grey-spotted-doc.webp",
+      "name": "Grey Spotted Doc",
+      "tags": [
+        "kawaii",
+        "pastel",
+        "document"
+      ]
+    },
+    {
+      "file": "24-caramel-spotted-doc.webp",
+      "name": "Caramel Spotted Doc",
+      "tags": [
+        "kawaii",
+        "pastel",
+        "document"
+      ]
+    },
+    {
+      "file": "25-cream-patch-doc.webp",
+      "name": "Cream Patch Doc",
+      "tags": [
+        "kawaii",
+        "pastel",
+        "document"
+      ]
+    },
+    {
+      "file": "26-caramel-cream-doc.webp",
+      "name": "Caramel Cream Doc",
+      "tags": [
+        "kawaii",
+        "pastel",
+        "document"
+      ]
+    },
+    {
+      "file": "27-grey-cream-doc.webp",
+      "name": "Grey Cream Doc",
+      "tags": [
+        "kawaii",
+        "pastel",
+        "document"
+      ]
+    }
+  ]
+}

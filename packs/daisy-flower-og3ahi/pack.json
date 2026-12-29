@@ -1,0 +1,230 @@
+{
+  "version": 1,
+  "name": "Daisy Flower",
+  "author": "prajwal-svm",
+  "license": "CC0-1.0",
+  "tags": [
+    "floral",
+    "aesthetic",
+    "nature",
+    "pastel"
+  ],
+  "skins": [
+    {
+      "file": "01-olive-daisy-emblem.webp",
+      "name": "Olive Daisy Emblem",
+      "tags": [
+        "floral",
+        "daisy",
+        "nature"
+      ]
+    },
+    {
+      "file": "02-moss-daisy-emblem.webp",
+      "name": "Moss Daisy Emblem",
+      "tags": [
+        "floral",
+        "daisy",
+        "nature"
+      ]
+    },
+    {
+      "file": "03-sage-daisy-emblem.webp",
+      "name": "Sage Daisy Emblem",
+      "tags": [
+        "floral",
+        "daisy",
+        "nature"
+      ]
+    },
+    {
+      "file": "04-terracotta-daisy-emblem.webp",
+      "name": "Terracotta Daisy Emblem",
+      "tags": [
+        "floral",
+        "daisy",
+        "nature"
+      ]
+    },
+    {
+      "file": "05-marigold-daisy-emblem.webp",
+      "name": "Marigold Daisy Emblem",
+      "tags": [
+        "floral",
+        "daisy",
+        "nature"
+      ]
+    },
+    {
+      "file": "06-ochre-daisy-emblem.webp",
+      "name": "Ochre Daisy Emblem",
+      "tags": [
+        "floral",
+        "daisy",
+        "nature"
+      ]
+    },
+    {
+      "file": "07-meadow-daisy-emblem.webp",
+      "name": "Meadow Daisy Emblem",
+      "tags": [
+        "floral",
+        "daisy",
+        "nature"
+      ]
+    },
+    {
+      "file": "08-pale-sage-daisy-emblem.webp",
+      "name": "Pale Sage Daisy Emblem",
+      "tags": [
+        "floral",
+        "daisy",
+        "nature"
+      ]
+    },
+    {
+      "file": "09-olive-gingham.webp",
+      "name": "Olive Gingham",
+      "tags": [
+        "floral",
+        "gingham",
+        "aesthetic"
+      ]
+    },
+    {
+      "file": "10-moss-gingham.webp",
+      "name": "Moss Gingham",
+      "tags": [
+        "floral",
+        "gingham",
+        "aesthetic"
+      ]
+    },
+    {
+      "file": "11-sage-gingham.webp",
+      "name": "Sage Gingham",
+      "tags": [
+        "floral",
+        "gingham",
+        "aesthetic"
+      ]
+    },
+    {
+      "file": "12-terracotta-gingham.webp",
+      "name": "Terracotta Gingham",
+      "tags": [
+        "floral",
+        "gingham",
+        "aesthetic"
+      ]
+    },
+    {
+      "file": "13-marigold-gingham.webp",
+      "name": "Marigold Gingham",
+      "tags": [
+        "floral",
+        "gingham",
+        "aesthetic"
+      ]
+    },
+    {
+      "file": "14-ochre-gingham.webp",
+      "name": "Ochre Gingham",
+      "tags": [
+        "floral",
+        "gingham",
+        "aesthetic"
+      ]
+    },
+    {
+      "file": "15-meadow-gingham.webp",
+      "name": "Meadow Gingham",
+      "tags": [
+        "floral",
+        "gingham",
+        "aesthetic"
+      ]
+    },
+    {
+      "file": "16-pale-sage-gingham.webp",
+      "name": "Pale Sage Gingham",
+      "tags": [
+        "floral",
+        "gingham",
+        "aesthetic"
+      ]
+    },
+    {
+      "file": "17-olive-daisy-folio.webp",
+      "name": "Olive Daisy Folio",
+      "tags": [
+        "floral",
+        "daisy",
+        "folio"
+      ]
+    },
+    {
+      "file": "18-moss-daisy-folio.webp",
+      "name": "Moss Daisy Folio",
+      "tags": [
+        "floral",
+        "daisy",
+        "folio"
+      ]
+    },
+    {
+      "file": "19-sage-daisy-folio.webp",
+      "name": "Sage Daisy Folio",
+      "tags": [
+        "floral",
+        "daisy",
+        "folio"
+      ]
+    },
+    {
+      "file": "20-terracotta-daisy-folio.webp",
+      "name": "Terracotta Daisy Folio",
+      "tags": [
+        "floral",
+        "daisy",
+        "folio"
+      ]
+    },
+    {
+      "file": "21-marigold-daisy-folio.webp",
+      "name": "Marigold Daisy Folio",
+      "tags": [
+        "floral",
+        "daisy",
+        "folio"
+      ]
+    },
+    {
+      "file": "22-ochre-daisy-folio.webp",
+      "name": "Ochre Daisy Folio",
+      "tags": [
+        "floral",
+        "daisy",
+        "folio"
+      ]
+    },
+    {
+      "file": "23-meadow-daisy-folio.webp",
+      "name": "Meadow Daisy Folio",
+      "tags": [
+        "floral",
+        "daisy",
+        "folio"
+      ]
+    },
+    {
+      "file": "24-pale-sage-daisy-folio.webp",
+      "name": "Pale Sage Daisy Folio",
+      "tags": [
+        "floral",
+        "daisy",
+        "folio"
+      ]
+    }
+  ]
+}

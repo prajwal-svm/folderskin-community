@@ -1,0 +1,230 @@
+{
+  "version": 1,
+  "name": "Adventure Time",
+  "author": "prajwal-svm",
+  "license": "CC0-1.0",
+  "tags": [
+    "cartoon",
+    "cute",
+    "illustrated",
+    "colorful"
+  ],
+  "skins": [
+    {
+      "file": "01-finn.webp",
+      "name": "Finn",
+      "tags": [
+        "cartoon",
+        "character",
+        "cute"
+      ]
+    },
+    {
+      "file": "02-jake.webp",
+      "name": "Jake",
+      "tags": [
+        "cartoon",
+        "character",
+        "cute"
+      ]
+    },
+    {
+      "file": "03-princess-bubblegum.webp",
+      "name": "Princess Bubblegum",
+      "tags": [
+        "cartoon",
+        "character",
+        "cute"
+      ]
+    },
+    {
+      "file": "04-marceline.webp",
+      "name": "Marceline",
+      "tags": [
+        "cartoon",
+        "character",
+        "cute"
+      ]
+    },
+    {
+      "file": "05-bmo.webp",
+      "name": "BMO",
+      "tags": [
+        "cartoon",
+        "character",
+        "cute"
+      ]
+    },
+    {
+      "file": "06-ice-king.webp",
+      "name": "Ice King",
+      "tags": [
+        "cartoon",
+        "character",
+        "cute"
+      ]
+    },
+    {
+      "file": "07-lumpy-space-princess.webp",
+      "name": "Lumpy Space Princess",
+      "tags": [
+        "cartoon",
+        "character",
+        "cute"
+      ]
+    },
+    {
+      "file": "08-lemongrab.webp",
+      "name": "Lemongrab",
+      "tags": [
+        "cartoon",
+        "character",
+        "cute"
+      ]
+    },
+    {
+      "file": "09-orange-face-folder.webp",
+      "name": "Orange Face Folder",
+      "tags": [
+        "cartoon",
+        "colorful",
+        "folder"
+      ]
+    },
+    {
+      "file": "10-yellow-face-folder.webp",
+      "name": "Yellow Face Folder",
+      "tags": [
+        "cartoon",
+        "colorful",
+        "folder"
+      ]
+    },
+    {
+      "file": "11-lime-face-folder.webp",
+      "name": "Lime Face Folder",
+      "tags": [
+        "cartoon",
+        "colorful",
+        "folder"
+      ]
+    },
+    {
+      "file": "12-pink-face-folder.webp",
+      "name": "Pink Face Folder",
+      "tags": [
+        "cartoon",
+        "colorful",
+        "folder"
+      ]
+    },
+    {
+      "file": "13-red-face-folder.webp",
+      "name": "Red Face Folder",
+      "tags": [
+        "cartoon",
+        "colorful",
+        "folder"
+      ]
+    },
+    {
+      "file": "14-sky-face-folder.webp",
+      "name": "Sky Face Folder",
+      "tags": [
+        "cartoon",
+        "colorful",
+        "folder"
+      ]
+    },
+    {
+      "file": "15-purple-face-folder.webp",
+      "name": "Purple Face Folder",
+      "tags": [
+        "cartoon",
+        "colorful",
+        "folder"
+      ]
+    },
+    {
+      "file": "16-cream-face-folder.webp",
+      "name": "Cream Face Folder",
+      "tags": [
+        "cartoon",
+        "colorful",
+        "folder"
+      ]
+    },
+    {
+      "file": "17-cream-note-doc.webp",
+      "name": "Cream Note Doc",
+      "tags": [
+        "cartoon",
+        "minimal",
+        "note"
+      ]
+    },
+    {
+      "file": "18-purple-note-doc.webp",
+      "name": "Purple Note Doc",
+      "tags": [
+        "cartoon",
+        "minimal",
+        "note"
+      ]
+    },
+    {
+      "file": "19-sky-note-doc.webp",
+      "name": "Sky Note Doc",
+      "tags": [
+        "cartoon",
+        "minimal",
+        "note"
+      ]
+    },
+    {
+      "file": "20-red-note-doc.webp",
+      "name": "Red Note Doc",
+      "tags": [
+        "cartoon",
+        "minimal",
+        "note"
+      ]
+    },
+    {
+      "file": "21-pink-note-doc.webp",
+      "name": "Pink Note Doc",
+      "tags": [
+        "cartoon",
+        "minimal",
+        "note"
+      ]
+    },
+    {
+      "file": "22-lime-note-doc.webp",
+      "name": "Lime Note Doc",
+      "tags": [
+        "cartoon",
+        "minimal",
+        "note"
+      ]
+    },
+    {
+      "file": "23-yellow-note-doc.webp",
+      "name": "Yellow Note Doc",
+      "tags": [
+        "cartoon",
+        "minimal",
+        "note"
+      ]
+    },
+    {
+      "file": "24-orange-note-doc.webp",
+      "name": "Orange Note Doc",
+      "tags": [
+        "cartoon",
+        "minimal",
+        "note"
+      ]
+    }
+  ]
+}

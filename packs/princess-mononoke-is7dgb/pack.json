@@ -1,0 +1,230 @@
+{
+  "version": 1,
+  "name": "Princess Mononoke",
+  "author": "prajwal-svm",
+  "license": "CC0-1.0",
+  "tags": [
+    "anime",
+    "ghibli",
+    "fantasy",
+    "illustrated"
+  ],
+  "skins": [
+    {
+      "file": "01-san-mononoke.webp",
+      "name": "San",
+      "tags": [
+        "anime",
+        "ghibli",
+        "character"
+      ]
+    },
+    {
+      "file": "02-san-mask.webp",
+      "name": "San's Mask",
+      "tags": [
+        "anime",
+        "ghibli",
+        "character"
+      ]
+    },
+    {
+      "file": "03-kodama.webp",
+      "name": "Kodama",
+      "tags": [
+        "anime",
+        "ghibli",
+        "character"
+      ]
+    },
+    {
+      "file": "04-moro-wolf.webp",
+      "name": "Moro",
+      "tags": [
+        "anime",
+        "ghibli",
+        "character"
+      ]
+    },
+    {
+      "file": "05-boar-god.webp",
+      "name": "Boar God",
+      "tags": [
+        "anime",
+        "ghibli",
+        "character"
+      ]
+    },
+    {
+      "file": "06-yakul-elk.webp",
+      "name": "Yakul",
+      "tags": [
+        "anime",
+        "ghibli",
+        "character"
+      ]
+    },
+    {
+      "file": "07-ashitaka-hooded.webp",
+      "name": "Ashitaka",
+      "tags": [
+        "anime",
+        "ghibli",
+        "character"
+      ]
+    },
+    {
+      "file": "08-kodama-pair.webp",
+      "name": "Kodama Pair",
+      "tags": [
+        "anime",
+        "ghibli",
+        "character"
+      ]
+    },
+    {
+      "file": "09-sandstone-folder.webp",
+      "name": "Sandstone Folder",
+      "tags": [
+        "anime",
+        "ghibli",
+        "nature"
+      ]
+    },
+    {
+      "file": "10-parchment-folder.webp",
+      "name": "Parchment Folder",
+      "tags": [
+        "anime",
+        "ghibli",
+        "nature"
+      ]
+    },
+    {
+      "file": "11-terracotta-folder.webp",
+      "name": "Terracotta Folder",
+      "tags": [
+        "anime",
+        "ghibli",
+        "nature"
+      ]
+    },
+    {
+      "file": "12-slate-blue-folder.webp",
+      "name": "Slate Blue Folder",
+      "tags": [
+        "anime",
+        "ghibli",
+        "nature"
+      ]
+    },
+    {
+      "file": "13-slate-leaf-folder.webp",
+      "name": "Slate Leaf Folder",
+      "tags": [
+        "anime",
+        "ghibli",
+        "nature"
+      ]
+    },
+    {
+      "file": "14-terracotta-leaf-folder.webp",
+      "name": "Terracotta Leaf Folder",
+      "tags": [
+        "anime",
+        "ghibli",
+        "nature"
+      ]
+    },
+    {
+      "file": "15-parchment-leaf-folder.webp",
+      "name": "Parchment Leaf Folder",
+      "tags": [
+        "anime",
+        "ghibli",
+        "nature"
+      ]
+    },
+    {
+      "file": "16-sandstone-leaf-folder.webp",
+      "name": "Sandstone Leaf Folder",
+      "tags": [
+        "anime",
+        "ghibli",
+        "nature"
+      ]
+    },
+    {
+      "file": "17-sandstone-scroll.webp",
+      "name": "Sandstone Scroll",
+      "tags": [
+        "anime",
+        "ghibli",
+        "scroll"
+      ]
+    },
+    {
+      "file": "18-parchment-scroll.webp",
+      "name": "Parchment Scroll",
+      "tags": [
+        "anime",
+        "ghibli",
+        "scroll"
+      ]
+    },
+    {
+      "file": "19-terracotta-scroll.webp",
+      "name": "Terracotta Scroll",
+      "tags": [
+        "anime",
+        "ghibli",
+        "scroll"
+      ]
+    },
+    {
+      "file": "20-slate-scroll.webp",
+      "name": "Slate Scroll",
+      "tags": [
+        "anime",
+        "ghibli",
+        "scroll"
+      ]
+    },
+    {
+      "file": "21-slate-leaf-scroll.webp",
+      "name": "Slate Leaf Scroll",
+      "tags": [
+        "anime",
+        "ghibli",
+        "scroll"
+      ]
+    },
+    {
+      "file": "22-terracotta-leaf-scroll.webp",
+      "name": "Terracotta Leaf Scroll",
+      "tags": [
+        "anime",
+        "ghibli",
+        "scroll"
+      ]
+    },
+    {
+      "file": "23-sandstone-leaf-scroll.webp",
+      "name": "Sandstone Leaf Scroll",
+      "tags": [
+        "anime",
+        "ghibli",
+        "scroll"
+      ]
+    },
+    {
+      "file": "24-parchment-leaf-scroll.webp",
+      "name": "Parchment Leaf Scroll",
+      "tags": [
+        "anime",
+        "ghibli",
+        "scroll"
+      ]
+    }
+  ]
+}

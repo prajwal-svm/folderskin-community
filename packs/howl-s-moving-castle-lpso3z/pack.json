@@ -1,0 +1,230 @@
+{
+  "version": 1,
+  "name": "Howl's Moving Castle",
+  "author": "prajwal-svm",
+  "license": "CC0-1.0",
+  "tags": [
+    "anime",
+    "ghibli",
+    "magic",
+    "illustrated"
+  ],
+  "skins": [
+    {
+      "file": "01-calcifer.webp",
+      "name": "Calcifer",
+      "tags": [
+        "anime",
+        "ghibli",
+        "character"
+      ]
+    },
+    {
+      "file": "02-howl.webp",
+      "name": "Howl",
+      "tags": [
+        "anime",
+        "ghibli",
+        "character"
+      ]
+    },
+    {
+      "file": "03-sophie.webp",
+      "name": "Sophie",
+      "tags": [
+        "anime",
+        "ghibli",
+        "character"
+      ]
+    },
+    {
+      "file": "04-magic-door-dial.webp",
+      "name": "Magic Door Dial",
+      "tags": [
+        "anime",
+        "ghibli",
+        "character"
+      ]
+    },
+    {
+      "file": "05-turnip-head.webp",
+      "name": "Turnip Head",
+      "tags": [
+        "anime",
+        "ghibli",
+        "character"
+      ]
+    },
+    {
+      "file": "06-markl.webp",
+      "name": "Markl",
+      "tags": [
+        "anime",
+        "ghibli",
+        "character"
+      ]
+    },
+    {
+      "file": "07-sophies-hat.webp",
+      "name": "Sophie's Hat",
+      "tags": [
+        "anime",
+        "ghibli",
+        "character"
+      ]
+    },
+    {
+      "file": "08-heen-dog.webp",
+      "name": "Heen",
+      "tags": [
+        "anime",
+        "ghibli",
+        "character"
+      ]
+    },
+    {
+      "file": "09-amber-spellbook.webp",
+      "name": "Amber Spellbook",
+      "tags": [
+        "anime",
+        "ghibli",
+        "magic"
+      ]
+    },
+    {
+      "file": "10-crimson-spellbook.webp",
+      "name": "Crimson Spellbook",
+      "tags": [
+        "anime",
+        "ghibli",
+        "magic"
+      ]
+    },
+    {
+      "file": "11-rose-spellbook.webp",
+      "name": "Rose Spellbook",
+      "tags": [
+        "anime",
+        "ghibli",
+        "magic"
+      ]
+    },
+    {
+      "file": "12-moss-spellbook.webp",
+      "name": "Moss Spellbook",
+      "tags": [
+        "anime",
+        "ghibli",
+        "magic"
+      ]
+    },
+    {
+      "file": "13-silver-spellbook.webp",
+      "name": "Silver Spellbook",
+      "tags": [
+        "anime",
+        "ghibli",
+        "magic"
+      ]
+    },
+    {
+      "file": "14-lilac-spellbook.webp",
+      "name": "Lilac Spellbook",
+      "tags": [
+        "anime",
+        "ghibli",
+        "magic"
+      ]
+    },
+    {
+      "file": "15-cerulean-spellbook.webp",
+      "name": "Cerulean Spellbook",
+      "tags": [
+        "anime",
+        "ghibli",
+        "magic"
+      ]
+    },
+    {
+      "file": "16-charcoal-spellbook.webp",
+      "name": "Charcoal Spellbook",
+      "tags": [
+        "anime",
+        "ghibli",
+        "magic"
+      ]
+    },
+    {
+      "file": "17-red-ribbon-scroll.webp",
+      "name": "Red Ribbon Scroll",
+      "tags": [
+        "anime",
+        "ghibli",
+        "scroll"
+      ]
+    },
+    {
+      "file": "18-pink-seal-contract.webp",
+      "name": "Pink Seal Contract",
+      "tags": [
+        "anime",
+        "ghibli",
+        "scroll"
+      ]
+    },
+    {
+      "file": "19-blue-ribbon-scroll.webp",
+      "name": "Blue Ribbon Scroll",
+      "tags": [
+        "anime",
+        "ghibli",
+        "scroll"
+      ]
+    },
+    {
+      "file": "20-crimson-seal-contract.webp",
+      "name": "Crimson Seal Contract",
+      "tags": [
+        "anime",
+        "ghibli",
+        "scroll"
+      ]
+    },
+    {
+      "file": "21-green-ribbon-scroll.webp",
+      "name": "Green Ribbon Scroll",
+      "tags": [
+        "anime",
+        "ghibli",
+        "scroll"
+      ]
+    },
+    {
+      "file": "22-blue-seal-contract.webp",
+      "name": "Blue Seal Contract",
+      "tags": [
+        "anime",
+        "ghibli",
+        "scroll"
+      ]
+    },
+    {
+      "file": "23-pink-ribbon-scroll.webp",
+      "name": "Pink Ribbon Scroll",
+      "tags": [
+        "anime",
+        "ghibli",
+        "scroll"
+      ]
+    },
+    {
+      "file": "24-emerald-seal-contract.webp",
+      "name": "Emerald Seal Contract",
+      "tags": [
+        "anime",
+        "ghibli",
+        "scroll"
+      ]
+    }
+  ]
+}

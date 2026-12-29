@@ -1,0 +1,230 @@
+{
+  "version": 1,
+  "name": "Kuromi",
+  "author": "prajwal-svm",
+  "license": "CC0-1.0",
+  "tags": [
+    "kawaii",
+    "cute",
+    "pastel",
+    "goth"
+  ],
+  "skins": [
+    {
+      "file": "01-kuromi-wink.webp",
+      "name": "Kuromi Wink",
+      "tags": [
+        "kawaii",
+        "cute",
+        "character"
+      ]
+    },
+    {
+      "file": "02-kuromi-sleepy.webp",
+      "name": "Kuromi Sleepy",
+      "tags": [
+        "kawaii",
+        "cute",
+        "character"
+      ]
+    },
+    {
+      "file": "03-kuromi-blush.webp",
+      "name": "Kuromi Blush",
+      "tags": [
+        "kawaii",
+        "cute",
+        "character"
+      ]
+    },
+    {
+      "file": "04-kuromi-love.webp",
+      "name": "Kuromi Love",
+      "tags": [
+        "kawaii",
+        "cute",
+        "character"
+      ]
+    },
+    {
+      "file": "05-kuromi-flower.webp",
+      "name": "Kuromi Flower",
+      "tags": [
+        "kawaii",
+        "cute",
+        "character"
+      ]
+    },
+    {
+      "file": "06-kuromi-crying.webp",
+      "name": "Kuromi Crying",
+      "tags": [
+        "kawaii",
+        "cute",
+        "character"
+      ]
+    },
+    {
+      "file": "07-kuromi-curious.webp",
+      "name": "Kuromi Curious",
+      "tags": [
+        "kawaii",
+        "cute",
+        "character"
+      ]
+    },
+    {
+      "file": "08-kuromi-cheeky.webp",
+      "name": "Kuromi Cheeky",
+      "tags": [
+        "kawaii",
+        "cute",
+        "character"
+      ]
+    },
+    {
+      "file": "09-rose-pink-folder.webp",
+      "name": "Rose Pink Folder",
+      "tags": [
+        "kawaii",
+        "pastel",
+        "goth"
+      ]
+    },
+    {
+      "file": "10-berry-plum-folder.webp",
+      "name": "Berry Plum Folder",
+      "tags": [
+        "kawaii",
+        "pastel",
+        "goth"
+      ]
+    },
+    {
+      "file": "11-soft-lavender-folder.webp",
+      "name": "Soft Lavender Folder",
+      "tags": [
+        "kawaii",
+        "pastel",
+        "goth"
+      ]
+    },
+    {
+      "file": "12-charcoal-black-folder.webp",
+      "name": "Charcoal Black Folder",
+      "tags": [
+        "kawaii",
+        "pastel",
+        "goth"
+      ]
+    },
+    {
+      "file": "13-baby-pink-folder.webp",
+      "name": "Baby Pink Folder",
+      "tags": [
+        "kawaii",
+        "pastel",
+        "goth"
+      ]
+    },
+    {
+      "file": "14-periwinkle-slate-folder.webp",
+      "name": "Periwinkle Slate Folder",
+      "tags": [
+        "kawaii",
+        "pastel",
+        "goth"
+      ]
+    },
+    {
+      "file": "15-dark-graphite-folder.webp",
+      "name": "Dark Graphite Folder",
+      "tags": [
+        "kawaii",
+        "pastel",
+        "goth"
+      ]
+    },
+    {
+      "file": "16-hot-magenta-folder.webp",
+      "name": "Hot Magenta Folder",
+      "tags": [
+        "kawaii",
+        "pastel",
+        "goth"
+      ]
+    },
+    {
+      "file": "17-pink-skull-doc.webp",
+      "name": "Pink Skull Doc",
+      "tags": [
+        "kawaii",
+        "goth",
+        "document"
+      ]
+    },
+    {
+      "file": "18-puff-cloud-doc.webp",
+      "name": "Puff Cloud Doc",
+      "tags": [
+        "kawaii",
+        "goth",
+        "document"
+      ]
+    },
+    {
+      "file": "19-twin-sparkles-doc.webp",
+      "name": "Twin Sparkles Doc",
+      "tags": [
+        "kawaii",
+        "goth",
+        "document"
+      ]
+    },
+    {
+      "file": "20-heart-skull-doc.webp",
+      "name": "Heart Skull Doc",
+      "tags": [
+        "kawaii",
+        "goth",
+        "document"
+      ]
+    },
+    {
+      "file": "21-baku-tapir-doc.webp",
+      "name": "Baku Tapir Doc",
+      "tags": [
+        "kawaii",
+        "goth",
+        "document"
+      ]
+    },
+    {
+      "file": "22-steam-cloud-doc.webp",
+      "name": "Steam Cloud Doc",
+      "tags": [
+        "kawaii",
+        "goth",
+        "document"
+      ]
+    },
+    {
+      "file": "23-melody-peek-doc.webp",
+      "name": "Melody Peek Doc",
+      "tags": [
+        "kawaii",
+        "goth",
+        "document"
+      ]
+    },
+    {
+      "file": "24-mischief-skull-doc.webp",
+      "name": "Mischief Skull Doc",
+      "tags": [
+        "kawaii",
+        "goth",
+        "document"
+      ]
+    }
+  ]
+}
