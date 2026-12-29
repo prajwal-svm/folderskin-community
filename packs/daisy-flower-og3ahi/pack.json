@@ -225,6 +225,150 @@
         "daisy",
         "folio"
       ]
+    },
+    {
+      "file": "25-olive-daisy-badge.webp",
+      "name": "Olive Daisy (Emblem)",
+      "tags": [
+        "floral",
+        "daisy",
+        "emblem"
+      ]
+    },
+    {
+      "file": "26-moss-daisy-badge.webp",
+      "name": "Moss Daisy (Emblem)",
+      "tags": [
+        "floral",
+        "daisy",
+        "emblem"
+      ]
+    },
+    {
+      "file": "27-sage-daisy-badge.webp",
+      "name": "Sage Daisy (Emblem)",
+      "tags": [
+        "floral",
+        "daisy",
+        "emblem"
+      ]
+    },
+    {
+      "file": "28-terracotta-daisy-badge.webp",
+      "name": "Terracotta Daisy (Emblem)",
+      "tags": [
+        "floral",
+        "daisy",
+        "emblem"
+      ]
+    },
+    {
+      "file": "29-marigold-daisy-badge.webp",
+      "name": "Marigold Daisy (Emblem)",
+      "tags": [
+        "floral",
+        "daisy",
+        "emblem"
+      ]
+    },
+    {
+      "file": "30-ochre-daisy-badge.webp",
+      "name": "Ochre Daisy (Emblem)",
+      "tags": [
+        "floral",
+        "daisy",
+        "emblem"
+      ]
+    },
+    {
+      "file": "31-meadow-daisy-badge.webp",
+      "name": "Meadow Daisy (Emblem)",
+      "tags": [
+        "floral",
+        "daisy",
+        "emblem"
+      ]
+    },
+    {
+      "file": "32-pale-sage-daisy-badge.webp",
+      "name": "Pale Sage Daisy (Emblem)",
+      "tags": [
+        "floral",
+        "daisy",
+        "emblem"
+      ]
+    },
+    {
+      "file": "33-olive-daisy-file.webp",
+      "name": "Olive Daisy Folio (File)",
+      "tags": [
+        "floral",
+        "daisy",
+        "file"
+      ]
+    },
+    {
+      "file": "34-moss-daisy-file.webp",
+      "name": "Moss Daisy Folio (File)",
+      "tags": [
+        "floral",
+        "daisy",
+        "file"
+      ]
+    },
+    {
+      "file": "35-sage-daisy-file.webp",
+      "name": "Sage Daisy Folio (File)",
+      "tags": [
+        "floral",
+        "daisy",
+        "file"
+      ]
+    },
+    {
+      "file": "36-terracotta-daisy-file.webp",
+      "name": "Terracotta Daisy Folio (File)",
+      "tags": [
+        "floral",
+        "daisy",
+        "file"
+      ]
+    },
+    {
+      "file": "37-marigold-daisy-file.webp",
+      "name": "Marigold Daisy Folio (File)",
+      "tags": [
+        "floral",
+        "daisy",
+        "file"
+      ]
+    },
+    {
+      "file": "38-ochre-daisy-file.webp",
+      "name": "Ochre Daisy Folio (File)",
+      "tags": [
+        "floral",
+        "daisy",
+        "file"
+      ]
+    },
+    {
+      "file": "39-meadow-daisy-file.webp",
+      "name": "Meadow Daisy Folio (File)",
+      "tags": [
+        "floral",
+        "daisy",
+        "file"
+      ]
+    },
+    {
+      "file": "40-pale-sage-daisy-file.webp",
+      "name": "Pale Sage Daisy Folio (File)",
+      "tags": [
+        "floral",
+        "daisy",
+        "file"
+      ]
     }
   ]
 }

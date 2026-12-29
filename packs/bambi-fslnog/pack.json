@@ -225,6 +225,150 @@
         "vintage",
         "scroll"
       ]
+    },
+    {
+      "file": "25-bambi-avatar.webp",
+      "name": "Bambi (Avatar)",
+      "tags": [
+        "woodland",
+        "vintage",
+        "avatar"
+      ]
+    },
+    {
+      "file": "26-thumper-avatar.webp",
+      "name": "Thumper (Avatar)",
+      "tags": [
+        "woodland",
+        "vintage",
+        "avatar"
+      ]
+    },
+    {
+      "file": "27-flower-avatar.webp",
+      "name": "Flower (Avatar)",
+      "tags": [
+        "woodland",
+        "vintage",
+        "avatar"
+      ]
+    },
+    {
+      "file": "28-faline-avatar.webp",
+      "name": "Faline (Avatar)",
+      "tags": [
+        "woodland",
+        "vintage",
+        "avatar"
+      ]
+    },
+    {
+      "file": "29-great-prince-avatar.webp",
+      "name": "Great Prince (Avatar)",
+      "tags": [
+        "woodland",
+        "vintage",
+        "avatar"
+      ]
+    },
+    {
+      "file": "30-friend-owl-avatar.webp",
+      "name": "Friend Owl (Avatar)",
+      "tags": [
+        "woodland",
+        "vintage",
+        "avatar"
+      ]
+    },
+    {
+      "file": "31-bambis-mother-avatar.webp",
+      "name": "Bambi's Mother (Avatar)",
+      "tags": [
+        "woodland",
+        "vintage",
+        "avatar"
+      ]
+    },
+    {
+      "file": "32-playful-bambi-avatar.webp",
+      "name": "Playful Bambi (Avatar)",
+      "tags": [
+        "woodland",
+        "vintage",
+        "avatar"
+      ]
+    },
+    {
+      "file": "33-apricot-scroll-icon.webp",
+      "name": "Apricot Scroll (File)",
+      "tags": [
+        "woodland",
+        "vintage",
+        "scroll"
+      ]
+    },
+    {
+      "file": "34-amber-scroll-icon.webp",
+      "name": "Amber Scroll (File)",
+      "tags": [
+        "woodland",
+        "vintage",
+        "scroll"
+      ]
+    },
+    {
+      "file": "35-terracotta-scroll-icon.webp",
+      "name": "Terracotta Scroll (File)",
+      "tags": [
+        "woodland",
+        "vintage",
+        "scroll"
+      ]
+    },
+    {
+      "file": "36-meadow-scroll-icon.webp",
+      "name": "Meadow Scroll (File)",
+      "tags": [
+        "woodland",
+        "vintage",
+        "scroll"
+      ]
+    },
+    {
+      "file": "37-olive-scroll-icon.webp",
+      "name": "Olive Scroll (File)",
+      "tags": [
+        "woodland",
+        "vintage",
+        "scroll"
+      ]
+    },
+    {
+      "file": "38-chestnut-scroll-icon.webp",
+      "name": "Chestnut Scroll (File)",
+      "tags": [
+        "woodland",
+        "vintage",
+        "scroll"
+      ]
+    },
+    {
+      "file": "39-sage-scroll-icon.webp",
+      "name": "Sage Scroll (File)",
+      "tags": [
+        "woodland",
+        "vintage",
+        "scroll"
+      ]
+    },
+    {
+      "file": "40-bark-scroll-icon.webp",
+      "name": "Bark Scroll (File)",
+      "tags": [
+        "woodland",
+        "vintage",
+        "scroll"
+      ]
     }
   ]
 }

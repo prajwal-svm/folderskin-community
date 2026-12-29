@@ -224,6 +224,222 @@
         "physics",
         "formula"
       ]
+    },
+    {
+      "file": "25-red-round-flask-icon.webp",
+      "name": "Red Round Flask (Icon)",
+      "tags": [
+        "anime",
+        "science",
+        "icon"
+      ]
+    },
+    {
+      "file": "26-suika-melon-helmet-icon.webp",
+      "name": "Suika Melon Helmet (Icon)",
+      "tags": [
+        "anime",
+        "science",
+        "icon"
+      ]
+    },
+    {
+      "file": "27-orange-erlenmeyer-icon.webp",
+      "name": "Orange Erlenmeyer (Icon)",
+      "tags": [
+        "anime",
+        "science",
+        "icon"
+      ]
+    },
+    {
+      "file": "28-senku-cola-bottle-icon.webp",
+      "name": "Senku Cola Bottle (Icon)",
+      "tags": [
+        "anime",
+        "science",
+        "icon"
+      ]
+    },
+    {
+      "file": "29-green-angled-flask-icon.webp",
+      "name": "Green Flask (Icon)",
+      "tags": [
+        "anime",
+        "science",
+        "icon"
+      ]
+    },
+    {
+      "file": "30-napa-cabbage-icon.webp",
+      "name": "Napa Cabbage (Icon)",
+      "tags": [
+        "anime",
+        "science",
+        "icon"
+      ]
+    },
+    {
+      "file": "31-pink-beaker-icon.webp",
+      "name": "Pink Beaker (Icon)",
+      "tags": [
+        "anime",
+        "science",
+        "icon"
+      ]
+    },
+    {
+      "file": "32-blue-test-tube-icon.webp",
+      "name": "Blue Test Tube (Icon)",
+      "tags": [
+        "anime",
+        "science",
+        "icon"
+      ]
+    },
+    {
+      "file": "33-senku-ishigami-avatar.webp",
+      "name": "Senku Ishigami (Avatar)",
+      "tags": [
+        "anime",
+        "science",
+        "avatar"
+      ]
+    },
+    {
+      "file": "34-kohaku-avatar.webp",
+      "name": "Kohaku (Avatar)",
+      "tags": [
+        "anime",
+        "science",
+        "avatar"
+      ]
+    },
+    {
+      "file": "35-gen-asagiri-avatar.webp",
+      "name": "Gen Asagiri (Avatar)",
+      "tags": [
+        "anime",
+        "science",
+        "avatar"
+      ]
+    },
+    {
+      "file": "36-tsukasa-shishio-avatar.webp",
+      "name": "Tsukasa Shishio (Avatar)",
+      "tags": [
+        "anime",
+        "science",
+        "avatar"
+      ]
+    },
+    {
+      "file": "37-taiju-oki-avatar.webp",
+      "name": "Taiju Oki (Avatar)",
+      "tags": [
+        "anime",
+        "science",
+        "avatar"
+      ]
+    },
+    {
+      "file": "38-yuzuriha-ogawa-avatar.webp",
+      "name": "Yuzuriha Ogawa (Avatar)",
+      "tags": [
+        "anime",
+        "science",
+        "avatar"
+      ]
+    },
+    {
+      "file": "39-chrome-avatar.webp",
+      "name": "Chrome (Avatar)",
+      "tags": [
+        "anime",
+        "science",
+        "avatar"
+      ]
+    },
+    {
+      "file": "40-ruri-avatar.webp",
+      "name": "Ruri (Avatar)",
+      "tags": [
+        "anime",
+        "science",
+        "avatar"
+      ]
+    },
+    {
+      "file": "41-formula-methylamine-note.webp",
+      "name": "Methylamine Formula (Note)",
+      "tags": [
+        "anime",
+        "science",
+        "file"
+      ]
+    },
+    {
+      "file": "42-formula-triazole-note.webp",
+      "name": "Triazole Formula (Note)",
+      "tags": [
+        "anime",
+        "science",
+        "file"
+      ]
+    },
+    {
+      "file": "43-formula-poynting-note.webp",
+      "name": "Poynting Vector (Note)",
+      "tags": [
+        "anime",
+        "science",
+        "file"
+      ]
+    },
+    {
+      "file": "44-formula-wavefunction-note.webp",
+      "name": "Wavefunction Formula (Note)",
+      "tags": [
+        "anime",
+        "science",
+        "file"
+      ]
+    },
+    {
+      "file": "45-formula-transistor-note.webp",
+      "name": "Transistor Gain (Note)",
+      "tags": [
+        "anime",
+        "science",
+        "file"
+      ]
+    },
+    {
+      "file": "46-formula-avogadro-note.webp",
+      "name": "Avogadro Formula (Note)",
+      "tags": [
+        "anime",
+        "science",
+        "file"
+      ]
+    },
+    {
+      "file": "47-formula-ohms-note.webp",
+      "name": "Ohm's Law Circuit (Note)",
+      "tags": [
+        "anime",
+        "science",
+        "file"
+      ]
+    },
+    {
+      "file": "48-formula-e-mc2-note.webp",
+      "name": "E = mc2 Formula (Note)",
+      "tags": [
+        "anime",
+        "science",
+        "file"
+      ]
     }
   ]
 }

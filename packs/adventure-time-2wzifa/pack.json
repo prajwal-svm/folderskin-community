@@ -225,6 +225,150 @@
         "minimal",
         "note"
       ]
+    },
+    {
+      "file": "25-finn-avatar.webp",
+      "name": "Finn (Avatar)",
+      "tags": [
+        "cartoon",
+        "cute",
+        "avatar"
+      ]
+    },
+    {
+      "file": "26-jake-avatar.webp",
+      "name": "Jake (Avatar)",
+      "tags": [
+        "cartoon",
+        "cute",
+        "avatar"
+      ]
+    },
+    {
+      "file": "27-princess-bubblegum-avatar.webp",
+      "name": "Princess Bubblegum (Avatar)",
+      "tags": [
+        "cartoon",
+        "cute",
+        "avatar"
+      ]
+    },
+    {
+      "file": "28-marceline-avatar.webp",
+      "name": "Marceline (Avatar)",
+      "tags": [
+        "cartoon",
+        "cute",
+        "avatar"
+      ]
+    },
+    {
+      "file": "29-bmo-avatar.webp",
+      "name": "BMO (Avatar)",
+      "tags": [
+        "cartoon",
+        "cute",
+        "avatar"
+      ]
+    },
+    {
+      "file": "30-ice-king-avatar.webp",
+      "name": "Ice King (Avatar)",
+      "tags": [
+        "cartoon",
+        "cute",
+        "avatar"
+      ]
+    },
+    {
+      "file": "31-lsp-avatar.webp",
+      "name": "Lumpy Space Princess (Avatar)",
+      "tags": [
+        "cartoon",
+        "cute",
+        "avatar"
+      ]
+    },
+    {
+      "file": "32-lemongrab-avatar.webp",
+      "name": "Lemongrab (Avatar)",
+      "tags": [
+        "cartoon",
+        "cute",
+        "avatar"
+      ]
+    },
+    {
+      "file": "33-cream-note-file.webp",
+      "name": "Cream Note (File)",
+      "tags": [
+        "cartoon",
+        "minimal",
+        "file"
+      ]
+    },
+    {
+      "file": "34-purple-note-file.webp",
+      "name": "Purple Note (File)",
+      "tags": [
+        "cartoon",
+        "minimal",
+        "file"
+      ]
+    },
+    {
+      "file": "35-sky-note-file.webp",
+      "name": "Sky Note (File)",
+      "tags": [
+        "cartoon",
+        "minimal",
+        "file"
+      ]
+    },
+    {
+      "file": "36-red-note-file.webp",
+      "name": "Red Note (File)",
+      "tags": [
+        "cartoon",
+        "minimal",
+        "file"
+      ]
+    },
+    {
+      "file": "37-pink-note-file.webp",
+      "name": "Pink Note (File)",
+      "tags": [
+        "cartoon",
+        "minimal",
+        "file"
+      ]
+    },
+    {
+      "file": "38-lime-note-file.webp",
+      "name": "Lime Note (File)",
+      "tags": [
+        "cartoon",
+        "minimal",
+        "file"
+      ]
+    },
+    {
+      "file": "39-yellow-note-file.webp",
+      "name": "Yellow Note (File)",
+      "tags": [
+        "cartoon",
+        "minimal",
+        "file"
+      ]
+    },
+    {
+      "file": "40-orange-note-file.webp",
+      "name": "Orange Note (File)",
+      "tags": [
+        "cartoon",
+        "minimal",
+        "file"
+      ]
     }
   ]
 }

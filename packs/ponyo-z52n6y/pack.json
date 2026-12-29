@@ -225,6 +225,222 @@
         "ocean",
         "letter"
       ]
+    },
+    {
+      "file": "25-slate-conch-shell-icon.webp",
+      "name": "Slate Conch Shell (Icon)",
+      "tags": [
+        "ghibli",
+        "ocean",
+        "shell"
+      ]
+    },
+    {
+      "file": "26-powder-scallop-shell-icon.webp",
+      "name": "Powder Scallop Shell (Icon)",
+      "tags": [
+        "ghibli",
+        "ocean",
+        "shell"
+      ]
+    },
+    {
+      "file": "27-amber-conch-shell-icon.webp",
+      "name": "Amber Conch Shell (Icon)",
+      "tags": [
+        "ghibli",
+        "ocean",
+        "shell"
+      ]
+    },
+    {
+      "file": "28-coral-scallop-shell-icon.webp",
+      "name": "Coral Scallop Shell (Icon)",
+      "tags": [
+        "ghibli",
+        "ocean",
+        "shell"
+      ]
+    },
+    {
+      "file": "29-periwinkle-conch-icon.webp",
+      "name": "Periwinkle Conch (Icon)",
+      "tags": [
+        "ghibli",
+        "ocean",
+        "shell"
+      ]
+    },
+    {
+      "file": "30-gold-scallop-shell-icon.webp",
+      "name": "Gold Scallop Shell (Icon)",
+      "tags": [
+        "ghibli",
+        "ocean",
+        "shell"
+      ]
+    },
+    {
+      "file": "31-coral-conch-shell-icon.webp",
+      "name": "Coral Conch Shell (Icon)",
+      "tags": [
+        "ghibli",
+        "ocean",
+        "shell"
+      ]
+    },
+    {
+      "file": "32-slate-scallop-shell-icon.webp",
+      "name": "Slate Scallop Shell (Icon)",
+      "tags": [
+        "ghibli",
+        "ocean",
+        "shell"
+      ]
+    },
+    {
+      "file": "33-ponyo-smiling-avatar.webp",
+      "name": "Ponyo Smiling (Avatar)",
+      "tags": [
+        "ghibli",
+        "ocean",
+        "character"
+      ]
+    },
+    {
+      "file": "34-sosuke-avatar.webp",
+      "name": "Sosuke (Avatar)",
+      "tags": [
+        "ghibli",
+        "ocean",
+        "character"
+      ]
+    },
+    {
+      "file": "35-ponyo-bucket-avatar.webp",
+      "name": "Ponyo with Bucket (Character)",
+      "tags": [
+        "ghibli",
+        "ocean",
+        "character"
+      ]
+    },
+    {
+      "file": "36-toy-boat-icon.webp",
+      "name": "Sosuke's Toy Boat (Icon)",
+      "tags": [
+        "ghibli",
+        "ocean",
+        "icon"
+      ]
+    },
+    {
+      "file": "37-pink-jellyfish-icon.webp",
+      "name": "Pink Jellyfish (Icon)",
+      "tags": [
+        "ghibli",
+        "ocean",
+        "icon"
+      ]
+    },
+    {
+      "file": "38-ancient-fish-icon.webp",
+      "name": "Ancient Fish (Icon)",
+      "tags": [
+        "ghibli",
+        "ocean",
+        "icon"
+      ]
+    },
+    {
+      "file": "39-captain-cap-icon.webp",
+      "name": "Captain's Cap (Icon)",
+      "tags": [
+        "ghibli",
+        "ocean",
+        "icon"
+      ]
+    },
+    {
+      "file": "40-ponyo-swimming-character.webp",
+      "name": "Ponyo Swimming (Character)",
+      "tags": [
+        "ghibli",
+        "ocean",
+        "character"
+      ]
+    },
+    {
+      "file": "41-starfish-gold-pink-file.webp",
+      "name": "Gold Starfish Letter (File)",
+      "tags": [
+        "ghibli",
+        "ocean",
+        "file"
+      ]
+    },
+    {
+      "file": "42-shrimp-indigo-file.webp",
+      "name": "Indigo Shrimp Letter (File)",
+      "tags": [
+        "ghibli",
+        "ocean",
+        "file"
+      ]
+    },
+    {
+      "file": "43-starfish-coral-blue-file.webp",
+      "name": "Coral Starfish Letter (File)",
+      "tags": [
+        "ghibli",
+        "ocean",
+        "file"
+      ]
+    },
+    {
+      "file": "44-shrimp-coral-file.webp",
+      "name": "Coral Shrimp Letter (File)",
+      "tags": [
+        "ghibli",
+        "ocean",
+        "file"
+      ]
+    },
+    {
+      "file": "45-starfish-silver-gold-file.webp",
+      "name": "Silver Starfish Letter (File)",
+      "tags": [
+        "ghibli",
+        "ocean",
+        "file"
+      ]
+    },
+    {
+      "file": "46-shrimp-slate-file.webp",
+      "name": "Slate Shrimp Letter (File)",
+      "tags": [
+        "ghibli",
+        "ocean",
+        "file"
+      ]
+    },
+    {
+      "file": "47-starfish-pink-ice-file.webp",
+      "name": "Pink Starfish Letter (File)",
+      "tags": [
+        "ghibli",
+        "ocean",
+        "file"
+      ]
+    },
+    {
+      "file": "48-shrimp-gold-file.webp",
+      "name": "Gold Shrimp Letter (File)",
+      "tags": [
+        "ghibli",
+        "ocean",
+        "file"
+      ]
     }
   ]
 }

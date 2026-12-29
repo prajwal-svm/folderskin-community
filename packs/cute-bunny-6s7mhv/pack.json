@@ -225,6 +225,150 @@
         "bunny",
         "document"
       ]
+    },
+    {
+      "file": "25-bunny-and-chick-icon.webp",
+      "name": "Bunny & Chick (Character)",
+      "tags": [
+        "kawaii",
+        "bunny",
+        "character"
+      ]
+    },
+    {
+      "file": "26-peach-bunny-icon.webp",
+      "name": "Peach Bunny (Character)",
+      "tags": [
+        "kawaii",
+        "bunny",
+        "character"
+      ]
+    },
+    {
+      "file": "27-charcoal-bunny-icon.webp",
+      "name": "Charcoal Bunny (Character)",
+      "tags": [
+        "kawaii",
+        "bunny",
+        "character"
+      ]
+    },
+    {
+      "file": "28-clover-bunny-icon.webp",
+      "name": "Clover Bunny (Character)",
+      "tags": [
+        "kawaii",
+        "bunny",
+        "character"
+      ]
+    },
+    {
+      "file": "29-chestnut-bunny-icon.webp",
+      "name": "Chestnut Bunny (Character)",
+      "tags": [
+        "kawaii",
+        "bunny",
+        "character"
+      ]
+    },
+    {
+      "file": "30-carrot-bunny-icon.webp",
+      "name": "Carrot Bunny (Character)",
+      "tags": [
+        "kawaii",
+        "bunny",
+        "character"
+      ]
+    },
+    {
+      "file": "31-rolling-bunny-icon.webp",
+      "name": "Rolling Bunny (Character)",
+      "tags": [
+        "kawaii",
+        "bunny",
+        "character"
+      ]
+    },
+    {
+      "file": "32-white-bunny-icon.webp",
+      "name": "White Bunny (Character)",
+      "tags": [
+        "kawaii",
+        "bunny",
+        "character"
+      ]
+    },
+    {
+      "file": "33-golden-bunny-file.webp",
+      "name": "Golden Bunny (File)",
+      "tags": [
+        "kawaii",
+        "bunny",
+        "file"
+      ]
+    },
+    {
+      "file": "34-spotted-cream-bunny-file.webp",
+      "name": "Spotted Cream Bunny (File)",
+      "tags": [
+        "kawaii",
+        "bunny",
+        "file"
+      ]
+    },
+    {
+      "file": "35-cocoa-bunny-file.webp",
+      "name": "Cocoa Bunny (File)",
+      "tags": [
+        "kawaii",
+        "bunny",
+        "file"
+      ]
+    },
+    {
+      "file": "36-peach-bunny-file.webp",
+      "name": "Peach Bunny (File)",
+      "tags": [
+        "kawaii",
+        "bunny",
+        "file"
+      ]
+    },
+    {
+      "file": "37-snow-bunny-file.webp",
+      "name": "Snow Bunny (File)",
+      "tags": [
+        "kawaii",
+        "bunny",
+        "file"
+      ]
+    },
+    {
+      "file": "38-charcoal-bunny-file.webp",
+      "name": "Charcoal Bunny (File)",
+      "tags": [
+        "kawaii",
+        "bunny",
+        "file"
+      ]
+    },
+    {
+      "file": "39-caramel-bunny-file.webp",
+      "name": "Caramel Bunny (File)",
+      "tags": [
+        "kawaii",
+        "bunny",
+        "file"
+      ]
+    },
+    {
+      "file": "40-espresso-bunny-file.webp",
+      "name": "Espresso Bunny (File)",
+      "tags": [
+        "kawaii",
+        "bunny",
+        "file"
+      ]
     }
   ]
 }

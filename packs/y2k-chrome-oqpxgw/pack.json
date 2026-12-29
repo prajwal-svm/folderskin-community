@@ -226,6 +226,150 @@
         "mauve",
         "doc"
       ]
+    },
+    {
+      "file": "25-chrome-flower-icon.webp",
+      "name": "Chrome Flower (Icon)",
+      "tags": [
+        "y2k",
+        "chrome",
+        "icon"
+      ]
+    },
+    {
+      "file": "26-chrome-planet-icon.webp",
+      "name": "Chrome Planet (Icon)",
+      "tags": [
+        "y2k",
+        "chrome",
+        "icon"
+      ]
+    },
+    {
+      "file": "27-chrome-star-icon.webp",
+      "name": "Chrome Star (Icon)",
+      "tags": [
+        "y2k",
+        "chrome",
+        "icon"
+      ]
+    },
+    {
+      "file": "28-chrome-metaballs-icon.webp",
+      "name": "Chrome Metaballs (Icon)",
+      "tags": [
+        "y2k",
+        "chrome",
+        "icon"
+      ]
+    },
+    {
+      "file": "29-chrome-swirl-icon.webp",
+      "name": "Chrome Swirl (Icon)",
+      "tags": [
+        "y2k",
+        "chrome",
+        "icon"
+      ]
+    },
+    {
+      "file": "30-chrome-orbit-icon.webp",
+      "name": "Chrome Orbit (Icon)",
+      "tags": [
+        "y2k",
+        "chrome",
+        "icon"
+      ]
+    },
+    {
+      "file": "31-chrome-triblob-icon.webp",
+      "name": "Chrome Tri-Blob (Icon)",
+      "tags": [
+        "y2k",
+        "chrome",
+        "icon"
+      ]
+    },
+    {
+      "file": "32-chrome-wings-icon.webp",
+      "name": "Chrome Wings (Icon)",
+      "tags": [
+        "y2k",
+        "chrome",
+        "icon"
+      ]
+    },
+    {
+      "file": "33-rose-chrome-file.webp",
+      "name": "Rose Chrome (File)",
+      "tags": [
+        "y2k",
+        "chrome",
+        "file"
+      ]
+    },
+    {
+      "file": "34-pink-chrome-file.webp",
+      "name": "Pink Chrome (File)",
+      "tags": [
+        "y2k",
+        "chrome",
+        "file"
+      ]
+    },
+    {
+      "file": "35-ice-chrome-file.webp",
+      "name": "Ice Blue Chrome (File)",
+      "tags": [
+        "y2k",
+        "chrome",
+        "file"
+      ]
+    },
+    {
+      "file": "36-blush-chrome-file.webp",
+      "name": "Blush Chrome (File)",
+      "tags": [
+        "y2k",
+        "chrome",
+        "file"
+      ]
+    },
+    {
+      "file": "37-orchid-chrome-file.webp",
+      "name": "Orchid Chrome (File)",
+      "tags": [
+        "y2k",
+        "chrome",
+        "file"
+      ]
+    },
+    {
+      "file": "38-lavender-chrome-file.webp",
+      "name": "Lavender Chrome (File)",
+      "tags": [
+        "y2k",
+        "chrome",
+        "file"
+      ]
+    },
+    {
+      "file": "39-periwinkle-chrome-file.webp",
+      "name": "Periwinkle Chrome (File)",
+      "tags": [
+        "y2k",
+        "chrome",
+        "file"
+      ]
+    },
+    {
+      "file": "40-mauve-chrome-file.webp",
+      "name": "Mauve Chrome (File)",
+      "tags": [
+        "y2k",
+        "chrome",
+        "file"
+      ]
     }
   ]
 }

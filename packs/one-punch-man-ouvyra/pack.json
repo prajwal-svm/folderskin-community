@@ -225,6 +225,150 @@
         "saitama",
         "document"
       ]
+    },
+    {
+      "file": "25-saitama-avatar.webp",
+      "name": "Saitama (Avatar)",
+      "tags": [
+        "anime",
+        "hero",
+        "avatar"
+      ]
+    },
+    {
+      "file": "26-genos-avatar.webp",
+      "name": "Genos (Avatar)",
+      "tags": [
+        "anime",
+        "hero",
+        "avatar"
+      ]
+    },
+    {
+      "file": "27-tatsumaki-avatar.webp",
+      "name": "Tatsumaki (Avatar)",
+      "tags": [
+        "anime",
+        "hero",
+        "avatar"
+      ]
+    },
+    {
+      "file": "28-garou-avatar.webp",
+      "name": "Garou (Avatar)",
+      "tags": [
+        "anime",
+        "hero",
+        "avatar"
+      ]
+    },
+    {
+      "file": "29-fubuki-avatar.webp",
+      "name": "Fubuki (Avatar)",
+      "tags": [
+        "anime",
+        "hero",
+        "avatar"
+      ]
+    },
+    {
+      "file": "30-sonic-avatar.webp",
+      "name": "Speed-o'-Sound Sonic (Avatar)",
+      "tags": [
+        "anime",
+        "hero",
+        "avatar"
+      ]
+    },
+    {
+      "file": "31-metal-bat-avatar.webp",
+      "name": "Metal Bat (Avatar)",
+      "tags": [
+        "anime",
+        "hero",
+        "avatar"
+      ]
+    },
+    {
+      "file": "32-mumen-rider-avatar.webp",
+      "name": "Mumen Rider (Avatar)",
+      "tags": [
+        "anime",
+        "hero",
+        "avatar"
+      ]
+    },
+    {
+      "file": "33-saitama-tan-file.webp",
+      "name": "Saitama Tan (File)",
+      "tags": [
+        "anime",
+        "saitama",
+        "file"
+      ]
+    },
+    {
+      "file": "34-saitama-peach-file.webp",
+      "name": "Saitama Peach (File)",
+      "tags": [
+        "anime",
+        "saitama",
+        "file"
+      ]
+    },
+    {
+      "file": "35-saitama-crimson-file.webp",
+      "name": "Saitama Crimson (File)",
+      "tags": [
+        "anime",
+        "saitama",
+        "file"
+      ]
+    },
+    {
+      "file": "36-saitama-vermilion-file.webp",
+      "name": "Saitama Vermilion (File)",
+      "tags": [
+        "anime",
+        "saitama",
+        "file"
+      ]
+    },
+    {
+      "file": "37-saitama-ochre-file.webp",
+      "name": "Saitama Ochre (File)",
+      "tags": [
+        "anime",
+        "saitama",
+        "file"
+      ]
+    },
+    {
+      "file": "38-saitama-yellow-file.webp",
+      "name": "Saitama Yellow (File)",
+      "tags": [
+        "anime",
+        "saitama",
+        "file"
+      ]
+    },
+    {
+      "file": "39-saitama-silver-file.webp",
+      "name": "Saitama Silver (File)",
+      "tags": [
+        "anime",
+        "saitama",
+        "file"
+      ]
+    },
+    {
+      "file": "40-saitama-white-file.webp",
+      "name": "Saitama White (File)",
+      "tags": [
+        "anime",
+        "saitama",
+        "file"
+      ]
     }
   ]
 }

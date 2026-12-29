@@ -252,6 +252,168 @@
         "pastel",
         "document"
       ]
+    },
+    {
+      "file": "28-molang-blanket-icon.webp",
+      "name": "Molang Blanket (Character)",
+      "tags": [
+        "kawaii",
+        "bunny",
+        "character"
+      ]
+    },
+    {
+      "file": "29-molang-ice-cream-icon.webp",
+      "name": "Molang Ice Cream (Character)",
+      "tags": [
+        "kawaii",
+        "bunny",
+        "character"
+      ]
+    },
+    {
+      "file": "30-molang-clover-icon.webp",
+      "name": "Molang Clover (Character)",
+      "tags": [
+        "kawaii",
+        "bunny",
+        "character"
+      ]
+    },
+    {
+      "file": "31-molang-side-pose-icon.webp",
+      "name": "Molang Side Pose (Character)",
+      "tags": [
+        "kawaii",
+        "bunny",
+        "character"
+      ]
+    },
+    {
+      "file": "32-molang-ballerina-icon.webp",
+      "name": "Molang Ballerina (Character)",
+      "tags": [
+        "kawaii",
+        "bunny",
+        "character"
+      ]
+    },
+    {
+      "file": "33-molang-ukulele-icon.webp",
+      "name": "Molang Ukulele (Character)",
+      "tags": [
+        "kawaii",
+        "bunny",
+        "character"
+      ]
+    },
+    {
+      "file": "34-molang-happy-icon.webp",
+      "name": "Molang Happy (Character)",
+      "tags": [
+        "kawaii",
+        "bunny",
+        "character"
+      ]
+    },
+    {
+      "file": "35-molang-cactus-icon.webp",
+      "name": "Molang Cactus (Character)",
+      "tags": [
+        "kawaii",
+        "bunny",
+        "character"
+      ]
+    },
+    {
+      "file": "36-molang-piupiu-icon.webp",
+      "name": "Molang & Piu Piu (Character)",
+      "tags": [
+        "kawaii",
+        "bunny",
+        "character"
+      ]
+    },
+    {
+      "file": "37-pure-white-file.webp",
+      "name": "Pure White Molang (File)",
+      "tags": [
+        "kawaii",
+        "pastel",
+        "file"
+      ]
+    },
+    {
+      "file": "38-warm-grey-file.webp",
+      "name": "Warm Grey Molang (File)",
+      "tags": [
+        "kawaii",
+        "pastel",
+        "file"
+      ]
+    },
+    {
+      "file": "39-soft-cream-file.webp",
+      "name": "Soft Cream Molang (File)",
+      "tags": [
+        "kawaii",
+        "pastel",
+        "file"
+      ]
+    },
+    {
+      "file": "40-caramel-tan-file.webp",
+      "name": "Caramel Tan Molang (File)",
+      "tags": [
+        "kawaii",
+        "pastel",
+        "file"
+      ]
+    },
+    {
+      "file": "41-grey-spotted-file.webp",
+      "name": "Grey Spotted Molang (File)",
+      "tags": [
+        "kawaii",
+        "pastel",
+        "file"
+      ]
+    },
+    {
+      "file": "42-caramel-spotted-file.webp",
+      "name": "Caramel Spotted Molang (File)",
+      "tags": [
+        "kawaii",
+        "pastel",
+        "file"
+      ]
+    },
+    {
+      "file": "43-cream-patch-file.webp",
+      "name": "Cream Patch Molang (File)",
+      "tags": [
+        "kawaii",
+        "pastel",
+        "file"
+      ]
+    },
+    {
+      "file": "44-caramel-cream-file.webp",
+      "name": "Caramel Cream Molang (File)",
+      "tags": [
+        "kawaii",
+        "pastel",
+        "file"
+      ]
+    },
+    {
+      "file": "45-grey-cream-file.webp",
+      "name": "Grey Cream Molang (File)",
+      "tags": [
+        "kawaii",
+        "pastel",
+        "file"
+      ]
     }
   ]
 }

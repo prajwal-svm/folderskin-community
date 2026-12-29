@@ -225,6 +225,222 @@
         "ghibli",
         "scroll"
       ]
+    },
+    {
+      "file": "25-amber-spellbook-icon.webp",
+      "name": "Amber Spellbook (Book)",
+      "tags": [
+        "ghibli",
+        "magic",
+        "book"
+      ]
+    },
+    {
+      "file": "26-crimson-spellbook-icon.webp",
+      "name": "Crimson Spellbook (Book)",
+      "tags": [
+        "ghibli",
+        "magic",
+        "book"
+      ]
+    },
+    {
+      "file": "27-rose-spellbook-icon.webp",
+      "name": "Rose Spellbook (Book)",
+      "tags": [
+        "ghibli",
+        "magic",
+        "book"
+      ]
+    },
+    {
+      "file": "28-moss-spellbook-icon.webp",
+      "name": "Moss Spellbook (Book)",
+      "tags": [
+        "ghibli",
+        "magic",
+        "book"
+      ]
+    },
+    {
+      "file": "29-silver-spellbook-icon.webp",
+      "name": "Silver Spellbook (Book)",
+      "tags": [
+        "ghibli",
+        "magic",
+        "book"
+      ]
+    },
+    {
+      "file": "30-lilac-spellbook-icon.webp",
+      "name": "Lilac Spellbook (Book)",
+      "tags": [
+        "ghibli",
+        "magic",
+        "book"
+      ]
+    },
+    {
+      "file": "31-cerulean-spellbook-icon.webp",
+      "name": "Cerulean Spellbook (Book)",
+      "tags": [
+        "ghibli",
+        "magic",
+        "book"
+      ]
+    },
+    {
+      "file": "32-charcoal-spellbook-icon.webp",
+      "name": "Charcoal Spellbook (Book)",
+      "tags": [
+        "ghibli",
+        "magic",
+        "book"
+      ]
+    },
+    {
+      "file": "33-calcifer-character.webp",
+      "name": "Calcifer (Character)",
+      "tags": [
+        "ghibli",
+        "magic",
+        "character"
+      ]
+    },
+    {
+      "file": "34-howl-avatar.webp",
+      "name": "Howl (Avatar)",
+      "tags": [
+        "ghibli",
+        "magic",
+        "character"
+      ]
+    },
+    {
+      "file": "35-sophie-avatar.webp",
+      "name": "Sophie (Avatar)",
+      "tags": [
+        "ghibli",
+        "magic",
+        "character"
+      ]
+    },
+    {
+      "file": "36-magic-door-dial-icon.webp",
+      "name": "Magic Door Dial (Icon)",
+      "tags": [
+        "ghibli",
+        "magic",
+        "icon"
+      ]
+    },
+    {
+      "file": "37-turnip-head-avatar.webp",
+      "name": "Turnip Head (Avatar)",
+      "tags": [
+        "ghibli",
+        "magic",
+        "character"
+      ]
+    },
+    {
+      "file": "38-markl-avatar.webp",
+      "name": "Markl (Avatar)",
+      "tags": [
+        "ghibli",
+        "magic",
+        "character"
+      ]
+    },
+    {
+      "file": "39-sophies-hat-icon.webp",
+      "name": "Sophie's Hat (Icon)",
+      "tags": [
+        "ghibli",
+        "magic",
+        "icon"
+      ]
+    },
+    {
+      "file": "40-heen-dog-avatar.webp",
+      "name": "Heen (Character)",
+      "tags": [
+        "ghibli",
+        "magic",
+        "character"
+      ]
+    },
+    {
+      "file": "41-red-ribbon-scroll-file.webp",
+      "name": "Red Ribbon Scroll (Scroll)",
+      "tags": [
+        "ghibli",
+        "magic",
+        "scroll"
+      ]
+    },
+    {
+      "file": "42-pink-seal-contract-file.webp",
+      "name": "Pink Seal Contract (File)",
+      "tags": [
+        "ghibli",
+        "magic",
+        "file"
+      ]
+    },
+    {
+      "file": "43-blue-ribbon-scroll-file.webp",
+      "name": "Blue Ribbon Scroll (Scroll)",
+      "tags": [
+        "ghibli",
+        "magic",
+        "scroll"
+      ]
+    },
+    {
+      "file": "44-crimson-seal-contract-file.webp",
+      "name": "Crimson Seal Contract (File)",
+      "tags": [
+        "ghibli",
+        "magic",
+        "file"
+      ]
+    },
+    {
+      "file": "45-green-ribbon-scroll-file.webp",
+      "name": "Green Ribbon Scroll (Scroll)",
+      "tags": [
+        "ghibli",
+        "magic",
+        "scroll"
+      ]
+    },
+    {
+      "file": "46-blue-seal-contract-file.webp",
+      "name": "Blue Seal Contract (File)",
+      "tags": [
+        "ghibli",
+        "magic",
+        "file"
+      ]
+    },
+    {
+      "file": "47-pink-ribbon-scroll-file.webp",
+      "name": "Pink Ribbon Scroll (Scroll)",
+      "tags": [
+        "ghibli",
+        "magic",
+        "scroll"
+      ]
+    },
+    {
+      "file": "48-emerald-seal-contract-file.webp",
+      "name": "Emerald Seal Contract (File)",
+      "tags": [
+        "ghibli",
+        "magic",
+        "file"
+      ]
     }
   ]
 }

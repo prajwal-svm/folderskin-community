@@ -225,6 +225,150 @@
         "ghibli",
         "scroll"
       ]
+    },
+    {
+      "file": "25-san-mononoke-avatar.webp",
+      "name": "San (Avatar)",
+      "tags": [
+        "ghibli",
+        "anime",
+        "character"
+      ]
+    },
+    {
+      "file": "26-san-mask-icon.webp",
+      "name": "San's Mask (Icon)",
+      "tags": [
+        "ghibli",
+        "anime",
+        "character"
+      ]
+    },
+    {
+      "file": "27-kodama-icon.webp",
+      "name": "Kodama Spirit (Icon)",
+      "tags": [
+        "ghibli",
+        "anime",
+        "character"
+      ]
+    },
+    {
+      "file": "28-moro-wolf-avatar.webp",
+      "name": "Moro Wolf (Avatar)",
+      "tags": [
+        "ghibli",
+        "anime",
+        "character"
+      ]
+    },
+    {
+      "file": "29-boar-god-avatar.webp",
+      "name": "Boar God (Avatar)",
+      "tags": [
+        "ghibli",
+        "anime",
+        "character"
+      ]
+    },
+    {
+      "file": "30-yakul-elk-avatar.webp",
+      "name": "Yakul Elk (Avatar)",
+      "tags": [
+        "ghibli",
+        "anime",
+        "character"
+      ]
+    },
+    {
+      "file": "31-ashitaka-hooded-avatar.webp",
+      "name": "Ashitaka (Avatar)",
+      "tags": [
+        "ghibli",
+        "anime",
+        "character"
+      ]
+    },
+    {
+      "file": "32-kodama-pair-icon.webp",
+      "name": "Kodama Pair (Icon)",
+      "tags": [
+        "ghibli",
+        "anime",
+        "character"
+      ]
+    },
+    {
+      "file": "33-sandstone-scroll-file.webp",
+      "name": "Sandstone Scroll (File)",
+      "tags": [
+        "ghibli",
+        "anime",
+        "scroll"
+      ]
+    },
+    {
+      "file": "34-parchment-scroll-file.webp",
+      "name": "Parchment Scroll (File)",
+      "tags": [
+        "ghibli",
+        "anime",
+        "scroll"
+      ]
+    },
+    {
+      "file": "35-terracotta-scroll-file.webp",
+      "name": "Terracotta Scroll (File)",
+      "tags": [
+        "ghibli",
+        "anime",
+        "scroll"
+      ]
+    },
+    {
+      "file": "36-slate-scroll-file.webp",
+      "name": "Slate Scroll (File)",
+      "tags": [
+        "ghibli",
+        "anime",
+        "scroll"
+      ]
+    },
+    {
+      "file": "37-slate-leaf-scroll-file.webp",
+      "name": "Slate Leaf Scroll (File)",
+      "tags": [
+        "ghibli",
+        "anime",
+        "scroll"
+      ]
+    },
+    {
+      "file": "38-terracotta-leaf-scroll-file.webp",
+      "name": "Terracotta Leaf Scroll (File)",
+      "tags": [
+        "ghibli",
+        "anime",
+        "scroll"
+      ]
+    },
+    {
+      "file": "39-sandstone-leaf-scroll-file.webp",
+      "name": "Sandstone Leaf Scroll (File)",
+      "tags": [
+        "ghibli",
+        "anime",
+        "scroll"
+      ]
+    },
+    {
+      "file": "40-parchment-leaf-scroll-file.webp",
+      "name": "Parchment Leaf Scroll (File)",
+      "tags": [
+        "ghibli",
+        "anime",
+        "scroll"
+      ]
     }
   ]
 }

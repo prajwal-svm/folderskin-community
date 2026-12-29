@@ -224,6 +224,222 @@
         "notebook",
         "paper"
       ]
+    },
+    {
+      "file": "25-gothic-l-crest-icon.webp",
+      "name": "Gothic L Crest (Icon)",
+      "tags": [
+        "anime",
+        "dark",
+        "icon"
+      ]
+    },
+    {
+      "file": "26-espresso-cup-icon.webp",
+      "name": "Espresso Cup (Icon)",
+      "tags": [
+        "anime",
+        "dark",
+        "icon"
+      ]
+    },
+    {
+      "file": "27-death-note-book-icon.webp",
+      "name": "Death Note Book (Icon)",
+      "tags": [
+        "anime",
+        "dark",
+        "icon"
+      ]
+    },
+    {
+      "file": "28-shinigami-apple-icon.webp",
+      "name": "Shinigami Apple (Icon)",
+      "tags": [
+        "anime",
+        "dark",
+        "icon"
+      ]
+    },
+    {
+      "file": "29-monochrome-skull-icon.webp",
+      "name": "Monochrome Skull (Icon)",
+      "tags": [
+        "anime",
+        "dark",
+        "icon"
+      ]
+    },
+    {
+      "file": "30-detective-handcuffs-icon.webp",
+      "name": "Detective Handcuffs (Icon)",
+      "tags": [
+        "anime",
+        "dark",
+        "icon"
+      ]
+    },
+    {
+      "file": "31-gothic-k-crest-icon.webp",
+      "name": "Gothic K Crest (Icon)",
+      "tags": [
+        "anime",
+        "dark",
+        "icon"
+      ]
+    },
+    {
+      "file": "32-strawberry-shortcake-icon.webp",
+      "name": "Strawberry Shortcake (Icon)",
+      "tags": [
+        "anime",
+        "dark",
+        "icon"
+      ]
+    },
+    {
+      "file": "33-light-yagami-avatar.webp",
+      "name": "Light Yagami (Avatar)",
+      "tags": [
+        "anime",
+        "dark",
+        "avatar"
+      ]
+    },
+    {
+      "file": "34-l-lawliet-avatar.webp",
+      "name": "L Lawliet (Avatar)",
+      "tags": [
+        "anime",
+        "dark",
+        "avatar"
+      ]
+    },
+    {
+      "file": "35-ryuk-avatar.webp",
+      "name": "Ryuk (Avatar)",
+      "tags": [
+        "anime",
+        "dark",
+        "avatar"
+      ]
+    },
+    {
+      "file": "36-misa-amane-avatar.webp",
+      "name": "Misa Amane (Avatar)",
+      "tags": [
+        "anime",
+        "dark",
+        "avatar"
+      ]
+    },
+    {
+      "file": "37-near-avatar.webp",
+      "name": "Near (Avatar)",
+      "tags": [
+        "anime",
+        "dark",
+        "avatar"
+      ]
+    },
+    {
+      "file": "38-mello-avatar.webp",
+      "name": "Mello (Avatar)",
+      "tags": [
+        "anime",
+        "dark",
+        "avatar"
+      ]
+    },
+    {
+      "file": "39-rem-avatar.webp",
+      "name": "Rem (Avatar)",
+      "tags": [
+        "anime",
+        "dark",
+        "avatar"
+      ]
+    },
+    {
+      "file": "40-soichiro-yagami-avatar.webp",
+      "name": "Soichiro Yagami (Avatar)",
+      "tags": [
+        "anime",
+        "dark",
+        "avatar"
+      ]
+    },
+    {
+      "file": "41-death-note-rule-sheet.webp",
+      "name": "Death Note Rules (Page)",
+      "tags": [
+        "anime",
+        "dark",
+        "file"
+      ]
+    },
+    {
+      "file": "42-shinigami-list-sheet.webp",
+      "name": "Shinigami List (Page)",
+      "tags": [
+        "anime",
+        "dark",
+        "file"
+      ]
+    },
+    {
+      "file": "43-lind-l-tailor-sheet.webp",
+      "name": "Lind L. Tailor (Page)",
+      "tags": [
+        "anime",
+        "dark",
+        "file"
+      ]
+    },
+    {
+      "file": "44-investigation-sheet.webp",
+      "name": "Kira Case File (Page)",
+      "tags": [
+        "anime",
+        "dark",
+        "file"
+      ]
+    },
+    {
+      "file": "45-kira-notes-sheet.webp",
+      "name": "L Lawliet Note (Page)",
+      "tags": [
+        "anime",
+        "dark",
+        "file"
+      ]
+    },
+    {
+      "file": "46-ryuk-kanji-sheet.webp",
+      "name": "40 Seconds Rule (Page)",
+      "tags": [
+        "anime",
+        "dark",
+        "file"
+      ]
+    },
+    {
+      "file": "47-pentagram-seal-sheet.webp",
+      "name": "Pentagram Seal (Page)",
+      "tags": [
+        "anime",
+        "dark",
+        "file"
+      ]
+    },
+    {
+      "file": "48-yagami-entry-sheet.webp",
+      "name": "Yagami Entry (Page)",
+      "tags": [
+        "anime",
+        "dark",
+        "file"
+      ]
     }
   ]
 }
