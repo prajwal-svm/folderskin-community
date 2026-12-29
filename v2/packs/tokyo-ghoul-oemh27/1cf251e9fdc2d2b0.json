@@ -1,0 +1,537 @@
+{
+  "version": 2,
+  "id": "tokyo-ghoul-oemh27",
+  "hash": "1cf251e9fdc2d2b0",
+  "name": "Tokyo Ghoul",
+  "author": "prajwal-svm",
+  "license": "CC0-1.0",
+  "tags": [
+    "anime",
+    "tokyo ghoul",
+    "manga",
+    "gothic",
+    "dark"
+  ],
+  "skins": [
+    {
+      "file": "13-awakened-kaneki.webp",
+      "name": "Awakened Kaneki",
+      "tags": [
+        "kaneki",
+        "portrait",
+        "dark"
+      ],
+      "sha256": "aeba2678e9204f7f4bfcbb627e62262ff4451efd1731bc485d880756864532eb",
+      "bytes": 291604,
+      "w": 1024,
+      "h": 1024
+    },
+    {
+      "file": "14-juuzou-re.webp",
+      "name": "Juuzou Suzuya Black",
+      "tags": [
+        "juuzou",
+        "portrait",
+        "crimson"
+      ],
+      "sha256": "986b7fd87b9ce70fc24eaa0e4f56448f6f5b6627a3395b656b28cd8d7510474a",
+      "bytes": 329062,
+      "w": 1024,
+      "h": 1024
+    },
+    {
+      "file": "15-shuu-tsukiyama.webp",
+      "name": "Shuu Tsukiyama",
+      "tags": [
+        "tsukiyama",
+        "portrait",
+        "violet"
+      ],
+      "sha256": "30ac9690d8ba6adeaef5a51a432d730b8a833e7c15e54dc4bfa598ac45216bd7",
+      "bytes": 246458,
+      "w": 1024,
+      "h": 1024
+    },
+    {
+      "file": "16-akira-mado.webp",
+      "name": "Akira Mado",
+      "tags": [
+        "akira",
+        "portrait",
+        "slate"
+      ],
+      "sha256": "66dddab21ea4f3069ed42d839f0a57fc7fecea796d273a6f99b2c076035c9632",
+      "bytes": 325122,
+      "w": 1024,
+      "h": 1024
+    },
+    {
+      "file": "10-juuzou-suzuya.webp",
+      "name": "Juuzou Suzuya",
+      "tags": [
+        "juuzou",
+        "portrait",
+        "white"
+      ],
+      "sha256": "70cfa96d9a6d61be579fe4f0fdc4615690264d1d316112a2b0382993a16f9fd5",
+      "bytes": 324752,
+      "w": 1024,
+      "h": 1024
+    },
+    {
+      "file": "11-touka-kirishima.webp",
+      "name": "Touka Kirishima",
+      "tags": [
+        "touka",
+        "portrait",
+        "indigo"
+      ],
+      "sha256": "2da3a8e921b448f780bb205048eb05a06f55371ca6460b74f23b78dd992d4fab",
+      "bytes": 307186,
+      "w": 1024,
+      "h": 1024
+    },
+    {
+      "file": "12-ken-kaneki.webp",
+      "name": "Ken Kaneki",
+      "tags": [
+        "kaneki",
+        "portrait",
+        "eyepatch"
+      ],
+      "sha256": "cc4a535f4bddfdfb655284b423c98a3f534a5550a56dc1d21a61cc2e06a03667",
+      "bytes": 349448,
+      "w": 1024,
+      "h": 1024
+    },
+    {
+      "file": "09-uta.webp",
+      "name": "Uta",
+      "tags": [
+        "mask maker",
+        "portrait",
+        "dark"
+      ],
+      "sha256": "0d5510dbbdb1a37851acd7c73edd78d98b8f5817db6f8d8dcca835c546faa03a",
+      "bytes": 311834,
+      "w": 1024,
+      "h": 1024
+    },
+    {
+      "file": "01-mask-white.webp",
+      "name": "Mask White",
+      "tags": [
+        "mask",
+        "white",
+        "black"
+      ],
+      "sha256": "3450a4e36b900393a0b286190187ced08ba80ff17e042c1c0ef7e116fea835a5",
+      "bytes": 63560,
+      "w": 1024,
+      "h": 1024
+    },
+    {
+      "file": "02-eyepatch-crimson.webp",
+      "name": "Eyepatch Crimson",
+      "tags": [
+        "eyepatch",
+        "crimson",
+        "white"
+      ],
+      "sha256": "f561ad34ee9127e8c473ff541fddb4ff6f7e5a91b05eec511de72b15ddc10280",
+      "bytes": 43532,
+      "w": 1024,
+      "h": 1024
+    },
+    {
+      "file": "03-kagune-white.webp",
+      "name": "Kagune White",
+      "tags": [
+        "kagune",
+        "white",
+        "crimson"
+      ],
+      "sha256": "edcf5a3b7aae9e8064755006d342ab898b847c8a4301a877497dc5d04bc23a36",
+      "bytes": 69648,
+      "w": 1024,
+      "h": 1024
+    },
+    {
+      "file": "04-kakugan-white.webp",
+      "name": "Kakugan White",
+      "tags": [
+        "kakugan",
+        "white",
+        "eyes"
+      ],
+      "sha256": "e939667145470bae8514df6e5bdec2fe0c75dee3b75a10649046a194685d3fd7",
+      "bytes": 42574,
+      "w": 1024,
+      "h": 1024
+    },
+    {
+      "file": "05-kakugan-crimson.webp",
+      "name": "Kakugan Crimson",
+      "tags": [
+        "kakugan",
+        "crimson",
+        "eyes"
+      ],
+      "sha256": "db65c48d0bcb6734a2eda72f1d4c2f01ceb3fd4ad121d05519497cf413de8e14",
+      "bytes": 45198,
+      "w": 1024,
+      "h": 1024
+    },
+    {
+      "file": "06-kagune-obsidian.webp",
+      "name": "Kagune Obsidian",
+      "tags": [
+        "kagune",
+        "black",
+        "crimson"
+      ],
+      "sha256": "783185b3d61f329244416e729886a40799c3a8cefb5f8fb034662a5022e917d5",
+      "bytes": 49992,
+      "w": 1024,
+      "h": 1024
+    },
+    {
+      "file": "07-eyepatch-obsidian.webp",
+      "name": "Eyepatch Obsidian",
+      "tags": [
+        "eyepatch",
+        "black",
+        "white"
+      ],
+      "sha256": "58c2b118fcf5e897deffd56e1798e22916071a9e920da2bb92311146e670ea32",
+      "bytes": 24044,
+      "w": 1024,
+      "h": 1024
+    },
+    {
+      "file": "08-mask-crimson.webp",
+      "name": "Mask Crimson",
+      "tags": [
+        "mask",
+        "crimson",
+        "black"
+      ],
+      "sha256": "97dfd7403821e8e33c76466ea7500670382c1b2b641ad591d3b46e1bd6a234eb",
+      "bytes": 64194,
+      "w": 1024,
+      "h": 1024
+    },
+    {
+      "file": "17-kagune-manga.webp",
+      "name": "Kagune Manga",
+      "tags": [
+        "kagune",
+        "manga",
+        "monochrome"
+      ],
+      "sha256": "1b0eb561327e225864647e52ee2c9b56449fcfa386a8824f93f6f81d03b6bed1",
+      "bytes": 366276,
+      "w": 1024,
+      "h": 1024
+    },
+    {
+      "file": "18-awakening-manga.webp",
+      "name": "Awakening Manga",
+      "tags": [
+        "kaneki",
+        "manga",
+        "monochrome"
+      ],
+      "sha256": "4db804243ca32da2a93d1fcee52806183be54d216b165d8b31ac611640c5f6d2",
+      "bytes": 263240,
+      "w": 1024,
+      "h": 1024
+    },
+    {
+      "file": "19-spider-lily-manga.webp",
+      "name": "Spider Lily Manga",
+      "tags": [
+        "higanbana",
+        "manga",
+        "black"
+      ],
+      "sha256": "5fe1fac6fd8b4f9eeb7c6099ffe341aa6b76264f4ae4dad61fac0fc8eb288ce2",
+      "bytes": 328102,
+      "w": 1024,
+      "h": 1024
+    },
+    {
+      "file": "20-black-reaper-manga.webp",
+      "name": "Black Reaper Manga",
+      "tags": [
+        "kaneki",
+        "manga",
+        "monochrome"
+      ],
+      "sha256": "355863323401e6d0069ef406918be42b3835b3740b45bc18079605b8767a1f93",
+      "bytes": 326704,
+      "w": 1024,
+      "h": 1024
+    },
+    {
+      "file": "21-xiii-manga.webp",
+      "name": "XIII Manga",
+      "tags": [
+        "juuzou",
+        "manga",
+        "monochrome"
+      ],
+      "sha256": "74219582966258e565d08fb881714823e505bba6413ec939b6164a743e9251fc",
+      "bytes": 328788,
+      "w": 1024,
+      "h": 1024
+    },
+    {
+      "file": "22-checkerboard-mind-manga.webp",
+      "name": "Checkerboard Mind",
+      "tags": [
+        "surreal",
+        "manga",
+        "monochrome"
+      ],
+      "sha256": "8ce088cf54e834738012fbe080a8c0515ca3cd33bbd4c26eb50bb67ea2413b7c",
+      "bytes": 677060,
+      "w": 1024,
+      "h": 1024
+    },
+    {
+      "file": "23-rabbit-manga.webp",
+      "name": "Rabbit Manga",
+      "tags": [
+        "touka",
+        "manga",
+        "monochrome"
+      ],
+      "sha256": "27d3476907f962513814c2d7af12aacf68fd94ad8999c33da337dccdd8468a94",
+      "bytes": 306746,
+      "w": 1024,
+      "h": 1024
+    },
+    {
+      "file": "24-mask-maker-manga.webp",
+      "name": "Mask Maker Manga",
+      "tags": [
+        "uta",
+        "manga",
+        "monochrome"
+      ],
+      "sha256": "55e037bec78ae1fed8e1a7d3d3fbbfc5f05c3a42d76187691b35a7b8fd2fa085",
+      "bytes": 226286,
+      "w": 1024,
+      "h": 1024
+    },
+    {
+      "file": "25-uta-avatar.webp",
+      "name": "Uta (Avatar)",
+      "tags": [
+        "anime",
+        "avatar",
+        "dark"
+      ],
+      "sha256": "4a895fb78dbf964f185c6a4a570d7ec0ca76e5c7a77326bab6369c90864c8235",
+      "bytes": 388114,
+      "w": 1024,
+      "h": 1024
+    },
+    {
+      "file": "26-juuzou-suzuya-avatar.webp",
+      "name": "Juuzou Suzuya (Avatar)",
+      "tags": [
+        "anime",
+        "avatar",
+        "dark"
+      ],
+      "sha256": "1c3de569beada64df090d7329069770fa26fbe6dff5b4df5e8a2ebb66373a1a7",
+      "bytes": 437348,
+      "w": 1024,
+      "h": 1024
+    },
+    {
+      "file": "27-touka-kirishima-avatar.webp",
+      "name": "Touka Kirishima (Avatar)",
+      "tags": [
+        "anime",
+        "avatar",
+        "dark"
+      ],
+      "sha256": "c8c55eb158c37981b2e0d621d73bbd08d401fa1d11ab513c35d16bdcc7df8336",
+      "bytes": 374720,
+      "w": 1024,
+      "h": 1024
+    },
+    {
+      "file": "28-ken-kaneki-avatar.webp",
+      "name": "Ken Kaneki (Avatar)",
+      "tags": [
+        "anime",
+        "avatar",
+        "dark"
+      ],
+      "sha256": "9675e9c4e9a2509273dd79e885ae395406bb7a624aeeed2b4e90408095aa471a",
+      "bytes": 369994,
+      "w": 1024,
+      "h": 1024
+    },
+    {
+      "file": "29-awakened-kaneki-avatar.webp",
+      "name": "Awakened Kaneki (Avatar)",
+      "tags": [
+        "anime",
+        "avatar",
+        "dark"
+      ],
+      "sha256": "5ecf446e6d31a1e1ac2d466c2a2810a33b4e522618e49dbc67bb34b2dd21a74b",
+      "bytes": 404304,
+      "w": 1024,
+      "h": 1024
+    },
+    {
+      "file": "30-juuzou-re-avatar.webp",
+      "name": "Juuzou Re (Avatar)",
+      "tags": [
+        "anime",
+        "avatar",
+        "dark"
+      ],
+      "sha256": "fb78e707a75baea54052beac634c2d495d6e36dfee1127073e4ba49d8992023d",
+      "bytes": 406576,
+      "w": 1024,
+      "h": 1024
+    },
+    {
+      "file": "31-shuu-tsukiyama-avatar.webp",
+      "name": "Shuu Tsukiyama (Avatar)",
+      "tags": [
+        "anime",
+        "avatar",
+        "dark"
+      ],
+      "sha256": "270ed74fba312f2acd1ac4a77f2cd3323bd2cfeff269e46e6ed10aab4c850dce",
+      "bytes": 360466,
+      "w": 1024,
+      "h": 1024
+    },
+    {
+      "file": "32-akira-mado-avatar.webp",
+      "name": "Akira Mado (Avatar)",
+      "tags": [
+        "anime",
+        "avatar",
+        "dark"
+      ],
+      "sha256": "ba27498c3c61cc5c171ff7d4ea3c70d9ae9cc31bb7127e3cd4105c528b07eebb",
+      "bytes": 423150,
+      "w": 1024,
+      "h": 1024
+    },
+    {
+      "file": "33-kagune-manga-file.webp",
+      "name": "Kagune Manga (File)",
+      "tags": [
+        "anime",
+        "manga",
+        "file"
+      ],
+      "sha256": "6f88169dd7b0f47623a25fc687dddae81ed9169ae7d65afbaed3cfdd8b3c4b06",
+      "bytes": 415048,
+      "w": 1024,
+      "h": 1024
+    },
+    {
+      "file": "34-awakening-manga-file.webp",
+      "name": "Awakening Manga (File)",
+      "tags": [
+        "anime",
+        "manga",
+        "file"
+      ],
+      "sha256": "46021be0e123bcce24e705a0bb37bf53df844e65ffdf93391c388e943fc199e0",
+      "bytes": 289598,
+      "w": 1024,
+      "h": 1024
+    },
+    {
+      "file": "35-spider-lily-manga-file.webp",
+      "name": "Spider Lily Manga (File)",
+      "tags": [
+        "anime",
+        "manga",
+        "file"
+      ],
+      "sha256": "cb5041bd1b4eaf9f6e1ce92b89f35783b740a86021a57554d795fa80605bcb8d",
+      "bytes": 456022,
+      "w": 1024,
+      "h": 1024
+    },
+    {
+      "file": "36-black-reaper-manga-file.webp",
+      "name": "Black Reaper Manga (File)",
+      "tags": [
+        "anime",
+        "manga",
+        "file"
+      ],
+      "sha256": "4ea6c0a9d8df4e3eeab5fe4eb3fdfbfea748a64e193d52aed2f8e3dcaaa141de",
+      "bytes": 392678,
+      "w": 1024,
+      "h": 1024
+    },
+    {
+      "file": "37-xiii-manga-file.webp",
+      "name": "XIII Manga (File)",
+      "tags": [
+        "anime",
+        "manga",
+        "file"
+      ],
+      "sha256": "b605d06575b05a0aba67be3ab7f67e370fc07a9b22d59272f912e89b7e34d50f",
+      "bytes": 350628,
+      "w": 1024,
+      "h": 1024
+    },
+    {
+      "file": "38-checkerboard-mind-manga-file.webp",
+      "name": "Checkerboard Mind Manga (File)",
+      "tags": [
+        "anime",
+        "manga",
+        "file"
+      ],
+      "sha256": "b1229ffd1c82c4f3ae345b2048ec0fcb20f156a48c3caf347bcf47152a631aae",
+      "bytes": 633368,
+      "w": 1024,
+      "h": 1024
+    },
+    {
+      "file": "39-rabbit-manga-file.webp",
+      "name": "Rabbit Manga (File)",
+      "tags": [
+        "anime",
+        "manga",
+        "file"
+      ],
+      "sha256": "dea1708c5b6ae636ca15a12c5d372b30517dbbc7dacbacaddbae2909458901e1",
+      "bytes": 363802,
+      "w": 1024,
+      "h": 1024
+    },
+    {
+      "file": "40-mask-maker-manga-file.webp",
+      "name": "Mask Maker Manga (File)",
+      "tags": [
+        "anime",
+        "manga",
+        "file"
+      ],
+      "sha256": "02bf4c24bd7a842b20528fb09b42043f01daead12cd7309609a57a3b94235a46",
+      "bytes": 336330,
+      "w": 1024,
+      "h": 1024
+    }
+  ]
+}

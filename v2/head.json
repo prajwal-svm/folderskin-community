@@ -1,12 +1,12 @@
 {
   "version": 2,
-  "generation": "bacf2bf8de71deed",
+  "generation": "bdc51d928608f9e9",
   "packs": 90,
-  "skins": 1978,
+  "skins": 2235,
   "catalog": {
-    "url": "catalog/bacf2bf8de71deed.sqlite.gz",
-    "sha256": "53ba44e0044d8d96184f40193e4b30561c16806cc68d5c4a39515955d56e957c",
-    "bytes": 317286
+    "url": "catalog/bdc51d928608f9e9.sqlite.gz",
+    "sha256": "81f5bfc784e68dd8b10fc4d33a1db6ac42d7a109da82f9d79e790fc537ee3ea8",
+    "bytes": 326595
   },
   "featured": [
     "illustrated-premium-q5ra4y",

@@ -1,0 +1,537 @@
+{
+  "version": 2,
+  "id": "demon-slayer-7gpflq",
+  "hash": "dce0b2acdaaaf9a3",
+  "name": "Demon Slayer",
+  "author": "prajwal-svm",
+  "license": "CC0-1.0",
+  "tags": [
+    "anime",
+    "demon-slayer",
+    "katana",
+    "haori",
+    "manga"
+  ],
+  "skins": [
+    {
+      "file": "01-tanjiro-kamado.webp",
+      "name": "Tanjiro Kamado",
+      "tags": [
+        "tanjiro",
+        "slayer",
+        "portrait"
+      ],
+      "sha256": "3c56e1bfce443cd0b606e58717c0c0098273523e73534f4afe9fa5f84586fa87",
+      "bytes": 265516,
+      "w": 1024,
+      "h": 1024
+    },
+    {
+      "file": "02-nezuko-kamado.webp",
+      "name": "Nezuko Kamado",
+      "tags": [
+        "nezuko",
+        "demon",
+        "portrait"
+      ],
+      "sha256": "1ad8db042b56a1cc68c23e458ae6c55ed1c118070d2ae802de4a3ad5c5676031",
+      "bytes": 290340,
+      "w": 1024,
+      "h": 1024
+    },
+    {
+      "file": "03-zenitsu-agatsuma.webp",
+      "name": "Zenitsu Agatsuma",
+      "tags": [
+        "zenitsu",
+        "thunder",
+        "portrait"
+      ],
+      "sha256": "b77e7c4f7c085756ee7e5cd6bbe219cc1dce393b1da05baa29f106de638c6185",
+      "bytes": 291488,
+      "w": 1024,
+      "h": 1024
+    },
+    {
+      "file": "04-kyojuro-rengoku.webp",
+      "name": "Kyojuro Rengoku",
+      "tags": [
+        "rengoku",
+        "flame",
+        "portrait"
+      ],
+      "sha256": "f1e89974e6a253abf285b85831fa26247b2e62d21955577adaaaaf0400f6c8e7",
+      "bytes": 329306,
+      "w": 1024,
+      "h": 1024
+    },
+    {
+      "file": "05-inosuke-hashibira.webp",
+      "name": "Inosuke Hashibira",
+      "tags": [
+        "inosuke",
+        "beast",
+        "portrait"
+      ],
+      "sha256": "2d01d283873c14a140edae5aefd17564aa851b72fbf19b5c33905a36757ed482",
+      "bytes": 246358,
+      "w": 1024,
+      "h": 1024
+    },
+    {
+      "file": "06-shinobu-kocho.webp",
+      "name": "Shinobu Kocho",
+      "tags": [
+        "shinobu",
+        "insect",
+        "portrait"
+      ],
+      "sha256": "e4e4b1f6e92c8da3262326168aae666d93e9075ddaa239b7d7dfe66c5e5c39af",
+      "bytes": 261718,
+      "w": 1024,
+      "h": 1024
+    },
+    {
+      "file": "07-inosuke-boar-mask.webp",
+      "name": "Inosuke Boar Mask",
+      "tags": [
+        "inosuke",
+        "boar",
+        "mask"
+      ],
+      "sha256": "8baa4dc87b82317db077279137171ebf924b5d512d0e16e9f54dacae4ced85e9",
+      "bytes": 262792,
+      "w": 1024,
+      "h": 1024
+    },
+    {
+      "file": "08-muzan-kibutsuji.webp",
+      "name": "Muzan Kibutsuji",
+      "tags": [
+        "muzan",
+        "demon",
+        "portrait"
+      ],
+      "sha256": "fb5efd911951da388672824bca1ec500c34a62692dd3b183a75b076bb75c304b",
+      "bytes": 198672,
+      "w": 1024,
+      "h": 1024
+    },
+    {
+      "file": "09-tanjiro-haori.webp",
+      "name": "Tanjiro Haori",
+      "tags": [
+        "tanjiro",
+        "haori",
+        "checker"
+      ],
+      "sha256": "b06ebc77879660c05ddf6aa6c8e151cb138da0c0d6fb099d084ebc1833230205",
+      "bytes": 28614,
+      "w": 1024,
+      "h": 1024
+    },
+    {
+      "file": "10-nezuko-kimono.webp",
+      "name": "Nezuko Kimono",
+      "tags": [
+        "nezuko",
+        "kimono",
+        "pink"
+      ],
+      "sha256": "283d458572f75fe32865273d832c8e98b2a5e4888d082c96205b75f6dc517f9c",
+      "bytes": 57772,
+      "w": 1024,
+      "h": 1024
+    },
+    {
+      "file": "11-zenitsu-haori.webp",
+      "name": "Zenitsu Haori",
+      "tags": [
+        "zenitsu",
+        "haori",
+        "gold"
+      ],
+      "sha256": "510ed8e65e5df1e5fcb3103ef66a6552b2db213c19deb278754a04fc5f7b0e6a",
+      "bytes": 45024,
+      "w": 1024,
+      "h": 1024
+    },
+    {
+      "file": "12-inosuke-fur.webp",
+      "name": "Inosuke Fur & Sash",
+      "tags": [
+        "inosuke",
+        "boar",
+        "indigo"
+      ],
+      "sha256": "0ed5024a86eb4aa2e3b676808c941a27747a907bf262b0d57ac2cf7b39591ee7",
+      "bytes": 54014,
+      "w": 1024,
+      "h": 1024
+    },
+    {
+      "file": "13-shinobu-haori.webp",
+      "name": "Shinobu Haori",
+      "tags": [
+        "shinobu",
+        "butterfly",
+        "haori"
+      ],
+      "sha256": "ce1627df3b02726815c75b3d1ff1e995bde9b804bc65d528ef13d88d99cb88cd",
+      "bytes": 66730,
+      "w": 1024,
+      "h": 1024
+    },
+    {
+      "file": "14-rengoku-flame-cape.webp",
+      "name": "Rengoku Flame Cape",
+      "tags": [
+        "rengoku",
+        "flame",
+        "cape"
+      ],
+      "sha256": "3f88045fe13387141445a23fbd5417ec879ec971f60aa7cd7b2ca570c7552d8e",
+      "bytes": 67242,
+      "w": 1024,
+      "h": 1024
+    },
+    {
+      "file": "15-mitsuri-haori.webp",
+      "name": "Mitsuri Haori",
+      "tags": [
+        "mitsuri",
+        "sakura",
+        "pastel"
+      ],
+      "sha256": "f26b467934011d1edcc2f8c1f9e02eb7cd911ea7fdc55bc2b34205532e24c405",
+      "bytes": 31510,
+      "w": 1024,
+      "h": 1024
+    },
+    {
+      "file": "16-giyu-haori.webp",
+      "name": "Giyu Haori",
+      "tags": [
+        "giyu",
+        "water",
+        "haori"
+      ],
+      "sha256": "2be8db02ea8b928dbbba5717a6e120eaaf732599197f3050f03d4ba6827dbae2",
+      "bytes": 40134,
+      "w": 1024,
+      "h": 1024
+    },
+    {
+      "file": "17-shinobu-stinger-blade.webp",
+      "name": "Shinobu Stinger Blade",
+      "tags": [
+        "shinobu",
+        "katana",
+        "nichirin"
+      ],
+      "sha256": "d603507dac0f680cab7fbb0a994ca279e896e542b4a9720e67b982e039e0332a",
+      "bytes": 36240,
+      "w": 1024,
+      "h": 1024
+    },
+    {
+      "file": "18-zenitsu-thunder-blade.webp",
+      "name": "Zenitsu Thunder Blade",
+      "tags": [
+        "zenitsu",
+        "katana",
+        "nichirin"
+      ],
+      "sha256": "fc46d5e123d4ec545e53ddf8a48e2ea8c328f69977233193fb67248cee1fdd39",
+      "bytes": 40000,
+      "w": 1024,
+      "h": 1024
+    },
+    {
+      "file": "19-nezuko-pink-blade.webp",
+      "name": "Nezuko Rose Blade",
+      "tags": [
+        "nezuko",
+        "katana",
+        "nichirin"
+      ],
+      "sha256": "acff5cb46d25b1229e29eecdf8be26a44797c26a32ac9723c290c2da8ac69613",
+      "bytes": 36086,
+      "w": 1024,
+      "h": 1024
+    },
+    {
+      "file": "20-tanjiro-black-blade.webp",
+      "name": "Tanjiro Black Blade",
+      "tags": [
+        "tanjiro",
+        "katana",
+        "nichirin"
+      ],
+      "sha256": "7174ecd474adf40042674d1c79280523709db870dac543fb52a754e08db182bb",
+      "bytes": 30960,
+      "w": 1024,
+      "h": 1024
+    },
+    {
+      "file": "21-giyu-water-blade.webp",
+      "name": "Giyu Water Blade",
+      "tags": [
+        "giyu",
+        "katana",
+        "nichirin"
+      ],
+      "sha256": "00404c2d9719f805f435e2acd26b7aa1c8f4f44c7694f469270e2bc18064e37b",
+      "bytes": 34222,
+      "w": 1024,
+      "h": 1024
+    },
+    {
+      "file": "22-inosuke-serrated-blade.webp",
+      "name": "Inosuke Serrated Blade",
+      "tags": [
+        "inosuke",
+        "katana",
+        "nichirin"
+      ],
+      "sha256": "86e6d7941b12ee72d2cecde8afa2a4c324bc1fd3b11676147de27587a468ec4f",
+      "bytes": 38272,
+      "w": 1024,
+      "h": 1024
+    },
+    {
+      "file": "23-rengoku-flame-blade.webp",
+      "name": "Rengoku Flame Blade",
+      "tags": [
+        "rengoku",
+        "katana",
+        "nichirin"
+      ],
+      "sha256": "adf95ed42e556f6d6f4d8cc73f9a59ad08ea01d7b3730b9789c2426484650efe",
+      "bytes": 36462,
+      "w": 1024,
+      "h": 1024
+    },
+    {
+      "file": "24-tengen-patterned-blade.webp",
+      "name": "Tengen Patterned Blade",
+      "tags": [
+        "tengen",
+        "katana",
+        "nichirin"
+      ],
+      "sha256": "c7db37f2b5dd830ef9de6ab71c55451fabdb870e7cc96cf55b2867ec2d314ad5",
+      "bytes": 38726,
+      "w": 1024,
+      "h": 1024
+    },
+    {
+      "file": "25-tanjiro-kamado-avatar.webp",
+      "name": "Tanjiro Kamado (Avatar)",
+      "tags": [
+        "anime",
+        "avatar",
+        "katana"
+      ],
+      "sha256": "5c4c2c73ad4c662ad163e1acfb1d7d56ddccae0c1dd34bab233713b8e99fe2f0",
+      "bytes": 449198,
+      "w": 1024,
+      "h": 1024
+    },
+    {
+      "file": "26-nezuko-kamado-avatar.webp",
+      "name": "Nezuko Kamado (Avatar)",
+      "tags": [
+        "anime",
+        "avatar",
+        "katana"
+      ],
+      "sha256": "1e8a3686c0f1f8dacbce47acfb6d506792344485d30d9c06785069fbaa6ed3bc",
+      "bytes": 527570,
+      "w": 1024,
+      "h": 1024
+    },
+    {
+      "file": "27-zenitsu-agatsuma-avatar.webp",
+      "name": "Zenitsu Agatsuma (Avatar)",
+      "tags": [
+        "anime",
+        "avatar",
+        "katana"
+      ],
+      "sha256": "08a68ac49636d627a6cf5af0ae48ee1ba17003f95deb6f2939729561848c6256",
+      "bytes": 511902,
+      "w": 1024,
+      "h": 1024
+    },
+    {
+      "file": "28-kyojuro-rengoku-avatar.webp",
+      "name": "Kyojuro Rengoku (Avatar)",
+      "tags": [
+        "anime",
+        "avatar",
+        "katana"
+      ],
+      "sha256": "c90cb5c2c5357edec8a443c0eed1d94b6a17f37f533a9241fba138702e24bef5",
+      "bytes": 555676,
+      "w": 1024,
+      "h": 1024
+    },
+    {
+      "file": "29-inosuke-hashibira-avatar.webp",
+      "name": "Inosuke Hashibira (Avatar)",
+      "tags": [
+        "anime",
+        "avatar",
+        "katana"
+      ],
+      "sha256": "fc9460d5e31ecee54ba4bd7bed94f877974301ec896a09fbcde84a3a7fe3f71c",
+      "bytes": 457816,
+      "w": 1024,
+      "h": 1024
+    },
+    {
+      "file": "30-shinobu-kocho-avatar.webp",
+      "name": "Shinobu Kocho (Avatar)",
+      "tags": [
+        "anime",
+        "avatar",
+        "katana"
+      ],
+      "sha256": "6173ce0af14e035d0f714d9a64b97492dc4b37558a86e82e100d7f01fb8a87ae",
+      "bytes": 469050,
+      "w": 1024,
+      "h": 1024
+    },
+    {
+      "file": "31-inosuke-boar-mask-avatar.webp",
+      "name": "Inosuke Boar Mask (Avatar)",
+      "tags": [
+        "anime",
+        "avatar",
+        "katana"
+      ],
+      "sha256": "376afc0975d5d6dfe18037833a5017405169f687a8441bb45b2e32982d85422e",
+      "bytes": 480868,
+      "w": 1024,
+      "h": 1024
+    },
+    {
+      "file": "32-muzan-kibutsuji-avatar.webp",
+      "name": "Muzan Kibutsuji (Avatar)",
+      "tags": [
+        "anime",
+        "avatar",
+        "katana"
+      ],
+      "sha256": "c11bfcded53fe50490278a2765580dbecc6b0bae7bd1e578a990064c2ade646f",
+      "bytes": 368962,
+      "w": 1024,
+      "h": 1024
+    },
+    {
+      "file": "33-shinobu-blade-file.webp",
+      "name": "Shinobu Nichirin (File)",
+      "tags": [
+        "anime",
+        "katana",
+        "file"
+      ],
+      "sha256": "c4d7b4a559a8237bf6e18d70538e863ba4531ad461130b08e2b816ea40187172",
+      "bytes": 33158,
+      "w": 1024,
+      "h": 1024
+    },
+    {
+      "file": "34-zenitsu-blade-file.webp",
+      "name": "Zenitsu Nichirin (File)",
+      "tags": [
+        "anime",
+        "katana",
+        "file"
+      ],
+      "sha256": "30a49a33374430c360687bdfd58696afe6ed993fa6ab8da820bb86626276c163",
+      "bytes": 37594,
+      "w": 1024,
+      "h": 1024
+    },
+    {
+      "file": "35-nezuko-blade-file.webp",
+      "name": "Nezuko Nichirin (File)",
+      "tags": [
+        "anime",
+        "katana",
+        "file"
+      ],
+      "sha256": "79b00780d6930967a833a8ca0d19685114bc5be7dc278fbcdcaa0f55880d9484",
+      "bytes": 34280,
+      "w": 1024,
+      "h": 1024
+    },
+    {
+      "file": "36-tanjiro-blade-file.webp",
+      "name": "Tanjiro Nichirin (File)",
+      "tags": [
+        "anime",
+        "katana",
+        "file"
+      ],
+      "sha256": "8ec751923bed3ff5f8e1cc4465216dbc8655295e2ca1dd24bbd06cbd284c2446",
+      "bytes": 28348,
+      "w": 1024,
+      "h": 1024
+    },
+    {
+      "file": "37-giyu-blade-file.webp",
+      "name": "Giyu Nichirin (File)",
+      "tags": [
+        "anime",
+        "katana",
+        "file"
+      ],
+      "sha256": "e990ad2ba782c112237d6d5fb83ac513285c98fd986419c25e4daa19e93d474c",
+      "bytes": 31190,
+      "w": 1024,
+      "h": 1024
+    },
+    {
+      "file": "38-inosuke-blade-file.webp",
+      "name": "Inosuke Nichirin (File)",
+      "tags": [
+        "anime",
+        "katana",
+        "file"
+      ],
+      "sha256": "992e5aa312e3a095be2d7a2d8a0d608002c5e5c255051165d958336270972d7a",
+      "bytes": 35970,
+      "w": 1024,
+      "h": 1024
+    },
+    {
+      "file": "39-rengoku-blade-file.webp",
+      "name": "Rengoku Nichirin (File)",
+      "tags": [
+        "anime",
+        "katana",
+        "file"
+      ],
+      "sha256": "f7aa70b15b8259b2adf449e635285d08bd40f83ae7ebb4c41fa31e0511420974",
+      "bytes": 34328,
+      "w": 1024,
+      "h": 1024
+    },
+    {
+      "file": "40-tengen-blade-file.webp",
+      "name": "Tengen Nichirin (File)",
+      "tags": [
+        "anime",
+        "katana",
+        "file"
+      ],
+      "sha256": "20a64757361a92d087020b0faf4911a86df86568fbf0386ff13c7de56e6fbe57",
+      "bytes": 36296,
+      "w": 1024,
+      "h": 1024
+    }
+  ]
+}

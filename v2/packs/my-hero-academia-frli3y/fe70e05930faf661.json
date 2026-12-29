@@ -1,0 +1,537 @@
+{
+  "version": 2,
+  "id": "my-hero-academia-frli3y",
+  "hash": "fe70e05930faf661",
+  "name": "My Hero Academia",
+  "author": "prajwal-svm",
+  "license": "CC0-1.0",
+  "tags": [
+    "anime",
+    "my hero academia",
+    "manga",
+    "comic",
+    "heroes"
+  ],
+  "skins": [
+    {
+      "file": "09-izuku-midoriya.webp",
+      "name": "Izuku Midoriya",
+      "tags": [
+        "deku",
+        "portrait",
+        "green"
+      ],
+      "sha256": "b087ce61679d5aba53ce52d0e4411f64d2468cf07cbcbe07681de065f711969a",
+      "bytes": 343880,
+      "w": 1024,
+      "h": 1024
+    },
+    {
+      "file": "10-katsuki-bakugo.webp",
+      "name": "Katsuki Bakugo",
+      "tags": [
+        "bakugo",
+        "portrait",
+        "dark"
+      ],
+      "sha256": "e946640b9c66d8e9f49fcadfffec54fa67c6eba0c201b3ad10d867da8997a2aa",
+      "bytes": 305362,
+      "w": 1024,
+      "h": 1024
+    },
+    {
+      "file": "12-ochaco-uraraka.webp",
+      "name": "Ochaco Uraraka",
+      "tags": [
+        "uraraka",
+        "portrait",
+        "pink"
+      ],
+      "sha256": "b5af15cc4fc6a8076f08fb21b18a57c2effcdf7024c23de4ded0ac9449ef63ec",
+      "bytes": 321694,
+      "w": 1024,
+      "h": 1024
+    },
+    {
+      "file": "11-shoto-todoroki.webp",
+      "name": "Shoto Todoroki",
+      "tags": [
+        "todoroki",
+        "portrait",
+        "navy"
+      ],
+      "sha256": "cd136f50e58b4e7cfb1556b30dc1ac8d03f0a66e0ab6a62a3b4c73377afe5cd8",
+      "bytes": 285288,
+      "w": 1024,
+      "h": 1024
+    },
+    {
+      "file": "15-himiko-toga.webp",
+      "name": "Himiko Toga",
+      "tags": [
+        "villain",
+        "portrait",
+        "cream"
+      ],
+      "sha256": "db105760f126f51bb107d6699be32dee29054c8efb1eb94514bc504ceea82dc3",
+      "bytes": 394024,
+      "w": 1024,
+      "h": 1024
+    },
+    {
+      "file": "16-minoru-mineta.webp",
+      "name": "Minoru Mineta",
+      "tags": [
+        "mineta",
+        "portrait",
+        "purple"
+      ],
+      "sha256": "04d3c03e7a9551ce4b61fd2f4ad4b9270b67d465f60a69b6ffc4e7e76a0379d9",
+      "bytes": 301076,
+      "w": 1024,
+      "h": 1024
+    },
+    {
+      "file": "14-tsuyu-asui.webp",
+      "name": "Tsuyu Asui",
+      "tags": [
+        "froppy",
+        "portrait",
+        "teal"
+      ],
+      "sha256": "b879533915204eefa7573604e084026f5af706f76087d6824e678f967a7bb802",
+      "bytes": 342882,
+      "w": 1024,
+      "h": 1024
+    },
+    {
+      "file": "13-dabi.webp",
+      "name": "Dabi",
+      "tags": [
+        "villain",
+        "portrait",
+        "dark"
+      ],
+      "sha256": "5361b529c612c28f0c61066313229312415394c23475b90cf7b9843f9a114855",
+      "bytes": 292130,
+      "w": 1024,
+      "h": 1024
+    },
+    {
+      "file": "01-bakugo-suit.webp",
+      "name": "Bakugo Suit",
+      "tags": [
+        "suit",
+        "orange",
+        "charcoal"
+      ],
+      "sha256": "b9fa3798f63413f24b109b14bb59c2a02477efdb7bc7a44ee63a6b14144de8c3",
+      "bytes": 38704,
+      "w": 1024,
+      "h": 1024
+    },
+    {
+      "file": "02-todoroki-suit.webp",
+      "name": "Todoroki Suit",
+      "tags": [
+        "suit",
+        "navy",
+        "harness"
+      ],
+      "sha256": "71c4b3feaa36cb84b055a02f8f8c69b51e00df316372550ab7ed9d07ffd172fe",
+      "bytes": 86644,
+      "w": 1024,
+      "h": 1024
+    },
+    {
+      "file": "03-uraraka-suit.webp",
+      "name": "Uraraka Suit",
+      "tags": [
+        "suit",
+        "pink",
+        "white"
+      ],
+      "sha256": "23a44b7013013fff2f82f03fd46facd32c18292b53a5bfc181fdc8fb36e8123e",
+      "bytes": 57574,
+      "w": 1024,
+      "h": 1024
+    },
+    {
+      "file": "04-deku-suit.webp",
+      "name": "Deku Suit",
+      "tags": [
+        "suit",
+        "green",
+        "belt"
+      ],
+      "sha256": "7514862a7505a35d78aadb2eda99daea36d82cbfd42050d40f319f9216772e91",
+      "bytes": 32638,
+      "w": 1024,
+      "h": 1024
+    },
+    {
+      "file": "05-mineta-suit.webp",
+      "name": "Mineta Suit",
+      "tags": [
+        "suit",
+        "purple",
+        "gold"
+      ],
+      "sha256": "992d14aad7290f56b9d2d2e38c6f1a32a1a139b0dd09a875f97e1f3d01eb3eff",
+      "bytes": 27074,
+      "w": 1024,
+      "h": 1024
+    },
+    {
+      "file": "06-froppy-suit.webp",
+      "name": "Froppy Suit",
+      "tags": [
+        "suit",
+        "teal",
+        "visor"
+      ],
+      "sha256": "0839fd78bd8ecdaec31d41dc0b6f381ddbf3c8f014d5bad5eec3d7c4c10921ea",
+      "bytes": 36126,
+      "w": 1024,
+      "h": 1024
+    },
+    {
+      "file": "07-ua-uniform.webp",
+      "name": "U.A. Uniform",
+      "tags": [
+        "uniform",
+        "grey",
+        "tie"
+      ],
+      "sha256": "cd193992f7e237ba8cbd5ca524606643278aecbc5a7f1cacdfd42738273a5a8b",
+      "bytes": 62600,
+      "w": 1024,
+      "h": 1024
+    },
+    {
+      "file": "08-ua-gym-suit.webp",
+      "name": "U.A. Gym Suit",
+      "tags": [
+        "gym",
+        "navy",
+        "red"
+      ],
+      "sha256": "f68fb02b5438b71c3472f1a0758d2463356c498a40e8e8394cd1a6d45a3334c1",
+      "bytes": 25598,
+      "w": 1024,
+      "h": 1024
+    },
+    {
+      "file": "17-class-1a-manga.webp",
+      "name": "Class 1-A Manga",
+      "tags": [
+        "manga",
+        "monochrome",
+        "group"
+      ],
+      "sha256": "94f34899788a72d6bff9b6c70fc6033e97bbb96cb8f8e604a7f30e8c5692a039",
+      "bytes": 361394,
+      "w": 1024,
+      "h": 1024
+    },
+    {
+      "file": "18-bakugo-manga.webp",
+      "name": "Bakugo Manga",
+      "tags": [
+        "bakugo",
+        "manga",
+        "monochrome"
+      ],
+      "sha256": "f2802b922c1ff71ca71d7b3e972dcad893b35c99c28619c7fdd55d97c250d1db",
+      "bytes": 272706,
+      "w": 1024,
+      "h": 1024
+    },
+    {
+      "file": "19-hawks-manga.webp",
+      "name": "Hawks Manga",
+      "tags": [
+        "hawks",
+        "manga",
+        "monochrome"
+      ],
+      "sha256": "f790f5d79a406ff873ae009d726c76ef7f8d73ca65b8d94167f2072c348a8a08",
+      "bytes": 358932,
+      "w": 1024,
+      "h": 1024
+    },
+    {
+      "file": "20-all-might-manga.webp",
+      "name": "All Might Manga",
+      "tags": [
+        "all might",
+        "manga",
+        "monochrome"
+      ],
+      "sha256": "03b2380295fd4dd72ba6cf72d77d0511135238a8415a94406c8d7973401c7527",
+      "bytes": 243568,
+      "w": 1024,
+      "h": 1024
+    },
+    {
+      "file": "21-eraser-head-manga.webp",
+      "name": "Eraser Head Manga",
+      "tags": [
+        "aizawa",
+        "manga",
+        "monochrome"
+      ],
+      "sha256": "d8caff2b7ac02a7c1ef43c9746d4226b675478036df4757a0e08384d360b015b",
+      "bytes": 261488,
+      "w": 1024,
+      "h": 1024
+    },
+    {
+      "file": "22-tokoyami-manga.webp",
+      "name": "Tokoyami Manga",
+      "tags": [
+        "tokoyami",
+        "manga",
+        "monochrome"
+      ],
+      "sha256": "03d69546446a1ae492a4ee6d2499115807b53083475ca337699f844ad5f5b79a",
+      "bytes": 295896,
+      "w": 1024,
+      "h": 1024
+    },
+    {
+      "file": "23-kirishima-manga.webp",
+      "name": "Kirishima Manga",
+      "tags": [
+        "red riot",
+        "manga",
+        "monochrome"
+      ],
+      "sha256": "806524a212741aad3f967d17b737c06ccf4a0ee2dfb56e64ff3b2c81b87ee6a2",
+      "bytes": 282872,
+      "w": 1024,
+      "h": 1024
+    },
+    {
+      "file": "24-midnight-manga.webp",
+      "name": "Midnight Manga",
+      "tags": [
+        "midnight",
+        "manga",
+        "monochrome"
+      ],
+      "sha256": "4780a3766698e1151e7f04d022da8d3e37c2cb8d3cc9e65dd9a21684827d7adb",
+      "bytes": 327482,
+      "w": 1024,
+      "h": 1024
+    },
+    {
+      "file": "25-izuku-midoriya-avatar.webp",
+      "name": "Izuku Midoriya (Avatar)",
+      "tags": [
+        "anime",
+        "avatar",
+        "hero"
+      ],
+      "sha256": "6c88c3f4646e312fa0bc08a22592953e15cc0141dbe5f2f37d653255bc8197d8",
+      "bytes": 411810,
+      "w": 1024,
+      "h": 1024
+    },
+    {
+      "file": "26-katsuki-bakugo-avatar.webp",
+      "name": "Katsuki Bakugo (Avatar)",
+      "tags": [
+        "anime",
+        "avatar",
+        "hero"
+      ],
+      "sha256": "63a90551190074cd61b5d32125a704e9b37febd32f0480f088cbba6b1516137b",
+      "bytes": 392798,
+      "w": 1024,
+      "h": 1024
+    },
+    {
+      "file": "27-shoto-todoroki-avatar.webp",
+      "name": "Shoto Todoroki (Avatar)",
+      "tags": [
+        "anime",
+        "avatar",
+        "hero"
+      ],
+      "sha256": "40a8d2c1a7e61b8ab20f8540c65f10cf4467f69dd271c474139611826b88035d",
+      "bytes": 392534,
+      "w": 1024,
+      "h": 1024
+    },
+    {
+      "file": "28-ochaco-uraraka-avatar.webp",
+      "name": "Ochaco Uraraka (Avatar)",
+      "tags": [
+        "anime",
+        "avatar",
+        "hero"
+      ],
+      "sha256": "ff727cb6f010a5d2484d6520388febb55350889875a0c35f3e6bede9ffe27401",
+      "bytes": 448798,
+      "w": 1024,
+      "h": 1024
+    },
+    {
+      "file": "29-dabi-avatar.webp",
+      "name": "Dabi (Avatar)",
+      "tags": [
+        "anime",
+        "avatar",
+        "hero"
+      ],
+      "sha256": "562e841e0355793df94f968a71cf6623df90e95d41937952dd2fa6598bdff624",
+      "bytes": 367188,
+      "w": 1024,
+      "h": 1024
+    },
+    {
+      "file": "30-tsuyu-asui-avatar.webp",
+      "name": "Tsuyu Asui (Avatar)",
+      "tags": [
+        "anime",
+        "avatar",
+        "hero"
+      ],
+      "sha256": "6fcb6ee6c052ff15595ed8639f51c5d400d1002f8e2d648a0f85904ab734028d",
+      "bytes": 470498,
+      "w": 1024,
+      "h": 1024
+    },
+    {
+      "file": "31-himiko-toga-avatar.webp",
+      "name": "Himiko Toga (Avatar)",
+      "tags": [
+        "anime",
+        "avatar",
+        "hero"
+      ],
+      "sha256": "57f3fbf388318faf1a3eed98d6a97e3acfffcf88428f924eab1e47eba6980b6e",
+      "bytes": 503156,
+      "w": 1024,
+      "h": 1024
+    },
+    {
+      "file": "32-minoru-mineta-avatar.webp",
+      "name": "Minoru Mineta (Avatar)",
+      "tags": [
+        "anime",
+        "avatar",
+        "hero"
+      ],
+      "sha256": "a51d0bb51d06b5cdb27629d3624d1fef7b18862cfa82fa55c46c1a33619c9139",
+      "bytes": 384234,
+      "w": 1024,
+      "h": 1024
+    },
+    {
+      "file": "33-class-1a-manga-file.webp",
+      "name": "Class 1-A Manga (File)",
+      "tags": [
+        "anime",
+        "manga",
+        "file"
+      ],
+      "sha256": "9696fdd6e2ad59d11f7b8245dc5ebad516b97a9e53efe8aa72433b5453c7ad22",
+      "bytes": 390322,
+      "w": 1024,
+      "h": 1024
+    },
+    {
+      "file": "34-bakugo-manga-file.webp",
+      "name": "Bakugo Manga (File)",
+      "tags": [
+        "anime",
+        "manga",
+        "file"
+      ],
+      "sha256": "2772ce4bb0c8228b5ef0c63b92075789f51cdb582911993bd35f370c8086f8a9",
+      "bytes": 363556,
+      "w": 1024,
+      "h": 1024
+    },
+    {
+      "file": "35-hawks-manga-file.webp",
+      "name": "Hawks Manga (File)",
+      "tags": [
+        "anime",
+        "manga",
+        "file"
+      ],
+      "sha256": "2ccf92e9b3a76566f4be2af7670ffd5eecfdcfd2d80bd8063673d4aa80720bf4",
+      "bytes": 377464,
+      "w": 1024,
+      "h": 1024
+    },
+    {
+      "file": "36-all-might-manga-file.webp",
+      "name": "All Might Manga (File)",
+      "tags": [
+        "anime",
+        "manga",
+        "file"
+      ],
+      "sha256": "d9375525693637a7c9609cb15c198f678c63d04ec7e958fd8c072e8b7d00143d",
+      "bytes": 279668,
+      "w": 1024,
+      "h": 1024
+    },
+    {
+      "file": "37-eraser-head-manga-file.webp",
+      "name": "Eraser Head Manga (File)",
+      "tags": [
+        "anime",
+        "manga",
+        "file"
+      ],
+      "sha256": "f58d4dd7583d138af9fd3a0906458f2af9fef50b2d1aa5101f4a44bf6f010eb9",
+      "bytes": 387326,
+      "w": 1024,
+      "h": 1024
+    },
+    {
+      "file": "38-tokoyami-manga-file.webp",
+      "name": "Tokoyami Manga (File)",
+      "tags": [
+        "anime",
+        "manga",
+        "file"
+      ],
+      "sha256": "78c00ca200adf378db447ca999b248a589bcbf422c470aab8e5f0c0cb856f0c8",
+      "bytes": 364428,
+      "w": 1024,
+      "h": 1024
+    },
+    {
+      "file": "39-kirishima-manga-file.webp",
+      "name": "Kirishima Manga (File)",
+      "tags": [
+        "anime",
+        "manga",
+        "file"
+      ],
+      "sha256": "e98d488fa314ab1ab3ad7c36f7ec2f1d6db0da72f7df7c0ae27d9f58388d464e",
+      "bytes": 404318,
+      "w": 1024,
+      "h": 1024
+    },
+    {
+      "file": "40-midnight-manga-file.webp",
+      "name": "Midnight Manga (File)",
+      "tags": [
+        "anime",
+        "manga",
+        "file"
+      ],
+      "sha256": "5d484a9767cb937d376d5533863653263af7614320df8cc2b13c193bfe3345e8",
+      "bytes": 411896,
+      "w": 1024,
+      "h": 1024
+    }
+  ]
+}

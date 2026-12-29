@@ -1,0 +1,535 @@
+{
+  "version": 2,
+  "id": "dragon-ball-zznlvr",
+  "hash": "449ec6db434aa3e5",
+  "name": "Dragon Ball",
+  "author": "prajwal-svm",
+  "license": "CC0-1.0",
+  "tags": [
+    "anime",
+    "illustrated",
+    "folder"
+  ],
+  "skins": [
+    {
+      "file": "01-son-goku.webp",
+      "name": "Son Goku",
+      "tags": [
+        "anime",
+        "portrait",
+        "saiyan"
+      ],
+      "sha256": "f2867470b2c57b28ce23124cb39d8357675e169a79ff2d707cc5029a74faef86",
+      "bytes": 274544,
+      "w": 1024,
+      "h": 1024
+    },
+    {
+      "file": "02-vegeta.webp",
+      "name": "Vegeta",
+      "tags": [
+        "anime",
+        "portrait",
+        "saiyan"
+      ],
+      "sha256": "519346f4d0ba53e11fc10635bd858ecf8f83dd132374d45c4990ff78354bd130",
+      "bytes": 184564,
+      "w": 1024,
+      "h": 1024
+    },
+    {
+      "file": "03-frieza.webp",
+      "name": "Frieza",
+      "tags": [
+        "anime",
+        "portrait",
+        "villain"
+      ],
+      "sha256": "9954638db1baee282b492e583bbb1d0b00a02f5ea00435aa9bea7d7fa666361c",
+      "bytes": 207396,
+      "w": 1024,
+      "h": 1024
+    },
+    {
+      "file": "04-piccolo.webp",
+      "name": "Piccolo",
+      "tags": [
+        "anime",
+        "portrait",
+        "namekian"
+      ],
+      "sha256": "8a5f2cf0d98f9e3c70c9f2fc40155d5f580f2cda222c516bfc959aedb5379caa",
+      "bytes": 273796,
+      "w": 1024,
+      "h": 1024
+    },
+    {
+      "file": "05-super-saiyan-gohan.webp",
+      "name": "Super Saiyan Gohan",
+      "tags": [
+        "anime",
+        "portrait",
+        "saiyan"
+      ],
+      "sha256": "0a5d41a62b12763ee19fcdf463c9a3b760e692e45f7667b66b33c9c1b5172081",
+      "bytes": 258170,
+      "w": 1024,
+      "h": 1024
+    },
+    {
+      "file": "06-perfect-cell.webp",
+      "name": "Perfect Cell",
+      "tags": [
+        "anime",
+        "portrait",
+        "villain"
+      ],
+      "sha256": "2256541af1d70ee18eb618449fe21a8364ff0f1b50612bcdb82233674d11ef39",
+      "bytes": 204692,
+      "w": 1024,
+      "h": 1024
+    },
+    {
+      "file": "07-bulma.webp",
+      "name": "Bulma",
+      "tags": [
+        "anime",
+        "portrait",
+        "capsule"
+      ],
+      "sha256": "c0a95bbdcb1b95564087fd46955e74ffd8338162f9692f5b5e46c223e5777676",
+      "bytes": 248604,
+      "w": 1024,
+      "h": 1024
+    },
+    {
+      "file": "08-krillin.webp",
+      "name": "Krillin",
+      "tags": [
+        "anime",
+        "portrait",
+        "fighter"
+      ],
+      "sha256": "332faa94f087adf3b8493f6acf507b5e9ac5581880fc3708b858faf329696491",
+      "bytes": 206380,
+      "w": 1024,
+      "h": 1024
+    },
+    {
+      "file": "09-piccolo-gi.webp",
+      "name": "Piccolo Gi",
+      "tags": [
+        "anime",
+        "outfit",
+        "purple"
+      ],
+      "sha256": "5c60b65b76516674581f034beb23c6fc374087de068fc25b6b6b07cbf1197796",
+      "bytes": 29042,
+      "w": 1024,
+      "h": 1024
+    },
+    {
+      "file": "10-saiyan-sash.webp",
+      "name": "Saiyan Sash",
+      "tags": [
+        "anime",
+        "outfit",
+        "gold"
+      ],
+      "sha256": "62cd0acda4f3f61aefdb2fe74d3638372cebc4f887cfa597c564fa2b626f1ca5",
+      "bytes": 20510,
+      "w": 1024,
+      "h": 1024
+    },
+    {
+      "file": "11-vegeta-armor.webp",
+      "name": "Vegeta Armor",
+      "tags": [
+        "anime",
+        "armor",
+        "blue"
+      ],
+      "sha256": "2c924f958853b60296bd9db8dbacc5b3cd598a3ccf4bb14dbe47e49317616796",
+      "bytes": 22780,
+      "w": 1024,
+      "h": 1024
+    },
+    {
+      "file": "12-cell-armor.webp",
+      "name": "Cell Armor",
+      "tags": [
+        "anime",
+        "armor",
+        "green"
+      ],
+      "sha256": "1da123611077235122c6f098f6b9a67eb3a9c2a1f599f8a7f5988f3fa07d244f",
+      "bytes": 33308,
+      "w": 1024,
+      "h": 1024
+    },
+    {
+      "file": "13-bulma-jacket.webp",
+      "name": "Bulma Jacket",
+      "tags": [
+        "anime",
+        "outfit",
+        "pink"
+      ],
+      "sha256": "35f377ce04343434a7f0d10e11d3fc1ab3d587d3deb13f5869ceca0d930d2fd8",
+      "bytes": 22916,
+      "w": 1024,
+      "h": 1024
+    },
+    {
+      "file": "14-goku-belt-gi.webp",
+      "name": "Goku Belt Gi",
+      "tags": [
+        "anime",
+        "outfit",
+        "orange"
+      ],
+      "sha256": "204e30b1055945da8408ab7471d540e9ee52911a3146165f7b7c2472ea922ea4",
+      "bytes": 22976,
+      "w": 1024,
+      "h": 1024
+    },
+    {
+      "file": "15-frieza-armor.webp",
+      "name": "Frieza Armor",
+      "tags": [
+        "anime",
+        "armor",
+        "white"
+      ],
+      "sha256": "78c926b06c9ddfaba2a98d9d02bb39921d84a19df0bbee40b64a16244da876cc",
+      "bytes": 26402,
+      "w": 1024,
+      "h": 1024
+    },
+    {
+      "file": "16-turtle-hermit-gi.webp",
+      "name": "Turtle Hermit Gi",
+      "tags": [
+        "anime",
+        "outfit",
+        "orange"
+      ],
+      "sha256": "1c31e6f38df8ccea35d17da6c64df4382c30c1f36b714f958adc30a1ecf394b6",
+      "bytes": 28868,
+      "w": 1024,
+      "h": 1024
+    },
+    {
+      "file": "17-goku-kanji-go.webp",
+      "name": "Go Kanji Crest",
+      "tags": [
+        "anime",
+        "kanji",
+        "emblem"
+      ],
+      "sha256": "43663bdce88edbc50e87da031cce4f277bf8bb2689d080cca0849e807dd8eb5a",
+      "bytes": 34782,
+      "w": 1024,
+      "h": 1024
+    },
+    {
+      "file": "18-one-star-ball.webp",
+      "name": "One-Star Dragon Ball",
+      "tags": [
+        "anime",
+        "dragonball",
+        "orange"
+      ],
+      "sha256": "eb8179b479a116cda59f892b70a5e28a05f392f622c794a9152cf81b46dfe930",
+      "bytes": 65862,
+      "w": 1024,
+      "h": 1024
+    },
+    {
+      "file": "19-two-star-ball.webp",
+      "name": "Two-Star Dragon Ball",
+      "tags": [
+        "anime",
+        "dragonball",
+        "orange"
+      ],
+      "sha256": "49009cd0033ec8135e51ef2aa23a08dc9c79f48fd2913f045da6e69e144262ba",
+      "bytes": 68776,
+      "w": 1024,
+      "h": 1024
+    },
+    {
+      "file": "20-three-star-ball.webp",
+      "name": "Three-Star Dragon Ball",
+      "tags": [
+        "anime",
+        "dragonball",
+        "orange"
+      ],
+      "sha256": "962749590d3bf35e451ce8c24b54288d8ee0cbf5981321049421cd4ae9f3e629",
+      "bytes": 73210,
+      "w": 1024,
+      "h": 1024
+    },
+    {
+      "file": "21-four-star-ball.webp",
+      "name": "Four-Star Dragon Ball",
+      "tags": [
+        "anime",
+        "dragonball",
+        "orange"
+      ],
+      "sha256": "5597ffeba83956212d98cf45ef5e3303aa3d27ba9501f7e3422145b7356fa738",
+      "bytes": 74402,
+      "w": 1024,
+      "h": 1024
+    },
+    {
+      "file": "22-five-star-ball.webp",
+      "name": "Five-Star Dragon Ball",
+      "tags": [
+        "anime",
+        "dragonball",
+        "orange"
+      ],
+      "sha256": "a0c2a0325412f418f3a7d650e0854639fed57dc6f861d2721255533d87c467de",
+      "bytes": 76770,
+      "w": 1024,
+      "h": 1024
+    },
+    {
+      "file": "23-six-star-ball.webp",
+      "name": "Six-Star Dragon Ball",
+      "tags": [
+        "anime",
+        "dragonball",
+        "orange"
+      ],
+      "sha256": "5eb815f402fc86fe9f88a555979464ed3c77d885027f19b575a2e7eaca177fdf",
+      "bytes": 80992,
+      "w": 1024,
+      "h": 1024
+    },
+    {
+      "file": "24-seven-star-ball.webp",
+      "name": "Seven-Star Dragon Ball",
+      "tags": [
+        "anime",
+        "dragonball",
+        "orange"
+      ],
+      "sha256": "e553395c949df7709462b5aa3c61620d0daca9a0609fb69594f1ae004ae3cb56",
+      "bytes": 81824,
+      "w": 1024,
+      "h": 1024
+    },
+    {
+      "file": "25-son-goku-avatar.webp",
+      "name": "Son Goku (Avatar)",
+      "tags": [
+        "anime",
+        "avatar",
+        "dragonball"
+      ],
+      "sha256": "f6e96b164e3c4770d87ee6a0cace59177e5ca63b98d603905bb4a86ecafbc64e",
+      "bytes": 304264,
+      "w": 1024,
+      "h": 1024
+    },
+    {
+      "file": "26-vegeta-avatar.webp",
+      "name": "Vegeta (Avatar)",
+      "tags": [
+        "anime",
+        "avatar",
+        "dragonball"
+      ],
+      "sha256": "37f17a80d29d30c0e0996c0e9652469966eb254d77f9221b9ba13da90d8cf0e0",
+      "bytes": 325934,
+      "w": 1024,
+      "h": 1024
+    },
+    {
+      "file": "27-frieza-avatar.webp",
+      "name": "Frieza (Avatar)",
+      "tags": [
+        "anime",
+        "avatar",
+        "dragonball"
+      ],
+      "sha256": "b91eb8eaa6564316f232b48e11420e005790901d1292cf1b848acc281862ff31",
+      "bytes": 383902,
+      "w": 1024,
+      "h": 1024
+    },
+    {
+      "file": "28-piccolo-avatar.webp",
+      "name": "Piccolo (Avatar)",
+      "tags": [
+        "anime",
+        "avatar",
+        "dragonball"
+      ],
+      "sha256": "5b24d7c583d8b827d45efe52b1b45069900a6584eac5e58485f03d1b0ac66398",
+      "bytes": 390392,
+      "w": 1024,
+      "h": 1024
+    },
+    {
+      "file": "29-super-saiyan-gohan-avatar.webp",
+      "name": "Super Saiyan Gohan (Avatar)",
+      "tags": [
+        "anime",
+        "avatar",
+        "dragonball"
+      ],
+      "sha256": "7e62f0551505406041a1b7f654ba581a88676a22deb1d362e12afd575fc154a6",
+      "bytes": 475216,
+      "w": 1024,
+      "h": 1024
+    },
+    {
+      "file": "30-perfect-cell-avatar.webp",
+      "name": "Perfect Cell (Avatar)",
+      "tags": [
+        "anime",
+        "avatar",
+        "dragonball"
+      ],
+      "sha256": "7b44742ee71a46fc41858aca97d85b55d4014962b0a950d52cd3eb446915c516",
+      "bytes": 377666,
+      "w": 1024,
+      "h": 1024
+    },
+    {
+      "file": "31-bulma-avatar.webp",
+      "name": "Bulma (Avatar)",
+      "tags": [
+        "anime",
+        "avatar",
+        "dragonball"
+      ],
+      "sha256": "70a8f9a36f73b2174dea2c4cb937b9eddd41d7f19c90a7a7919d32a98fb869e6",
+      "bytes": 495032,
+      "w": 1024,
+      "h": 1024
+    },
+    {
+      "file": "32-krillin-avatar.webp",
+      "name": "Krillin (Avatar)",
+      "tags": [
+        "anime",
+        "avatar",
+        "dragonball"
+      ],
+      "sha256": "58de99343f8121697c1c7894db94517eb0f79b21799f48fa66b727c611b71947",
+      "bytes": 340286,
+      "w": 1024,
+      "h": 1024
+    },
+    {
+      "file": "33-goku-kanji-go-icon.webp",
+      "name": "Goku Go Kanji (Emblem)",
+      "tags": [
+        "anime",
+        "dragonball",
+        "icon"
+      ],
+      "sha256": "d15a376aae9a89dbb49873bb61ef9636cafe2850b0d5f636bef3a9bc1088e5c3",
+      "bytes": 47266,
+      "w": 1024,
+      "h": 1024
+    },
+    {
+      "file": "34-one-star-ball-icon.webp",
+      "name": "One-Star Dragon Ball (Icon)",
+      "tags": [
+        "anime",
+        "dragonball",
+        "icon"
+      ],
+      "sha256": "22fca87c54364e2dffadcbc5f414909d73ed27d9c98825ad2ef1e9b310ab26a6",
+      "bytes": 113464,
+      "w": 1024,
+      "h": 1024
+    },
+    {
+      "file": "35-two-star-ball-icon.webp",
+      "name": "Two-Star Dragon Ball (Icon)",
+      "tags": [
+        "anime",
+        "dragonball",
+        "icon"
+      ],
+      "sha256": "a2508c2ec6ced6a1a5ef07050bfac8de92ba42b6d05b1578570c2a39c491cb4b",
+      "bytes": 120840,
+      "w": 1024,
+      "h": 1024
+    },
+    {
+      "file": "36-three-star-ball-icon.webp",
+      "name": "Three-Star Dragon Ball (Icon)",
+      "tags": [
+        "anime",
+        "dragonball",
+        "icon"
+      ],
+      "sha256": "75fa7a126dcb86a87a1e5a17a1110a913e907c10db99b817d1fec86d5a5c3594",
+      "bytes": 129884,
+      "w": 1024,
+      "h": 1024
+    },
+    {
+      "file": "37-four-star-ball-icon.webp",
+      "name": "Four-Star Dragon Ball (Icon)",
+      "tags": [
+        "anime",
+        "dragonball",
+        "icon"
+      ],
+      "sha256": "b48b41552ec7101c677c142b75097e70f90b7c41a60e06396d090d242d92c1b9",
+      "bytes": 135408,
+      "w": 1024,
+      "h": 1024
+    },
+    {
+      "file": "38-five-star-ball-icon.webp",
+      "name": "Five-Star Dragon Ball (Icon)",
+      "tags": [
+        "anime",
+        "dragonball",
+        "icon"
+      ],
+      "sha256": "64e554dfdf691069f1859efc1f9617300492ad459e8f7282ce2ecbdee0430b4b",
+      "bytes": 136050,
+      "w": 1024,
+      "h": 1024
+    },
+    {
+      "file": "39-six-star-ball-icon.webp",
+      "name": "Six-Star Dragon Ball (Icon)",
+      "tags": [
+        "anime",
+        "dragonball",
+        "icon"
+      ],
+      "sha256": "82438703722065943f89bb71a79b87c52317092c9af4c67b0c15ee9c9474c4fd",
+      "bytes": 140070,
+      "w": 1024,
+      "h": 1024
+    },
+    {
+      "file": "40-seven-star-ball-icon.webp",
+      "name": "Seven-Star Dragon Ball (Icon)",
+      "tags": [
+        "anime",
+        "dragonball",
+        "icon"
+      ],
+      "sha256": "fe5561168bb8b4c76c95203b5492180f4502be2d6a5dc7a8383bfcd8a78babf4",
+      "bytes": 146122,
+      "w": 1024,
+      "h": 1024
+    }
+  ]
+}

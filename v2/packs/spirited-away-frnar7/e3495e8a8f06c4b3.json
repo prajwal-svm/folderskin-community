@@ -1,0 +1,537 @@
+{
+  "version": 2,
+  "id": "spirited-away-frnar7",
+  "hash": "e3495e8a8f06c4b3",
+  "name": "Spirited Away",
+  "author": "prajwal-svm",
+  "license": "CC0-1.0",
+  "tags": [
+    "anime",
+    "ghibli",
+    "spirited-away",
+    "cute",
+    "fantasy"
+  ],
+  "skins": [
+    {
+      "file": "01-no-face.webp",
+      "name": "No-Face",
+      "tags": [
+        "ghibli",
+        "noface",
+        "spirit"
+      ],
+      "sha256": "d231a9fb6d9436940e6f6be052226b4b0310796b630dab50a1a73714a526fa7a",
+      "bytes": 19360,
+      "w": 1024,
+      "h": 1024
+    },
+    {
+      "file": "02-soot-sprite.webp",
+      "name": "Soot Sprite",
+      "tags": [
+        "ghibli",
+        "soot",
+        "sprite"
+      ],
+      "sha256": "fc73e8bc41baa6c1d7bd072c59588efd3f79b58ff3975790c47342e0063625e7",
+      "bytes": 44328,
+      "w": 1024,
+      "h": 1024
+    },
+    {
+      "file": "03-chihiro.webp",
+      "name": "Chihiro",
+      "tags": [
+        "ghibli",
+        "chihiro",
+        "folder"
+      ],
+      "sha256": "76f4248ff0e3728cdfdf3d81ace83d79b636ce7c71b04a2a929173a983d62b5b",
+      "bytes": 36168,
+      "w": 1024,
+      "h": 1024
+    },
+    {
+      "file": "04-haku.webp",
+      "name": "Haku",
+      "tags": [
+        "ghibli",
+        "haku",
+        "folder"
+      ],
+      "sha256": "f70e71b56fd53a26b56346634d51c4ef36e934b9b23232a4fa0c31af64e787eb",
+      "bytes": 25478,
+      "w": 1024,
+      "h": 1024
+    },
+    {
+      "file": "05-radish-spirit.webp",
+      "name": "Radish Spirit",
+      "tags": [
+        "ghibli",
+        "radish",
+        "spirit"
+      ],
+      "sha256": "845c01f386233d0da70e7e2ab5b12cbe86e85db12f7fdfdedf28c67088e6685f",
+      "bytes": 28314,
+      "w": 1024,
+      "h": 1024
+    },
+    {
+      "file": "06-otori-sama.webp",
+      "name": "Otori-sama",
+      "tags": [
+        "ghibli",
+        "duck",
+        "spirit"
+      ],
+      "sha256": "6e41141d9a65c804ae59127ad5e7ff02174441ffdabe83b6fddb650481c02da7",
+      "bytes": 31316,
+      "w": 1024,
+      "h": 1024
+    },
+    {
+      "file": "07-yu-bird.webp",
+      "name": "Yu-Bird",
+      "tags": [
+        "ghibli",
+        "bird",
+        "spirit"
+      ],
+      "sha256": "7d8bae376d6cb0ea39aa1a9f36f2b470179ec341d7919bd04ff91bc6b3b5b2c7",
+      "bytes": 26656,
+      "w": 1024,
+      "h": 1024
+    },
+    {
+      "file": "08-boh-mouse.webp",
+      "name": "Boh Mouse",
+      "tags": [
+        "ghibli",
+        "mouse",
+        "cute"
+      ],
+      "sha256": "7cc4bf9320f02d551995efa07754fb006f9d2234e288f1a012b0fc70df70680c",
+      "bytes": 39476,
+      "w": 1024,
+      "h": 1024
+    },
+    {
+      "file": "09-white-konpeito.webp",
+      "name": "White Konpeito",
+      "tags": [
+        "ghibli",
+        "white",
+        "konpeito"
+      ],
+      "sha256": "d4c582d071abee921cfd2428967c3068eebe739ea772c2b9108a1f25d3f01636",
+      "bytes": 20280,
+      "w": 1024,
+      "h": 1024
+    },
+    {
+      "file": "10-gold-soot-left.webp",
+      "name": "Gold Soot Left",
+      "tags": [
+        "ghibli",
+        "gold",
+        "soot"
+      ],
+      "sha256": "5139cef72f1ca992635768a2df6925eaf37ea8e3dfceca626d5962da71c26365",
+      "bytes": 32828,
+      "w": 1024,
+      "h": 1024
+    },
+    {
+      "file": "11-vermilion-soot-top.webp",
+      "name": "Vermilion Soot Top",
+      "tags": [
+        "ghibli",
+        "vermilion",
+        "soot"
+      ],
+      "sha256": "f452f7208661412aaf7d774955d136880326ba56a446019a93ca8bdcbf679f9a",
+      "bytes": 30282,
+      "w": 1024,
+      "h": 1024
+    },
+    {
+      "file": "12-gold-konpeito.webp",
+      "name": "Gold Konpeito",
+      "tags": [
+        "ghibli",
+        "gold",
+        "konpeito"
+      ],
+      "sha256": "c2c4d44d01c24eecd71c94dfce557eec13e5d4ebe3907cb37dcb4be4a8b1c3ec",
+      "bytes": 21278,
+      "w": 1024,
+      "h": 1024
+    },
+    {
+      "file": "13-white-soot-left.webp",
+      "name": "White Soot Left",
+      "tags": [
+        "ghibli",
+        "white",
+        "soot"
+      ],
+      "sha256": "b1a12d1604dba0d8c4646ba1c92be88b38353a634ece75ea8b177f750269bc17",
+      "bytes": 30820,
+      "w": 1024,
+      "h": 1024
+    },
+    {
+      "file": "14-gold-soot-top.webp",
+      "name": "Gold Soot Top",
+      "tags": [
+        "ghibli",
+        "gold",
+        "soot"
+      ],
+      "sha256": "7aa407fc14a6f5d4562f85c7fcfcab5307ab58f6fcbec0af55de928cfdf5115f",
+      "bytes": 33790,
+      "w": 1024,
+      "h": 1024
+    },
+    {
+      "file": "15-vermilion-konpeito.webp",
+      "name": "Vermilion Konpeito",
+      "tags": [
+        "ghibli",
+        "vermilion",
+        "konpeito"
+      ],
+      "sha256": "8371c65d26117256c49fedd1c549d26c8592377f1c1b2f9b15ec9a1a9dd509af",
+      "bytes": 19324,
+      "w": 1024,
+      "h": 1024
+    },
+    {
+      "file": "16-white-soot-top.webp",
+      "name": "White Soot Top",
+      "tags": [
+        "ghibli",
+        "white",
+        "soot"
+      ],
+      "sha256": "6687b25c31d4000fbe934c0812b46ecaddc1ff64f706a83a8092acbdccb4ff09",
+      "bytes": 31274,
+      "w": 1024,
+      "h": 1024
+    },
+    {
+      "file": "17-white-shikigami.webp",
+      "name": "White Shikigami",
+      "tags": [
+        "ghibli",
+        "white",
+        "shikigami"
+      ],
+      "sha256": "50c1a6a83c693cc68e213da0405af954565f8690e0a8f52885ae4ae4c840d49f",
+      "bytes": 24962,
+      "w": 1024,
+      "h": 1024
+    },
+    {
+      "file": "18-mint-shikigami.webp",
+      "name": "Mint Shikigami",
+      "tags": [
+        "ghibli",
+        "mint",
+        "shikigami"
+      ],
+      "sha256": "f5031663c1bfa8db421c417eb71e0b801bf4288e36fb709f92eb63fe6d64a916",
+      "bytes": 29126,
+      "w": 1024,
+      "h": 1024
+    },
+    {
+      "file": "19-olive-shikigami.webp",
+      "name": "Olive Shikigami",
+      "tags": [
+        "ghibli",
+        "olive",
+        "shikigami"
+      ],
+      "sha256": "52f14015e0b5222671c2e16015a5a05d927c327ccf672b5478a5ca7706b5863e",
+      "bytes": 28846,
+      "w": 1024,
+      "h": 1024
+    },
+    {
+      "file": "20-pink-shikigami.webp",
+      "name": "Pink Shikigami",
+      "tags": [
+        "ghibli",
+        "pink",
+        "shikigami"
+      ],
+      "sha256": "df0fdd367a31d568fbcc4a971bb1b1f516c486140a5ec760f4290ef73b5c836d",
+      "bytes": 29164,
+      "w": 1024,
+      "h": 1024
+    },
+    {
+      "file": "21-lilac-shikigami.webp",
+      "name": "Lilac Shikigami",
+      "tags": [
+        "ghibli",
+        "lilac",
+        "shikigami"
+      ],
+      "sha256": "268275b92399b39c36fa266a97cf7dbe7e982ba132e2a6cb5a95cbf6fa3f5ef8",
+      "bytes": 28936,
+      "w": 1024,
+      "h": 1024
+    },
+    {
+      "file": "22-marigold-shikigami.webp",
+      "name": "Marigold Shikigami",
+      "tags": [
+        "ghibli",
+        "marigold",
+        "shikigami"
+      ],
+      "sha256": "70cc5cf8a278b84b27cf4ba91ed7c5b7b0385d0fe0117e4b41eb4c1f0dd3db6c",
+      "bytes": 29906,
+      "w": 1024,
+      "h": 1024
+    },
+    {
+      "file": "23-lime-shikigami.webp",
+      "name": "Lime Shikigami",
+      "tags": [
+        "ghibli",
+        "lime",
+        "shikigami"
+      ],
+      "sha256": "bdeeda8b11e7a9ae21f7600212ad2d2c503fc274811cd7afd9c72ccd02c745d7",
+      "bytes": 29566,
+      "w": 1024,
+      "h": 1024
+    },
+    {
+      "file": "24-vermilion-shikigami.webp",
+      "name": "Vermilion Shikigami",
+      "tags": [
+        "ghibli",
+        "vermilion",
+        "shikigami"
+      ],
+      "sha256": "e78b0a60e0fb4ad9c9c547ca58cf5c3598b5dd8de66cd47976018162666a2a38",
+      "bytes": 28402,
+      "w": 1024,
+      "h": 1024
+    },
+    {
+      "file": "25-no-face-icon.webp",
+      "name": "No-Face (Character)",
+      "tags": [
+        "ghibli",
+        "anime",
+        "character"
+      ],
+      "sha256": "8d6db50de95dc33b3e4e49f0d3a655b0429aba8a18a0247a5fa226b14a1281c8",
+      "bytes": 49230,
+      "w": 1024,
+      "h": 1024
+    },
+    {
+      "file": "26-soot-sprite-icon.webp",
+      "name": "Soot Sprite (Character)",
+      "tags": [
+        "ghibli",
+        "anime",
+        "character"
+      ],
+      "sha256": "85461b960064f14898c6bdbd3ca066524fc2f6326ebdeac94ad6fd617e26a357",
+      "bytes": 41372,
+      "w": 1024,
+      "h": 1024
+    },
+    {
+      "file": "27-chihiro-icon.webp",
+      "name": "Chihiro (Character)",
+      "tags": [
+        "ghibli",
+        "anime",
+        "character"
+      ],
+      "sha256": "480291a89d8cb39a4d657b12e8b38792c5a703c7c006addf3823333348ab49c4",
+      "bytes": 83380,
+      "w": 1024,
+      "h": 1024
+    },
+    {
+      "file": "28-haku-icon.webp",
+      "name": "Haku (Character)",
+      "tags": [
+        "ghibli",
+        "anime",
+        "character"
+      ],
+      "sha256": "0f8aed42557d8a8b433a6d8a823ec3444e0b34cff196995c24884803194d8c86",
+      "bytes": 64800,
+      "w": 1024,
+      "h": 1024
+    },
+    {
+      "file": "29-radish-spirit-icon.webp",
+      "name": "Radish Spirit (Character)",
+      "tags": [
+        "ghibli",
+        "anime",
+        "character"
+      ],
+      "sha256": "cd6d85bf60d0880d4cea716bdf828fe8f470d6c7afe6924340b9e69ee481d88e",
+      "bytes": 50592,
+      "w": 1024,
+      "h": 1024
+    },
+    {
+      "file": "30-otori-sama-duck-icon.webp",
+      "name": "Otori-Sama Duck (Character)",
+      "tags": [
+        "ghibli",
+        "anime",
+        "character"
+      ],
+      "sha256": "d78c873b4b62a7d322b90530652ecccf08d6bae39a69c27f037a5b73c2bb746b",
+      "bytes": 57718,
+      "w": 1024,
+      "h": 1024
+    },
+    {
+      "file": "31-yu-bird-icon.webp",
+      "name": "Yu-Bird (Character)",
+      "tags": [
+        "ghibli",
+        "anime",
+        "character"
+      ],
+      "sha256": "49210d99384fb76d09d392221e4e23705ddf32824bcbf25f0baf4cce0dde1cc7",
+      "bytes": 52022,
+      "w": 1024,
+      "h": 1024
+    },
+    {
+      "file": "32-boh-mouse-icon.webp",
+      "name": "Boh Mouse (Character)",
+      "tags": [
+        "ghibli",
+        "anime",
+        "character"
+      ],
+      "sha256": "5a1b76bd38ea25c6fc3d2f6749d9b4a4d1fe1cfb22cf95af6bca52acdd0526b9",
+      "bytes": 89230,
+      "w": 1024,
+      "h": 1024
+    },
+    {
+      "file": "33-white-shikigami-icon.webp",
+      "name": "White Shikigami (Paper)",
+      "tags": [
+        "ghibli",
+        "anime",
+        "paper"
+      ],
+      "sha256": "caee5b8a37ac45fc19896ec2477bcb686ad214f8ccae8ace41b344c8bfea215e",
+      "bytes": 41300,
+      "w": 1024,
+      "h": 1024
+    },
+    {
+      "file": "34-mint-shikigami-icon.webp",
+      "name": "Mint Shikigami (Paper)",
+      "tags": [
+        "ghibli",
+        "anime",
+        "paper"
+      ],
+      "sha256": "687dcd87b016e75ab66c8207715581a1db36567491866e2e8e10f9c98cbf90b9",
+      "bytes": 48656,
+      "w": 1024,
+      "h": 1024
+    },
+    {
+      "file": "35-olive-shikigami-icon.webp",
+      "name": "Olive Shikigami (Paper)",
+      "tags": [
+        "ghibli",
+        "anime",
+        "paper"
+      ],
+      "sha256": "8d5cc0121ab4a70c32fe3de10e61d14acf829c04b5fe62e8629f49d7a22a68da",
+      "bytes": 48760,
+      "w": 1024,
+      "h": 1024
+    },
+    {
+      "file": "36-blush-shikigami-icon.webp",
+      "name": "Blush Shikigami (Paper)",
+      "tags": [
+        "ghibli",
+        "anime",
+        "paper"
+      ],
+      "sha256": "60ca4bb8b45269555bb236385710383808d359bf79af92dc3dfa2af5d1e8b145",
+      "bytes": 47664,
+      "w": 1024,
+      "h": 1024
+    },
+    {
+      "file": "37-lilac-shikigami-icon.webp",
+      "name": "Lilac Shikigami (Paper)",
+      "tags": [
+        "ghibli",
+        "anime",
+        "paper"
+      ],
+      "sha256": "b333333facfdfd26b234d7d560b6801bd8183ac36628e17430e3ce0464763622",
+      "bytes": 48242,
+      "w": 1024,
+      "h": 1024
+    },
+    {
+      "file": "38-gold-shikigami-icon.webp",
+      "name": "Marigold Shikigami (Paper)",
+      "tags": [
+        "ghibli",
+        "anime",
+        "paper"
+      ],
+      "sha256": "0e09e91661f0f4da75ad4a4b2f7b85980dd7510e4c88604b0cfbb6de108e5bf3",
+      "bytes": 48944,
+      "w": 1024,
+      "h": 1024
+    },
+    {
+      "file": "39-lime-shikigami-icon.webp",
+      "name": "Lime Shikigami (Paper)",
+      "tags": [
+        "ghibli",
+        "anime",
+        "paper"
+      ],
+      "sha256": "793ca00020738925d3cad3feaa8002be1aacad9960f6bf5bd7bd6fc710e10434",
+      "bytes": 49412,
+      "w": 1024,
+      "h": 1024
+    },
+    {
+      "file": "40-vermilion-shikigami-icon.webp",
+      "name": "Vermilion Shikigami (Paper)",
+      "tags": [
+        "ghibli",
+        "anime",
+        "paper"
+      ],
+      "sha256": "d16733065e202d2cab200f6021a94dee39029bc00261f60ea067e0617579862d",
+      "bytes": 48908,
+      "w": 1024,
+      "h": 1024
+    }
+  ]
+}

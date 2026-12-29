@@ -66,10 +66,13 @@
         "beast",
         "jaw",
         "smiling",
-        "cart"
+        "cart",
+        "aot",
+        "avatar",
+        "file"
       ],
-      "count": 25,
-      "hash": "f0df46d149a5ab83",
+      "count": 50,
+      "hash": "1f794e98e0dee08a",
       "added": 1798366466,
       "official": true
     },
@@ -254,10 +257,12 @@
         "green",
         "pink",
         "manga",
-        "monochrome"
+        "monochrome",
+        "avatar",
+        "file"
       ],
-      "count": 24,
-      "hash": "296dca9544a6527f",
+      "count": 48,
+      "hash": "f43563dfd3086ce4",
       "added": 1798397599,
       "official": true
     },
@@ -936,10 +941,12 @@
         "green",
         "retro",
         "blue",
-        "casino"
+        "casino",
+        "avatar",
+        "icon"
       ],
-      "count": 24,
-      "hash": "bbb44f540d10b68d",
+      "count": 40,
+      "hash": "5db00c93441b075a",
       "added": 1798396541,
       "official": true
     },
@@ -978,10 +985,12 @@
         "gingerbread",
         "lights",
         "cream",
-        "moss"
+        "moss",
+        "icon",
+        "file"
       ],
-      "count": 24,
-      "hash": "a034bb88b7fe6daa",
+      "count": 40,
+      "hash": "8396382db8c5eefa",
       "added": 1798366466,
       "official": true
     },
@@ -1363,10 +1372,12 @@
         "giyu",
         "water",
         "nichirin",
-        "tengen"
+        "tengen",
+        "avatar",
+        "file"
       ],
-      "count": 24,
-      "hash": "38f4e398d3f30f5c",
+      "count": 40,
+      "hash": "dce0b2acdaaaf9a3",
       "added": 1798366466,
       "official": true
     },
@@ -1428,10 +1439,12 @@
         "white",
         "kanji",
         "emblem",
-        "dragonball"
+        "dragonball",
+        "avatar",
+        "icon"
       ],
-      "count": 24,
-      "hash": "f45b56585108f40e",
+      "count": 40,
+      "hash": "449ec6db434aa3e5",
       "added": 1798396541,
       "official": true
     },
@@ -1980,10 +1993,12 @@
         "ivory",
         "rose",
         "marigold",
-        "pine"
+        "pine",
+        "icon",
+        "file"
       ],
-      "count": 24,
-      "hash": "058ce9035dfa1dbe",
+      "count": 40,
+      "hash": "8e2ce7815f8d8edc",
       "added": 1798395048,
       "official": true
     },
@@ -2365,10 +2380,13 @@
         "aizawa",
         "tokoyami",
         "red riot",
-        "midnight"
+        "midnight",
+        "avatar",
+        "hero",
+        "file"
       ],
-      "count": 24,
-      "hash": "578c79eac57b4926",
+      "count": 40,
+      "hash": "fe70e05930faf661",
       "added": 1798354721,
       "official": true
     },
@@ -2412,10 +2430,13 @@
         "flag",
         "jolly-roger",
         "franky",
-        "usopp"
+        "usopp",
+        "pirate",
+        "avatar",
+        "icon"
       ],
-      "count": 24,
-      "hash": "e8493c2a39b8804b",
+      "count": 48,
+      "hash": "b3a1941a96f55c3a",
       "added": 1798366466,
       "official": true
     },
@@ -2553,10 +2574,12 @@
         "rolled",
         "bottom",
         "peeled",
-        "sticky"
+        "sticky",
+        "icon",
+        "file"
       ],
-      "count": 24,
-      "hash": "d969afa07fbf46a5",
+      "count": 40,
+      "hash": "c8743a5820543459",
       "added": 1798395048,
       "official": true
     },
@@ -3251,10 +3274,12 @@
         "pink",
         "lilac",
         "marigold",
-        "lime"
+        "lime",
+        "character",
+        "paper"
       ],
-      "count": 24,
-      "hash": "f251e6630d713429",
+      "count": 40,
+      "hash": "e3495e8a8f06c4b3",
       "added": 1798395048,
       "official": true
     },
@@ -3291,10 +3316,13 @@
         "purple",
         "blue",
         "olive",
-        "orange"
+        "orange",
+        "icon",
+        "avatar",
+        "file"
       ],
-      "count": 24,
-      "hash": "cbed4752da4cf87d",
+      "count": 48,
+      "hash": "d8a90c7a799328ce",
       "added": 1798396541,
       "official": true
     },
@@ -3405,10 +3433,12 @@
         "monochrome",
         "higanbana",
         "surreal",
-        "uta"
+        "uta",
+        "avatar",
+        "file"
       ],
-      "count": 24,
-      "hash": "7e3a1195a26e22df",
+      "count": 40,
+      "hash": "1cf251e9fdc2d2b0",
       "added": 1798354721,
       "official": true
     },
@@ -3756,10 +3786,12 @@
         "zombie",
         "neon",
         "manga",
-        "monochrome"
+        "monochrome",
+        "avatar",
+        "file"
       ],
-      "count": 24,
-      "hash": "061894bf710cbc7d",
+      "count": 40,
+      "hash": "91796aec5347b183",
       "added": 1798397599,
       "official": true
     }
