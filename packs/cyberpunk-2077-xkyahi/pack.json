@@ -1,0 +1,231 @@
+{
+  "version": 1,
+  "name": "Cyberpunk 2077",
+  "author": "prajwal-svm",
+  "license": "CC0-1.0",
+  "tags": [
+    "cyberpunk",
+    "gaming",
+    "scifi",
+    "neon",
+    "folder"
+  ],
+  "skins": [
+    {
+      "file": "01-night-city-ensemble-folder.webp",
+      "name": "Night City Ensemble (Folder)",
+      "tags": [
+        "cyberpunk",
+        "gaming",
+        "folder"
+      ]
+    },
+    {
+      "file": "02-v-and-johnny-medal.webp",
+      "name": "V & Johnny Night City (Medal)",
+      "tags": [
+        "cyberpunk",
+        "gaming",
+        "medal"
+      ]
+    },
+    {
+      "file": "03-male-v-crimson-poster.webp",
+      "name": "V Crimson Edition (Poster)",
+      "tags": [
+        "cyberpunk",
+        "gaming",
+        "poster"
+      ]
+    },
+    {
+      "file": "04-female-v-back-folder.webp",
+      "name": "Samurai Jacket Back (Folder)",
+      "tags": [
+        "cyberpunk",
+        "gaming",
+        "folder"
+      ]
+    },
+    {
+      "file": "05-night-city-crew-folder.webp",
+      "name": "Night City Crew & Coupe (Folder)",
+      "tags": [
+        "cyberpunk",
+        "gaming",
+        "folder"
+      ]
+    },
+    {
+      "file": "06-male-v-cyan-tab-folder.webp",
+      "name": "V Cyber-Yellow Cyan Tab (Folder)",
+      "tags": [
+        "cyberpunk",
+        "gaming",
+        "folder"
+      ]
+    },
+    {
+      "file": "07-male-v-vertical-folder.webp",
+      "name": "V Vertical Spine (Folder)",
+      "tags": [
+        "cyberpunk",
+        "gaming",
+        "folder"
+      ]
+    },
+    {
+      "file": "08-male-v-yellow-logo-folder.webp",
+      "name": "V Cyber-Yellow Logo (Folder)",
+      "tags": [
+        "cyberpunk",
+        "gaming",
+        "folder"
+      ]
+    },
+    {
+      "file": "09-male-v-yellow-medal.webp",
+      "name": "V Cyber-Yellow (Medal)",
+      "tags": [
+        "cyberpunk",
+        "gaming",
+        "medal"
+      ]
+    },
+    {
+      "file": "10-female-v-vertical-folder.webp",
+      "name": "Female V Vertical Spine (Folder)",
+      "tags": [
+        "cyberpunk",
+        "gaming",
+        "folder"
+      ]
+    },
+    {
+      "file": "11-dual-v-kusanagi-poster.webp",
+      "name": "Dual V & Cyber Bike (Poster)",
+      "tags": [
+        "cyberpunk",
+        "gaming",
+        "poster"
+      ]
+    },
+    {
+      "file": "12-female-v-yellow-tile.webp",
+      "name": "Female V Cyber-Yellow (Tile)",
+      "tags": [
+        "cyberpunk",
+        "gaming",
+        "tile"
+      ]
+    },
+    {
+      "file": "13-v-and-johnny-yellow-folder.webp",
+      "name": "V & Johnny Yellow (Folder)",
+      "tags": [
+        "cyberpunk",
+        "gaming",
+        "folder"
+      ]
+    },
+    {
+      "file": "14-male-v-cyan-banner-folder.webp",
+      "name": "V Neon Cyan Tab (Folder)",
+      "tags": [
+        "cyberpunk",
+        "gaming",
+        "folder"
+      ]
+    },
+    {
+      "file": "15-male-v-silver-tile.webp",
+      "name": "V Chrome-Framed (Tile)",
+      "tags": [
+        "cyberpunk",
+        "gaming",
+        "tile"
+      ]
+    },
+    {
+      "file": "16-male-v-mirrored-folder.webp",
+      "name": "V Alternate Pose (Folder)",
+      "tags": [
+        "cyberpunk",
+        "gaming",
+        "folder"
+      ]
+    },
+    {
+      "file": "17-v-and-johnny-logo-folder.webp",
+      "name": "V & Johnny Duo Logo (Folder)",
+      "tags": [
+        "cyberpunk",
+        "gaming",
+        "folder"
+      ]
+    },
+    {
+      "file": "18-male-v-yellow-poster.webp",
+      "name": "V Cyber-Yellow (Poster)",
+      "tags": [
+        "cyberpunk",
+        "gaming",
+        "poster"
+      ]
+    },
+    {
+      "file": "19-female-v-night-city-medal.webp",
+      "name": "Female V Night City (Medal)",
+      "tags": [
+        "cyberpunk",
+        "gaming",
+        "medal"
+      ]
+    },
+    {
+      "file": "20-female-v-back-clean-folder.webp",
+      "name": "Samurai Back Minimal (Folder)",
+      "tags": [
+        "cyberpunk",
+        "gaming",
+        "folder"
+      ]
+    },
+    {
+      "file": "21-female-v-back-medal.webp",
+      "name": "Samurai Jacket Back (Medal)",
+      "tags": [
+        "cyberpunk",
+        "gaming",
+        "medal"
+      ]
+    },
+    {
+      "file": "22-night-city-ensemble-poster.webp",
+      "name": "Night City Ensemble (Poster)",
+      "tags": [
+        "cyberpunk",
+        "gaming",
+        "poster"
+      ]
+    },
+    {
+      "file": "23-night-city-ensemble-medal.webp",
+      "name": "Night City Ensemble (Medal)",
+      "tags": [
+        "cyberpunk",
+        "gaming",
+        "medal"
+      ]
+    },
+    {
+      "file": "24-male-v-clean-yellow-folder.webp",
+      "name": "V Minimal Yellow (Folder)",
+      "tags": [
+        "cyberpunk",
+        "gaming",
+        "folder"
+      ]
+    }
+  ]
+}
