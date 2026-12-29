@@ -226,6 +226,150 @@
         "katana",
         "nichirin"
       ]
+    },
+    {
+      "file": "25-tanjiro-kamado-avatar.webp",
+      "name": "Tanjiro Kamado (Avatar)",
+      "tags": [
+        "anime",
+        "avatar",
+        "katana"
+      ]
+    },
+    {
+      "file": "26-nezuko-kamado-avatar.webp",
+      "name": "Nezuko Kamado (Avatar)",
+      "tags": [
+        "anime",
+        "avatar",
+        "katana"
+      ]
+    },
+    {
+      "file": "27-zenitsu-agatsuma-avatar.webp",
+      "name": "Zenitsu Agatsuma (Avatar)",
+      "tags": [
+        "anime",
+        "avatar",
+        "katana"
+      ]
+    },
+    {
+      "file": "28-kyojuro-rengoku-avatar.webp",
+      "name": "Kyojuro Rengoku (Avatar)",
+      "tags": [
+        "anime",
+        "avatar",
+        "katana"
+      ]
+    },
+    {
+      "file": "29-inosuke-hashibira-avatar.webp",
+      "name": "Inosuke Hashibira (Avatar)",
+      "tags": [
+        "anime",
+        "avatar",
+        "katana"
+      ]
+    },
+    {
+      "file": "30-shinobu-kocho-avatar.webp",
+      "name": "Shinobu Kocho (Avatar)",
+      "tags": [
+        "anime",
+        "avatar",
+        "katana"
+      ]
+    },
+    {
+      "file": "31-inosuke-boar-mask-avatar.webp",
+      "name": "Inosuke Boar Mask (Avatar)",
+      "tags": [
+        "anime",
+        "avatar",
+        "katana"
+      ]
+    },
+    {
+      "file": "32-muzan-kibutsuji-avatar.webp",
+      "name": "Muzan Kibutsuji (Avatar)",
+      "tags": [
+        "anime",
+        "avatar",
+        "katana"
+      ]
+    },
+    {
+      "file": "33-shinobu-blade-file.webp",
+      "name": "Shinobu Nichirin (File)",
+      "tags": [
+        "anime",
+        "katana",
+        "file"
+      ]
+    },
+    {
+      "file": "34-zenitsu-blade-file.webp",
+      "name": "Zenitsu Nichirin (File)",
+      "tags": [
+        "anime",
+        "katana",
+        "file"
+      ]
+    },
+    {
+      "file": "35-nezuko-blade-file.webp",
+      "name": "Nezuko Nichirin (File)",
+      "tags": [
+        "anime",
+        "katana",
+        "file"
+      ]
+    },
+    {
+      "file": "36-tanjiro-blade-file.webp",
+      "name": "Tanjiro Nichirin (File)",
+      "tags": [
+        "anime",
+        "katana",
+        "file"
+      ]
+    },
+    {
+      "file": "37-giyu-blade-file.webp",
+      "name": "Giyu Nichirin (File)",
+      "tags": [
+        "anime",
+        "katana",
+        "file"
+      ]
+    },
+    {
+      "file": "38-inosuke-blade-file.webp",
+      "name": "Inosuke Nichirin (File)",
+      "tags": [
+        "anime",
+        "katana",
+        "file"
+      ]
+    },
+    {
+      "file": "39-rengoku-blade-file.webp",
+      "name": "Rengoku Nichirin (File)",
+      "tags": [
+        "anime",
+        "katana",
+        "file"
+      ]
+    },
+    {
+      "file": "40-tengen-blade-file.webp",
+      "name": "Tengen Nichirin (File)",
+      "tags": [
+        "anime",
+        "katana",
+        "file"
+      ]
     }
   ]
 }

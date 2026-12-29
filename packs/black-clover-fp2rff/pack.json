@@ -224,6 +224,222 @@
         "manga",
         "monochrome"
       ]
+    },
+    {
+      "file": "25-golden-dawn-crest-icon.webp",
+      "name": "Golden Dawn (Crest)",
+      "tags": [
+        "anime",
+        "crest",
+        "magic"
+      ]
+    },
+    {
+      "file": "26-silver-eagle-crest-icon.webp",
+      "name": "Silver Eagle (Crest)",
+      "tags": [
+        "anime",
+        "crest",
+        "magic"
+      ]
+    },
+    {
+      "file": "27-blue-rose-crest-icon.webp",
+      "name": "Blue Rose (Crest)",
+      "tags": [
+        "anime",
+        "crest",
+        "magic"
+      ]
+    },
+    {
+      "file": "28-purple-orca-crest-icon.webp",
+      "name": "Purple Orca (Crest)",
+      "tags": [
+        "anime",
+        "crest",
+        "magic"
+      ]
+    },
+    {
+      "file": "29-black-bull-crest-icon.webp",
+      "name": "Black Bulls (Crest)",
+      "tags": [
+        "anime",
+        "crest",
+        "magic"
+      ]
+    },
+    {
+      "file": "30-crimson-lion-crest-icon.webp",
+      "name": "Crimson Lion (Crest)",
+      "tags": [
+        "anime",
+        "crest",
+        "magic"
+      ]
+    },
+    {
+      "file": "31-green-mantis-crest-icon.webp",
+      "name": "Green Mantis (Crest)",
+      "tags": [
+        "anime",
+        "crest",
+        "magic"
+      ]
+    },
+    {
+      "file": "32-coral-peacock-crest-icon.webp",
+      "name": "Coral Peacock (Crest)",
+      "tags": [
+        "anime",
+        "crest",
+        "magic"
+      ]
+    },
+    {
+      "file": "33-asta-avatar.webp",
+      "name": "Asta (Avatar)",
+      "tags": [
+        "anime",
+        "avatar",
+        "magic"
+      ]
+    },
+    {
+      "file": "34-noelle-silva-avatar.webp",
+      "name": "Noelle Silva (Avatar)",
+      "tags": [
+        "anime",
+        "avatar",
+        "magic"
+      ]
+    },
+    {
+      "file": "35-yuno-avatar.webp",
+      "name": "Yuno (Avatar)",
+      "tags": [
+        "anime",
+        "avatar",
+        "magic"
+      ]
+    },
+    {
+      "file": "36-yami-sukehiro-avatar.webp",
+      "name": "Yami Sukehiro (Avatar)",
+      "tags": [
+        "anime",
+        "avatar",
+        "magic"
+      ]
+    },
+    {
+      "file": "37-luck-voltia-avatar.webp",
+      "name": "Luck Voltia (Avatar)",
+      "tags": [
+        "anime",
+        "avatar",
+        "magic"
+      ]
+    },
+    {
+      "file": "38-mimosa-vermillion-avatar.webp",
+      "name": "Mimosa Vermillion (Avatar)",
+      "tags": [
+        "anime",
+        "avatar",
+        "magic"
+      ]
+    },
+    {
+      "file": "39-charmy-pappitson-avatar.webp",
+      "name": "Charmy Pappitson (Avatar)",
+      "tags": [
+        "anime",
+        "avatar",
+        "magic"
+      ]
+    },
+    {
+      "file": "40-finral-roulacase-avatar.webp",
+      "name": "Finral Roulacase (Avatar)",
+      "tags": [
+        "anime",
+        "avatar",
+        "magic"
+      ]
+    },
+    {
+      "file": "41-asta-grimoire-manga-file.webp",
+      "name": "Asta Grimoire Manga (File)",
+      "tags": [
+        "anime",
+        "manga",
+        "file"
+      ]
+    },
+    {
+      "file": "42-asta-yuno-rivals-manga-file.webp",
+      "name": "Asta & Yuno Manga (File)",
+      "tags": [
+        "anime",
+        "manga",
+        "file"
+      ]
+    },
+    {
+      "file": "43-asta-training-manga-file.webp",
+      "name": "Asta Training Manga (File)",
+      "tags": [
+        "anime",
+        "manga",
+        "file"
+      ]
+    },
+    {
+      "file": "44-black-bulls-banter-manga-file.webp",
+      "name": "Black Bulls Manga (File)",
+      "tags": [
+        "anime",
+        "manga",
+        "file"
+      ]
+    },
+    {
+      "file": "45-asta-broom-flight-manga-file.webp",
+      "name": "Asta Broom Flight Manga (File)",
+      "tags": [
+        "anime",
+        "manga",
+        "file"
+      ]
+    },
+    {
+      "file": "46-asta-awesome-shout-manga-file.webp",
+      "name": "Asta Awesome Shout Manga (File)",
+      "tags": [
+        "anime",
+        "manga",
+        "file"
+      ]
+    },
+    {
+      "file": "47-asta-noelle-mission-manga-file.webp",
+      "name": "Asta & Noelle Manga (File)",
+      "tags": [
+        "anime",
+        "manga",
+        "file"
+      ]
+    },
+    {
+      "file": "48-asta-sword-clash-manga-file.webp",
+      "name": "Asta Sword Clash Manga (File)",
+      "tags": [
+        "anime",
+        "manga",
+        "file"
+      ]
     }
   ]
 }

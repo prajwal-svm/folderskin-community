@@ -226,6 +226,150 @@
         "vermilion",
         "shikigami"
       ]
+    },
+    {
+      "file": "25-no-face-icon.webp",
+      "name": "No-Face (Character)",
+      "tags": [
+        "ghibli",
+        "anime",
+        "character"
+      ]
+    },
+    {
+      "file": "26-soot-sprite-icon.webp",
+      "name": "Soot Sprite (Character)",
+      "tags": [
+        "ghibli",
+        "anime",
+        "character"
+      ]
+    },
+    {
+      "file": "27-chihiro-icon.webp",
+      "name": "Chihiro (Character)",
+      "tags": [
+        "ghibli",
+        "anime",
+        "character"
+      ]
+    },
+    {
+      "file": "28-haku-icon.webp",
+      "name": "Haku (Character)",
+      "tags": [
+        "ghibli",
+        "anime",
+        "character"
+      ]
+    },
+    {
+      "file": "29-radish-spirit-icon.webp",
+      "name": "Radish Spirit (Character)",
+      "tags": [
+        "ghibli",
+        "anime",
+        "character"
+      ]
+    },
+    {
+      "file": "30-otori-sama-duck-icon.webp",
+      "name": "Otori-Sama Duck (Character)",
+      "tags": [
+        "ghibli",
+        "anime",
+        "character"
+      ]
+    },
+    {
+      "file": "31-yu-bird-icon.webp",
+      "name": "Yu-Bird (Character)",
+      "tags": [
+        "ghibli",
+        "anime",
+        "character"
+      ]
+    },
+    {
+      "file": "32-boh-mouse-icon.webp",
+      "name": "Boh Mouse (Character)",
+      "tags": [
+        "ghibli",
+        "anime",
+        "character"
+      ]
+    },
+    {
+      "file": "33-white-shikigami-icon.webp",
+      "name": "White Shikigami (Paper)",
+      "tags": [
+        "ghibli",
+        "anime",
+        "paper"
+      ]
+    },
+    {
+      "file": "34-mint-shikigami-icon.webp",
+      "name": "Mint Shikigami (Paper)",
+      "tags": [
+        "ghibli",
+        "anime",
+        "paper"
+      ]
+    },
+    {
+      "file": "35-olive-shikigami-icon.webp",
+      "name": "Olive Shikigami (Paper)",
+      "tags": [
+        "ghibli",
+        "anime",
+        "paper"
+      ]
+    },
+    {
+      "file": "36-blush-shikigami-icon.webp",
+      "name": "Blush Shikigami (Paper)",
+      "tags": [
+        "ghibli",
+        "anime",
+        "paper"
+      ]
+    },
+    {
+      "file": "37-lilac-shikigami-icon.webp",
+      "name": "Lilac Shikigami (Paper)",
+      "tags": [
+        "ghibli",
+        "anime",
+        "paper"
+      ]
+    },
+    {
+      "file": "38-gold-shikigami-icon.webp",
+      "name": "Marigold Shikigami (Paper)",
+      "tags": [
+        "ghibli",
+        "anime",
+        "paper"
+      ]
+    },
+    {
+      "file": "39-lime-shikigami-icon.webp",
+      "name": "Lime Shikigami (Paper)",
+      "tags": [
+        "ghibli",
+        "anime",
+        "paper"
+      ]
+    },
+    {
+      "file": "40-vermilion-shikigami-icon.webp",
+      "name": "Vermilion Shikigami (Paper)",
+      "tags": [
+        "ghibli",
+        "anime",
+        "paper"
+      ]
     }
   ]
 }

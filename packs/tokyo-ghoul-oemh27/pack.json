@@ -226,6 +226,150 @@
         "manga",
         "monochrome"
       ]
+    },
+    {
+      "file": "25-uta-avatar.webp",
+      "name": "Uta (Avatar)",
+      "tags": [
+        "anime",
+        "avatar",
+        "dark"
+      ]
+    },
+    {
+      "file": "26-juuzou-suzuya-avatar.webp",
+      "name": "Juuzou Suzuya (Avatar)",
+      "tags": [
+        "anime",
+        "avatar",
+        "dark"
+      ]
+    },
+    {
+      "file": "27-touka-kirishima-avatar.webp",
+      "name": "Touka Kirishima (Avatar)",
+      "tags": [
+        "anime",
+        "avatar",
+        "dark"
+      ]
+    },
+    {
+      "file": "28-ken-kaneki-avatar.webp",
+      "name": "Ken Kaneki (Avatar)",
+      "tags": [
+        "anime",
+        "avatar",
+        "dark"
+      ]
+    },
+    {
+      "file": "29-awakened-kaneki-avatar.webp",
+      "name": "Awakened Kaneki (Avatar)",
+      "tags": [
+        "anime",
+        "avatar",
+        "dark"
+      ]
+    },
+    {
+      "file": "30-juuzou-re-avatar.webp",
+      "name": "Juuzou Re (Avatar)",
+      "tags": [
+        "anime",
+        "avatar",
+        "dark"
+      ]
+    },
+    {
+      "file": "31-shuu-tsukiyama-avatar.webp",
+      "name": "Shuu Tsukiyama (Avatar)",
+      "tags": [
+        "anime",
+        "avatar",
+        "dark"
+      ]
+    },
+    {
+      "file": "32-akira-mado-avatar.webp",
+      "name": "Akira Mado (Avatar)",
+      "tags": [
+        "anime",
+        "avatar",
+        "dark"
+      ]
+    },
+    {
+      "file": "33-kagune-manga-file.webp",
+      "name": "Kagune Manga (File)",
+      "tags": [
+        "anime",
+        "manga",
+        "file"
+      ]
+    },
+    {
+      "file": "34-awakening-manga-file.webp",
+      "name": "Awakening Manga (File)",
+      "tags": [
+        "anime",
+        "manga",
+        "file"
+      ]
+    },
+    {
+      "file": "35-spider-lily-manga-file.webp",
+      "name": "Spider Lily Manga (File)",
+      "tags": [
+        "anime",
+        "manga",
+        "file"
+      ]
+    },
+    {
+      "file": "36-black-reaper-manga-file.webp",
+      "name": "Black Reaper Manga (File)",
+      "tags": [
+        "anime",
+        "manga",
+        "file"
+      ]
+    },
+    {
+      "file": "37-xiii-manga-file.webp",
+      "name": "XIII Manga (File)",
+      "tags": [
+        "anime",
+        "manga",
+        "file"
+      ]
+    },
+    {
+      "file": "38-checkerboard-mind-manga-file.webp",
+      "name": "Checkerboard Mind Manga (File)",
+      "tags": [
+        "anime",
+        "manga",
+        "file"
+      ]
+    },
+    {
+      "file": "39-rabbit-manga-file.webp",
+      "name": "Rabbit Manga (File)",
+      "tags": [
+        "anime",
+        "manga",
+        "file"
+      ]
+    },
+    {
+      "file": "40-mask-maker-manga-file.webp",
+      "name": "Mask Maker Manga (File)",
+      "tags": [
+        "anime",
+        "manga",
+        "file"
+      ]
     }
   ]
 }

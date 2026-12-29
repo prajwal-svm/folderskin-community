@@ -226,6 +226,150 @@
         "pine",
         "sakura"
       ]
+    },
+    {
+      "file": "25-maneki-neko-icon.webp",
+      "name": "Maneki-Neko (Icon)",
+      "tags": [
+        "japanese",
+        "aesthetic",
+        "icon"
+      ]
+    },
+    {
+      "file": "26-bonsai-tree-icon.webp",
+      "name": "Bonsai Tree (Icon)",
+      "tags": [
+        "japanese",
+        "aesthetic",
+        "icon"
+      ]
+    },
+    {
+      "file": "27-koi-pair-icon.webp",
+      "name": "Twin Koi Fish (Icon)",
+      "tags": [
+        "japanese",
+        "aesthetic",
+        "icon"
+      ]
+    },
+    {
+      "file": "28-ramen-bowl-icon.webp",
+      "name": "Ramen Bowl (Icon)",
+      "tags": [
+        "japanese",
+        "aesthetic",
+        "icon"
+      ]
+    },
+    {
+      "file": "29-geta-sandals-icon.webp",
+      "name": "Geta Sandals (Icon)",
+      "tags": [
+        "japanese",
+        "aesthetic",
+        "icon"
+      ]
+    },
+    {
+      "file": "30-red-squid-icon.webp",
+      "name": "Red Squid (Icon)",
+      "tags": [
+        "japanese",
+        "aesthetic",
+        "icon"
+      ]
+    },
+    {
+      "file": "31-onigiri-trio-icon.webp",
+      "name": "Onigiri Rice Balls (Icon)",
+      "tags": [
+        "japanese",
+        "aesthetic",
+        "icon"
+      ]
+    },
+    {
+      "file": "32-oni-mask-icon.webp",
+      "name": "Hannya Mask (Icon)",
+      "tags": [
+        "japanese",
+        "aesthetic",
+        "icon"
+      ]
+    },
+    {
+      "file": "33-blush-sakura-file.webp",
+      "name": "Blush Sakura (File)",
+      "tags": [
+        "japanese",
+        "sakura",
+        "file"
+      ]
+    },
+    {
+      "file": "34-lemon-sakura-file.webp",
+      "name": "Lemon Sakura (File)",
+      "tags": [
+        "japanese",
+        "sakura",
+        "file"
+      ]
+    },
+    {
+      "file": "35-vermilion-sakura-file.webp",
+      "name": "Vermilion Sakura (File)",
+      "tags": [
+        "japanese",
+        "sakura",
+        "file"
+      ]
+    },
+    {
+      "file": "36-matcha-sakura-file.webp",
+      "name": "Matcha Sakura (File)",
+      "tags": [
+        "japanese",
+        "sakura",
+        "file"
+      ]
+    },
+    {
+      "file": "37-ivory-sakura-file.webp",
+      "name": "Ivory Sakura (File)",
+      "tags": [
+        "japanese",
+        "sakura",
+        "file"
+      ]
+    },
+    {
+      "file": "38-rose-sakura-file.webp",
+      "name": "Rose Sakura (File)",
+      "tags": [
+        "japanese",
+        "sakura",
+        "file"
+      ]
+    },
+    {
+      "file": "39-marigold-sakura-file.webp",
+      "name": "Marigold Sakura (File)",
+      "tags": [
+        "japanese",
+        "sakura",
+        "file"
+      ]
+    },
+    {
+      "file": "40-pine-sakura-file.webp",
+      "name": "Pine Sakura (File)",
+      "tags": [
+        "japanese",
+        "sakura",
+        "file"
+      ]
     }
   ]
 }

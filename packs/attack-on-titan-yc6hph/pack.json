@@ -235,6 +235,231 @@
         "titan",
         "peek"
       ]
+    },
+    {
+      "file": "26-wings-of-freedom-crest.webp",
+      "name": "Wings of Freedom (Crest)",
+      "tags": [
+        "anime",
+        "aot",
+        "crest"
+      ]
+    },
+    {
+      "file": "27-garrison-roses-crest.webp",
+      "name": "Garrison Roses (Crest)",
+      "tags": [
+        "anime",
+        "aot",
+        "crest"
+      ]
+    },
+    {
+      "file": "28-military-police-crest.webp",
+      "name": "Military Police (Crest)",
+      "tags": [
+        "anime",
+        "aot",
+        "crest"
+      ]
+    },
+    {
+      "file": "29-cadet-corps-crest.webp",
+      "name": "Cadet Corps (Crest)",
+      "tags": [
+        "anime",
+        "aot",
+        "crest"
+      ]
+    },
+    {
+      "file": "30-wall-maria-crest-icon.webp",
+      "name": "Wall Maria (Crest)",
+      "tags": [
+        "anime",
+        "aot",
+        "crest"
+      ]
+    },
+    {
+      "file": "31-wall-rose-crest-icon.webp",
+      "name": "Wall Rose (Crest)",
+      "tags": [
+        "anime",
+        "aot",
+        "crest"
+      ]
+    },
+    {
+      "file": "32-wall-sina-crest-icon.webp",
+      "name": "Wall Sina (Crest)",
+      "tags": [
+        "anime",
+        "aot",
+        "crest"
+      ]
+    },
+    {
+      "file": "33-scout-starburst-crest-icon.webp",
+      "name": "Scout Starburst (Crest)",
+      "tags": [
+        "anime",
+        "aot",
+        "crest"
+      ]
+    },
+    {
+      "file": "34-eldian-scallop-crest-icon.webp",
+      "name": "Eldian Scallop (Crest)",
+      "tags": [
+        "anime",
+        "aot",
+        "crest"
+      ]
+    },
+    {
+      "file": "35-levi-ackerman-avatar.webp",
+      "name": "Levi Ackerman (Avatar)",
+      "tags": [
+        "anime",
+        "aot",
+        "avatar"
+      ]
+    },
+    {
+      "file": "36-eren-yeager-avatar.webp",
+      "name": "Eren Yeager (Avatar)",
+      "tags": [
+        "anime",
+        "aot",
+        "avatar"
+      ]
+    },
+    {
+      "file": "37-mikasa-ackerman-avatar.webp",
+      "name": "Mikasa Ackerman (Avatar)",
+      "tags": [
+        "anime",
+        "aot",
+        "avatar"
+      ]
+    },
+    {
+      "file": "38-armin-arlert-avatar.webp",
+      "name": "Armin Arlert (Avatar)",
+      "tags": [
+        "anime",
+        "aot",
+        "avatar"
+      ]
+    },
+    {
+      "file": "39-erwin-smith-avatar.webp",
+      "name": "Erwin Smith (Avatar)",
+      "tags": [
+        "anime",
+        "aot",
+        "avatar"
+      ]
+    },
+    {
+      "file": "40-hange-zoe-avatar.webp",
+      "name": "Hange Zoe (Avatar)",
+      "tags": [
+        "anime",
+        "aot",
+        "avatar"
+      ]
+    },
+    {
+      "file": "41-sasha-braus-avatar.webp",
+      "name": "Sasha Braus (Avatar)",
+      "tags": [
+        "anime",
+        "aot",
+        "avatar"
+      ]
+    },
+    {
+      "file": "42-jean-kirstein-avatar.webp",
+      "name": "Jean Kirstein (Avatar)",
+      "tags": [
+        "anime",
+        "aot",
+        "avatar"
+      ]
+    },
+    {
+      "file": "43-colossal-titan-file.webp",
+      "name": "Colossal Titan (File)",
+      "tags": [
+        "anime",
+        "aot",
+        "file"
+      ]
+    },
+    {
+      "file": "44-armored-titan-file.webp",
+      "name": "Armored Titan (File)",
+      "tags": [
+        "anime",
+        "aot",
+        "file"
+      ]
+    },
+    {
+      "file": "45-female-titan-file.webp",
+      "name": "Female Titan (File)",
+      "tags": [
+        "anime",
+        "aot",
+        "file"
+      ]
+    },
+    {
+      "file": "46-attack-titan-file.webp",
+      "name": "Attack Titan (File)",
+      "tags": [
+        "anime",
+        "aot",
+        "file"
+      ]
+    },
+    {
+      "file": "47-beast-titan-file.webp",
+      "name": "Beast Titan (File)",
+      "tags": [
+        "anime",
+        "aot",
+        "file"
+      ]
+    },
+    {
+      "file": "48-jaw-titan-file.webp",
+      "name": "Jaw Titan (File)",
+      "tags": [
+        "anime",
+        "aot",
+        "file"
+      ]
+    },
+    {
+      "file": "49-smiling-titan-file.webp",
+      "name": "Smiling Titan (File)",
+      "tags": [
+        "anime",
+        "aot",
+        "file"
+      ]
+    },
+    {
+      "file": "50-cart-titan-file.webp",
+      "name": "Cart Titan (File)",
+      "tags": [
+        "anime",
+        "aot",
+        "file"
+      ]
     }
   ]
 }

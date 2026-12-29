@@ -226,6 +226,150 @@
         "manga",
         "monochrome"
       ]
+    },
+    {
+      "file": "25-izuku-midoriya-avatar.webp",
+      "name": "Izuku Midoriya (Avatar)",
+      "tags": [
+        "anime",
+        "avatar",
+        "hero"
+      ]
+    },
+    {
+      "file": "26-katsuki-bakugo-avatar.webp",
+      "name": "Katsuki Bakugo (Avatar)",
+      "tags": [
+        "anime",
+        "avatar",
+        "hero"
+      ]
+    },
+    {
+      "file": "27-shoto-todoroki-avatar.webp",
+      "name": "Shoto Todoroki (Avatar)",
+      "tags": [
+        "anime",
+        "avatar",
+        "hero"
+      ]
+    },
+    {
+      "file": "28-ochaco-uraraka-avatar.webp",
+      "name": "Ochaco Uraraka (Avatar)",
+      "tags": [
+        "anime",
+        "avatar",
+        "hero"
+      ]
+    },
+    {
+      "file": "29-dabi-avatar.webp",
+      "name": "Dabi (Avatar)",
+      "tags": [
+        "anime",
+        "avatar",
+        "hero"
+      ]
+    },
+    {
+      "file": "30-tsuyu-asui-avatar.webp",
+      "name": "Tsuyu Asui (Avatar)",
+      "tags": [
+        "anime",
+        "avatar",
+        "hero"
+      ]
+    },
+    {
+      "file": "31-himiko-toga-avatar.webp",
+      "name": "Himiko Toga (Avatar)",
+      "tags": [
+        "anime",
+        "avatar",
+        "hero"
+      ]
+    },
+    {
+      "file": "32-minoru-mineta-avatar.webp",
+      "name": "Minoru Mineta (Avatar)",
+      "tags": [
+        "anime",
+        "avatar",
+        "hero"
+      ]
+    },
+    {
+      "file": "33-class-1a-manga-file.webp",
+      "name": "Class 1-A Manga (File)",
+      "tags": [
+        "anime",
+        "manga",
+        "file"
+      ]
+    },
+    {
+      "file": "34-bakugo-manga-file.webp",
+      "name": "Bakugo Manga (File)",
+      "tags": [
+        "anime",
+        "manga",
+        "file"
+      ]
+    },
+    {
+      "file": "35-hawks-manga-file.webp",
+      "name": "Hawks Manga (File)",
+      "tags": [
+        "anime",
+        "manga",
+        "file"
+      ]
+    },
+    {
+      "file": "36-all-might-manga-file.webp",
+      "name": "All Might Manga (File)",
+      "tags": [
+        "anime",
+        "manga",
+        "file"
+      ]
+    },
+    {
+      "file": "37-eraser-head-manga-file.webp",
+      "name": "Eraser Head Manga (File)",
+      "tags": [
+        "anime",
+        "manga",
+        "file"
+      ]
+    },
+    {
+      "file": "38-tokoyami-manga-file.webp",
+      "name": "Tokoyami Manga (File)",
+      "tags": [
+        "anime",
+        "manga",
+        "file"
+      ]
+    },
+    {
+      "file": "39-kirishima-manga-file.webp",
+      "name": "Kirishima Manga (File)",
+      "tags": [
+        "anime",
+        "manga",
+        "file"
+      ]
+    },
+    {
+      "file": "40-midnight-manga-file.webp",
+      "name": "Midnight Manga (File)",
+      "tags": [
+        "anime",
+        "manga",
+        "file"
+      ]
     }
   ]
 }

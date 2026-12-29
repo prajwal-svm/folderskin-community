@@ -226,6 +226,150 @@
         "peeled",
         "sticky"
       ]
+    },
+    {
+      "file": "25-skateboard-dino-doodle.webp",
+      "name": "Skateboard Dino (Doodle)",
+      "tags": [
+        "doodle",
+        "sketch",
+        "icon"
+      ]
+    },
+    {
+      "file": "26-balloon-dog-doodle.webp",
+      "name": "Balloon Dog (Doodle)",
+      "tags": [
+        "doodle",
+        "sketch",
+        "icon"
+      ]
+    },
+    {
+      "file": "27-lava-lamp-doodle.webp",
+      "name": "Lava Lamp (Doodle)",
+      "tags": [
+        "doodle",
+        "sketch",
+        "icon"
+      ]
+    },
+    {
+      "file": "28-goldfish-bag-doodle.webp",
+      "name": "Goldfish Bag (Doodle)",
+      "tags": [
+        "doodle",
+        "sketch",
+        "icon"
+      ]
+    },
+    {
+      "file": "29-star-in-boots-doodle.webp",
+      "name": "Star in Boots (Doodle)",
+      "tags": [
+        "doodle",
+        "sketch",
+        "icon"
+      ]
+    },
+    {
+      "file": "30-dancing-cat-doodle.webp",
+      "name": "Dancing Cat (Doodle)",
+      "tags": [
+        "doodle",
+        "sketch",
+        "icon"
+      ]
+    },
+    {
+      "file": "31-music-bandaid-doodle.webp",
+      "name": "Music Band-Aid (Doodle)",
+      "tags": [
+        "doodle",
+        "sketch",
+        "icon"
+      ]
+    },
+    {
+      "file": "32-ballerina-cow-doodle.webp",
+      "name": "Ballerina Cow (Doodle)",
+      "tags": [
+        "doodle",
+        "sketch",
+        "icon"
+      ]
+    },
+    {
+      "file": "33-ruled-notebook-paper.webp",
+      "name": "Ruled Notebook (File)",
+      "tags": [
+        "doodle",
+        "sketch",
+        "file"
+      ]
+    },
+    {
+      "file": "34-curled-scroll-paper.webp",
+      "name": "Curled Scroll (File)",
+      "tags": [
+        "doodle",
+        "sketch",
+        "file"
+      ]
+    },
+    {
+      "file": "35-crumpled-paper-icon.webp",
+      "name": "Crumpled Paper (File)",
+      "tags": [
+        "doodle",
+        "sketch",
+        "file"
+      ]
+    },
+    {
+      "file": "36-wavy-scroll-paper.webp",
+      "name": "Wavy Scroll (File)",
+      "tags": [
+        "doodle",
+        "sketch",
+        "file"
+      ]
+    },
+    {
+      "file": "37-folded-corner-note-file.webp",
+      "name": "Folded Note (File)",
+      "tags": [
+        "doodle",
+        "sketch",
+        "file"
+      ]
+    },
+    {
+      "file": "38-tall-ribbon-scroll-file.webp",
+      "name": "Ribbon Scroll (File)",
+      "tags": [
+        "doodle",
+        "sketch",
+        "file"
+      ]
+    },
+    {
+      "file": "39-rolled-bottom-note-file.webp",
+      "name": "Rolled Note (File)",
+      "tags": [
+        "doodle",
+        "sketch",
+        "file"
+      ]
+    },
+    {
+      "file": "40-peeled-sticky-note-file.webp",
+      "name": "Sticky Note (File)",
+      "tags": [
+        "doodle",
+        "sketch",
+        "file"
+      ]
     }
   ]
 }

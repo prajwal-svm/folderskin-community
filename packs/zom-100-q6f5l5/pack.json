@@ -224,6 +224,150 @@
         "manga",
         "monochrome"
       ]
+    },
+    {
+      "file": "25-akira-tendo-avatar.webp",
+      "name": "Akira Tendo (Avatar)",
+      "tags": [
+        "anime",
+        "zombie",
+        "avatar"
+      ]
+    },
+    {
+      "file": "26-shizuka-mikazuki-avatar.webp",
+      "name": "Shizuka Mikazuki (Avatar)",
+      "tags": [
+        "anime",
+        "zombie",
+        "avatar"
+      ]
+    },
+    {
+      "file": "27-kencho-ryuzaki-avatar.webp",
+      "name": "Kencho Ryuzaki (Avatar)",
+      "tags": [
+        "anime",
+        "zombie",
+        "avatar"
+      ]
+    },
+    {
+      "file": "28-beatrix-amerhauser-avatar.webp",
+      "name": "Beatrix Amerhauser (Avatar)",
+      "tags": [
+        "anime",
+        "zombie",
+        "avatar"
+      ]
+    },
+    {
+      "file": "29-akira-goggles-avatar.webp",
+      "name": "Akira Goggles (Avatar)",
+      "tags": [
+        "anime",
+        "zombie",
+        "avatar"
+      ]
+    },
+    {
+      "file": "30-beatrix-happy-avatar.webp",
+      "name": "Beatrix Happy (Avatar)",
+      "tags": [
+        "anime",
+        "zombie",
+        "avatar"
+      ]
+    },
+    {
+      "file": "31-shizuka-grin-avatar.webp",
+      "name": "Shizuka Grin (Avatar)",
+      "tags": [
+        "anime",
+        "zombie",
+        "avatar"
+      ]
+    },
+    {
+      "file": "32-kencho-chill-avatar.webp",
+      "name": "Kencho Chill (Avatar)",
+      "tags": [
+        "anime",
+        "zombie",
+        "avatar"
+      ]
+    },
+    {
+      "file": "33-zombie-sprint-manga-file.webp",
+      "name": "Zombie Sprint Manga (File)",
+      "tags": [
+        "anime",
+        "manga",
+        "file"
+      ]
+    },
+    {
+      "file": "34-motorcycle-escape-manga-file.webp",
+      "name": "Motorcycle Escape Manga (File)",
+      "tags": [
+        "anime",
+        "manga",
+        "file"
+      ]
+    },
+    {
+      "file": "35-shizuka-plan-manga-file.webp",
+      "name": "Shizuka Plan Manga (File)",
+      "tags": [
+        "anime",
+        "manga",
+        "file"
+      ]
+    },
+    {
+      "file": "36-akira-bucket-list-manga-file.webp",
+      "name": "Bucket List Manga (File)",
+      "tags": [
+        "anime",
+        "manga",
+        "file"
+      ]
+    },
+    {
+      "file": "37-akira-kencho-party-manga-file.webp",
+      "name": "Akira & Kencho Manga (File)",
+      "tags": [
+        "anime",
+        "manga",
+        "file"
+      ]
+    },
+    {
+      "file": "38-beatrix-ramen-manga-file.webp",
+      "name": "Beatrix Ramen Manga (File)",
+      "tags": [
+        "anime",
+        "manga",
+        "file"
+      ]
+    },
+    {
+      "file": "39-highway-ride-manga-file.webp",
+      "name": "Highway Ride Manga (File)",
+      "tags": [
+        "anime",
+        "manga",
+        "file"
+      ]
+    },
+    {
+      "file": "40-shizuka-standoff-manga-file.webp",
+      "name": "Shizuka Standoff Manga (File)",
+      "tags": [
+        "anime",
+        "manga",
+        "file"
+      ]
     }
   ]
 }
