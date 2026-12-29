@@ -1,0 +1,51 @@
+{
+  "version": 1,
+  "name": "The Croods",
+  "author": "prajwal-svm",
+  "license": "CC0-1.0",
+  "tags": [
+    "croods",
+    "movies",
+    "animation",
+    "adventure",
+    "folder"
+  ],
+  "skins": [
+    {
+      "file": "01-the-croods-vertical.webp",
+      "name": "The Croods (Vertical)",
+      "tags": [
+        "croods",
+        "animation",
+        "folder"
+      ]
+    },
+    {
+      "file": "02-a-new-age-horizontal.webp",
+      "name": "A New Age (Horizontal)",
+      "tags": [
+        "croods",
+        "animation",
+        "folder"
+      ]
+    },
+    {
+      "file": "03-a-new-age-vertical.webp",
+      "name": "A New Age (Vertical)",
+      "tags": [
+        "croods",
+        "animation",
+        "folder"
+      ]
+    },
+    {
+      "file": "04-the-croods-horizontal.webp",
+      "name": "The Croods (Horizontal)",
+      "tags": [
+        "croods",
+        "animation",
+        "folder"
+      ]
+    }
+  ]
+}
