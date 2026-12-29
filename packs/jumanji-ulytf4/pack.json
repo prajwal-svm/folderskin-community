@@ -1,0 +1,150 @@
+{
+  "version": 1,
+  "name": "Jumanji",
+  "author": "prajwal-svm",
+  "license": "CC0-1.0",
+  "tags": [
+    "jumanji",
+    "movies",
+    "adventure",
+    "jungle",
+    "folder"
+  ],
+  "skins": [
+    {
+      "file": "01-jumanji-glowing-board-vertical.webp",
+      "name": "Jumanji Glowing Board (Vertical)",
+      "tags": [
+        "jumanji",
+        "adventure",
+        "folder"
+      ]
+    },
+    {
+      "file": "02-welcome-to-the-jungle-swamp-horizontal.webp",
+      "name": "Welcome to the Jungle Swamp (Horizontal)",
+      "tags": [
+        "jumanji",
+        "jungle",
+        "folder"
+      ]
+    },
+    {
+      "file": "03-the-next-level-mandrills-vertical.webp",
+      "name": "The Next Level Mandrills (Vertical)",
+      "tags": [
+        "jumanji",
+        "adventure",
+        "folder"
+      ]
+    },
+    {
+      "file": "04-the-next-level-horizon-horizontal.webp",
+      "name": "The Next Level Horizon (Horizontal)",
+      "tags": [
+        "jumanji",
+        "adventure",
+        "folder"
+      ]
+    },
+    {
+      "file": "05-jumanji-classic-vertical.webp",
+      "name": "Jumanji Classic (Vertical)",
+      "tags": [
+        "jumanji",
+        "classic",
+        "folder"
+      ]
+    },
+    {
+      "file": "06-jumanji-classic-horizontal.webp",
+      "name": "Jumanji Classic (Horizontal)",
+      "tags": [
+        "jumanji",
+        "classic",
+        "folder"
+      ]
+    },
+    {
+      "file": "07-jumanji-rhino-stampede-vertical.webp",
+      "name": "Jumanji Stampede (Vertical)",
+      "tags": [
+        "jumanji",
+        "classic",
+        "folder"
+      ]
+    },
+    {
+      "file": "08-jumanji-glowing-board-horizontal.webp",
+      "name": "Jumanji Glowing Board (Horizontal)",
+      "tags": [
+        "jumanji",
+        "classic",
+        "folder"
+      ]
+    },
+    {
+      "file": "09-welcome-to-the-jungle-statue-vertical.webp",
+      "name": "Welcome to the Jungle Statue (Vertical)",
+      "tags": [
+        "jumanji",
+        "jungle",
+        "folder"
+      ]
+    },
+    {
+      "file": "10-welcome-to-the-jungle-statue-horizontal.webp",
+      "name": "Welcome to the Jungle Statue (Horizontal)",
+      "tags": [
+        "jumanji",
+        "jungle",
+        "folder"
+      ]
+    },
+    {
+      "file": "11-welcome-to-the-jungle-squad-vertical.webp",
+      "name": "Welcome to the Jungle Squad (Vertical)",
+      "tags": [
+        "jumanji",
+        "jungle",
+        "folder"
+      ]
+    },
+    {
+      "file": "12-welcome-to-the-jungle-swamp-vertical.webp",
+      "name": "Welcome to the Jungle Swamp (Vertical)",
+      "tags": [
+        "jumanji",
+        "jungle",
+        "folder"
+      ]
+    },
+    {
+      "file": "13-the-next-level-bridge-vertical.webp",
+      "name": "The Next Level Bridge (Vertical)",
+      "tags": [
+        "jumanji",
+        "adventure",
+        "folder"
+      ]
+    },
+    {
+      "file": "14-the-next-level-bridge-horizontal.webp",
+      "name": "The Next Level Bridge (Horizontal)",
+      "tags": [
+        "jumanji",
+        "adventure",
+        "folder"
+      ]
+    },
+    {
+      "file": "15-the-next-level-horizon-vertical.webp",
+      "name": "The Next Level Horizon (Vertical)",
+      "tags": [
+        "jumanji",
+        "adventure",
+        "folder"
+      ]
+    }
+  ]
+}

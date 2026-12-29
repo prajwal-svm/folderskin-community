@@ -1,0 +1,87 @@
+{
+  "version": 1,
+  "name": "Shrek",
+  "author": "prajwal-svm",
+  "license": "CC0-1.0",
+  "tags": [
+    "shrek",
+    "movies",
+    "animation",
+    "comedy",
+    "folder"
+  ],
+  "skins": [
+    {
+      "file": "01-shrek-vertical.webp",
+      "name": "Shrek (Vertical)",
+      "tags": [
+        "shrek",
+        "animation",
+        "folder"
+      ]
+    },
+    {
+      "file": "02-shrek-2-horizontal.webp",
+      "name": "Shrek 2 (Horizontal)",
+      "tags": [
+        "shrek",
+        "animation",
+        "folder"
+      ]
+    },
+    {
+      "file": "03-shrek-the-third-vertical.webp",
+      "name": "Shrek the Third (Vertical)",
+      "tags": [
+        "shrek",
+        "animation",
+        "folder"
+      ]
+    },
+    {
+      "file": "04-shrek-forever-after-horizontal.webp",
+      "name": "Shrek Forever After (Horizontal)",
+      "tags": [
+        "shrek",
+        "animation",
+        "folder"
+      ]
+    },
+    {
+      "file": "05-shrek-horizontal.webp",
+      "name": "Shrek (Horizontal)",
+      "tags": [
+        "shrek",
+        "animation",
+        "folder"
+      ]
+    },
+    {
+      "file": "06-shrek-2-vertical.webp",
+      "name": "Shrek 2 (Vertical)",
+      "tags": [
+        "shrek",
+        "animation",
+        "folder"
+      ]
+    },
+    {
+      "file": "07-shrek-the-third-horizontal.webp",
+      "name": "Shrek the Third (Horizontal)",
+      "tags": [
+        "shrek",
+        "animation",
+        "folder"
+      ]
+    },
+    {
+      "file": "08-shrek-forever-after-vertical.webp",
+      "name": "Shrek Forever After (Vertical)",
+      "tags": [
+        "shrek",
+        "animation",
+        "folder"
+      ]
+    }
+  ]
+}

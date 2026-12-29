@@ -1,0 +1,87 @@
+{
+  "version": 1,
+  "name": "Bad Boys",
+  "author": "prajwal-svm",
+  "license": "CC0-1.0",
+  "tags": [
+    "bad-boys",
+    "movies",
+    "action",
+    "miami",
+    "folder"
+  ],
+  "skins": [
+    {
+      "file": "01-bad-boys-vertical.webp",
+      "name": "Bad Boys (Vertical)",
+      "tags": [
+        "bad-boys",
+        "action",
+        "folder"
+      ]
+    },
+    {
+      "file": "02-bad-boys-2-horizontal.webp",
+      "name": "Bad Boys II (Horizontal)",
+      "tags": [
+        "bad-boys",
+        "action",
+        "folder"
+      ]
+    },
+    {
+      "file": "03-bad-boys-for-life-vertical.webp",
+      "name": "Bad Boys for Life (Vertical)",
+      "tags": [
+        "bad-boys",
+        "action",
+        "folder"
+      ]
+    },
+    {
+      "file": "04-bad-boys-ride-or-die-horizontal.webp",
+      "name": "Bad Boys: Ride or Die (Horizontal)",
+      "tags": [
+        "bad-boys",
+        "action",
+        "folder"
+      ]
+    },
+    {
+      "file": "05-bad-boys-horizontal.webp",
+      "name": "Bad Boys (Horizontal)",
+      "tags": [
+        "bad-boys",
+        "action",
+        "folder"
+      ]
+    },
+    {
+      "file": "06-bad-boys-2-vertical.webp",
+      "name": "Bad Boys II (Vertical)",
+      "tags": [
+        "bad-boys",
+        "action",
+        "folder"
+      ]
+    },
+    {
+      "file": "07-bad-boys-for-life-horizontal.webp",
+      "name": "Bad Boys for Life (Horizontal)",
+      "tags": [
+        "bad-boys",
+        "action",
+        "folder"
+      ]
+    },
+    {
+      "file": "08-bad-boys-ride-or-die-vertical.webp",
+      "name": "Bad Boys: Ride or Die (Vertical)",
+      "tags": [
+        "bad-boys",
+        "action",
+        "folder"
+      ]
+    }
+  ]
+}

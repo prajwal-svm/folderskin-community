@@ -1,0 +1,69 @@
+{
+  "version": 1,
+  "name": "Tarzan",
+  "author": "prajwal-svm",
+  "license": "CC0-1.0",
+  "tags": [
+    "tarzan",
+    "movies",
+    "animation",
+    "jungle",
+    "folder"
+  ],
+  "skins": [
+    {
+      "file": "01-tarzan-vertical.webp",
+      "name": "Tarzan (Vertical)",
+      "tags": [
+        "tarzan",
+        "animation",
+        "folder"
+      ]
+    },
+    {
+      "file": "02-tarzan-2-horizontal.webp",
+      "name": "Tarzan II (Horizontal)",
+      "tags": [
+        "tarzan",
+        "animation",
+        "folder"
+      ]
+    },
+    {
+      "file": "03-tarzan-and-jane-vertical.webp",
+      "name": "Tarzan & Jane (Vertical)",
+      "tags": [
+        "tarzan",
+        "animation",
+        "folder"
+      ]
+    },
+    {
+      "file": "04-tarzan-horizontal.webp",
+      "name": "Tarzan (Horizontal)",
+      "tags": [
+        "tarzan",
+        "animation",
+        "folder"
+      ]
+    },
+    {
+      "file": "05-tarzan-2-vertical.webp",
+      "name": "Tarzan II (Vertical)",
+      "tags": [
+        "tarzan",
+        "animation",
+        "folder"
+      ]
+    },
+    {
+      "file": "06-tarzan-and-jane-horizontal.webp",
+      "name": "Tarzan & Jane (Horizontal)",
+      "tags": [
+        "tarzan",
+        "animation",
+        "folder"
+      ]
+    }
+  ]
+}

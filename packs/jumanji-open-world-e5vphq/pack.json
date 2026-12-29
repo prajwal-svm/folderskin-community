@@ -1,0 +1,96 @@
+{
+  "version": 1,
+  "name": "Jumanji Open World",
+  "author": "prajwal-svm",
+  "license": "CC0-1.0",
+  "tags": [
+    "jumanji",
+    "movies",
+    "adventure",
+    "action",
+    "folder"
+  ],
+  "skins": [
+    {
+      "file": "01-city-stampede-vertical.webp",
+      "name": "City Stampede (Vertical)",
+      "tags": [
+        "jumanji",
+        "adventure",
+        "folder"
+      ]
+    },
+    {
+      "file": "02-manhole-giraffe-horizontal.webp",
+      "name": "Manhole Giraffe (Horizontal)",
+      "tags": [
+        "jumanji",
+        "adventure",
+        "folder"
+      ]
+    },
+    {
+      "file": "03-manhole-leader-vertical.webp",
+      "name": "Manhole Leader (Vertical)",
+      "tags": [
+        "jumanji",
+        "adventure",
+        "folder"
+      ]
+    },
+    {
+      "file": "04-ostrich-squad-vertical.webp",
+      "name": "Ostrich Squad (Vertical)",
+      "tags": [
+        "jumanji",
+        "adventure",
+        "folder"
+      ]
+    },
+    {
+      "file": "05-city-stampede-horizontal.webp",
+      "name": "City Stampede (Horizontal)",
+      "tags": [
+        "jumanji",
+        "adventure",
+        "folder"
+      ]
+    },
+    {
+      "file": "06-manhole-giraffe-vertical.webp",
+      "name": "Manhole Giraffe (Vertical)",
+      "tags": [
+        "jumanji",
+        "adventure",
+        "folder"
+      ]
+    },
+    {
+      "file": "07-manhole-cartographer-vertical.webp",
+      "name": "Manhole Cartographer (Vertical)",
+      "tags": [
+        "jumanji",
+        "adventure",
+        "folder"
+      ]
+    },
+    {
+      "file": "08-manhole-zoologist-vertical.webp",
+      "name": "Manhole Zoologist (Vertical)",
+      "tags": [
+        "jumanji",
+        "adventure",
+        "folder"
+      ]
+    },
+    {
+      "file": "09-manhole-fighter-vertical.webp",
+      "name": "Manhole Fighter (Vertical)",
+      "tags": [
+        "jumanji",
+        "adventure",
+        "folder"
+      ]
+    }
+  ]
+}
