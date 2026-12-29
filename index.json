@@ -270,6 +270,23 @@
       "official": true
     },
     {
+      "id": "blade-tcxeq4",
+      "name": "Blade",
+      "author": "prajwal-svm",
+      "license": "CC0-1.0",
+      "tags": [
+        "blade",
+        "movies",
+        "action",
+        "vampire",
+        "folder"
+      ],
+      "count": 6,
+      "hash": "e6a676b01b0088cf",
+      "added": 1798526212,
+      "official": true
+    },
+    {
       "id": "celestial-atlas-ydkrpn",
       "name": "Celestial Atlas",
       "author": "prajwal-svm",
@@ -3655,6 +3672,23 @@
       "count": 20,
       "hash": "47a88b186e47fbe3",
       "added": 1790273008
+    },
+    {
+      "id": "the-croods-bie7an",
+      "name": "The Croods",
+      "author": "prajwal-svm",
+      "license": "CC0-1.0",
+      "tags": [
+        "croods",
+        "movies",
+        "animation",
+        "adventure",
+        "folder"
+      ],
+      "count": 4,
+      "hash": "b38f22fe5116d1d4",
+      "added": 1798526212,
+      "official": true
     },
     {
       "id": "the-hobbit-wqbbxz",

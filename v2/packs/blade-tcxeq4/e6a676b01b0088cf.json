@@ -1,0 +1,95 @@
+{
+  "version": 2,
+  "id": "blade-tcxeq4",
+  "hash": "e6a676b01b0088cf",
+  "name": "Blade",
+  "author": "prajwal-svm",
+  "license": "CC0-1.0",
+  "tags": [
+    "blade",
+    "movies",
+    "action",
+    "vampire",
+    "folder"
+  ],
+  "skins": [
+    {
+      "file": "01-blade-vertical.webp",
+      "name": "Blade (Vertical)",
+      "tags": [
+        "blade",
+        "action",
+        "folder"
+      ],
+      "sha256": "58494dd73df9fed7f655c8f19859dd5195bad92d41af8ad45eade455dab02d0f",
+      "bytes": 647252,
+      "w": 1024,
+      "h": 1024
+    },
+    {
+      "file": "02-blade-2-horizontal.webp",
+      "name": "Blade II (Horizontal)",
+      "tags": [
+        "blade",
+        "action",
+        "folder"
+      ],
+      "sha256": "09bfaa120bd0990b07a0251fd6201b65e7608545afbc6efd45d50a04997115bc",
+      "bytes": 619412,
+      "w": 1024,
+      "h": 1024
+    },
+    {
+      "file": "03-blade-trinity-vertical.webp",
+      "name": "Blade: Trinity (Vertical)",
+      "tags": [
+        "blade",
+        "action",
+        "folder"
+      ],
+      "sha256": "3933de0a288ad5a0fd0f2489610d70315f961d0fa226999c3fe8d992f0cc79e8",
+      "bytes": 691494,
+      "w": 1024,
+      "h": 1024
+    },
+    {
+      "file": "04-blade-horizontal.webp",
+      "name": "Blade (Horizontal)",
+      "tags": [
+        "blade",
+        "action",
+        "folder"
+      ],
+      "sha256": "82f0e66b1d791c9f798c48d4e76b96a634d471bcbf4e380b4ce28aca5b064ec0",
+      "bytes": 638398,
+      "w": 1024,
+      "h": 1024
+    },
+    {
+      "file": "05-blade-2-vertical.webp",
+      "name": "Blade II (Vertical)",
+      "tags": [
+        "blade",
+        "action",
+        "folder"
+      ],
+      "sha256": "f905b10d2b047e49957d8dd389423a2c261bc9949409a54e51238cd20bbf8363",
+      "bytes": 603990,
+      "w": 1024,
+      "h": 1024
+    },
+    {
+      "file": "06-blade-trinity-horizontal.webp",
+      "name": "Blade: Trinity (Horizontal)",
+      "tags": [
+        "blade",
+        "action",
+        "folder"
+      ],
+      "sha256": "195876db083c0f07b19c462c92737130e2a7228a0241acc02e9b4413e8003927",
+      "bytes": 680606,
+      "w": 1024,
+      "h": 1024
+    }
+  ]
+}

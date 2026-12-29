@@ -1,0 +1,69 @@
+{
+  "version": 2,
+  "id": "the-croods-bie7an",
+  "hash": "b38f22fe5116d1d4",
+  "name": "The Croods",
+  "author": "prajwal-svm",
+  "license": "CC0-1.0",
+  "tags": [
+    "croods",
+    "movies",
+    "animation",
+    "adventure",
+    "folder"
+  ],
+  "skins": [
+    {
+      "file": "01-the-croods-vertical.webp",
+      "name": "The Croods (Vertical)",
+      "tags": [
+        "croods",
+        "animation",
+        "folder"
+      ],
+      "sha256": "b520fdc609a184580c1ae239f8390a20928a10a067dae2379c6912a420dc3e43",
+      "bytes": 777562,
+      "w": 1024,
+      "h": 1024
+    },
+    {
+      "file": "02-a-new-age-horizontal.webp",
+      "name": "A New Age (Horizontal)",
+      "tags": [
+        "croods",
+        "animation",
+        "folder"
+      ],
+      "sha256": "ffc892d5f770df86b6505f4faf86a001e998fcb018522c0871ad90256a091254",
+      "bytes": 771084,
+      "w": 1024,
+      "h": 1024
+    },
+    {
+      "file": "03-a-new-age-vertical.webp",
+      "name": "A New Age (Vertical)",
+      "tags": [
+        "croods",
+        "animation",
+        "folder"
+      ],
+      "sha256": "7a4bdff0d5ff53acb094a6f106c89801982a2d5f4464dc9d7ec8e73d0863ddd1",
+      "bytes": 776042,
+      "w": 1024,
+      "h": 1024
+    },
+    {
+      "file": "04-the-croods-horizontal.webp",
+      "name": "The Croods (Horizontal)",
+      "tags": [
+        "croods",
+        "animation",
+        "folder"
+      ],
+      "sha256": "86092fd318d85b1f457eff4a62f68a1f73812348fc55cd29f7edd6ecda619068",
+      "bytes": 785046,
+      "w": 1024,
+      "h": 1024
+    }
+  ]
+}

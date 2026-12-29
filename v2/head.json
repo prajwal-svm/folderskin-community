@@ -1,12 +1,12 @@
 {
   "version": 2,
-  "generation": "b36083179f83634e",
-  "packs": 105,
-  "skins": 2691,
+  "generation": "faeaf7764eaad8a6",
+  "packs": 107,
+  "skins": 2701,
   "catalog": {
-    "url": "catalog/b36083179f83634e.sqlite.gz",
-    "sha256": "5f4bbd48dc758fb08694bc9bfc1310615ea1286bb123f327dfccdf6604f88448",
-    "bytes": 344892
+    "url": "catalog/faeaf7764eaad8a6.sqlite.gz",
+    "sha256": "5a137d85c54ed70d5dd6c114053f2ad9764f7ba80e63a687f01a6df957478153",
+    "bytes": 348718
   },
   "featured": [
     "illustrated-premium-q5ra4y",
@@ -79,7 +79,9 @@
     "madagascar-collection-g75gar",
     "toy-story-74cvhw",
     "lego-5ijefg",
-    "dune-prophecy-enlvlc"
+    "dune-prophecy-enlvlc",
+    "blade-tcxeq4",
+    "the-croods-bie7an"
   ],
   "official": [
     "adventure-time-2wzifa",
@@ -158,7 +160,9 @@
     "madagascar-collection-g75gar",
     "toy-story-74cvhw",
     "lego-5ijefg",
-    "dune-prophecy-enlvlc"
+    "dune-prophecy-enlvlc",
+    "blade-tcxeq4",
+    "the-croods-bie7an"
   ],
   "mirrors": [
     "https://packs.folderskin.app"
