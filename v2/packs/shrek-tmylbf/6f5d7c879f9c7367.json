@@ -1,0 +1,121 @@
+{
+  "version": 2,
+  "id": "shrek-tmylbf",
+  "hash": "6f5d7c879f9c7367",
+  "name": "Shrek",
+  "author": "prajwal-svm",
+  "license": "CC0-1.0",
+  "tags": [
+    "shrek",
+    "movies",
+    "animation",
+    "comedy",
+    "folder"
+  ],
+  "skins": [
+    {
+      "file": "01-shrek-vertical.webp",
+      "name": "Shrek (Vertical)",
+      "tags": [
+        "shrek",
+        "animation",
+        "folder"
+      ],
+      "sha256": "5b988a1e9ca274321dfd59687e1970314485db2aa93c220d04f0ee6a7ae8cb18",
+      "bytes": 846758,
+      "w": 1024,
+      "h": 1024
+    },
+    {
+      "file": "02-shrek-2-horizontal.webp",
+      "name": "Shrek 2 (Horizontal)",
+      "tags": [
+        "shrek",
+        "animation",
+        "folder"
+      ],
+      "sha256": "11fd3510c8751b2a4ea5f90131e42fea60df5fe2562a671692c6836c5f7cfd36",
+      "bytes": 795220,
+      "w": 1024,
+      "h": 1024
+    },
+    {
+      "file": "03-shrek-the-third-vertical.webp",
+      "name": "Shrek the Third (Vertical)",
+      "tags": [
+        "shrek",
+        "animation",
+        "folder"
+      ],
+      "sha256": "c00d32191c347d0d20b16b24581115350a2e313a6743107a2010ef9cdd3128bb",
+      "bytes": 727996,
+      "w": 1024,
+      "h": 1024
+    },
+    {
+      "file": "04-shrek-forever-after-horizontal.webp",
+      "name": "Shrek Forever After (Horizontal)",
+      "tags": [
+        "shrek",
+        "animation",
+        "folder"
+      ],
+      "sha256": "3dca483cf16e03553c4504c4c9245488c6a77eac7740ef35424308f5ff774ed1",
+      "bytes": 716442,
+      "w": 1024,
+      "h": 1024
+    },
+    {
+      "file": "05-shrek-horizontal.webp",
+      "name": "Shrek (Horizontal)",
+      "tags": [
+        "shrek",
+        "animation",
+        "folder"
+      ],
+      "sha256": "ae07d0cc94cee87545afeba0c7a949b6d7009fce7da634bd5d0d2514476d10e8",
+      "bytes": 807754,
+      "w": 1024,
+      "h": 1024
+    },
+    {
+      "file": "06-shrek-2-vertical.webp",
+      "name": "Shrek 2 (Vertical)",
+      "tags": [
+        "shrek",
+        "animation",
+        "folder"
+      ],
+      "sha256": "095f0a07efedf4e05301de439af99cb94ce06a1ed2baca0200e8193df33a19cf",
+      "bytes": 804086,
+      "w": 1024,
+      "h": 1024
+    },
+    {
+      "file": "07-shrek-the-third-horizontal.webp",
+      "name": "Shrek the Third (Horizontal)",
+      "tags": [
+        "shrek",
+        "animation",
+        "folder"
+      ],
+      "sha256": "cb655a4cbb0ebb76f20bf21212367c99b64214479e5f45d6af4c15486e89c2eb",
+      "bytes": 716600,
+      "w": 1024,
+      "h": 1024
+    },
+    {
+      "file": "08-shrek-forever-after-vertical.webp",
+      "name": "Shrek Forever After (Vertical)",
+      "tags": [
+        "shrek",
+        "animation",
+        "folder"
+      ],
+      "sha256": "7b7f7833769effcb4ee254d4444cfdbf3a804b6357e66a3766dbf9542f08aad4",
+      "bytes": 734264,
+      "w": 1024,
+      "h": 1024
+    }
+  ]
+}

@@ -1,0 +1,95 @@
+{
+  "version": 2,
+  "id": "tarzan-w2dm4e",
+  "hash": "4504ba8a7f6742b5",
+  "name": "Tarzan",
+  "author": "prajwal-svm",
+  "license": "CC0-1.0",
+  "tags": [
+    "tarzan",
+    "movies",
+    "animation",
+    "jungle",
+    "folder"
+  ],
+  "skins": [
+    {
+      "file": "01-tarzan-vertical.webp",
+      "name": "Tarzan (Vertical)",
+      "tags": [
+        "tarzan",
+        "animation",
+        "folder"
+      ],
+      "sha256": "1b1780931c5450f2e66dbd21b20724b3d354db279c0b61575063e219b1d42bc4",
+      "bytes": 789596,
+      "w": 1024,
+      "h": 1024
+    },
+    {
+      "file": "02-tarzan-2-horizontal.webp",
+      "name": "Tarzan II (Horizontal)",
+      "tags": [
+        "tarzan",
+        "animation",
+        "folder"
+      ],
+      "sha256": "61d257dc9b992a08e116d3e4b2953c12a8cac7ac1e993d5fbec973317d4ee4db",
+      "bytes": 761270,
+      "w": 1024,
+      "h": 1024
+    },
+    {
+      "file": "03-tarzan-and-jane-vertical.webp",
+      "name": "Tarzan & Jane (Vertical)",
+      "tags": [
+        "tarzan",
+        "animation",
+        "folder"
+      ],
+      "sha256": "fd168be6bfbbd691a6d2e6a9d37d0da928ffa945ad251751cbcd74df1bb04939",
+      "bytes": 823484,
+      "w": 1024,
+      "h": 1024
+    },
+    {
+      "file": "04-tarzan-horizontal.webp",
+      "name": "Tarzan (Horizontal)",
+      "tags": [
+        "tarzan",
+        "animation",
+        "folder"
+      ],
+      "sha256": "ab1be52d2a47feeed6ec3772ebce21e49c3e6317eb50bbfed0086255c586bae5",
+      "bytes": 755282,
+      "w": 1024,
+      "h": 1024
+    },
+    {
+      "file": "05-tarzan-2-vertical.webp",
+      "name": "Tarzan II (Vertical)",
+      "tags": [
+        "tarzan",
+        "animation",
+        "folder"
+      ],
+      "sha256": "15f0e4dfac77cc1689f3289b80eca52e86505a3dd2e670a0612ee54239bfbf9f",
+      "bytes": 801012,
+      "w": 1024,
+      "h": 1024
+    },
+    {
+      "file": "06-tarzan-and-jane-horizontal.webp",
+      "name": "Tarzan & Jane (Horizontal)",
+      "tags": [
+        "tarzan",
+        "animation",
+        "folder"
+      ],
+      "sha256": "7bc396423a5910af3ca33a3c9c2e30ee1b15b6272c50ba500dae04d6aa7c6637",
+      "bytes": 787212,
+      "w": 1024,
+      "h": 1024
+    }
+  ]
+}

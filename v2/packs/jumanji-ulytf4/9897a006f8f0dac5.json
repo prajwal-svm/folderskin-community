@@ -1,0 +1,212 @@
+{
+  "version": 2,
+  "id": "jumanji-ulytf4",
+  "hash": "9897a006f8f0dac5",
+  "name": "Jumanji",
+  "author": "prajwal-svm",
+  "license": "CC0-1.0",
+  "tags": [
+    "jumanji",
+    "movies",
+    "adventure",
+    "jungle",
+    "folder"
+  ],
+  "skins": [
+    {
+      "file": "01-jumanji-glowing-board-vertical.webp",
+      "name": "Jumanji Glowing Board (Vertical)",
+      "tags": [
+        "jumanji",
+        "adventure",
+        "folder"
+      ],
+      "sha256": "319405678609deaf85e1c6d43dcc5b8cc698af57c04534e2b6d4d2a66bd3795e",
+      "bytes": 535436,
+      "w": 1024,
+      "h": 1024
+    },
+    {
+      "file": "02-welcome-to-the-jungle-swamp-horizontal.webp",
+      "name": "Welcome to the Jungle Swamp (Horizontal)",
+      "tags": [
+        "jumanji",
+        "jungle",
+        "folder"
+      ],
+      "sha256": "28571ede581183fb230af426295ea0fe00b3132839b9a312f8bb7ad279ecfaba",
+      "bytes": 686538,
+      "w": 1024,
+      "h": 1024
+    },
+    {
+      "file": "03-the-next-level-mandrills-vertical.webp",
+      "name": "The Next Level Mandrills (Vertical)",
+      "tags": [
+        "jumanji",
+        "adventure",
+        "folder"
+      ],
+      "sha256": "71323315230e4147cfe40ba6c1e40fcc238428ecb2e120bef68b5bfcb3234562",
+      "bytes": 795674,
+      "w": 1024,
+      "h": 1024
+    },
+    {
+      "file": "04-the-next-level-horizon-horizontal.webp",
+      "name": "The Next Level Horizon (Horizontal)",
+      "tags": [
+        "jumanji",
+        "adventure",
+        "folder"
+      ],
+      "sha256": "c4191dde83f06258feaa4b5802bc76d7784a2ebbccb184b2e6312acb87071ce2",
+      "bytes": 686554,
+      "w": 1024,
+      "h": 1024
+    },
+    {
+      "file": "05-jumanji-classic-vertical.webp",
+      "name": "Jumanji Classic (Vertical)",
+      "tags": [
+        "jumanji",
+        "classic",
+        "folder"
+      ],
+      "sha256": "926bcbe3e0a4c57c81f2310623050b4b166da49a5c12cfd35758bb49e525bd55",
+      "bytes": 853778,
+      "w": 1024,
+      "h": 1024
+    },
+    {
+      "file": "06-jumanji-classic-horizontal.webp",
+      "name": "Jumanji Classic (Horizontal)",
+      "tags": [
+        "jumanji",
+        "classic",
+        "folder"
+      ],
+      "sha256": "1c123c8b31b29f74c10acb547626ed23ff2cf1771f79b627d89e2843fe7daa75",
+      "bytes": 809032,
+      "w": 1024,
+      "h": 1024
+    },
+    {
+      "file": "07-jumanji-rhino-stampede-vertical.webp",
+      "name": "Jumanji Stampede (Vertical)",
+      "tags": [
+        "jumanji",
+        "classic",
+        "folder"
+      ],
+      "sha256": "103a83b076da8d703ba9fed3b5099a621999aa22aafe1ab6b805796b448a1b6e",
+      "bytes": 885244,
+      "w": 1024,
+      "h": 1024
+    },
+    {
+      "file": "08-jumanji-glowing-board-horizontal.webp",
+      "name": "Jumanji Glowing Board (Horizontal)",
+      "tags": [
+        "jumanji",
+        "classic",
+        "folder"
+      ],
+      "sha256": "004fdcd845fdf16f7384f768cb7f1692c0b98c8dce594a22e1b99c4e4ee7bdf1",
+      "bytes": 480568,
+      "w": 1024,
+      "h": 1024
+    },
+    {
+      "file": "09-welcome-to-the-jungle-statue-vertical.webp",
+      "name": "Welcome to the Jungle Statue (Vertical)",
+      "tags": [
+        "jumanji",
+        "jungle",
+        "folder"
+      ],
+      "sha256": "74f784a1684877f8bcfb4635627719018f7cf27125b1842b83db7ad55e874dd0",
+      "bytes": 762206,
+      "w": 1024,
+      "h": 1024
+    },
+    {
+      "file": "10-welcome-to-the-jungle-statue-horizontal.webp",
+      "name": "Welcome to the Jungle Statue (Horizontal)",
+      "tags": [
+        "jumanji",
+        "jungle",
+        "folder"
+      ],
+      "sha256": "da2a6437b840f9e5e56148fcd50db77bdb2cd154aa77589a1c94d60960e6c70d",
+      "bytes": 759420,
+      "w": 1024,
+      "h": 1024
+    },
+    {
+      "file": "11-welcome-to-the-jungle-squad-vertical.webp",
+      "name": "Welcome to the Jungle Squad (Vertical)",
+      "tags": [
+        "jumanji",
+        "jungle",
+        "folder"
+      ],
+      "sha256": "39b8ad0b7307735c6bf8284803e0f01f568630f807b291356a4057f137731b6e",
+      "bytes": 851998,
+      "w": 1024,
+      "h": 1024
+    },
+    {
+      "file": "12-welcome-to-the-jungle-swamp-vertical.webp",
+      "name": "Welcome to the Jungle Swamp (Vertical)",
+      "tags": [
+        "jumanji",
+        "jungle",
+        "folder"
+      ],
+      "sha256": "e13104078fd82c720e7f798bba27f501730c22e93bd9b7ace32b419b70cbd9c1",
+      "bytes": 726096,
+      "w": 1024,
+      "h": 1024
+    },
+    {
+      "file": "13-the-next-level-bridge-vertical.webp",
+      "name": "The Next Level Bridge (Vertical)",
+      "tags": [
+        "jumanji",
+        "adventure",
+        "folder"
+      ],
+      "sha256": "4e1d94ed86f1d66832a0ab2bb55f5394c3cd83c4a903dafd6aec990ef2c4dbbf",
+      "bytes": 802752,
+      "w": 1024,
+      "h": 1024
+    },
+    {
+      "file": "14-the-next-level-bridge-horizontal.webp",
+      "name": "The Next Level Bridge (Horizontal)",
+      "tags": [
+        "jumanji",
+        "adventure",
+        "folder"
+      ],
+      "sha256": "bd036012f74ff8fda9c6820a164c7eaabf8b31957b04fe8dc9946ce4e16ec5d6",
+      "bytes": 782918,
+      "w": 1024,
+      "h": 1024
+    },
+    {
+      "file": "15-the-next-level-horizon-vertical.webp",
+      "name": "The Next Level Horizon (Vertical)",
+      "tags": [
+        "jumanji",
+        "adventure",
+        "folder"
+      ],
+      "sha256": "0cac95110f42479fef676e0061c825ca79f410073c3c4e87162127865c441dbf",
+      "bytes": 758804,
+      "w": 1024,
+      "h": 1024
+    }
+  ]
+}

@@ -1,0 +1,134 @@
+{
+  "version": 2,
+  "id": "jumanji-open-world-e5vphq",
+  "hash": "d0531e4ab8a821d8",
+  "name": "Jumanji Open World",
+  "author": "prajwal-svm",
+  "license": "CC0-1.0",
+  "tags": [
+    "jumanji",
+    "movies",
+    "adventure",
+    "action",
+    "folder"
+  ],
+  "skins": [
+    {
+      "file": "01-city-stampede-vertical.webp",
+      "name": "City Stampede (Vertical)",
+      "tags": [
+        "jumanji",
+        "adventure",
+        "folder"
+      ],
+      "sha256": "42762546b29bed54ce13c24ee1cbdcf1522a71be3d17e17445d3da6a2e972752",
+      "bytes": 811268,
+      "w": 1024,
+      "h": 1024
+    },
+    {
+      "file": "02-manhole-giraffe-horizontal.webp",
+      "name": "Manhole Giraffe (Horizontal)",
+      "tags": [
+        "jumanji",
+        "adventure",
+        "folder"
+      ],
+      "sha256": "86d9a985ecbac290f48dc3f1f7d8a3dda31627ead49b9d78af5d4d43a558f789",
+      "bytes": 774786,
+      "w": 1024,
+      "h": 1024
+    },
+    {
+      "file": "03-manhole-leader-vertical.webp",
+      "name": "Manhole Leader (Vertical)",
+      "tags": [
+        "jumanji",
+        "adventure",
+        "folder"
+      ],
+      "sha256": "5d5ecca09ddf1bfdf0ee711260ee85b6fc20b07e200b11a84fdf6a40d29c8d9b",
+      "bytes": 778670,
+      "w": 1024,
+      "h": 1024
+    },
+    {
+      "file": "04-ostrich-squad-vertical.webp",
+      "name": "Ostrich Squad (Vertical)",
+      "tags": [
+        "jumanji",
+        "adventure",
+        "folder"
+      ],
+      "sha256": "383fe040e8c639b3f487673b49dce10cd8f6b014f7b1e83515f011d8e2b46e9d",
+      "bytes": 819954,
+      "w": 1024,
+      "h": 1024
+    },
+    {
+      "file": "05-city-stampede-horizontal.webp",
+      "name": "City Stampede (Horizontal)",
+      "tags": [
+        "jumanji",
+        "adventure",
+        "folder"
+      ],
+      "sha256": "7df3de5bea83a38420d04dcd10ee61be9290eedecf0fa5ac259f43d711cfd98a",
+      "bytes": 818642,
+      "w": 1024,
+      "h": 1024
+    },
+    {
+      "file": "06-manhole-giraffe-vertical.webp",
+      "name": "Manhole Giraffe (Vertical)",
+      "tags": [
+        "jumanji",
+        "adventure",
+        "folder"
+      ],
+      "sha256": "f314e3c2142d09a66539335bd24fe78bde4770302efd005499bf7ec1f4f08403",
+      "bytes": 791176,
+      "w": 1024,
+      "h": 1024
+    },
+    {
+      "file": "07-manhole-cartographer-vertical.webp",
+      "name": "Manhole Cartographer (Vertical)",
+      "tags": [
+        "jumanji",
+        "adventure",
+        "folder"
+      ],
+      "sha256": "cd8b8ab86148a110cb4fddd423a77842b9ce58fb22910239cc740f3254561f9c",
+      "bytes": 770742,
+      "w": 1024,
+      "h": 1024
+    },
+    {
+      "file": "08-manhole-zoologist-vertical.webp",
+      "name": "Manhole Zoologist (Vertical)",
+      "tags": [
+        "jumanji",
+        "adventure",
+        "folder"
+      ],
+      "sha256": "e3ca5eb422b01b9b8bb5aea58e901e335abfccfd036623831d304c41c28a7ccc",
+      "bytes": 762700,
+      "w": 1024,
+      "h": 1024
+    },
+    {
+      "file": "09-manhole-fighter-vertical.webp",
+      "name": "Manhole Fighter (Vertical)",
+      "tags": [
+        "jumanji",
+        "adventure",
+        "folder"
+      ],
+      "sha256": "07681aa2f1f2888181fcb94e51e71b3ec7caa612cf86d9d2a5cf8800e0de94da",
+      "bytes": 727922,
+      "w": 1024,
+      "h": 1024
+    }
+  ]
+}

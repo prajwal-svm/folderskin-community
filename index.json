@@ -99,6 +99,23 @@
       "official": true
     },
     {
+      "id": "bad-boys-m3y2jc",
+      "name": "Bad Boys",
+      "author": "prajwal-svm",
+      "license": "CC0-1.0",
+      "tags": [
+        "bad-boys",
+        "movies",
+        "action",
+        "miami",
+        "folder"
+      ],
+      "count": 8,
+      "hash": "b5d07b5e44d81068",
+      "added": 1798541131,
+      "official": true
+    },
+    {
       "id": "bambi-fslnog",
       "name": "Bambi",
       "author": "prajwal-svm",
@@ -2221,6 +2238,41 @@
       "official": true
     },
     {
+      "id": "jumanji-open-world-e5vphq",
+      "name": "Jumanji Open World",
+      "author": "prajwal-svm",
+      "license": "CC0-1.0",
+      "tags": [
+        "jumanji",
+        "movies",
+        "adventure",
+        "action",
+        "folder"
+      ],
+      "count": 9,
+      "hash": "d0531e4ab8a821d8",
+      "added": 1798541131,
+      "official": true
+    },
+    {
+      "id": "jumanji-ulytf4",
+      "name": "Jumanji",
+      "author": "prajwal-svm",
+      "license": "CC0-1.0",
+      "tags": [
+        "jumanji",
+        "movies",
+        "adventure",
+        "jungle",
+        "folder",
+        "classic"
+      ],
+      "count": 15,
+      "hash": "9897a006f8f0dac5",
+      "added": 1798541131,
+      "official": true
+    },
+    {
       "id": "kawaii-n2ecwy",
       "name": "Kawaii",
       "author": "prajwal-svm",
@@ -3380,6 +3432,23 @@
       "official": true
     },
     {
+      "id": "shrek-tmylbf",
+      "name": "Shrek",
+      "author": "prajwal-svm",
+      "license": "CC0-1.0",
+      "tags": [
+        "shrek",
+        "movies",
+        "animation",
+        "comedy",
+        "folder"
+      ],
+      "count": 8,
+      "hash": "6f5d7c879f9c7367",
+      "added": 1798541131,
+      "official": true
+    },
+    {
       "id": "silly-goose-6iov6p",
       "name": "Silly Goose",
       "author": "prajwal-svm",
@@ -3672,6 +3741,23 @@
       "count": 20,
       "hash": "47a88b186e47fbe3",
       "added": 1790273008
+    },
+    {
+      "id": "tarzan-w2dm4e",
+      "name": "Tarzan",
+      "author": "prajwal-svm",
+      "license": "CC0-1.0",
+      "tags": [
+        "tarzan",
+        "movies",
+        "animation",
+        "jungle",
+        "folder"
+      ],
+      "count": 6,
+      "hash": "4504ba8a7f6742b5",
+      "added": 1798541131,
+      "official": true
     },
     {
       "id": "the-croods-bie7an",

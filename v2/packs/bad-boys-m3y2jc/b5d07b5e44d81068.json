@@ -1,0 +1,121 @@
+{
+  "version": 2,
+  "id": "bad-boys-m3y2jc",
+  "hash": "b5d07b5e44d81068",
+  "name": "Bad Boys",
+  "author": "prajwal-svm",
+  "license": "CC0-1.0",
+  "tags": [
+    "bad-boys",
+    "movies",
+    "action",
+    "miami",
+    "folder"
+  ],
+  "skins": [
+    {
+      "file": "01-bad-boys-vertical.webp",
+      "name": "Bad Boys (Vertical)",
+      "tags": [
+        "bad-boys",
+        "action",
+        "folder"
+      ],
+      "sha256": "5b4d83daa2bf146ceda5e642a3225c5116aed809d0cc851cea5cc79c8f7f3795",
+      "bytes": 704662,
+      "w": 1024,
+      "h": 1024
+    },
+    {
+      "file": "02-bad-boys-2-horizontal.webp",
+      "name": "Bad Boys II (Horizontal)",
+      "tags": [
+        "bad-boys",
+        "action",
+        "folder"
+      ],
+      "sha256": "890a806bdbe7fd74820e23e038eb803ccdd4a09002258b9f726a4e58f977ef9e",
+      "bytes": 718532,
+      "w": 1024,
+      "h": 1024
+    },
+    {
+      "file": "03-bad-boys-for-life-vertical.webp",
+      "name": "Bad Boys for Life (Vertical)",
+      "tags": [
+        "bad-boys",
+        "action",
+        "folder"
+      ],
+      "sha256": "c65258abdf7f37ceaaca916f5ecc3c6a1290e1d7bae5da4f0ece9a637af6b264",
+      "bytes": 677726,
+      "w": 1024,
+      "h": 1024
+    },
+    {
+      "file": "04-bad-boys-ride-or-die-horizontal.webp",
+      "name": "Bad Boys: Ride or Die (Horizontal)",
+      "tags": [
+        "bad-boys",
+        "action",
+        "folder"
+      ],
+      "sha256": "8d623b83a689da50396190d54fba9abc017592009a18f0e7b10f0673b995931d",
+      "bytes": 567294,
+      "w": 1024,
+      "h": 1024
+    },
+    {
+      "file": "05-bad-boys-horizontal.webp",
+      "name": "Bad Boys (Horizontal)",
+      "tags": [
+        "bad-boys",
+        "action",
+        "folder"
+      ],
+      "sha256": "b069de0beb6b54ab2e2de619b2be15d163c2606e91e0a79824097f52cc6065f2",
+      "bytes": 673004,
+      "w": 1024,
+      "h": 1024
+    },
+    {
+      "file": "06-bad-boys-2-vertical.webp",
+      "name": "Bad Boys II (Vertical)",
+      "tags": [
+        "bad-boys",
+        "action",
+        "folder"
+      ],
+      "sha256": "d6c3c86750363c209ac5df2387e4d2e1ff3ae654bbc67a5202c6d05ff3a1b400",
+      "bytes": 740516,
+      "w": 1024,
+      "h": 1024
+    },
+    {
+      "file": "07-bad-boys-for-life-horizontal.webp",
+      "name": "Bad Boys for Life (Horizontal)",
+      "tags": [
+        "bad-boys",
+        "action",
+        "folder"
+      ],
+      "sha256": "876d78eb7102e4c093da41374d11959b47e4875f4260af08e0a8933a44374de3",
+      "bytes": 686738,
+      "w": 1024,
+      "h": 1024
+    },
+    {
+      "file": "08-bad-boys-ride-or-die-vertical.webp",
+      "name": "Bad Boys: Ride or Die (Vertical)",
+      "tags": [
+        "bad-boys",
+        "action",
+        "folder"
+      ],
+      "sha256": "f410f900700b46116f62fcdac8796be27c46929953f6c71dd374f2286294f572",
+      "bytes": 531598,
+      "w": 1024,
+      "h": 1024
+    }
+  ]
+}
