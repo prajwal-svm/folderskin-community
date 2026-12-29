@@ -1,0 +1,95 @@
+{
+  "version": 2,
+  "id": "madagascar-collection-g75gar",
+  "hash": "721cf253d78b1db3",
+  "name": "Madagascar Collection",
+  "author": "prajwal-svm",
+  "license": "CC0-1.0",
+  "tags": [
+    "madagascar",
+    "movies",
+    "animation",
+    "animals",
+    "folder"
+  ],
+  "skins": [
+    {
+      "file": "01-madagascar-zoo-vertical.webp",
+      "name": "Madagascar (Vertical)",
+      "tags": [
+        "madagascar",
+        "animation",
+        "folder"
+      ],
+      "sha256": "83056bd4748b2133f6d6cb5a2fdfa6e93a502f885e654594d358b03357310587",
+      "bytes": 753622,
+      "w": 1024,
+      "h": 1024
+    },
+    {
+      "file": "02-escape-2-africa-horizontal.webp",
+      "name": "Escape 2 Africa (Horizontal)",
+      "tags": [
+        "madagascar",
+        "animation",
+        "folder"
+      ],
+      "sha256": "dbf3438a1957945bfdd2ee731e48827c61f7ddf3a9631a89adecf0d2d7f4e10d",
+      "bytes": 724318,
+      "w": 1024,
+      "h": 1024
+    },
+    {
+      "file": "03-europes-most-wanted-vertical.webp",
+      "name": "Europe's Most Wanted (Vertical)",
+      "tags": [
+        "madagascar",
+        "animation",
+        "folder"
+      ],
+      "sha256": "c8be76bc42515ea6bbe1d0986a0fcef977576b6ebc48b7b108f001f62c0fe713",
+      "bytes": 740032,
+      "w": 1024,
+      "h": 1024
+    },
+    {
+      "file": "04-madagascar-zoo-horizontal.webp",
+      "name": "Madagascar (Horizontal)",
+      "tags": [
+        "madagascar",
+        "animation",
+        "folder"
+      ],
+      "sha256": "e3fdf410e0033bee0633bf78fe4f6a4a6e62a28b207a3b8da2d0653ac9fc59e4",
+      "bytes": 750264,
+      "w": 1024,
+      "h": 1024
+    },
+    {
+      "file": "05-escape-2-africa-vertical.webp",
+      "name": "Escape 2 Africa (Vertical)",
+      "tags": [
+        "madagascar",
+        "animation",
+        "folder"
+      ],
+      "sha256": "bfe9d88421f2354487541d795f57764c2f9d15a7f64fe3c25f0287dae0dcfdaa",
+      "bytes": 761172,
+      "w": 1024,
+      "h": 1024
+    },
+    {
+      "file": "06-europes-most-wanted-horizontal.webp",
+      "name": "Europe's Most Wanted (Horizontal)",
+      "tags": [
+        "madagascar",
+        "animation",
+        "folder"
+      ],
+      "sha256": "2b819d62ccbb585bf333260d423c6e60e03e3d81568e5aefdfb9039d9076c4a7",
+      "bytes": 740002,
+      "w": 1024,
+      "h": 1024
+    }
+  ]
+}

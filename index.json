@@ -1593,6 +1593,23 @@
       "official": true
     },
     {
+      "id": "dune-prophecy-enlvlc",
+      "name": "Dune Prophecy",
+      "author": "prajwal-svm",
+      "license": "CC0-1.0",
+      "tags": [
+        "dune",
+        "tv",
+        "scifi",
+        "drama",
+        "folder"
+      ],
+      "count": 4,
+      "hash": "bca5e16568d2fe3d",
+      "added": 1798525003,
+      "official": true
+    },
+    {
       "id": "electronics-workbench-xwrxam",
       "name": "Electronics Workbench",
       "author": "prajwal-svm",
@@ -2260,6 +2277,23 @@
       "official": true
     },
     {
+      "id": "lego-5ijefg",
+      "name": "Lego",
+      "author": "prajwal-svm",
+      "license": "CC0-1.0",
+      "tags": [
+        "lego",
+        "movies",
+        "animation",
+        "bricks",
+        "folder"
+      ],
+      "count": 10,
+      "hash": "c825b09b6fa3c063",
+      "added": 1798525003,
+      "official": true
+    },
+    {
       "id": "light-academia-3kkjoo",
       "name": "Light Academia",
       "author": "prajwal-svm",
@@ -2323,6 +2357,23 @@
       "count": 15,
       "hash": "050b81a26c603abf",
       "added": 1798520127,
+      "official": true
+    },
+    {
+      "id": "madagascar-collection-g75gar",
+      "name": "Madagascar Collection",
+      "author": "prajwal-svm",
+      "license": "CC0-1.0",
+      "tags": [
+        "madagascar",
+        "movies",
+        "animation",
+        "animals",
+        "folder"
+      ],
+      "count": 6,
+      "hash": "721cf253d78b1db3",
+      "added": 1798525003,
       "official": true
     },
     {
@@ -3661,6 +3712,23 @@
       "count": 40,
       "hash": "1cf251e9fdc2d2b0",
       "added": 1798354721,
+      "official": true
+    },
+    {
+      "id": "toy-story-74cvhw",
+      "name": "Toy Story",
+      "author": "prajwal-svm",
+      "license": "CC0-1.0",
+      "tags": [
+        "toy-story",
+        "movies",
+        "animation",
+        "pixar",
+        "folder"
+      ],
+      "count": 10,
+      "hash": "bb58a6c88b75200b",
+      "added": 1798525003,
       "official": true
     },
     {

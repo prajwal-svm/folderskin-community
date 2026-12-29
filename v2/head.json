@@ -1,12 +1,12 @@
 {
   "version": 2,
-  "generation": "b5178bc7883d5eec",
-  "packs": 101,
-  "skins": 2661,
+  "generation": "b36083179f83634e",
+  "packs": 105,
+  "skins": 2691,
   "catalog": {
-    "url": "catalog/b5178bc7883d5eec.sqlite.gz",
-    "sha256": "1f979ac652254b4e19d79bc212d389ac7882c5447a4b89d4a342dded0da78581",
-    "bytes": 345515
+    "url": "catalog/b36083179f83634e.sqlite.gz",
+    "sha256": "5f4bbd48dc758fb08694bc9bfc1310615ea1286bb123f327dfccdf6604f88448",
+    "bytes": 344892
   },
   "featured": [
     "illustrated-premium-q5ra4y",
@@ -75,7 +75,11 @@
     "dune-3-vmedzb",
     "ray-gunn-m5wogy",
     "stargate-jr3pvn",
-    "ice-age-pyfrmz"
+    "ice-age-pyfrmz",
+    "madagascar-collection-g75gar",
+    "toy-story-74cvhw",
+    "lego-5ijefg",
+    "dune-prophecy-enlvlc"
   ],
   "official": [
     "adventure-time-2wzifa",
@@ -150,7 +154,11 @@
     "dune-3-vmedzb",
     "ray-gunn-m5wogy",
     "stargate-jr3pvn",
-    "ice-age-pyfrmz"
+    "ice-age-pyfrmz",
+    "madagascar-collection-g75gar",
+    "toy-story-74cvhw",
+    "lego-5ijefg",
+    "dune-prophecy-enlvlc"
   ],
   "mirrors": [
     "https://packs.folderskin.app"

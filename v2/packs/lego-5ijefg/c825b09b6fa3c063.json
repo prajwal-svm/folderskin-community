@@ -1,0 +1,147 @@
+{
+  "version": 2,
+  "id": "lego-5ijefg",
+  "hash": "c825b09b6fa3c063",
+  "name": "Lego",
+  "author": "prajwal-svm",
+  "license": "CC0-1.0",
+  "tags": [
+    "lego",
+    "movies",
+    "animation",
+    "bricks",
+    "folder"
+  ],
+  "skins": [
+    {
+      "file": "01-lego-batman-movie-vertical.webp",
+      "name": "The LEGO Batman Movie (Vertical)",
+      "tags": [
+        "lego",
+        "animation",
+        "folder"
+      ],
+      "sha256": "f50fe5b37e19e3bff199d8f9b392eec4e166c833d4c87db9b7aa12cf5fb0474d",
+      "bytes": 768784,
+      "w": 1024,
+      "h": 1024
+    },
+    {
+      "file": "02-lego-ninjago-movie-horizontal.webp",
+      "name": "The LEGO Ninjago Movie (Horizontal)",
+      "tags": [
+        "lego",
+        "animation",
+        "folder"
+      ],
+      "sha256": "3fcc8f1fb3c5b65d2eae2f0188367fdd72909853f0532a1da077523bddd152dc",
+      "bytes": 889780,
+      "w": 1024,
+      "h": 1024
+    },
+    {
+      "file": "03-lego-movie-2-vertical.webp",
+      "name": "The LEGO Movie 2 (Vertical)",
+      "tags": [
+        "lego",
+        "animation",
+        "folder"
+      ],
+      "sha256": "d8db3247a6ee7a4a95249e71ff5e676a9fc15499e0a87d70a8e4f0e1e3c404ab",
+      "bytes": 787766,
+      "w": 1024,
+      "h": 1024
+    },
+    {
+      "file": "04-lego-movie-horizontal.webp",
+      "name": "The LEGO Movie (Horizontal)",
+      "tags": [
+        "lego",
+        "animation",
+        "folder"
+      ],
+      "sha256": "7cde046b91de9c68d5f45c714140636ecc4826b0dab4e2b912eb509272927c15",
+      "bytes": 794326,
+      "w": 1024,
+      "h": 1024
+    },
+    {
+      "file": "05-lego-dc-super-heroes-vertical.webp",
+      "name": "DC Super Heroes Unite (Vertical)",
+      "tags": [
+        "lego",
+        "animation",
+        "folder"
+      ],
+      "sha256": "0f2eab8dda2f631ec3126f0c7306f6b1ca21838d46b77b9711dd727b56cfc6a3",
+      "bytes": 738562,
+      "w": 1024,
+      "h": 1024
+    },
+    {
+      "file": "06-lego-dc-super-heroes-horizontal.webp",
+      "name": "DC Super Heroes Unite (Horizontal)",
+      "tags": [
+        "lego",
+        "animation",
+        "folder"
+      ],
+      "sha256": "8b9671baa18d6f1f79a1080ba985b52c73891a2d60eee658c0b59e7dd28cd915",
+      "bytes": 701032,
+      "w": 1024,
+      "h": 1024
+    },
+    {
+      "file": "07-lego-movie-vertical.webp",
+      "name": "The LEGO Movie (Vertical)",
+      "tags": [
+        "lego",
+        "animation",
+        "folder"
+      ],
+      "sha256": "17ee803391c1c0bbde3de2a9941f732294f7244e93ae174fc522f05fbee7736c",
+      "bytes": 814374,
+      "w": 1024,
+      "h": 1024
+    },
+    {
+      "file": "08-lego-batman-movie-horizontal.webp",
+      "name": "The LEGO Batman Movie (Horizontal)",
+      "tags": [
+        "lego",
+        "animation",
+        "folder"
+      ],
+      "sha256": "417c9e46120ee973cbf0f964c522cd2e8a448b582398363d61be78b3ce5cf51d",
+      "bytes": 744062,
+      "w": 1024,
+      "h": 1024
+    },
+    {
+      "file": "09-lego-ninjago-movie-vertical.webp",
+      "name": "The LEGO Ninjago Movie (Vertical)",
+      "tags": [
+        "lego",
+        "animation",
+        "folder"
+      ],
+      "sha256": "ab72d355ae4007a0253f229ae76884a7b8ed136f6d01f35b29647e6c69dc8cd7",
+      "bytes": 915180,
+      "w": 1024,
+      "h": 1024
+    },
+    {
+      "file": "10-lego-movie-2-horizontal.webp",
+      "name": "The LEGO Movie 2 (Horizontal)",
+      "tags": [
+        "lego",
+        "animation",
+        "folder"
+      ],
+      "sha256": "8f2a64e47a3d7ccbac6cb615f9513cb0d33ab2350b6c9b75965d9da1d2787464",
+      "bytes": 750312,
+      "w": 1024,
+      "h": 1024
+    }
+  ]
+}

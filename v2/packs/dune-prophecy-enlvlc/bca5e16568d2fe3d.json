@@ -1,0 +1,69 @@
+{
+  "version": 2,
+  "id": "dune-prophecy-enlvlc",
+  "hash": "bca5e16568d2fe3d",
+  "name": "Dune Prophecy",
+  "author": "prajwal-svm",
+  "license": "CC0-1.0",
+  "tags": [
+    "dune",
+    "tv",
+    "scifi",
+    "drama",
+    "folder"
+  ],
+  "skins": [
+    {
+      "file": "01-prophecy-ensemble-vertical.webp",
+      "name": "Prophecy Ensemble (Vertical)",
+      "tags": [
+        "dune",
+        "scifi",
+        "folder"
+      ],
+      "sha256": "aaaf749208c1fef9cae515e307cae8263d3639850d47263c8420072f09360333",
+      "bytes": 647956,
+      "w": 1024,
+      "h": 1024
+    },
+    {
+      "file": "02-sisterhood-veil-vertical.webp",
+      "name": "Sisterhood Veil (Vertical)",
+      "tags": [
+        "dune",
+        "scifi",
+        "folder"
+      ],
+      "sha256": "ca1f6df6071a43b402e70139a6b2aa7f069b2203399bd487cbf94f2ac7f512cb",
+      "bytes": 574708,
+      "w": 1024,
+      "h": 1024
+    },
+    {
+      "file": "03-prophecy-ensemble-horizontal.webp",
+      "name": "Prophecy Ensemble (Horizontal)",
+      "tags": [
+        "dune",
+        "scifi",
+        "folder"
+      ],
+      "sha256": "85c8266071d8f3df32b788dd678f5c9d2514b817ca1293010f4b3ecdcc80d90e",
+      "bytes": 598646,
+      "w": 1024,
+      "h": 1024
+    },
+    {
+      "file": "04-sisterhood-veil-horizontal.webp",
+      "name": "Sisterhood Veil (Horizontal)",
+      "tags": [
+        "dune",
+        "scifi",
+        "folder"
+      ],
+      "sha256": "8452c4174a39834c26a6acf09b3a30e732a1c7935cd6687b1e8de2bd0d79d068",
+      "bytes": 560604,
+      "w": 1024,
+      "h": 1024
+    }
+  ]
+}
