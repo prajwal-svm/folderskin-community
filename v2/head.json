@@ -1,14 +1,17 @@
 {
   "version": 2,
-  "generation": "ea4aac916196bd42",
-  "packs": 117,
-  "skins": 2791,
+  "generation": "8cf6e9618cda3f26",
+  "packs": 120,
+  "skins": 2881,
   "catalog": {
-    "url": "catalog/ea4aac916196bd42.sqlite.gz",
-    "sha256": "8133e308f117abbe6d40b771b208226c8b8398e5bcdee0137bb649c2201d3d8d",
-    "bytes": 352620
+    "url": "catalog/8cf6e9618cda3f26.sqlite.gz",
+    "sha256": "fdf6c0abae16bedba33b65f496f1f2cbf24c66972dde1d8f1f58d22dcb84a14b",
+    "bytes": 357027
   },
   "featured": [
+    "glassy-tinted-glass-3eqqdp",
+    "glassy-clear-glass-tfoqm7",
+    "glassy-glass-file-milgup",
     "illustrated-premium-q5ra4y",
     "cyberpunk-2077-xkyahi",
     "gta-vi-dvtltx",
@@ -129,6 +132,9 @@
     "dune-prophecy-enlvlc",
     "futuristic-mpv2x6",
     "game-of-thrones-eyfq7v",
+    "glassy-clear-glass-tfoqm7",
+    "glassy-glass-file-milgup",
+    "glassy-tinted-glass-3eqqdp",
     "greek-art-djsofb",
     "groovy-peace-tms2pj",
     "gta-vi-dvtltx",

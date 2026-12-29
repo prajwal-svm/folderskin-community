@@ -1,0 +1,407 @@
+{
+  "version": 2,
+  "id": "glassy-clear-glass-tfoqm7",
+  "hash": "c975478c32f9cce5",
+  "name": "Glassy — Clear Glass",
+  "author": "prajwal-svm",
+  "license": "CC0-1.0",
+  "tags": [
+    "glass",
+    "clear-glass",
+    "translucent",
+    "frosted",
+    "folder"
+  ],
+  "skins": [
+    {
+      "file": "01-coral.webp",
+      "name": "Coral (Clear Glass)",
+      "tags": [
+        "glass",
+        "coral",
+        "folder"
+      ],
+      "sha256": "17d42e9e44de618ab4ff0e7adecb2f42736f7e9140e1da628e137d3f29ab7206",
+      "bytes": 199618,
+      "w": 1024,
+      "h": 1024
+    },
+    {
+      "file": "02-lilac.webp",
+      "name": "Lilac (Clear Glass)",
+      "tags": [
+        "glass",
+        "lilac",
+        "folder"
+      ],
+      "sha256": "8c46dbae0506fd7b9bd5c6f7d8d4c2d42d49e001b66f2dcfc21f1ca0b648d644",
+      "bytes": 196766,
+      "w": 1024,
+      "h": 1024
+    },
+    {
+      "file": "03-aqua.webp",
+      "name": "Aqua (Clear Glass)",
+      "tags": [
+        "glass",
+        "aqua",
+        "folder"
+      ],
+      "sha256": "8c09665c0e1d4febf72fe2762e3ce0838f95b11133462470df2b1612210aa8dd",
+      "bytes": 199136,
+      "w": 1024,
+      "h": 1024
+    },
+    {
+      "file": "04-peach.webp",
+      "name": "Peach (Clear Glass)",
+      "tags": [
+        "glass",
+        "peach",
+        "folder"
+      ],
+      "sha256": "54052f892519b2f172d5f924f5d3746dc5f03124fdee7b765cb1132a88e23fa0",
+      "bytes": 200380,
+      "w": 1024,
+      "h": 1024
+    },
+    {
+      "file": "05-blush.webp",
+      "name": "Blush (Clear Glass)",
+      "tags": [
+        "glass",
+        "blush",
+        "folder"
+      ],
+      "sha256": "e736d919d09a62f14a2327621e93a27c93f6a4043597e05b9c75f52e8953fd0b",
+      "bytes": 199918,
+      "w": 1024,
+      "h": 1024
+    },
+    {
+      "file": "06-rose.webp",
+      "name": "Rose (Clear Glass)",
+      "tags": [
+        "glass",
+        "rose",
+        "folder"
+      ],
+      "sha256": "5dd400548975135eebb2fc8337efe7d02eb759831cdf0c9b2ef3879c3ebe89c4",
+      "bytes": 199878,
+      "w": 1024,
+      "h": 1024
+    },
+    {
+      "file": "07-apricot.webp",
+      "name": "Apricot (Clear Glass)",
+      "tags": [
+        "glass",
+        "apricot",
+        "folder"
+      ],
+      "sha256": "572d60f4b6317e0a0f54031ef5c4f8e89b50e2d78faedaaccaf557b41a231836",
+      "bytes": 199078,
+      "w": 1024,
+      "h": 1024
+    },
+    {
+      "file": "08-butter.webp",
+      "name": "Butter (Clear Glass)",
+      "tags": [
+        "glass",
+        "butter",
+        "folder"
+      ],
+      "sha256": "d3b10334330830526713cb5523b16a269ef45d778f896e05b1881cb88f7392d9",
+      "bytes": 199398,
+      "w": 1024,
+      "h": 1024
+    },
+    {
+      "file": "09-sand.webp",
+      "name": "Sand (Clear Glass)",
+      "tags": [
+        "glass",
+        "sand",
+        "folder"
+      ],
+      "sha256": "4dc3680a591e79543feda18916f44a297d4a35d3f5e9433c4c5d5e5c3fe23fe2",
+      "bytes": 199262,
+      "w": 1024,
+      "h": 1024
+    },
+    {
+      "file": "10-lime.webp",
+      "name": "Lime (Clear Glass)",
+      "tags": [
+        "glass",
+        "lime",
+        "folder"
+      ],
+      "sha256": "8e841948b75ca5c74b51d176dbd03e25705d0be9d4cec57c5f0963de38133028",
+      "bytes": 199500,
+      "w": 1024,
+      "h": 1024
+    },
+    {
+      "file": "11-matcha.webp",
+      "name": "Matcha (Clear Glass)",
+      "tags": [
+        "glass",
+        "matcha",
+        "folder"
+      ],
+      "sha256": "05f0c9c55877944ddda71b9f5eb09f496b9daedce96507ad2f07a071d9585104",
+      "bytes": 199944,
+      "w": 1024,
+      "h": 1024
+    },
+    {
+      "file": "12-sage.webp",
+      "name": "Sage (Clear Glass)",
+      "tags": [
+        "glass",
+        "sage",
+        "folder"
+      ],
+      "sha256": "7fc44177e7992936c4f7d0fc6165cde755394f441ff57c953f53cd3a9e8c5653",
+      "bytes": 197852,
+      "w": 1024,
+      "h": 1024
+    },
+    {
+      "file": "13-mint.webp",
+      "name": "Mint (Clear Glass)",
+      "tags": [
+        "glass",
+        "mint",
+        "folder"
+      ],
+      "sha256": "f2a42281a413e5c3736e527664ec57a6dcc8aab5dc9417ff9f1f9cdb69aab0bc",
+      "bytes": 199768,
+      "w": 1024,
+      "h": 1024
+    },
+    {
+      "file": "14-sky.webp",
+      "name": "Sky (Clear Glass)",
+      "tags": [
+        "glass",
+        "sky",
+        "folder"
+      ],
+      "sha256": "efe482e57cb4c407a4b7ac1946f1071902b2dfa51b41186a5f333c8ea20a7cb4",
+      "bytes": 198884,
+      "w": 1024,
+      "h": 1024
+    },
+    {
+      "file": "15-periwinkle.webp",
+      "name": "Periwinkle (Clear Glass)",
+      "tags": [
+        "glass",
+        "periwinkle",
+        "folder"
+      ],
+      "sha256": "de47374f92fd70fa286952ac288e271a917f2b362a217d29732f766a2f6e057f",
+      "bytes": 196092,
+      "w": 1024,
+      "h": 1024
+    },
+    {
+      "file": "16-orchid.webp",
+      "name": "Orchid (Clear Glass)",
+      "tags": [
+        "glass",
+        "orchid",
+        "folder"
+      ],
+      "sha256": "a2f6403a3b94ba7835db6499804f92916c8df99431498a06dc69d01e66291617",
+      "bytes": 196420,
+      "w": 1024,
+      "h": 1024
+    },
+    {
+      "file": "17-mauve.webp",
+      "name": "Mauve (Clear Glass)",
+      "tags": [
+        "glass",
+        "mauve",
+        "folder"
+      ],
+      "sha256": "1676f805441e956fc6b59b49e06a127ce688c3cf43f926732f9b5c08a1026afc",
+      "bytes": 197846,
+      "w": 1024,
+      "h": 1024
+    },
+    {
+      "file": "18-pearl.webp",
+      "name": "Pearl (Clear Glass)",
+      "tags": [
+        "glass",
+        "pearl",
+        "folder"
+      ],
+      "sha256": "ac94c0b2df7b8ddb371a6045eb7d5598fd839edf4897f93ef11614352534bd14",
+      "bytes": 192502,
+      "w": 1024,
+      "h": 1024
+    },
+    {
+      "file": "19-cherry.webp",
+      "name": "Cherry (Clear Glass)",
+      "tags": [
+        "glass",
+        "cherry",
+        "folder"
+      ],
+      "sha256": "bf943acc876f963a6830fe4dbb825709dcc338fa5b90e5edc586bd24aae93d4b",
+      "bytes": 201664,
+      "w": 1024,
+      "h": 1024
+    },
+    {
+      "file": "20-tangerine.webp",
+      "name": "Tangerine (Clear Glass)",
+      "tags": [
+        "glass",
+        "tangerine",
+        "folder"
+      ],
+      "sha256": "620eb75103f89fd575f356e383ccbfef1276639e260a9769f0fd4d6c9be18c14",
+      "bytes": 202226,
+      "w": 1024,
+      "h": 1024
+    },
+    {
+      "file": "21-mustard.webp",
+      "name": "Mustard (Clear Glass)",
+      "tags": [
+        "glass",
+        "mustard",
+        "folder"
+      ],
+      "sha256": "cb149e453338f9c66b5f3dde92894e4bf06350b7ec0ccbfadf04025ef2f9652d",
+      "bytes": 200036,
+      "w": 1024,
+      "h": 1024
+    },
+    {
+      "file": "22-olive.webp",
+      "name": "Olive (Clear Glass)",
+      "tags": [
+        "glass",
+        "olive",
+        "folder"
+      ],
+      "sha256": "092407f23cc32150c5977f3df72c70068e016c6af20d9c315c070c4847989fda",
+      "bytes": 200488,
+      "w": 1024,
+      "h": 1024
+    },
+    {
+      "file": "23-forest.webp",
+      "name": "Forest (Clear Glass)",
+      "tags": [
+        "glass",
+        "forest",
+        "folder"
+      ],
+      "sha256": "d418f1dd9f42ea18c3da9d1fd592575a7a992f040b7783f282d85fe53a0b5970",
+      "bytes": 200492,
+      "w": 1024,
+      "h": 1024
+    },
+    {
+      "file": "24-teal.webp",
+      "name": "Teal (Clear Glass)",
+      "tags": [
+        "glass",
+        "teal",
+        "folder"
+      ],
+      "sha256": "7b6e6a1672432417084a050331c66b6d9ff852be4924efd44b1aec9dc59bbcc5",
+      "bytes": 198800,
+      "w": 1024,
+      "h": 1024
+    },
+    {
+      "file": "25-denim.webp",
+      "name": "Denim (Clear Glass)",
+      "tags": [
+        "glass",
+        "denim",
+        "folder"
+      ],
+      "sha256": "59c7e845900575ffee131968044afb759ed283c3c8c255e5b221371a13466e8b",
+      "bytes": 198146,
+      "w": 1024,
+      "h": 1024
+    },
+    {
+      "file": "26-navy.webp",
+      "name": "Navy (Clear Glass)",
+      "tags": [
+        "glass",
+        "navy",
+        "folder"
+      ],
+      "sha256": "595d9ec440aa8293e54bd2372176dfefc51281da2cd5a953807d9370a46b9eeb",
+      "bytes": 199478,
+      "w": 1024,
+      "h": 1024
+    },
+    {
+      "file": "27-plum.webp",
+      "name": "Plum (Clear Glass)",
+      "tags": [
+        "glass",
+        "plum",
+        "folder"
+      ],
+      "sha256": "639169a34ddaa52cc40a3fd676c4994ccc3d6a72e3688ccedbc814868ffe4070",
+      "bytes": 200222,
+      "w": 1024,
+      "h": 1024
+    },
+    {
+      "file": "28-cocoa.webp",
+      "name": "Cocoa (Clear Glass)",
+      "tags": [
+        "glass",
+        "cocoa",
+        "folder"
+      ],
+      "sha256": "9f650b0c8b42ee72478fd7891fc649a760aee2122f53e4bc951ae810cc4f3660",
+      "bytes": 201042,
+      "w": 1024,
+      "h": 1024
+    },
+    {
+      "file": "29-stone.webp",
+      "name": "Stone (Clear Glass)",
+      "tags": [
+        "glass",
+        "stone",
+        "folder"
+      ],
+      "sha256": "a3dc7a48d901a54b339ac7fe209c8529483a2e08d925433f24c73459e9ca015f",
+      "bytes": 198632,
+      "w": 1024,
+      "h": 1024
+    },
+    {
+      "file": "30-graphite.webp",
+      "name": "Graphite (Clear Glass)",
+      "tags": [
+        "glass",
+        "graphite",
+        "folder"
+      ],
+      "sha256": "bde46fdea9c64c909407ed4383f219ba43dc9221c3544634620592a5d0f210a7",
+      "bytes": 198052,
+      "w": 1024,
+      "h": 1024
+    }
+  ]
+}

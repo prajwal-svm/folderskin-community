@@ -1,0 +1,407 @@
+{
+  "version": 2,
+  "id": "glassy-tinted-glass-3eqqdp",
+  "hash": "8a5c3ae422cfea95",
+  "name": "Glassy — Tinted Glass",
+  "author": "prajwal-svm",
+  "license": "CC0-1.0",
+  "tags": [
+    "glass",
+    "tinted-glass",
+    "translucent",
+    "pastel",
+    "folder"
+  ],
+  "skins": [
+    {
+      "file": "01-sky.webp",
+      "name": "Sky (Tinted Glass)",
+      "tags": [
+        "glass",
+        "sky",
+        "folder"
+      ],
+      "sha256": "30077b3a233623c28a9a52adc25967ec7ff9fb6a85d7cae25bb80362504bb236",
+      "bytes": 276902,
+      "w": 1024,
+      "h": 1024
+    },
+    {
+      "file": "02-coral.webp",
+      "name": "Coral (Tinted Glass)",
+      "tags": [
+        "glass",
+        "coral",
+        "folder"
+      ],
+      "sha256": "c3bcbbf393d5961dc33473e73c24e244e10d22cc774f69f4333166091f8a64a9",
+      "bytes": 276676,
+      "w": 1024,
+      "h": 1024
+    },
+    {
+      "file": "03-butter.webp",
+      "name": "Butter (Tinted Glass)",
+      "tags": [
+        "glass",
+        "butter",
+        "folder"
+      ],
+      "sha256": "35d0caa42c2bdef161952798119b4685fc099519989d80e64cea4279f0f72b29",
+      "bytes": 276048,
+      "w": 1024,
+      "h": 1024
+    },
+    {
+      "file": "04-mint.webp",
+      "name": "Mint (Tinted Glass)",
+      "tags": [
+        "glass",
+        "mint",
+        "folder"
+      ],
+      "sha256": "5b2e22539d29c691176705c5b99ab182658592aa46a45680e0956a1b49962601",
+      "bytes": 274638,
+      "w": 1024,
+      "h": 1024
+    },
+    {
+      "file": "05-blush.webp",
+      "name": "Blush (Tinted Glass)",
+      "tags": [
+        "glass",
+        "blush",
+        "folder"
+      ],
+      "sha256": "d5e9b3b6c97d377759abde6c97411d5c212359c5b951b494cce7c9ac9019bc62",
+      "bytes": 275588,
+      "w": 1024,
+      "h": 1024
+    },
+    {
+      "file": "06-rose.webp",
+      "name": "Rose (Tinted Glass)",
+      "tags": [
+        "glass",
+        "rose",
+        "folder"
+      ],
+      "sha256": "72230484e10d083b95f8de31a93febda9783ccc7e4823fb857d7cc05ad067371",
+      "bytes": 278578,
+      "w": 1024,
+      "h": 1024
+    },
+    {
+      "file": "07-peach.webp",
+      "name": "Peach (Tinted Glass)",
+      "tags": [
+        "glass",
+        "peach",
+        "folder"
+      ],
+      "sha256": "8b4c542b789118f692766ee137228ad0147006880db037b75cb8e60b999aadef",
+      "bytes": 273852,
+      "w": 1024,
+      "h": 1024
+    },
+    {
+      "file": "08-apricot.webp",
+      "name": "Apricot (Tinted Glass)",
+      "tags": [
+        "glass",
+        "apricot",
+        "folder"
+      ],
+      "sha256": "3b997277df04acf6938226b4295722fe80ddf028804a1fc48595fe19074c9016",
+      "bytes": 276828,
+      "w": 1024,
+      "h": 1024
+    },
+    {
+      "file": "09-sand.webp",
+      "name": "Sand (Tinted Glass)",
+      "tags": [
+        "glass",
+        "sand",
+        "folder"
+      ],
+      "sha256": "a9283873356f60bc3213eb3612842f07225636ce1e6cdd07dc9d1741e5baff95",
+      "bytes": 275414,
+      "w": 1024,
+      "h": 1024
+    },
+    {
+      "file": "10-lime.webp",
+      "name": "Lime (Tinted Glass)",
+      "tags": [
+        "glass",
+        "lime",
+        "folder"
+      ],
+      "sha256": "d3d21e7bc49bff61cfa8a1a3fc0e3aaba6966f8ecd13cfa86fa7faabe0e13a17",
+      "bytes": 275740,
+      "w": 1024,
+      "h": 1024
+    },
+    {
+      "file": "11-matcha.webp",
+      "name": "Matcha (Tinted Glass)",
+      "tags": [
+        "glass",
+        "matcha",
+        "folder"
+      ],
+      "sha256": "3bfff8711f0c81cc00178292f20d863cc03861805b1bf4b6628bf29b5e2a68b2",
+      "bytes": 275588,
+      "w": 1024,
+      "h": 1024
+    },
+    {
+      "file": "12-sage.webp",
+      "name": "Sage (Tinted Glass)",
+      "tags": [
+        "glass",
+        "sage",
+        "folder"
+      ],
+      "sha256": "f857049a3f5846e35df23abd55c47c5929b6195caad77c47ceb1c5c86ca70de3",
+      "bytes": 275024,
+      "w": 1024,
+      "h": 1024
+    },
+    {
+      "file": "13-aqua.webp",
+      "name": "Aqua (Tinted Glass)",
+      "tags": [
+        "glass",
+        "aqua",
+        "folder"
+      ],
+      "sha256": "ce2c5891c9f2ef8f2a0974a3467018dd8b30cc00c1172a949c646875597738e4",
+      "bytes": 276332,
+      "w": 1024,
+      "h": 1024
+    },
+    {
+      "file": "14-periwinkle.webp",
+      "name": "Periwinkle (Tinted Glass)",
+      "tags": [
+        "glass",
+        "periwinkle",
+        "folder"
+      ],
+      "sha256": "f413a3d364b0d87f21abbf5f4b5ba260573b6bcc0ce388438c0db84877f7c7e3",
+      "bytes": 278250,
+      "w": 1024,
+      "h": 1024
+    },
+    {
+      "file": "15-lilac.webp",
+      "name": "Lilac (Tinted Glass)",
+      "tags": [
+        "glass",
+        "lilac",
+        "folder"
+      ],
+      "sha256": "519a5c46f1bf9957c867d364b6b8d1eef61fb898ef5a0dd3b6829ab698b39fc7",
+      "bytes": 275304,
+      "w": 1024,
+      "h": 1024
+    },
+    {
+      "file": "16-orchid.webp",
+      "name": "Orchid (Tinted Glass)",
+      "tags": [
+        "glass",
+        "orchid",
+        "folder"
+      ],
+      "sha256": "f4f0b30e94ec18a6a1af47be39dbb7644aa05200b49026dea5d57d910ddc2991",
+      "bytes": 277672,
+      "w": 1024,
+      "h": 1024
+    },
+    {
+      "file": "17-mauve.webp",
+      "name": "Mauve (Tinted Glass)",
+      "tags": [
+        "glass",
+        "mauve",
+        "folder"
+      ],
+      "sha256": "de77d6b28425cbb88f86673500f525e18c3ca4691f22772aa757623bfa68ccb3",
+      "bytes": 273828,
+      "w": 1024,
+      "h": 1024
+    },
+    {
+      "file": "18-pearl.webp",
+      "name": "Pearl (Tinted Glass)",
+      "tags": [
+        "glass",
+        "pearl",
+        "folder"
+      ],
+      "sha256": "a9891cab1063de6d293ef7e0faf679267aa1d4023810ad13243b973d3d477163",
+      "bytes": 274128,
+      "w": 1024,
+      "h": 1024
+    },
+    {
+      "file": "19-cherry.webp",
+      "name": "Cherry (Tinted Glass)",
+      "tags": [
+        "glass",
+        "cherry",
+        "folder"
+      ],
+      "sha256": "b19985051a493103055f0480c4970dce833f69d3989c51e86b0203fb5416b762",
+      "bytes": 277606,
+      "w": 1024,
+      "h": 1024
+    },
+    {
+      "file": "20-tangerine.webp",
+      "name": "Tangerine (Tinted Glass)",
+      "tags": [
+        "glass",
+        "tangerine",
+        "folder"
+      ],
+      "sha256": "53da98aa08adb1692faf17577a57500ebe4dde7e792ac5b39255d2859cfc7262",
+      "bytes": 277416,
+      "w": 1024,
+      "h": 1024
+    },
+    {
+      "file": "21-mustard.webp",
+      "name": "Mustard (Tinted Glass)",
+      "tags": [
+        "glass",
+        "mustard",
+        "folder"
+      ],
+      "sha256": "30146e4671f45452bcfed416e95a402e67dfd9aba735dc0c85224d9dfb4a5fda",
+      "bytes": 277472,
+      "w": 1024,
+      "h": 1024
+    },
+    {
+      "file": "22-olive.webp",
+      "name": "Olive (Tinted Glass)",
+      "tags": [
+        "glass",
+        "olive",
+        "folder"
+      ],
+      "sha256": "8908e746c4e99ab5c75f5b5bb366fcbd4eca1a5cb3e3004075d097636f89b64f",
+      "bytes": 276748,
+      "w": 1024,
+      "h": 1024
+    },
+    {
+      "file": "23-forest.webp",
+      "name": "Forest (Tinted Glass)",
+      "tags": [
+        "glass",
+        "forest",
+        "folder"
+      ],
+      "sha256": "f1efe92aca3412b74d457ef5ad382f7932218224fcad2f656424d55770cbc176",
+      "bytes": 275536,
+      "w": 1024,
+      "h": 1024
+    },
+    {
+      "file": "24-teal.webp",
+      "name": "Teal (Tinted Glass)",
+      "tags": [
+        "glass",
+        "teal",
+        "folder"
+      ],
+      "sha256": "7668455be95062d2dfc65ca1373ef2b92a2272a1f1b2a373102c52919db52111",
+      "bytes": 277690,
+      "w": 1024,
+      "h": 1024
+    },
+    {
+      "file": "25-denim.webp",
+      "name": "Denim (Tinted Glass)",
+      "tags": [
+        "glass",
+        "denim",
+        "folder"
+      ],
+      "sha256": "876f1edb84489dcc12a28a773c4f5ee12178c21da724015f7ef5704ff6241ae2",
+      "bytes": 277910,
+      "w": 1024,
+      "h": 1024
+    },
+    {
+      "file": "26-navy.webp",
+      "name": "Navy (Tinted Glass)",
+      "tags": [
+        "glass",
+        "navy",
+        "folder"
+      ],
+      "sha256": "bca9b801cfa1f4696f2a4cab90a19b583b6e65da8da2a278c341a2d40aa0b1b7",
+      "bytes": 277322,
+      "w": 1024,
+      "h": 1024
+    },
+    {
+      "file": "27-plum.webp",
+      "name": "Plum (Tinted Glass)",
+      "tags": [
+        "glass",
+        "plum",
+        "folder"
+      ],
+      "sha256": "98131e083c1465e24d9bca1ba0e5ee20065ed0088bc5fde92493b1efe20b8838",
+      "bytes": 274022,
+      "w": 1024,
+      "h": 1024
+    },
+    {
+      "file": "28-cocoa.webp",
+      "name": "Cocoa (Tinted Glass)",
+      "tags": [
+        "glass",
+        "cocoa",
+        "folder"
+      ],
+      "sha256": "0cf314e32719f2236b9421d5d4df2fea85815550e28546c90c0fed3aeb3dffce",
+      "bytes": 277984,
+      "w": 1024,
+      "h": 1024
+    },
+    {
+      "file": "29-stone.webp",
+      "name": "Stone (Tinted Glass)",
+      "tags": [
+        "glass",
+        "stone",
+        "folder"
+      ],
+      "sha256": "2be09855ccbb445606c546898b432aacd3a4e680027f29cda3027936db2152b1",
+      "bytes": 270606,
+      "w": 1024,
+      "h": 1024
+    },
+    {
+      "file": "30-graphite.webp",
+      "name": "Graphite (Tinted Glass)",
+      "tags": [
+        "glass",
+        "graphite",
+        "folder"
+      ],
+      "sha256": "c4768c90792e092e79eb25ad4f9d49ea7a7ea30a66fa837993b0c1dc753741fe",
+      "bytes": 276900,
+      "w": 1024,
+      "h": 1024
+    }
+  ]
+}
