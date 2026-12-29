@@ -1,0 +1,329 @@
+{
+  "version": 2,
+  "id": "cyberpunk-2077-xkyahi",
+  "hash": "d6c9df28726846c8",
+  "name": "Cyberpunk 2077",
+  "author": "prajwal-svm",
+  "license": "CC0-1.0",
+  "tags": [
+    "cyberpunk",
+    "gaming",
+    "scifi",
+    "neon",
+    "folder"
+  ],
+  "skins": [
+    {
+      "file": "01-night-city-ensemble-folder.webp",
+      "name": "Night City Ensemble (Folder)",
+      "tags": [
+        "cyberpunk",
+        "gaming",
+        "folder"
+      ],
+      "sha256": "b13ae386b592fb758855fb9c270d95839d670aad9ed12e1dca4e4965f82126f3",
+      "bytes": 689270,
+      "w": 1024,
+      "h": 1024
+    },
+    {
+      "file": "02-v-and-johnny-medal.webp",
+      "name": "V & Johnny Night City (Medal)",
+      "tags": [
+        "cyberpunk",
+        "gaming",
+        "medal"
+      ],
+      "sha256": "a5e3d758461c1885208f1fc5f88ec0a13691ad35c694aa9b957825d4a8734407",
+      "bytes": 694288,
+      "w": 1024,
+      "h": 1024
+    },
+    {
+      "file": "03-male-v-crimson-poster.webp",
+      "name": "V Crimson Edition (Poster)",
+      "tags": [
+        "cyberpunk",
+        "gaming",
+        "poster"
+      ],
+      "sha256": "de3921473b80e509119226d21eb90a56a9e81ddbecda80f9fa2fe5bc798c2c45",
+      "bytes": 549552,
+      "w": 1024,
+      "h": 1024
+    },
+    {
+      "file": "04-female-v-back-folder.webp",
+      "name": "Samurai Jacket Back (Folder)",
+      "tags": [
+        "cyberpunk",
+        "gaming",
+        "folder"
+      ],
+      "sha256": "c26ea41a9b94ed8620d9f4d3b1593b32ad259f01a12f22e77b676b9ee25e2735",
+      "bytes": 626658,
+      "w": 1024,
+      "h": 1024
+    },
+    {
+      "file": "05-night-city-crew-folder.webp",
+      "name": "Night City Crew & Coupe (Folder)",
+      "tags": [
+        "cyberpunk",
+        "gaming",
+        "folder"
+      ],
+      "sha256": "ffbf197877dd57bafdcae987fcd8bbd8371d7ff744c8f467dde95c528e3c211d",
+      "bytes": 727260,
+      "w": 1024,
+      "h": 1024
+    },
+    {
+      "file": "06-male-v-cyan-tab-folder.webp",
+      "name": "V Cyber-Yellow Cyan Tab (Folder)",
+      "tags": [
+        "cyberpunk",
+        "gaming",
+        "folder"
+      ],
+      "sha256": "2978a0015e6a433072301c60a5df7d2d797e77802ab1c58ba793f417bcaa6511",
+      "bytes": 635234,
+      "w": 1024,
+      "h": 1024
+    },
+    {
+      "file": "07-male-v-vertical-folder.webp",
+      "name": "V Vertical Spine (Folder)",
+      "tags": [
+        "cyberpunk",
+        "gaming",
+        "folder"
+      ],
+      "sha256": "7d7d152328345d0ceda79fa9767596f0ef0e7d2f913b674febc5930c33bee662",
+      "bytes": 602352,
+      "w": 1024,
+      "h": 1024
+    },
+    {
+      "file": "08-male-v-yellow-logo-folder.webp",
+      "name": "V Cyber-Yellow Logo (Folder)",
+      "tags": [
+        "cyberpunk",
+        "gaming",
+        "folder"
+      ],
+      "sha256": "3e8fd279f8a95e4407ef703d157b1a1dc434035a8d260d4d06fd70a0c84ea637",
+      "bytes": 627736,
+      "w": 1024,
+      "h": 1024
+    },
+    {
+      "file": "09-male-v-yellow-medal.webp",
+      "name": "V Cyber-Yellow (Medal)",
+      "tags": [
+        "cyberpunk",
+        "gaming",
+        "medal"
+      ],
+      "sha256": "0157f03a359f73e8efe23bdd090be1659772092b2203081460466d29c398db29",
+      "bytes": 601416,
+      "w": 1024,
+      "h": 1024
+    },
+    {
+      "file": "10-female-v-vertical-folder.webp",
+      "name": "Female V Vertical Spine (Folder)",
+      "tags": [
+        "cyberpunk",
+        "gaming",
+        "folder"
+      ],
+      "sha256": "73de1d60239a76120bc550eff0d44a7319b4d0a6ff801aefe9dc008ad78506ef",
+      "bytes": 627026,
+      "w": 1024,
+      "h": 1024
+    },
+    {
+      "file": "11-dual-v-kusanagi-poster.webp",
+      "name": "Dual V & Cyber Bike (Poster)",
+      "tags": [
+        "cyberpunk",
+        "gaming",
+        "poster"
+      ],
+      "sha256": "33e30a7958973a5739c6c73f540afaa7030753b2ae33df048930ee4d9b21a457",
+      "bytes": 746040,
+      "w": 1024,
+      "h": 1024
+    },
+    {
+      "file": "12-female-v-yellow-tile.webp",
+      "name": "Female V Cyber-Yellow (Tile)",
+      "tags": [
+        "cyberpunk",
+        "gaming",
+        "tile"
+      ],
+      "sha256": "9730089e73be376b4c6133118209932409e75d295a56c6824c75ab95d95530c0",
+      "bytes": 638934,
+      "w": 1024,
+      "h": 1024
+    },
+    {
+      "file": "13-v-and-johnny-yellow-folder.webp",
+      "name": "V & Johnny Yellow (Folder)",
+      "tags": [
+        "cyberpunk",
+        "gaming",
+        "folder"
+      ],
+      "sha256": "83d023847a6bf3b1b199450a235dcaaa5e6362cd8198e845f49c0b433ea8161b",
+      "bytes": 720778,
+      "w": 1024,
+      "h": 1024
+    },
+    {
+      "file": "14-male-v-cyan-banner-folder.webp",
+      "name": "V Neon Cyan Tab (Folder)",
+      "tags": [
+        "cyberpunk",
+        "gaming",
+        "folder"
+      ],
+      "sha256": "fafd9e30aaa082cc63ddb60386752eaaee3b4adf0b4206b669b50f35ab56acaa",
+      "bytes": 634356,
+      "w": 1024,
+      "h": 1024
+    },
+    {
+      "file": "15-male-v-silver-tile.webp",
+      "name": "V Chrome-Framed (Tile)",
+      "tags": [
+        "cyberpunk",
+        "gaming",
+        "tile"
+      ],
+      "sha256": "04e949b00197d4aec76a2408ea66dcaf4e200bfb4a615c2777c981a500d3fd64",
+      "bytes": 655262,
+      "w": 1024,
+      "h": 1024
+    },
+    {
+      "file": "16-male-v-mirrored-folder.webp",
+      "name": "V Alternate Pose (Folder)",
+      "tags": [
+        "cyberpunk",
+        "gaming",
+        "folder"
+      ],
+      "sha256": "751f8fd060d59879822fe1ff83e92c4628493ea6b1fa2fcca058c176e3fad3e4",
+      "bytes": 603162,
+      "w": 1024,
+      "h": 1024
+    },
+    {
+      "file": "17-v-and-johnny-logo-folder.webp",
+      "name": "V & Johnny Duo Logo (Folder)",
+      "tags": [
+        "cyberpunk",
+        "gaming",
+        "folder"
+      ],
+      "sha256": "db9427ad0cedae4d3827745d60b701fd6065f95a716ad957ce8003234733b3ab",
+      "bytes": 709750,
+      "w": 1024,
+      "h": 1024
+    },
+    {
+      "file": "18-male-v-yellow-poster.webp",
+      "name": "V Cyber-Yellow (Poster)",
+      "tags": [
+        "cyberpunk",
+        "gaming",
+        "poster"
+      ],
+      "sha256": "99b1275d10b60a883492ee58cf55a97514dba997d66d8e84f7e53f65414c4d6d",
+      "bytes": 558580,
+      "w": 1024,
+      "h": 1024
+    },
+    {
+      "file": "19-female-v-night-city-medal.webp",
+      "name": "Female V Night City (Medal)",
+      "tags": [
+        "cyberpunk",
+        "gaming",
+        "medal"
+      ],
+      "sha256": "84daa3005549dab1cf411f82401b9e14f8b042eb2c857d72a660ee745eeeb72c",
+      "bytes": 657236,
+      "w": 1024,
+      "h": 1024
+    },
+    {
+      "file": "20-female-v-back-clean-folder.webp",
+      "name": "Samurai Back Minimal (Folder)",
+      "tags": [
+        "cyberpunk",
+        "gaming",
+        "folder"
+      ],
+      "sha256": "8d53f26de6f8e97a7e7cab6531db40e41e790f3b911d561474cba55eda6538ab",
+      "bytes": 633032,
+      "w": 1024,
+      "h": 1024
+    },
+    {
+      "file": "21-female-v-back-medal.webp",
+      "name": "Samurai Jacket Back (Medal)",
+      "tags": [
+        "cyberpunk",
+        "gaming",
+        "medal"
+      ],
+      "sha256": "6fd0a1f89792a6d49afdabb057c886ac2b6338caf30862db3384c32485c3285a",
+      "bytes": 587276,
+      "w": 1024,
+      "h": 1024
+    },
+    {
+      "file": "22-night-city-ensemble-poster.webp",
+      "name": "Night City Ensemble (Poster)",
+      "tags": [
+        "cyberpunk",
+        "gaming",
+        "poster"
+      ],
+      "sha256": "87821df4eee4a02b62a390289e96ca5321dd4790359a771369282618773c29be",
+      "bytes": 723508,
+      "w": 1024,
+      "h": 1024
+    },
+    {
+      "file": "23-night-city-ensemble-medal.webp",
+      "name": "Night City Ensemble (Medal)",
+      "tags": [
+        "cyberpunk",
+        "gaming",
+        "medal"
+      ],
+      "sha256": "fa2b73625945338d56e6d6d716cc116185c7656464a528af8f9880514354d87e",
+      "bytes": 640694,
+      "w": 1024,
+      "h": 1024
+    },
+    {
+      "file": "24-male-v-clean-yellow-folder.webp",
+      "name": "V Minimal Yellow (Folder)",
+      "tags": [
+        "cyberpunk",
+        "gaming",
+        "folder"
+      ],
+      "sha256": "dbab8371d8d349111e280ff4ef957b35c95198ea3dda79c12ba49686d5835d8d",
+      "bytes": 620502,
+      "w": 1024,
+      "h": 1024
+    }
+  ]
+}

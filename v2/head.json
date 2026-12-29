@@ -1,12 +1,12 @@
 {
   "version": 2,
-  "generation": "7c99bc265b3f9d4f",
-  "packs": 90,
-  "skins": 2517,
+  "generation": "fa67d9bb6a10ecee",
+  "packs": 91,
+  "skins": 2541,
   "catalog": {
-    "url": "catalog/7c99bc265b3f9d4f.sqlite.gz",
-    "sha256": "5e3afa7cb5f8aad6ed8918d4292bd8d6877a44ea35e8ac9a3e25094b45268a86",
-    "bytes": 331942
+    "url": "catalog/fa67d9bb6a10ecee.sqlite.gz",
+    "sha256": "3d112d0a762ccd8dbc5c4b2d1fc784220617217b1c1a5804e621e13b85791634",
+    "bytes": 336835
   },
   "featured": [
     "illustrated-premium-q5ra4y",
@@ -64,7 +64,8 @@
     "back-to-school-p35eec",
     "cottagecore-26v3x3",
     "light-academia-3kkjoo",
-    "hello-kitty-b2tocv"
+    "hello-kitty-b2tocv",
+    "cyberpunk-2077-xkyahi"
   ],
   "official": [
     "adventure-time-2wzifa",
@@ -128,7 +129,8 @@
     "watercolour-world-rt2klu",
     "witchcore-cadxva",
     "y2k-chrome-oqpxgw",
-    "zom-100-q6f5l5"
+    "zom-100-q6f5l5",
+    "cyberpunk-2077-xkyahi"
   ],
   "mirrors": [
     "https://packs.folderskin.app"

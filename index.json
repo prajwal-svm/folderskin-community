@@ -1124,6 +1124,26 @@
       "official": true
     },
     {
+      "id": "cyberpunk-2077-xkyahi",
+      "name": "Cyberpunk 2077",
+      "author": "prajwal-svm",
+      "license": "CC0-1.0",
+      "tags": [
+        "cyberpunk",
+        "gaming",
+        "scifi",
+        "neon",
+        "folder",
+        "medal",
+        "poster",
+        "tile"
+      ],
+      "count": 24,
+      "hash": "d6c9df28726846c8",
+      "added": 1798516838,
+      "official": true
+    },
+    {
       "id": "daisy-flower-og3ahi",
       "name": "Daisy Flower",
       "author": "prajwal-svm",
