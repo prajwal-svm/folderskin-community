@@ -1,12 +1,12 @@
 {
   "version": 2,
-  "generation": "fa67d9bb6a10ecee",
-  "packs": 91,
-  "skins": 2541,
+  "generation": "baff08fddfad360b",
+  "packs": 92,
+  "skins": 2555,
   "catalog": {
-    "url": "catalog/fa67d9bb6a10ecee.sqlite.gz",
-    "sha256": "3d112d0a762ccd8dbc5c4b2d1fc784220617217b1c1a5804e621e13b85791634",
-    "bytes": 336835
+    "url": "catalog/baff08fddfad360b.sqlite.gz",
+    "sha256": "93e9a24dd59a608ddbb20b4e025a978f75e3455703f6b30508da3b30472efabd",
+    "bytes": 337920
   },
   "featured": [
     "illustrated-premium-q5ra4y",
@@ -65,7 +65,8 @@
     "cottagecore-26v3x3",
     "light-academia-3kkjoo",
     "hello-kitty-b2tocv",
-    "cyberpunk-2077-xkyahi"
+    "cyberpunk-2077-xkyahi",
+    "gta-vi-dvtltx"
   ],
   "official": [
     "adventure-time-2wzifa",
@@ -130,7 +131,8 @@
     "witchcore-cadxva",
     "y2k-chrome-oqpxgw",
     "zom-100-q6f5l5",
-    "cyberpunk-2077-xkyahi"
+    "cyberpunk-2077-xkyahi",
+    "gta-vi-dvtltx"
   ],
   "mirrors": [
     "https://packs.folderskin.app"

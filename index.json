@@ -1824,6 +1824,26 @@
       "official": true
     },
     {
+      "id": "gta-vi-dvtltx",
+      "name": "GTA VI",
+      "author": "prajwal-svm",
+      "license": "CC0-1.0",
+      "tags": [
+        "gta",
+        "gaming",
+        "vice",
+        "neon",
+        "folder",
+        "medal",
+        "poster",
+        "tile"
+      ],
+      "count": 14,
+      "hash": "43d0ea693ffd0f8f",
+      "added": 1798519061,
+      "official": true
+    },
+    {
       "id": "haikyu-s6nao7",
       "name": "Haikyu!!",
       "author": "prajwal-svm",

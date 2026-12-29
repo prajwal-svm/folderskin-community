@@ -1,0 +1,199 @@
+{
+  "version": 2,
+  "id": "gta-vi-dvtltx",
+  "hash": "43d0ea693ffd0f8f",
+  "name": "GTA VI",
+  "author": "prajwal-svm",
+  "license": "CC0-1.0",
+  "tags": [
+    "gta",
+    "gaming",
+    "vice",
+    "neon",
+    "folder"
+  ],
+  "skins": [
+    {
+      "file": "01-atlantic-hood-folder.webp",
+      "name": "Atlantic Hood (Folder)",
+      "tags": [
+        "gta",
+        "gaming",
+        "folder"
+      ],
+      "sha256": "3df359db01b8bc36bacc5a4f4c0b2dc1c2bd72c587e8728f456a5633b17b7e6e",
+      "bytes": 767814,
+      "w": 1024,
+      "h": 1024
+    },
+    {
+      "file": "02-waterway-dock-folder.webp",
+      "name": "Waterway Dock (Folder)",
+      "tags": [
+        "gta",
+        "gaming",
+        "folder"
+      ],
+      "sha256": "a73fdb4736adcac70ec5d945db96e6115f2c20a01f4cadff07f89da93f2837d8",
+      "bytes": 836744,
+      "w": 1024,
+      "h": 1024
+    },
+    {
+      "file": "03-night-balcony-chopper-folder.webp",
+      "name": "Night Balcony Chopper (Folder)",
+      "tags": [
+        "gta",
+        "gaming",
+        "folder"
+      ],
+      "sha256": "3ddd28cce66c329c32b275ef4c08b3086012f6f8519d1e496029f93b098d9318",
+      "bytes": 865022,
+      "w": 1024,
+      "h": 1024
+    },
+    {
+      "file": "04-vice-beach-embrace-medal.webp",
+      "name": "Vice Beach Embrace (Medal)",
+      "tags": [
+        "gta",
+        "gaming",
+        "medal"
+      ],
+      "sha256": "940bd00e0f8a4b4891095f4b620d4640aab77a6d52b83caf098afaf3cfcb441f",
+      "bytes": 671970,
+      "w": 1024,
+      "h": 1024
+    },
+    {
+      "file": "05-motel-sunset-folder.webp",
+      "name": "Motel Sunset Lounge (Folder)",
+      "tags": [
+        "gta",
+        "gaming",
+        "folder"
+      ],
+      "sha256": "42ffc4b05d7de75fdae266c96e7f2d8caab01b6aef1e88b8f4127e63fa1a23bd",
+      "bytes": 751862,
+      "w": 1024,
+      "h": 1024
+    },
+    {
+      "file": "06-muscle-car-reload-folder.webp",
+      "name": "Red Coupe Sunset (Folder)",
+      "tags": [
+        "gta",
+        "gaming",
+        "folder"
+      ],
+      "sha256": "cd157ee67132caff97cf0730118895e94eec19a49477d60d3bd8e023c1480b76",
+      "bytes": 805832,
+      "w": 1024,
+      "h": 1024
+    },
+    {
+      "file": "07-vice-beach-embrace-folder.webp",
+      "name": "Vice Beach Embrace (Folder)",
+      "tags": [
+        "gta",
+        "gaming",
+        "folder"
+      ],
+      "sha256": "745ae9627381e9befea9ed2dac477d3bc6a547c28cabaf3c0d04962d70e23c2f",
+      "bytes": 809690,
+      "w": 1024,
+      "h": 1024
+    },
+    {
+      "file": "08-xero-heist-folder.webp",
+      "name": "Twilight Bandana Heist (Folder)",
+      "tags": [
+        "gta",
+        "gaming",
+        "folder"
+      ],
+      "sha256": "8836fdb84e3e4dc7a7fdd789a3c3c456c05fc0253da304c41d1c7d4ea525fef1",
+      "bytes": 828124,
+      "w": 1024,
+      "h": 1024
+    },
+    {
+      "file": "09-atlantic-hood-poster.webp",
+      "name": "Atlantic Avenue (Poster)",
+      "tags": [
+        "gta",
+        "gaming",
+        "poster"
+      ],
+      "sha256": "baa0cfd7af87802318b92cc18fde0df1244ebe66435a11efa0abd178516b4bcb",
+      "bytes": 743660,
+      "w": 1024,
+      "h": 1024
+    },
+    {
+      "file": "10-night-balcony-medal.webp",
+      "name": "Neon Skyline Pursuit (Medal)",
+      "tags": [
+        "gta",
+        "gaming",
+        "medal"
+      ],
+      "sha256": "285ca9b0cce2b061045d58d867e600caddbc6d93ae2f109b3ecaaf3fbf61fcae",
+      "bytes": 718462,
+      "w": 1024,
+      "h": 1024
+    },
+    {
+      "file": "11-xero-heist-poster.webp",
+      "name": "Bandana Heist (Poster)",
+      "tags": [
+        "gta",
+        "gaming",
+        "poster"
+      ],
+      "sha256": "e08b5e7a3502f57665a0e2ce01f8b90877d1fcbe8e41ec0d986020ab6e33b675",
+      "bytes": 732818,
+      "w": 1024,
+      "h": 1024
+    },
+    {
+      "file": "12-waterway-dock-medal.webp",
+      "name": "Vice Keys Waterway (Medal)",
+      "tags": [
+        "gta",
+        "gaming",
+        "medal"
+      ],
+      "sha256": "3951c2aee2b2fef4a5bc977349fcee62ea94d34fa0d5c8f71455889cff84c51b",
+      "bytes": 692808,
+      "w": 1024,
+      "h": 1024
+    },
+    {
+      "file": "13-muscle-car-tile.webp",
+      "name": "Red Coupe Sunset (Tile)",
+      "tags": [
+        "gta",
+        "gaming",
+        "tile"
+      ],
+      "sha256": "3a68f34a90464797d76bc3a6754ffc9258bb5c82dac01e160a908adee91418a6",
+      "bytes": 836836,
+      "w": 1024,
+      "h": 1024
+    },
+    {
+      "file": "14-motel-sunset-poster.webp",
+      "name": "Motel Twilight (Poster)",
+      "tags": [
+        "gta",
+        "gaming",
+        "poster"
+      ],
+      "sha256": "e25fcc756cf1dd6d799a5295443bdb8cd7d9aa7da91a3e4b35d1f5179b59716c",
+      "bytes": 710880,
+      "w": 1024,
+      "h": 1024
+    }
+  ]
+}
