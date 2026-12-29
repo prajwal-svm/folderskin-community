@@ -1,0 +1,212 @@
+{
+  "version": 2,
+  "id": "lord-of-the-rings-55ywkh",
+  "hash": "050b81a26c603abf",
+  "name": "Lord of the Rings",
+  "author": "prajwal-svm",
+  "license": "CC0-1.0",
+  "tags": [
+    "lord-of-the-rings",
+    "movies",
+    "fantasy",
+    "tolkien",
+    "folder"
+  ],
+  "skins": [
+    {
+      "file": "01-fellowship-one-ring-vertical.webp",
+      "name": "Fellowship One Ring (Vertical)",
+      "tags": [
+        "lord-of-the-rings",
+        "fantasy",
+        "folder"
+      ],
+      "sha256": "d722d40d4d76817d2fdea2ddf6c0ede56d54c8ea02a910b66bff028ce4fd5ae6",
+      "bytes": 600974,
+      "w": 1024,
+      "h": 1024
+    },
+    {
+      "file": "02-two-towers-ensemble-horizontal.webp",
+      "name": "Two Towers Ensemble (Horizontal)",
+      "tags": [
+        "lord-of-the-rings",
+        "fantasy",
+        "folder"
+      ],
+      "sha256": "442d0a9f47e13824159baf35066fa8a86869963b2bd4fc811e489498d3826460",
+      "bytes": 724774,
+      "w": 1024,
+      "h": 1024
+    },
+    {
+      "file": "03-return-of-the-king-portrait-vertical.webp",
+      "name": "Return of the King Portrait (Vertical)",
+      "tags": [
+        "lord-of-the-rings",
+        "fantasy",
+        "folder"
+      ],
+      "sha256": "bf28b29cce9365e28be4d355f43c22b449c6f07da6d2d156a1c6e297cd4e26b2",
+      "bytes": 763898,
+      "w": 1024,
+      "h": 1024
+    },
+    {
+      "file": "04-two-towers-one-ring-vertical.webp",
+      "name": "Two Towers One Ring (Vertical)",
+      "tags": [
+        "lord-of-the-rings",
+        "fantasy",
+        "folder"
+      ],
+      "sha256": "b94b665fd1756e13eb57d53f5b1fc93a4f61406eec52a33bcf76fa62fa9ad0ec",
+      "bytes": 594048,
+      "w": 1024,
+      "h": 1024
+    },
+    {
+      "file": "05-fellowship-ensemble-horizontal.webp",
+      "name": "Fellowship Ensemble (Horizontal)",
+      "tags": [
+        "lord-of-the-rings",
+        "fantasy",
+        "folder"
+      ],
+      "sha256": "25df9edd422696f31ae83615b49ff5651f0774a4d7a88c9f10b728f7b6bd36e7",
+      "bytes": 713606,
+      "w": 1024,
+      "h": 1024
+    },
+    {
+      "file": "06-fellowship-ensemble-vertical.webp",
+      "name": "Fellowship Ensemble (Vertical)",
+      "tags": [
+        "lord-of-the-rings",
+        "fantasy",
+        "folder"
+      ],
+      "sha256": "0073a677cc8c69d3e563c6ce258c04a21194438d064a3d8fc003d1ef253e40da",
+      "bytes": 773304,
+      "w": 1024,
+      "h": 1024
+    },
+    {
+      "file": "07-fellowship-ringbearer-vertical.webp",
+      "name": "Fellowship Ring-Bearer (Vertical)",
+      "tags": [
+        "lord-of-the-rings",
+        "fantasy",
+        "folder"
+      ],
+      "sha256": "c357b9f156edaf1e744152a57e3a48901d65c02652c6e12e6bd65ff98769f3ad",
+      "bytes": 711914,
+      "w": 1024,
+      "h": 1024
+    },
+    {
+      "file": "08-fellowship-ringbearer-horizontal.webp",
+      "name": "Fellowship Ring-Bearer (Horizontal)",
+      "tags": [
+        "lord-of-the-rings",
+        "fantasy",
+        "folder"
+      ],
+      "sha256": "32e53c407efec9a49bf27dd335986a9670c629523e443d5da96434886c89526b",
+      "bytes": 629172,
+      "w": 1024,
+      "h": 1024
+    },
+    {
+      "file": "09-two-towers-ensemble-vertical.webp",
+      "name": "Two Towers Ensemble (Vertical)",
+      "tags": [
+        "lord-of-the-rings",
+        "fantasy",
+        "folder"
+      ],
+      "sha256": "2dfddcd1a042e4f3e2ce9fcf49b686878e0eeddc23a8eefeb697d7427b68e4ea",
+      "bytes": 766620,
+      "w": 1024,
+      "h": 1024
+    },
+    {
+      "file": "10-two-towers-fortresses-vertical.webp",
+      "name": "Two Towers Fortresses (Vertical)",
+      "tags": [
+        "lord-of-the-rings",
+        "fantasy",
+        "folder"
+      ],
+      "sha256": "450473eb1fdc0500a49eb59131307b6a8f4f44b81f6883ee2aab4e757090a8f3",
+      "bytes": 718984,
+      "w": 1024,
+      "h": 1024
+    },
+    {
+      "file": "11-two-towers-fortresses-horizontal.webp",
+      "name": "Two Towers Fortresses (Horizontal)",
+      "tags": [
+        "lord-of-the-rings",
+        "fantasy",
+        "folder"
+      ],
+      "sha256": "a7a9a981302f2bd596f74af8dd79e05d0046c562f3e81901e1939a806febf41f",
+      "bytes": 658612,
+      "w": 1024,
+      "h": 1024
+    },
+    {
+      "file": "12-return-of-the-king-one-ring-vertical.webp",
+      "name": "Return of the King One Ring (Vertical)",
+      "tags": [
+        "lord-of-the-rings",
+        "fantasy",
+        "folder"
+      ],
+      "sha256": "eed35f8835c95e88da2a2484ea2fcdcfde476544a9e1bd4b65697d6e73485b7c",
+      "bytes": 613014,
+      "w": 1024,
+      "h": 1024
+    },
+    {
+      "file": "13-return-of-the-king-ensemble-horizontal.webp",
+      "name": "Return of the King Ensemble (Horizontal)",
+      "tags": [
+        "lord-of-the-rings",
+        "fantasy",
+        "folder"
+      ],
+      "sha256": "467337b8d32b9575bbaa38a2dbebe02b2f274927b63c878858b1c720d57ffb42",
+      "bytes": 725824,
+      "w": 1024,
+      "h": 1024
+    },
+    {
+      "file": "14-return-of-the-king-ensemble-vertical.webp",
+      "name": "Return of the King Ensemble (Vertical)",
+      "tags": [
+        "lord-of-the-rings",
+        "fantasy",
+        "folder"
+      ],
+      "sha256": "7c3618053dcbd2c6235667b85a70c0a616b9d289483018c2a5c622157076981f",
+      "bytes": 776134,
+      "w": 1024,
+      "h": 1024
+    },
+    {
+      "file": "15-return-of-the-king-portrait-horizontal.webp",
+      "name": "Return of the King Portrait (Horizontal)",
+      "tags": [
+        "lord-of-the-rings",
+        "fantasy",
+        "folder"
+      ],
+      "sha256": "a519f02e9dc2c4c05eb48e568c706949d27dc2fc240e6353a7429d85970bd56e",
+      "bytes": 725056,
+      "w": 1024,
+      "h": 1024
+    }
+  ]
+}

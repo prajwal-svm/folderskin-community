@@ -1,0 +1,225 @@
+{
+  "version": 2,
+  "id": "harry-potter-tqfkqp",
+  "hash": "c2f641068aed8525",
+  "name": "Harry Potter",
+  "author": "prajwal-svm",
+  "license": "CC0-1.0",
+  "tags": [
+    "harry-potter",
+    "movies",
+    "fantasy",
+    "magic",
+    "folder"
+  ],
+  "skins": [
+    {
+      "file": "01-philosophers-stone-vertical.webp",
+      "name": "Philosopher's Stone (Vertical)",
+      "tags": [
+        "harry-potter",
+        "fantasy",
+        "folder"
+      ],
+      "sha256": "b1826a3596fb97a95dffe52db7f7e4a7bace69ebb8728bac8a93f4f187210266",
+      "bytes": 792268,
+      "w": 1024,
+      "h": 1024
+    },
+    {
+      "file": "02-chamber-of-secrets-horizontal.webp",
+      "name": "Chamber of Secrets (Horizontal)",
+      "tags": [
+        "harry-potter",
+        "fantasy",
+        "folder"
+      ],
+      "sha256": "9c98a537bbc488a612439fa3f773f971cee9f60a20de4899111c611afad20b1c",
+      "bytes": 714892,
+      "w": 1024,
+      "h": 1024
+    },
+    {
+      "file": "03-goblet-of-fire-vertical.webp",
+      "name": "Goblet of Fire (Vertical)",
+      "tags": [
+        "harry-potter",
+        "fantasy",
+        "folder"
+      ],
+      "sha256": "fc6931d6f972a4ce1b9eb72515ad8f501a2868855a4873676d723b2d930f44a0",
+      "bytes": 756278,
+      "w": 1024,
+      "h": 1024
+    },
+    {
+      "file": "04-order-of-the-phoenix-horizontal.webp",
+      "name": "Order of the Phoenix (Horizontal)",
+      "tags": [
+        "harry-potter",
+        "fantasy",
+        "folder"
+      ],
+      "sha256": "99bad7fd3d40aaa25b5888fe7d9ec356d7c67c5174758b6796c2b413415b7c31",
+      "bytes": 730206,
+      "w": 1024,
+      "h": 1024
+    },
+    {
+      "file": "05-philosophers-stone-horizontal.webp",
+      "name": "Philosopher's Stone (Horizontal)",
+      "tags": [
+        "harry-potter",
+        "fantasy",
+        "folder"
+      ],
+      "sha256": "fd84e4f3c4ed032c8d7d8992a289016d3206fada170ef47c99ddc19422ff2d23",
+      "bytes": 735486,
+      "w": 1024,
+      "h": 1024
+    },
+    {
+      "file": "06-chamber-of-secrets-vertical.webp",
+      "name": "Chamber of Secrets (Vertical)",
+      "tags": [
+        "harry-potter",
+        "fantasy",
+        "folder"
+      ],
+      "sha256": "a7ed39fff909c291cf9a135c2136a3f240e0e6f78ebf4f2410444933ba72ce4e",
+      "bytes": 771872,
+      "w": 1024,
+      "h": 1024
+    },
+    {
+      "file": "07-prisoner-of-azkaban-vertical.webp",
+      "name": "Prisoner of Azkaban (Vertical)",
+      "tags": [
+        "harry-potter",
+        "fantasy",
+        "folder"
+      ],
+      "sha256": "573879beb425cd86cec0563d6686558da8f03bee1cb3aafc1e2daca8380dd08d",
+      "bytes": 785948,
+      "w": 1024,
+      "h": 1024
+    },
+    {
+      "file": "08-prisoner-of-azkaban-horizontal.webp",
+      "name": "Prisoner of Azkaban (Horizontal)",
+      "tags": [
+        "harry-potter",
+        "fantasy",
+        "folder"
+      ],
+      "sha256": "29866c89a1e3b154246e6f54b6d6bb7339e90e9a1bd4fe5b6c4b9e2e39bbd8c4",
+      "bytes": 735182,
+      "w": 1024,
+      "h": 1024
+    },
+    {
+      "file": "09-goblet-of-fire-horizontal.webp",
+      "name": "Goblet of Fire (Horizontal)",
+      "tags": [
+        "harry-potter",
+        "fantasy",
+        "folder"
+      ],
+      "sha256": "6fef6cdf5e95bee5f8790cbceef6da0497fa30af646a89f823cc7a2c0aa0d170",
+      "bytes": 708944,
+      "w": 1024,
+      "h": 1024
+    },
+    {
+      "file": "10-order-of-the-phoenix-vertical.webp",
+      "name": "Order of the Phoenix (Vertical)",
+      "tags": [
+        "harry-potter",
+        "fantasy",
+        "folder"
+      ],
+      "sha256": "3682e04e1ca375d6f7ec2d0b9154c0376a53499b8b7df8dc0f1acdc8bd3da286",
+      "bytes": 783930,
+      "w": 1024,
+      "h": 1024
+    },
+    {
+      "file": "11-half-blood-prince-vertical.webp",
+      "name": "Half-Blood Prince (Vertical)",
+      "tags": [
+        "harry-potter",
+        "fantasy",
+        "folder"
+      ],
+      "sha256": "16225a50b8d22c9a3101c37b08cb7fdf861a3acb1ed330d9621a149c3c45d281",
+      "bytes": 726726,
+      "w": 1024,
+      "h": 1024
+    },
+    {
+      "file": "12-half-blood-prince-horizontal.webp",
+      "name": "Half-Blood Prince (Horizontal)",
+      "tags": [
+        "harry-potter",
+        "fantasy",
+        "folder"
+      ],
+      "sha256": "d5006111d9a5dd6567de06dd53ffbf8934dcf53e86d947d021958b0d3770c5c2",
+      "bytes": 665262,
+      "w": 1024,
+      "h": 1024
+    },
+    {
+      "file": "13-deathly-hallows-part-1-vertical.webp",
+      "name": "Deathly Hallows Part 1 (Vertical)",
+      "tags": [
+        "harry-potter",
+        "fantasy",
+        "folder"
+      ],
+      "sha256": "77a9ff4001a9adf77ea959b9cc7c68bf30d394b1717b610b2c71c8a25cdcff36",
+      "bytes": 751114,
+      "w": 1024,
+      "h": 1024
+    },
+    {
+      "file": "14-deathly-hallows-part-1-horizontal.webp",
+      "name": "Deathly Hallows Part 1 (Horizontal)",
+      "tags": [
+        "harry-potter",
+        "fantasy",
+        "folder"
+      ],
+      "sha256": "167a1bbfb2a685d92fb548e467c7f53a3198a2beff1ddac452be5985b6292f45",
+      "bytes": 700940,
+      "w": 1024,
+      "h": 1024
+    },
+    {
+      "file": "15-deathly-hallows-part-2-vertical.webp",
+      "name": "Deathly Hallows Part 2 (Vertical)",
+      "tags": [
+        "harry-potter",
+        "fantasy",
+        "folder"
+      ],
+      "sha256": "79a5d3757b979941b9091295c152eaad65dff42a4f33731a879245d021b772c7",
+      "bytes": 801106,
+      "w": 1024,
+      "h": 1024
+    },
+    {
+      "file": "16-deathly-hallows-part-2-horizontal.webp",
+      "name": "Deathly Hallows Part 2 (Horizontal)",
+      "tags": [
+        "harry-potter",
+        "fantasy",
+        "folder"
+      ],
+      "sha256": "56e655d734e9ccc5d9cb1260624631a2c3e2d39e59daffaa7a54227b0a922538",
+      "bytes": 725774,
+      "w": 1024,
+      "h": 1024
+    }
+  ]
+}

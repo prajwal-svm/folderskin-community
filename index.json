@@ -1865,6 +1865,23 @@
       "official": true
     },
     {
+      "id": "harry-potter-tqfkqp",
+      "name": "Harry Potter",
+      "author": "prajwal-svm",
+      "license": "CC0-1.0",
+      "tags": [
+        "harry-potter",
+        "movies",
+        "fantasy",
+        "magic",
+        "folder"
+      ],
+      "count": 16,
+      "hash": "c2f641068aed8525",
+      "added": 1798520127,
+      "official": true
+    },
+    {
       "id": "hello-kitty-b2tocv",
       "name": "Hello Kitty",
       "author": "prajwal-svm",
@@ -2222,6 +2239,23 @@
       "count": 5,
       "hash": "1e6408da0536da5c",
       "added": 1790296298
+    },
+    {
+      "id": "lord-of-the-rings-55ywkh",
+      "name": "Lord of the Rings",
+      "author": "prajwal-svm",
+      "license": "CC0-1.0",
+      "tags": [
+        "lord-of-the-rings",
+        "movies",
+        "fantasy",
+        "tolkien",
+        "folder"
+      ],
+      "count": 15,
+      "hash": "050b81a26c603abf",
+      "added": 1798520127,
+      "official": true
     },
     {
       "id": "molang-4hk3jk",
