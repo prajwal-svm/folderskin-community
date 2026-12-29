@@ -1,0 +1,105 @@
+{
+  "version": 1,
+  "name": "Avengers Doomsday",
+  "author": "prajwal-svm",
+  "license": "CC0-1.0",
+  "tags": [
+    "avengers",
+    "doomsday",
+    "superheroes",
+    "movies",
+    "folder"
+  ],
+  "skins": [
+    {
+      "file": "01-emerald-magic.webp",
+      "name": "Emerald Sorcery",
+      "tags": [
+        "avengers",
+        "movies",
+        "folder"
+      ]
+    },
+    {
+      "file": "02-stained-glass-sovereign.webp",
+      "name": "Stained Glass Sovereign",
+      "tags": [
+        "avengers",
+        "movies",
+        "folder"
+      ]
+    },
+    {
+      "file": "03-visor-squad.webp",
+      "name": "Tactical Visor Squad",
+      "tags": [
+        "avengers",
+        "movies",
+        "folder"
+      ]
+    },
+    {
+      "file": "04-storm-monarch.webp",
+      "name": "Storm Monarch",
+      "tags": [
+        "avengers",
+        "movies",
+        "folder"
+      ]
+    },
+    {
+      "file": "05-throne-of-doom.webp",
+      "name": "Iron Throne Sovereign",
+      "tags": [
+        "avengers",
+        "movies",
+        "folder"
+      ]
+    },
+    {
+      "file": "06-emerald-flare.webp",
+      "name": "Emerald Flare",
+      "tags": [
+        "avengers",
+        "movies",
+        "folder"
+      ]
+    },
+    {
+      "file": "07-horned-squad.webp",
+      "name": "Horned Alliance",
+      "tags": [
+        "avengers",
+        "movies",
+        "folder"
+      ]
+    },
+    {
+      "file": "08-sunlit-cloak.webp",
+      "name": "Sunlit Corridor Cloak",
+      "tags": [
+        "avengers",
+        "movies",
+        "folder"
+      ]
+    },
+    {
+      "file": "09-thunder-squad.webp",
+      "name": "Thunder Vanguard",
+      "tags": [
+        "avengers",
+        "movies",
+        "folder"
+      ]
+    },
+    {
+      "file": "10-oracle-shadow.webp",
+      "name": "Oracle in Shadow",
+      "tags": [
+        "avengers",
+        "movies",
+        "folder"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,123 @@
+{
+  "version": 1,
+  "name": "Game of Thrones",
+  "author": "prajwal-svm",
+  "license": "CC0-1.0",
+  "tags": [
+    "game-of-thrones",
+    "fantasy",
+    "series",
+    "iron-throne",
+    "folder"
+  ],
+  "skins": [
+    {
+      "file": "01-night-king-iron-throne.webp",
+      "name": "Night King — Iron Throne",
+      "tags": [
+        "got",
+        "fantasy",
+        "folder"
+      ]
+    },
+    {
+      "file": "02-hall-of-faces-jon.webp",
+      "name": "Hall of Faces — Jon",
+      "tags": [
+        "got",
+        "fantasy",
+        "folder"
+      ]
+    },
+    {
+      "file": "03-daenerys-iron-throne.webp",
+      "name": "Daenerys — Iron Throne",
+      "tags": [
+        "got",
+        "fantasy",
+        "folder"
+      ]
+    },
+    {
+      "file": "04-hall-of-faces-daenerys.webp",
+      "name": "Hall of Faces — Daenerys",
+      "tags": [
+        "got",
+        "fantasy",
+        "folder"
+      ]
+    },
+    {
+      "file": "05-arya-iron-throne.webp",
+      "name": "Arya — Iron Throne",
+      "tags": [
+        "got",
+        "fantasy",
+        "folder"
+      ]
+    },
+    {
+      "file": "06-cersei-iron-throne.webp",
+      "name": "Cersei — Iron Throne",
+      "tags": [
+        "got",
+        "fantasy",
+        "folder"
+      ]
+    },
+    {
+      "file": "07-tyrion-iron-throne.webp",
+      "name": "Tyrion — Iron Throne",
+      "tags": [
+        "got",
+        "fantasy",
+        "folder"
+      ]
+    },
+    {
+      "file": "08-sansa-iron-throne.webp",
+      "name": "Sansa — Iron Throne",
+      "tags": [
+        "got",
+        "fantasy",
+        "folder"
+      ]
+    },
+    {
+      "file": "09-brienne-iron-throne.webp",
+      "name": "Brienne — Iron Throne",
+      "tags": [
+        "got",
+        "fantasy",
+        "folder"
+      ]
+    },
+    {
+      "file": "10-hound-iron-throne.webp",
+      "name": "The Hound — Iron Throne",
+      "tags": [
+        "got",
+        "fantasy",
+        "folder"
+      ]
+    },
+    {
+      "file": "11-hall-of-faces-tyrion.webp",
+      "name": "Hall of Faces — Tyrion",
+      "tags": [
+        "got",
+        "fantasy",
+        "folder"
+      ]
+    },
+    {
+      "file": "12-hall-of-faces-arya.webp",
+      "name": "Hall of Faces — Arya",
+      "tags": [
+        "got",
+        "fantasy",
+        "folder"
+      ]
+    }
+  ]
+}

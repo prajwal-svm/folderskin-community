@@ -1,0 +1,69 @@
+{
+  "version": 1,
+  "name": "House of the Dragon",
+  "author": "prajwal-svm",
+  "license": "CC0-1.0",
+  "tags": [
+    "house-of-the-dragon",
+    "fantasy",
+    "dragons",
+    "series",
+    "folder"
+  ],
+  "skins": [
+    {
+      "file": "01-season-2-dragon-eye-vertical.webp",
+      "name": "Season 2 — Dragon Eye (Vertical)",
+      "tags": [
+        "dragons",
+        "fantasy",
+        "folder"
+      ]
+    },
+    {
+      "file": "02-season-3-throne-war-horizontal.webp",
+      "name": "Season 3 — Throne War (Horizontal)",
+      "tags": [
+        "dragons",
+        "fantasy",
+        "folder"
+      ]
+    },
+    {
+      "file": "03-season-3-crowned-queen-vertical.webp",
+      "name": "Season 3 — Crowned Queen (Vertical)",
+      "tags": [
+        "dragons",
+        "fantasy",
+        "folder"
+      ]
+    },
+    {
+      "file": "04-season-2-dragon-eye-horizontal.webp",
+      "name": "Season 2 — Dragon Eye (Horizontal)",
+      "tags": [
+        "dragons",
+        "fantasy",
+        "folder"
+      ]
+    },
+    {
+      "file": "05-season-2-rival-queens-vertical.webp",
+      "name": "Season 2 — Rival Queens (Vertical)",
+      "tags": [
+        "dragons",
+        "fantasy",
+        "folder"
+      ]
+    },
+    {
+      "file": "06-season-3-throne-war-vertical.webp",
+      "name": "Season 3 — Throne War (Vertical)",
+      "tags": [
+        "dragons",
+        "fantasy",
+        "folder"
+      ]
+    }
+  ]
+}

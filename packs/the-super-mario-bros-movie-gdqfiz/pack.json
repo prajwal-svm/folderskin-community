@@ -1,0 +1,105 @@
+{
+  "version": 1,
+  "name": "The Super Mario Bros. Movie",
+  "author": "prajwal-svm",
+  "license": "CC0-1.0",
+  "tags": [
+    "mario",
+    "super-mario",
+    "animation",
+    "movies",
+    "folder"
+  ],
+  "skins": [
+    {
+      "file": "01-mushroom-kingdom-vista-vertical.webp",
+      "name": "Mushroom Kingdom Vista (Vertical)",
+      "tags": [
+        "mario",
+        "animation",
+        "folder"
+      ]
+    },
+    {
+      "file": "02-galaxy-cosmic-clash-horizontal.webp",
+      "name": "Super Mario Galaxy Clash (Horizontal)",
+      "tags": [
+        "mario",
+        "animation",
+        "folder"
+      ]
+    },
+    {
+      "file": "03-cosmic-portal-leap-vertical.webp",
+      "name": "Cosmic Portal Leap (Vertical)",
+      "tags": [
+        "mario",
+        "animation",
+        "folder"
+      ]
+    },
+    {
+      "file": "04-brooklyn-plumbing-van-horizontal.webp",
+      "name": "Brooklyn Plumbing Van (Horizontal)",
+      "tags": [
+        "mario",
+        "animation",
+        "folder"
+      ]
+    },
+    {
+      "file": "05-mushroom-kingdom-clash-vertical.webp",
+      "name": "Mushroom Kingdom Clash (Vertical)",
+      "tags": [
+        "mario",
+        "animation",
+        "folder"
+      ]
+    },
+    {
+      "file": "06-mushroom-kingdom-clash-horizontal.webp",
+      "name": "Mushroom Kingdom Clash (Horizontal)",
+      "tags": [
+        "mario",
+        "animation",
+        "folder"
+      ]
+    },
+    {
+      "file": "07-brooklyn-plumbing-van-vertical.webp",
+      "name": "Brooklyn Plumbing Van (Vertical)",
+      "tags": [
+        "mario",
+        "animation",
+        "folder"
+      ]
+    },
+    {
+      "file": "08-galaxy-cosmic-clash-vertical.webp",
+      "name": "Super Mario Galaxy Clash (Vertical)",
+      "tags": [
+        "mario",
+        "animation",
+        "folder"
+      ]
+    },
+    {
+      "file": "09-starlight-nebula-ridge-vertical.webp",
+      "name": "Starlight Nebula Ridge (Vertical)",
+      "tags": [
+        "mario",
+        "animation",
+        "folder"
+      ]
+    },
+    {
+      "file": "10-starlight-nebula-ridge-horizontal.webp",
+      "name": "Starlight Nebula Ridge (Horizontal)",
+      "tags": [
+        "mario",
+        "animation",
+        "folder"
+      ]
+    }
+  ]
+}
