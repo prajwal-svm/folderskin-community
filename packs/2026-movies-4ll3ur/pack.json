@@ -1,0 +1,240 @@
+{
+  "version": 1,
+  "name": "2026 Movies",
+  "author": "prajwal-svm",
+  "license": "CC0-1.0",
+  "tags": [
+    "2026",
+    "movies",
+    "cinema",
+    "upcoming",
+    "folder"
+  ],
+  "skins": [
+    {
+      "file": "01-avengers-doomsday.webp",
+      "name": "Avengers: Doomsday (2026)",
+      "tags": [
+        "2026",
+        "movies",
+        "folder"
+      ]
+    },
+    {
+      "file": "02-ramayana.webp",
+      "name": "Ramayana: Rise of a Legend (2026)",
+      "tags": [
+        "2026",
+        "movies",
+        "folder"
+      ]
+    },
+    {
+      "file": "03-the-odyssey.webp",
+      "name": "The Odyssey (2026)",
+      "tags": [
+        "2026",
+        "movies",
+        "folder"
+      ]
+    },
+    {
+      "file": "04-the-cat-in-the-hat.webp",
+      "name": "The Cat in the Hat (2026)",
+      "tags": [
+        "2026",
+        "movies",
+        "folder"
+      ]
+    },
+    {
+      "file": "05-wildwood.webp",
+      "name": "Wildwood (2026)",
+      "tags": [
+        "2026",
+        "movies",
+        "folder"
+      ]
+    },
+    {
+      "file": "06-clayface.webp",
+      "name": "Clayface (2026)",
+      "tags": [
+        "2026",
+        "movies",
+        "folder"
+      ]
+    },
+    {
+      "file": "07-godzilla-minus-zero.webp",
+      "name": "Godzilla Minus Zero (2026)",
+      "tags": [
+        "2026",
+        "movies",
+        "folder"
+      ]
+    },
+    {
+      "file": "08-spider-man-brand-new-day.webp",
+      "name": "Spider-Man: Brand New Day (2026)",
+      "tags": [
+        "2026",
+        "movies",
+        "folder"
+      ]
+    },
+    {
+      "file": "09-dune-part-three.webp",
+      "name": "Dune: Part Three (2026)",
+      "tags": [
+        "2026",
+        "movies",
+        "folder"
+      ]
+    },
+    {
+      "file": "10-the-legend-of-aang.webp",
+      "name": "The Legend of Aang (2026)",
+      "tags": [
+        "2026",
+        "movies",
+        "folder"
+      ]
+    },
+    {
+      "file": "11-the-angry-birds-movie-3.webp",
+      "name": "The Angry Birds Movie 3 (2026)",
+      "tags": [
+        "2026",
+        "movies",
+        "folder"
+      ]
+    },
+    {
+      "file": "12-backrooms.webp",
+      "name": "Backrooms (2026)",
+      "tags": [
+        "2026",
+        "movies",
+        "folder"
+      ]
+    },
+    {
+      "file": "13-cliff-booth.webp",
+      "name": "The Further Mis-Adventures of Cliff Booth (2026)",
+      "tags": [
+        "2026",
+        "movies",
+        "folder"
+      ]
+    },
+    {
+      "file": "14-evil-dead-burn.webp",
+      "name": "Evil Dead Burn (2026)",
+      "tags": [
+        "2026",
+        "movies",
+        "folder"
+      ]
+    },
+    {
+      "file": "15-werwulf.webp",
+      "name": "Werwulf (2026)",
+      "tags": [
+        "2026",
+        "movies",
+        "folder"
+      ]
+    },
+    {
+      "file": "16-whalefall.webp",
+      "name": "Whalefall (2026)",
+      "tags": [
+        "2026",
+        "movies",
+        "folder"
+      ]
+    },
+    {
+      "file": "17-violent-night-2.webp",
+      "name": "Violent Night 2 (2026)",
+      "tags": [
+        "2026",
+        "movies",
+        "folder"
+      ]
+    },
+    {
+      "file": "18-sunrise-on-the-reaping.webp",
+      "name": "Sunrise on the Reaping (2026)",
+      "tags": [
+        "2026",
+        "movies",
+        "folder"
+      ]
+    },
+    {
+      "file": "19-the-dog-stars.webp",
+      "name": "The Dog Stars (2026)",
+      "tags": [
+        "2026",
+        "movies",
+        "folder"
+      ]
+    },
+    {
+      "file": "20-ray-gunn.webp",
+      "name": "Ray Gunn (2026)",
+      "tags": [
+        "2026",
+        "movies",
+        "folder"
+      ]
+    },
+    {
+      "file": "21-minions-and-monsters.webp",
+      "name": "Minions & Monsters (2026)",
+      "tags": [
+        "2026",
+        "movies",
+        "folder"
+      ]
+    },
+    {
+      "file": "22-heart-of-the-beast.webp",
+      "name": "Heart of the Beast (2026)",
+      "tags": [
+        "2026",
+        "movies",
+        "folder"
+      ]
+    },
+    {
+      "file": "23-elsinore.webp",
+      "name": "Elsinore (2026)",
+      "tags": [
+        "2026",
+        "movies",
+        "folder"
+      ]
+    },
+    {
+      "file": "24-ink.webp",
+      "name": "Ink (2026)",
+      "tags": [
+        "2026",
+        "movies",
+        "folder"
+      ]
+    },
+    {
+      "file": "25-pickpocket-in-new-york.webp",
+      "name": "The Only Living Pickpocket in New York (2026)",
+      "tags": [
+        "2026",
+        "movies",
+        "folder"
+      ]
+    }
+  ]
+}
