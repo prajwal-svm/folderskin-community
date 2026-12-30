@@ -1,0 +1,342 @@
+{
+  "version": 2,
+  "id": "2026-movies-4ll3ur",
+  "hash": "e9d7a7d1f189dfe5",
+  "name": "2026 Movies",
+  "author": "prajwal-svm",
+  "license": "CC0-1.0",
+  "tags": [
+    "2026",
+    "movies",
+    "cinema",
+    "upcoming",
+    "folder"
+  ],
+  "skins": [
+    {
+      "file": "01-avengers-doomsday.webp",
+      "name": "Avengers: Doomsday (2026)",
+      "tags": [
+        "2026",
+        "movies",
+        "folder"
+      ],
+      "sha256": "5cecb6f867706c8fc3ed15c9253368743197a900221902eb1a633fb8401ec920",
+      "bytes": 634656,
+      "w": 1024,
+      "h": 1024
+    },
+    {
+      "file": "02-ramayana.webp",
+      "name": "Ramayana: Rise of a Legend (2026)",
+      "tags": [
+        "2026",
+        "movies",
+        "folder"
+      ],
+      "sha256": "b1ad5a915687e6153ddee237940c03db5abc7165f4dc73c1ede72f305c55c0ba",
+      "bytes": 742348,
+      "w": 1024,
+      "h": 1024
+    },
+    {
+      "file": "03-the-odyssey.webp",
+      "name": "The Odyssey (2026)",
+      "tags": [
+        "2026",
+        "movies",
+        "folder"
+      ],
+      "sha256": "3a16f2d8f4835591521e1521cbce554d3649d088375bffcbfbb5ceaaf4ea3f6c",
+      "bytes": 763296,
+      "w": 1024,
+      "h": 1024
+    },
+    {
+      "file": "04-the-cat-in-the-hat.webp",
+      "name": "The Cat in the Hat (2026)",
+      "tags": [
+        "2026",
+        "movies",
+        "folder"
+      ],
+      "sha256": "579dee3681a8bfa290c83cc452c5614cbbc487d86d681eb0d6d2d7ce0090e34c",
+      "bytes": 614230,
+      "w": 1024,
+      "h": 1024
+    },
+    {
+      "file": "05-wildwood.webp",
+      "name": "Wildwood (2026)",
+      "tags": [
+        "2026",
+        "movies",
+        "folder"
+      ],
+      "sha256": "61a272e7cfd18e5a422016ae4585aa0d399e9946fa29d0c9b72c73911cdb40ac",
+      "bytes": 829062,
+      "w": 1024,
+      "h": 1024
+    },
+    {
+      "file": "06-clayface.webp",
+      "name": "Clayface (2026)",
+      "tags": [
+        "2026",
+        "movies",
+        "folder"
+      ],
+      "sha256": "dfb6b19723e91584935142f0cd8844ca7c55c8b83fc851ba585677f9bdad797e",
+      "bytes": 550526,
+      "w": 1024,
+      "h": 1024
+    },
+    {
+      "file": "07-godzilla-minus-zero.webp",
+      "name": "Godzilla Minus Zero (2026)",
+      "tags": [
+        "2026",
+        "movies",
+        "folder"
+      ],
+      "sha256": "4f38f356b5344b8be521b29823788b61b97e9d409349e5be107d23e77d09b744",
+      "bytes": 735956,
+      "w": 1024,
+      "h": 1024
+    },
+    {
+      "file": "08-spider-man-brand-new-day.webp",
+      "name": "Spider-Man: Brand New Day (2026)",
+      "tags": [
+        "2026",
+        "movies",
+        "folder"
+      ],
+      "sha256": "17d0d032e294c6c8a33be8ee81318f0d7240785076379142a6ed26af8a15573f",
+      "bytes": 798378,
+      "w": 1024,
+      "h": 1024
+    },
+    {
+      "file": "09-dune-part-three.webp",
+      "name": "Dune: Part Three (2026)",
+      "tags": [
+        "2026",
+        "movies",
+        "folder"
+      ],
+      "sha256": "e6cbdc055f201044f32ef1c92c797e9100a7efe194c722057a4ba05eb09daf54",
+      "bytes": 739938,
+      "w": 1024,
+      "h": 1024
+    },
+    {
+      "file": "10-the-legend-of-aang.webp",
+      "name": "The Legend of Aang (2026)",
+      "tags": [
+        "2026",
+        "movies",
+        "folder"
+      ],
+      "sha256": "514e5c976e6862cdc018d21f4de74779a2cbcfb036457447ac4aa840905fa4f2",
+      "bytes": 683438,
+      "w": 1024,
+      "h": 1024
+    },
+    {
+      "file": "11-the-angry-birds-movie-3.webp",
+      "name": "The Angry Birds Movie 3 (2026)",
+      "tags": [
+        "2026",
+        "movies",
+        "folder"
+      ],
+      "sha256": "fc9c2727ad7db435c24e3464cbe150fbcb737faccce69f59698ef67970297899",
+      "bytes": 618246,
+      "w": 1024,
+      "h": 1024
+    },
+    {
+      "file": "12-backrooms.webp",
+      "name": "Backrooms (2026)",
+      "tags": [
+        "2026",
+        "movies",
+        "folder"
+      ],
+      "sha256": "5ccde941b3743028fcdf430803d06132ad67ed2135db592b42e9d9bcaa497565",
+      "bytes": 668526,
+      "w": 1024,
+      "h": 1024
+    },
+    {
+      "file": "13-cliff-booth.webp",
+      "name": "The Further Mis-Adventures of Cliff Booth (2026)",
+      "tags": [
+        "2026",
+        "movies",
+        "folder"
+      ],
+      "sha256": "c03e5395abe66680c1cc9aa426e3bb5557ca4a8e2c35afa40ebb59e42d7a24f5",
+      "bytes": 701986,
+      "w": 1024,
+      "h": 1024
+    },
+    {
+      "file": "14-evil-dead-burn.webp",
+      "name": "Evil Dead Burn (2026)",
+      "tags": [
+        "2026",
+        "movies",
+        "folder"
+      ],
+      "sha256": "753f809cddfcbaecf9e50928a4a04408d7b85e597f4ad9700d8f644ddfe1107b",
+      "bytes": 691532,
+      "w": 1024,
+      "h": 1024
+    },
+    {
+      "file": "15-werwulf.webp",
+      "name": "Werwulf (2026)",
+      "tags": [
+        "2026",
+        "movies",
+        "folder"
+      ],
+      "sha256": "fe1863ce008246ad6bec4e50d39541e72d248316d71374577adcc37269f91f44",
+      "bytes": 697488,
+      "w": 1024,
+      "h": 1024
+    },
+    {
+      "file": "16-whalefall.webp",
+      "name": "Whalefall (2026)",
+      "tags": [
+        "2026",
+        "movies",
+        "folder"
+      ],
+      "sha256": "3dac7775d1d1b9425f76bf100c4cee9b32675c4c85ad4a3482e749521d886800",
+      "bytes": 516244,
+      "w": 1024,
+      "h": 1024
+    },
+    {
+      "file": "17-violent-night-2.webp",
+      "name": "Violent Night 2 (2026)",
+      "tags": [
+        "2026",
+        "movies",
+        "folder"
+      ],
+      "sha256": "1cc51fc984ee9e7177e4496c9b352029bf972588eb651a2b177b149032a326d5",
+      "bytes": 765816,
+      "w": 1024,
+      "h": 1024
+    },
+    {
+      "file": "18-sunrise-on-the-reaping.webp",
+      "name": "Sunrise on the Reaping (2026)",
+      "tags": [
+        "2026",
+        "movies",
+        "folder"
+      ],
+      "sha256": "24f7c7e5dec5dc3a57a0dbf57e2e14cefc36ecc827730483f0acfd15335f98a1",
+      "bytes": 899024,
+      "w": 1024,
+      "h": 1024
+    },
+    {
+      "file": "19-the-dog-stars.webp",
+      "name": "The Dog Stars (2026)",
+      "tags": [
+        "2026",
+        "movies",
+        "folder"
+      ],
+      "sha256": "22c755b3525f2fde45370d6a728d9d77690b87ed78385940dcf8f946a266691e",
+      "bytes": 662672,
+      "w": 1024,
+      "h": 1024
+    },
+    {
+      "file": "20-ray-gunn.webp",
+      "name": "Ray Gunn (2026)",
+      "tags": [
+        "2026",
+        "movies",
+        "folder"
+      ],
+      "sha256": "b30dc3467a58c772da10760c5ac7ac647e88942e98657360712fd300de58b301",
+      "bytes": 810942,
+      "w": 1024,
+      "h": 1024
+    },
+    {
+      "file": "21-minions-and-monsters.webp",
+      "name": "Minions & Monsters (2026)",
+      "tags": [
+        "2026",
+        "movies",
+        "folder"
+      ],
+      "sha256": "2cd480f355e0b003ba08d2f8565b001506a9c4c093cded7531db4251177b232f",
+      "bytes": 720000,
+      "w": 1024,
+      "h": 1024
+    },
+    {
+      "file": "22-heart-of-the-beast.webp",
+      "name": "Heart of the Beast (2026)",
+      "tags": [
+        "2026",
+        "movies",
+        "folder"
+      ],
+      "sha256": "5ef3df979b9bd330db51e40ef4803428611ca88c4457ad371d6f1d3658eb7d93",
+      "bytes": 677054,
+      "w": 1024,
+      "h": 1024
+    },
+    {
+      "file": "23-elsinore.webp",
+      "name": "Elsinore (2026)",
+      "tags": [
+        "2026",
+        "movies",
+        "folder"
+      ],
+      "sha256": "53b7886cac760f062f802dd044300883ad05127db03ccbc30344b9d00512364c",
+      "bytes": 609664,
+      "w": 1024,
+      "h": 1024
+    },
+    {
+      "file": "24-ink.webp",
+      "name": "Ink (2026)",
+      "tags": [
+        "2026",
+        "movies",
+        "folder"
+      ],
+      "sha256": "e1f62a481202bd9ce27331c545c8f7713fd31c0c8352dede8a45035318ddb7bc",
+      "bytes": 719014,
+      "w": 1024,
+      "h": 1024
+    },
+    {
+      "file": "25-pickpocket-in-new-york.webp",
+      "name": "The Only Living Pickpocket in New York (2026)",
+      "tags": [
+        "2026",
+        "movies",
+        "folder"
+      ],
+      "sha256": "c75719acb080a954fa37e6d23b1ffc6c39ee4851450b2b098922dc305c4b4f7c",
+      "bytes": 702964,
+      "w": 1024,
+      "h": 1024
+    }
+  ]
+}

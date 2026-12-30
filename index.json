@@ -2,6 +2,23 @@
   "version": 1,
   "packs": [
     {
+      "id": "2026-movies-4ll3ur",
+      "name": "2026 Movies",
+      "author": "prajwal-svm",
+      "license": "CC0-1.0",
+      "tags": [
+        "2026",
+        "movies",
+        "cinema",
+        "upcoming",
+        "folder"
+      ],
+      "count": 25,
+      "hash": "e9d7a7d1f189dfe5",
+      "added": 1798591213,
+      "official": true
+    },
+    {
       "id": "adventure-time-2wzifa",
       "name": "Adventure Time",
       "author": "prajwal-svm",
